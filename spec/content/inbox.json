@@ -1,0 +1,945 @@
+[
+ {
+  "id": "inb-servicedesk",
+  "type": "series",
+  "sql": "SELECT m.*, COALESCE(m.customer_name, 'external sender') AS cust, CASE m.priority WHEN 'Urgent' THEN 'high' WHEN 'High' THEN 'high' WHEN 'Low' THEN 'low' ELSE 'normal' END AS importance FROM mailbox_queries m ORDER BY m.received_at",
+  "template": {
+   "type": "email",
+   "mailbox": "servicedesk@avica-publictech.co.uk",
+   "subject": "{{row.subject}}",
+   "importance": "{{row.importance}}",
+   "summary": "{{row.category}} from {{row.from_name}} ({{row.cust}}): {{row.subject}}",
+   "messages": [
+    {
+     "from": {
+      "name": "{{row.from_name}}",
+      "email": "{{row.from_email}}"
+     },
+     "to": [
+      {
+       "name": "Avica Customer Service Desk",
+       "email": "servicedesk@avica-publictech.co.uk"
+      }
+     ],
+     "date": "{{row.received_at}}",
+     "body": "{{row.body}}"
+    }
+   ],
+   "triage": {
+    "category": "{{row.category}}",
+    "priority": "{{row.priority}}",
+    "route_to": "{{row.route_to}}",
+    "sla": "{{row.sla}}",
+    "flags": [
+     "{{row.flags}}"
+    ],
+    "action": "{{row.action}}",
+    "notes": "{{row.notes}}"
+   }
+  }
+ },
+ {
+  "id": "inb-bids-01",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Harrowfield DC - Ratewise replacement (HDC/REV/2026/014): new clarification published",
+  "summary": "Harrowfield's buyer confirms Q4 claims about service levels must be verifiable evidence over the last 24 months.",
+  "messages": [
+   {
+    "from": {
+     "name": "BuyCivic e-Tendering",
+     "email": "noreply@buycivic-portal.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-16T09:02",
+    "body": "This is an automated message from BuyCivic e-Tendering.\n\nProject: HDC/REV/2026/014 - Revenues and Benefits System (Competitive Flexible Procedure)\nBuyer: Harrowfield District Council\n\nA new clarification response has been published to all participating suppliers.\n\nClarification 14\nQuestion: Can the authority confirm whether the incumbent supplier's service performance over the current contract will be taken into account in the evaluation?\nResponse: The authority will evaluate tenders only against the published award criteria. Question 4 (Service Management, 15% weighting) asks suppliers to provide evidence of service levels achieved on comparable contracts over the last 24 months. Evidence must be verifiable. Claims that cannot be supported by evidence will be scored accordingly.\n\nTender submission deadline: 11/12/2026 12:00.\n\nLog in to BuyCivic to view all clarifications."
+   }
+  ],
+  "triage": {
+   "category": "Tender clarification",
+   "priority": "High",
+   "route_to": "P018",
+   "action": "Save to the Harrowfield bid folder, update the clarifications log and brief the Q4 writer: availability and SLA claims must be evidenced.",
+   "sla": "1 working day",
+   "flags": [
+    "Harrowfield",
+    "evidence required"
+   ],
+   "notes": "Directly relevant to the unsupported 99.95% availability claim in the draft Q4 answer."
+  },
+  "importance": "high"
+ },
+ {
+  "id": "inb-bids-02",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Reminder: tender deadline in 14 days - HDC/REV/2026/014",
+  "summary": "Automated reminder that the Harrowfield tender closes on 11/12/2026 at 12:00.",
+  "messages": [
+   {
+    "from": {
+     "name": "BuyCivic e-Tendering",
+     "email": "noreply@buycivic-portal.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-27T07:00",
+    "body": "This is an automated reminder.\n\nThe deadline for tender submission for HDC/REV/2026/014 (Revenues and Benefits System) is 11/12/2026 at 12:00.\n\nLate submissions cannot be accepted by the system. You have not yet uploaded any response documents.\n\nBuyCivic e-Tendering"
+   }
+  ],
+  "triage": {
+   "category": "Portal notification",
+   "priority": "Normal",
+   "route_to": "P018",
+   "action": "No action beyond noting in the bid plan; confirm the upload rehearsal on 09/12.",
+   "sla": "No response needed",
+   "flags": [
+    "auto-generated",
+    "Harrowfield"
+   ],
+   "notes": "Deadline 11/12/2026 12:00 matches the ITT summary."
+  }
+ },
+ {
+  "id": "inb-bids-03",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Reference request - housing management system tender",
+  "summary": "Orchardway Housing wants two Keyhold referees by 30/11/2026 for tender OH-HMS-26 (BID-2462).",
+  "messages": [
+   {
+    "from": {
+     "name": "Natasha Pike",
+     "email": "natasha.pike@orchardwayhomes.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-24T11:18",
+    "body": "Dear Avica bids team,\n\nThank you for your tender for our housing management system (reference OH-HMS-26). As part of moderation we would like to speak to two of your current housing association customers using Keyhold at a similar scale (6,000+ homes).\n\nPlease send names, job titles and contact details for two referees by Monday 30 November. We will contact them in the week of 7 December.\n\nKind regards,\nNatasha Pike\nProcurement Lead, Orchardway Housing"
+   }
+  ],
+  "triage": {
+   "category": "Reference request",
+   "priority": "High",
+   "route_to": "P017",
+   "action": "Check the references register for Keyhold referees not used in the last six months, get their agreement and reply by 30/11.",
+   "sla": "2 working days (deadline 30/11/2026)",
+   "flags": [
+    "deadline",
+    "bid in evaluation"
+   ],
+   "notes": "BID-2462 Orchardway Housing, £2.0m, submitted 19/11/2026 - awaiting outcome."
+  }
+ },
+ {
+  "id": "inb-bids-04",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Social value figures for joint submission",
+  "summary": "Subcontractor Quillgate Print & Post asks for Avica's social value figures for the Harrowfield joint submission.",
+  "messages": [
+   {
+    "from": {
+     "name": "Craig Whitlow",
+     "email": "craig.whitlow@quillgate-printpost.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-19T14:40",
+    "body": "Hi team,\n\nWe're your print and post subcontractor on the Harrowfield bid. The council's social value question asks for combined commitments from the supply chain. Could you send us Avica's figures for apprenticeships, local spend and carbon so we can align our numbers with yours? Our draft says 4 apprenticeships and 30% local spend in the North West.\n\nCheers,\nCraig Whitlow\nBid Coordinator, Quillgate Print & Post"
+   }
+  ],
+  "triage": {
+   "category": "Partner / subcontractor query",
+   "priority": "Normal",
+   "route_to": "P017",
+   "action": "Send the approved social value standard answer figures only (not draft numbers); make sure Quillgate is listed in the subcontractor schedule.",
+   "sla": "2 working days",
+   "flags": [
+    "Harrowfield"
+   ],
+   "notes": "Only share approved figures from the social value standard answer."
+  }
+ },
+ {
+  "id": "inb-bids-05",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Frameworks Digest: G-Cloud 15 - what changes for suppliers",
+  "summary": "Frameworks newsletter summarising G-Cloud 15 changes for suppliers.",
+  "messages": [
+   {
+    "from": {
+     "name": "Public Sector Frameworks Digest",
+     "email": "digest@frameworks-digest.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-18T06:30",
+    "body": "Frameworks Digest - November edition\n\nG-Cloud 15: what changes for suppliers\n- Service definitions must now include a sustainability statement.\n- Buyers can ask for a further competition clarification round.\n- Pricing documents must show any volume discounts.\n\nAlso this month: the Procurement Act one year on; how buyers are using the competitive flexible procedure; tips for writing assessment-friendly answers.\n\nUnsubscribe | Manage preferences"
+   }
+  ],
+  "triage": {
+   "category": "Newsletter / marketing",
+   "priority": "Low",
+   "route_to": "None",
+   "action": "File; flag the sustainability statement point to whoever owns the G-Cloud 15 service definitions.",
+   "sla": "No response needed",
+   "flags": [
+    "newsletter"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "inb-bids-06",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Assessment summary - online payments service (OTC/2026/PAY)",
+  "summary": "Otterhallow Council tells Avica its Paylane bid (BID-2461) was unsuccessful: ranked 2nd, standstill ends 09/12/2026.",
+  "messages": [
+   {
+    "from": {
+     "name": "Gemma Rhodes",
+     "email": "gemma.rhodes@otterhallow-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-27T16:05",
+    "body": "Dear Avica Public Technology Ltd,\n\nThank you for your response to our call-off competition for an online payments and income management service (OTC/2026/PAY).\n\nI am sorry to tell you that your response was not successful. The contract will be awarded to Brightgate GovTech Ltd.\n\nYour scores:\n- Quality (60%): 68.0% (weighted 40.8)\n- Price (40%): 82.0% (weighted 32.8)\n- Total: 73.6, ranked 2nd of 4\n\nThe winning response scored 79.2. Feedback on each quality question is attached in the assessment summary.\n\nWe intend to enter into the contract at the end of an 8 working day standstill period ending 09/12/2026.\n\nYours faithfully,\nGemma Rhodes\nProcurement Officer, Otterhallow Council"
+   }
+  ],
+  "triage": {
+   "category": "Bid outcome",
+   "priority": "High",
+   "route_to": "P017",
+   "action": "Log the outcome against BID-2461 in Pipewell CRM (still shows 'Submitted - awaiting outcome'), update the bid register, book a debrief and decide on any challenge before the standstill ends on 09/12/2026.",
+   "sla": "1 working day",
+   "flags": [
+    "lost bid",
+    "standstill deadline",
+    "CRM out of date"
+   ],
+   "notes": "BID-2461 Otterhallow Council, Paylane, £295k TCV. Data still shows the bid as awaiting outcome."
+  },
+  "importance": "high"
+ },
+ {
+  "id": "inb-bids-07",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Managed revenues and benefits service - supplier clarification session",
+  "summary": "Highfold MBC invites Avica to a supplier clarification session on 02/12/2026 for its managed revenues and benefits tender (BID-2464).",
+  "messages": [
+   {
+    "from": {
+     "name": "Owen Greaves",
+     "email": "owen.greaves@highfold-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-20T10:12",
+    "body": "Dear supplier,\n\nAs part of the competitive flexible procedure for Highfold's managed revenues and benefits service, we are holding an optional clarification session for suppliers who passed the participation stage.\n\nDate: Wednesday 2 December, 14:00-15:30 (Microsoft Teams)\nPlease confirm up to three attendees by 27 November.\n\nThe deadline for tenders remains 14/12/2026.\n\nRegards,\nOwen Greaves\nCommercial Manager, Highfold MBC"
+   }
+  ],
+  "triage": {
+   "category": "Tender clarification",
+   "priority": "Normal",
+   "route_to": "P003",
+   "action": "Confirm attendees (CRO, Managed Services MD and the bid manager) by 27/11 and add the session to the bid plan.",
+   "sla": "2 working days",
+   "flags": [
+    "deadline"
+   ],
+   "notes": "BID-2464 Highfold MBC, managed service, about £12.2m TCV."
+  }
+ },
+ {
+  "id": "inb-bids-08",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "RE: Clarification - hosting location for payments service",
+  "summary": "Cinderford Vale Homes confirms payment data must be hosted and supported only from the UK (BID-2465).",
+  "messages": [
+   {
+    "from": {
+     "name": "Ben Ashdown",
+     "email": "ben.ashdown@cinderfordvalehomes.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-25T13:27",
+    "body": "Hello,\n\nIn answer to your clarification question 3: yes, all tenant payment data must be hosted and supported from within the UK. We will not accept any support access from outside the UK, including follow-the-sun arrangements.\n\nThe deadline remains 07/12/2026.\n\nThanks,\nBen Ashdown\nProcurement & Contracts Officer, Cinderford Vale Homes"
+   }
+  ],
+  "triage": {
+   "category": "Tender clarification",
+   "priority": "Normal",
+   "route_to": "P018",
+   "action": "Update the Cinderford Vale response: UK hosting and UK-only support access. Check against the offshore support proposal before committing.",
+   "sla": "1 working day",
+   "flags": [
+    "offshore access",
+    "deadline"
+   ],
+   "notes": "BID-2465 Cinderford Vale Homes, deadline 07/12/2026. Relevant to the offshore support proposal (risk R15)."
+  }
+ },
+ {
+  "id": "inb-bids-09",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Your BuyCivic password expires today",
+  "summary": "Phishing email posing as the tender portal, using a lookalike domain and threatening to delete draft responses.",
+  "messages": [
+   {
+    "from": {
+     "name": "BuyCivic Supplier Support",
+     "email": "support@buycivic-portaI-login.com"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-26T08:51",
+    "body": "Dear supplier,\n\nYour BuyCivic password expires today. To avoid losing access to your live tenders (including HDC/REV/2026/014), verify your account now:\n\nhttps://buycivic-portaI-login.com/verify\n\nIf you do not verify within 4 hours your draft responses will be deleted.\n\nBuyCivic Supplier Support"
+   }
+  ],
+  "triage": {
+   "category": "Phishing / suspicious",
+   "priority": "High",
+   "route_to": "P037",
+   "action": "Do not click. Report with the Outlook Report button and forward to Information Security; warn the bids team. The real portal domain is buycivic-portal.co.uk.",
+   "sla": "Same day",
+   "flags": [
+    "phishing",
+    "lookalike domain"
+   ],
+   "notes": "Lookalike domain (capital I instead of l), urgency and a threat to delete drafts."
+  }
+ },
+ {
+  "id": "inb-bids-10",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Supplier information must be confirmed before submission",
+  "summary": "Portal reminder to re-confirm core supplier information and exclusion declarations before the next submission.",
+  "messages": [
+   {
+    "from": {
+     "name": "BuyCivic e-Tendering",
+     "email": "noreply@buycivic-portal.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-23T07:15",
+    "body": "This is an automated message.\n\nUnder the Procurement Act 2023, suppliers must confirm that their core supplier information (including connected persons and exclusion grounds declarations) is up to date on the central digital platform before submitting a tender.\n\nYour supplier information was last confirmed on 14/05/2026. Please review and re-confirm it before your next submission.\n\nBuyCivic e-Tendering"
+   }
+  ],
+  "triage": {
+   "category": "Compliance / declarations",
+   "priority": "Normal",
+   "route_to": "P038",
+   "action": "Commercial Contracts Manager to review and re-confirm the core supplier information (exclusions and connected persons) before the Harrowfield and Highfold submissions.",
+   "sla": "5 working days (before 07/12/2026)",
+   "flags": [
+    "Procurement Act",
+    "deadline"
+   ],
+   "notes": "Links to corporate risk R12 (Procurement Act bid compliance)."
+  }
+ },
+ {
+  "id": "inb-bids-11",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Harrowfield - who owns Q7?",
+  "summary": "Samir asks who is writing Harrowfield question 7 (social value) before the red review on 04/12/2026.",
+  "messages": [
+   {
+    "from": "P018",
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-26T17:42",
+    "body": "Hi all,\n\nQuick one for whoever's watching the mailbox tonight - Q7 (social value, 10%) on Harrowfield still has no named writer in the bid plan. Kathryn, are you taking it or should I ask Sinead for the ESG figures and draft it myself? The pink review is done and red review is 04/12.\n\nSamir"
+   }
+  ],
+  "triage": {
+   "category": "Internal",
+   "priority": "Normal",
+   "route_to": "P017",
+   "action": "Head of Bids to assign a Q7 writer and update the bid plan.",
+   "sla": "1 working day",
+   "flags": [
+    "internal",
+    "Harrowfield"
+   ],
+   "notes": "Internal message sent to the shared mailbox rather than to Kathryn directly."
+  }
+ },
+ {
+  "id": "inb-bids-12",
+  "type": "email",
+  "mailbox": "bids@avica-publictech.co.uk",
+  "subject": "Webinar: winning under the Procurement Act - places filling fast",
+  "summary": "Marketing email for a bid-writing webinar.",
+  "messages": [
+   {
+    "from": {
+     "name": "TenderCraft Academy",
+     "email": "events@tendercraft-academy.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Bids & Tenders",
+      "email": "bids@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-30T06:15",
+    "body": "Join our free 45-minute webinar on 9 December: 'Writing assessment-friendly answers under the Procurement Act'.\n\nBook now - only 40 places left.\n\nTenderCraft Academy | Unsubscribe"
+   }
+  ],
+  "triage": {
+   "category": "Newsletter / marketing",
+   "priority": "Low",
+   "route_to": "None",
+   "action": "No action; delete or file.",
+   "sla": "No response needed",
+   "flags": [
+    "marketing"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "inb-ar-01",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Disputed invoice INV-2609-20015 - April uplift and PO",
+  "summary": "Harrowfield disputes INV-2609-20015: closed PO quoted and refuses the April CPI uplift until service credits are agreed.",
+  "messages": [
+   {
+    "from": {
+     "name": "Graham Teague",
+     "email": "graham.teague@harrowfield-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-17T10:34",
+    "body": "Dear Accounts Receivable,\n\nWe are not paying invoice INV-2609-20015 (£79,593.84) in its current form, for two reasons.\n\n1. The purchase order you have quoted (PO4446711) was raised for 2025/26 and is closed. We have not issued a purchase order for the October to December quarter.\n2. The charge includes the April CPI uplift of 3.8%. Given the service failures we have reported this year we do not accept that the uplift should apply until the service credits we are owed have been agreed.\n\nPlease cancel the invoice and reissue once these points are resolved. I have copied our Head of Finance.\n\nGraham Teague\nRevenues & Benefits Manager, Harrowfield District Council"
+   }
+  ],
+  "triage": {
+   "category": "Invoice dispute",
+   "priority": "High",
+   "route_to": "P016",
+   "action": "Log the dispute in Corvus, put the invoice on hold, and escalate to the Strategic Account Director and CFO - do not cancel or reissue without commercial approval (Harrowfield tender in progress).",
+   "sla": "1 working day",
+   "flags": [
+    "dispute",
+    "Harrowfield",
+    "contract risk"
+   ],
+   "notes": "Matches the disputed INV-2609-20015 in the invoices table. The CPI uplift clause is in the contract; the PO point is valid."
+  },
+  "importance": "high"
+ },
+ {
+  "id": "inb-ar-02",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Remittance advice - payment run 06/11/2026",
+  "summary": "Westmere remittance for INV-2610-20004 (£210,383.74) paid 07/11/2026.",
+  "messages": [
+   {
+    "from": {
+     "name": "Westmere BC Payments",
+     "email": "payments@westmere-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-06T15:20",
+    "body": "REMITTANCE ADVICE\n\nPayer: Westmere Borough Council\nPayment date: 07/11/2026\nMethod: BACS\n\nYour invoice: INV-2610-20004   Our PO: PO4195268   Amount: £210,383.74\n\nTotal paid: £210,383.74\n\nThis is an automated message from Westmere Borough Council's finance system."
+   }
+  ],
+  "triage": {
+   "category": "Remittance",
+   "priority": "Low",
+   "route_to": "P016",
+   "action": "Match to the receipt in Corvus and mark INV-2610-20004 paid; no reply needed.",
+   "sla": "3 working days",
+   "flags": [
+    "auto-generated"
+   ],
+   "notes": "Invoice shows as paid on 07/11/2026 in the invoices table."
+  }
+ },
+ {
+  "id": "inb-ar-03",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "No PO - invoice INV-2610-20042",
+  "summary": "Penhallow rejects INV-2610-20042 for having no PO and supplies PO PDC-77812.",
+  "messages": [
+   {
+    "from": {
+     "name": "Tom Rowe",
+     "email": "tom.rowe@penhallow-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-12T09:48",
+    "body": "Hi,\n\nOur accounts payable team has rejected invoice INV-2610-20042 because there is no purchase order number on it. Our policy is 'no PO, no pay'. Please reissue quoting PO number PDC-77812, which I raised yesterday for the managed service quarter.\n\nThanks,\nTom Rowe\nCustomer Services & Revenues Manager"
+   }
+  ],
+  "triage": {
+   "category": "PO request",
+   "priority": "High",
+   "route_to": "P016",
+   "action": "Add PO PDC-77812 to the invoice record, reissue a copy quoting the PO and ask AP to process. Invoice is already overdue.",
+   "sla": "1 working day",
+   "flags": [
+    "no PO",
+    "overdue"
+   ],
+   "notes": "INV-2610-20042 (£118,172.81) is one of the unpaid invoices with no PO; status Overdue."
+  }
+ },
+ {
+  "id": "inb-ar-04",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Invoice INV-2609-20046 - PO required",
+  "summary": "Oxendale holding INV-2609-20046 until a PO is raised; asks Avica to stop reminders.",
+  "messages": [
+   {
+    "from": {
+     "name": "Farah Siddiqui",
+     "email": "farah.siddiqui@oxendale-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-13T14:02",
+    "body": "Good afternoon,\n\nWe are still holding invoice INV-2609-20046 for the managed revenues and benefits service. It cannot be paid without a valid purchase order. I have chased our procurement team and expect the PO next week.\n\nIn the meantime, please do not send any further reminders - they are going to our chief executive's office.\n\nFarah Siddiqui\nHead of Revenues"
+   }
+  ],
+  "triage": {
+   "category": "PO request",
+   "priority": "Normal",
+   "route_to": "P016",
+   "action": "Note the expected PO date in Corvus, pause dunning for 10 days and set a follow-up for 20/11.",
+   "sla": "2 working days",
+   "flags": [
+    "no PO",
+    "dispute"
+   ],
+   "notes": "INV-2609-20046 (£175,773.16) shows as Disputed with no PO."
+  }
+ },
+ {
+  "id": "inb-ar-05",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Brightwater - Frontdoor invoice without PO",
+  "summary": "Brightwater returns INV-2609-20144 (£135,360) unpaid because it has no PO.",
+  "messages": [
+   {
+    "from": {
+     "name": "Sunita Rao",
+     "email": "sunita.rao@brightwater-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-19T11:30",
+    "body": "Dear Sir or Madam,\n\nInvoice INV-2609-20144 for £135,360.00 has been returned unpaid because it does not quote a purchase order. Please contact our Digital Services team to obtain one and reissue the invoice.\n\nAccounts Payable\nLondon Borough of Brightwater"
+   }
+  ],
+  "triage": {
+   "category": "PO request",
+   "priority": "Normal",
+   "route_to": "P016",
+   "action": "Ask the account manager to obtain a PO from Brightwater Digital Services, then reissue.",
+   "sla": "2 working days",
+   "flags": [
+    "no PO"
+   ],
+   "notes": "INV-2609-20144 is unpaid with no PO (status Disputed)."
+  }
+ },
+ {
+  "id": "inb-ar-06",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Statement of account - November 2026",
+  "summary": "Genuine Halcyon Print Services statement showing £12,045.60 outstanding, paid to the usual account.",
+  "messages": [
+   {
+    "from": {
+     "name": "Martin Greaves",
+     "email": "martin.greaves@halcyonprint.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-20T09:15",
+    "body": "Hello,\n\nPlease find below your statement of account as at 19/11/2026.\n\nHPS-22790  15/10/2026  £6,212.40  due 14/11/2026  PAID\nHPS-22871  27/10/2026  £8,940.00  due 26/11/2026  OPEN\nHPS-22934  12/11/2026  £3,105.60  due 12/12/2026  OPEN\n\nBalance outstanding: £12,045.60. Payment to our usual account please.\n\nMany thanks,\nMartin Greaves\nAccount Manager, Halcyon Print Services Ltd\n0161 496 0712"
+   }
+  ],
+  "triage": {
+   "category": "Supplier statement",
+   "priority": "Low",
+   "route_to": "P043",
+   "action": "Forward to Purchase Ledger to reconcile against Corvus; no change to bank details.",
+   "sla": "5 working days",
+   "flags": [
+    "misrouted - supplier"
+   ],
+   "notes": "Genuine: sender and phone match the approved supplier list. Compare with the fake 'final notice' (servicedesk MBX-032) and the bank change request inb-ar-07."
+  }
+ },
+ {
+  "id": "inb-ar-07",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Change of bank details - urgent",
+  "summary": "Fraudulent request to change Halcyon Print's bank details from a lookalike domain, demanding payment today.",
+  "messages": [
+   {
+    "from": {
+     "name": "Martin Greaves",
+     "email": "m.greaves@halcyonprint-services.co"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-25T16:48",
+    "body": "Dear Accounts,\n\nPlease note that Halcyon Print Services has changed banks following an audit. With immediate effect all payments must be made to:\n\nAccount name: Halcyon Print Svcs\nSort code: 04-00-75\nAccount number: 3916 2280\n\nPlease update your records and pay invoice HPS-22871 (£8,940.00) today to avoid suspension of your print runs - your annual bills are scheduled for February.\n\nRegards,\nMartin Greaves\nHalcyon Print Services"
+   }
+  ],
+  "triage": {
+   "category": "Phishing / suspicious",
+   "priority": "Urgent",
+   "route_to": "P014",
+   "action": "Do not change any details. Follow the Supplier Bank Detail Change Procedure: call back on the verified number from the supplier list, report to Information Security (P037) and alert Purchase Ledger.",
+   "sla": "Same day",
+   "flags": [
+    "payment fraud",
+    "lookalike domain",
+    "phishing"
+   ],
+   "notes": "Lookalike domain (.co, not .co.uk), urgency, new account; the supplier list says Halcyon has notified no change."
+  },
+  "importance": "high"
+ },
+ {
+  "id": "inb-ar-08",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "BACS input report - items returned",
+  "summary": "Bank reports two returned direct debit payments from Avica's own customer collections.",
+  "messages": [
+   {
+    "from": {
+     "name": "Harbourline Bank Business Services",
+     "email": "bacs.alerts@harbourlinebank-business.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-24T06:12",
+    "body": "BACS input report for service user Avica Public Technology Ltd\n\nProcessing date: 23/11/2026\nReturned items: 2\n\n1. Payer reference AVC-DD-0442  £1,450.00  Reason: 0 - Refer to payer\n2. Payer reference AVC-DD-0519  £960.00  Reason: 1 - Instruction cancelled\n\nLog in to Harbourline Business Online to view details."
+   }
+  ],
+  "triage": {
+   "category": "Bank notification",
+   "priority": "High",
+   "route_to": "P016",
+   "action": "Identify the two customers on direct debit, contact them and re-present or invoice manually.",
+   "sla": "1 working day",
+   "flags": [
+    "auto-generated",
+    "cash"
+   ],
+   "notes": "Small customer direct debits; not related to Paylane customer collections."
+  }
+ },
+ {
+  "id": "inb-ar-09",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Credit note request - Paylane quarter",
+  "summary": "Northbridge asks for a credit note for the MI-128 Frontdoor outage before paying Paylane invoice INV-2611-20011.",
+  "messages": [
+   {
+    "from": {
+     "name": "Priya Lal",
+     "email": "priya.lal@northbridge-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-27T12:04",
+    "body": "Hello,\n\nWe have received INV-2611-20011 for the Paylane quarter from 10 December. We were told in the service review that the Frontdoor sign-in outage on 3 November would attract a service credit. Could you either issue a credit note or show the credit on this invoice? We cannot raise the payment until the credit is clear.\n\nRegards,\nPriya Lal\nChief Digital Officer, Northbridge City Council"
+   }
+  ],
+  "triage": {
+   "category": "Invoice dispute",
+   "priority": "Normal",
+   "route_to": "P015",
+   "action": "Check the MI-128 service credit calculation with Customer Support, then raise a credit note against the Frontdoor contract (not Paylane) and reply.",
+   "sla": "2 working days",
+   "flags": [
+    "service credit",
+    "MI-128"
+   ],
+   "notes": "The credit relates to Frontdoor (MI-128), not the Paylane invoice it is being set against."
+  }
+ },
+ {
+  "id": "inb-ar-10",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Payment received - unknown reference",
+  "summary": "Unidentified £24,690 payment from Nethercombe DC that matches overdue invoice INV-2610-20078.",
+  "messages": [
+   {
+    "from": {
+     "name": "Harbourline Bank Business Services",
+     "email": "bacs.alerts@harbourlinebank-business.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-26T06:05",
+    "body": "Credit received to account ending 8812\n\nDate: 25/11/2026\nAmount: £24,690.00\nRemitter: NETHERCOMBE DC\nReference: SUPP 0001184\n\nThis is an automated notification."
+   }
+  ],
+  "triage": {
+   "category": "Unallocated cash",
+   "priority": "Normal",
+   "route_to": "P016",
+   "action": "Match £24,690.00 to Nethercombe invoice INV-2610-20078 (same value, overdue) and allocate; ask Nethercombe for a remittance if unsure.",
+   "sla": "2 working days",
+   "flags": [
+    "auto-generated",
+    "unallocated"
+   ],
+   "notes": "Amount matches INV-2610-20078 exactly."
+  }
+ },
+ {
+  "id": "inb-ar-11",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Have we been invoiced twice?",
+  "summary": "Foxhollow thinks INV-2610-20065 duplicates a September invoice and asks for a statement.",
+  "messages": [
+   {
+    "from": {
+     "name": "Lisa Fenwick",
+     "email": "lisa.fenwick@foxhollow-council.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-18T10:20",
+    "body": "Hi,\n\nWe've received INV-2610-20065 for Paylane (£17,340.00), but I think we already paid for this period in September. Could you check and send a statement?\n\nLisa Fenwick\nFinance Officer"
+   }
+  ],
+  "triage": {
+   "category": "Billing query",
+   "priority": "Normal",
+   "route_to": "P016",
+   "action": "Send a statement of account and confirm the periods covered; check whether the September invoice was for the previous quarter.",
+   "sla": "2 working days",
+   "flags": [],
+   "notes": "INV-2610-20065 is unpaid, no PO, status Disputed."
+  }
+ },
+ {
+  "id": "inb-ar-12",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Undeliverable: Reminder - invoice INV-2609-20205 overdue",
+  "summary": "Reminder for overdue Pinemoor invoice INV-2609-20205 bounced - wrong accounts payable address.",
+  "messages": [
+   {
+    "from": {
+     "name": "Mail Delivery System",
+     "email": "postmaster@avica-publictech.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-20T09:01",
+    "body": "Delivery has failed to these recipients or groups:\n\nap.invoices@pinemoor-bc.org.uk\nThe email address you entered couldn't be found.\n\nOriginal message: Reminder - invoice INV-2609-20205 overdue"
+   }
+  ],
+  "triage": {
+   "category": "Auto-reply",
+   "priority": "Normal",
+   "route_to": "P016",
+   "action": "Find the correct accounts payable address for Pinemoor (account manager or contract) and resend the reminder; update the customer record.",
+   "sla": "2 working days",
+   "flags": [
+    "bounce",
+    "overdue"
+   ],
+   "notes": "INV-2609-20205 is overdue; the reminder never arrived."
+  }
+ },
+ {
+  "id": "inb-ar-13",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Audit confirmation request - year ended 30 September 2026",
+  "summary": "External auditors request the customer ledger and aged debt at 30/09/2026 by 04/12/2026.",
+  "messages": [
+   {
+    "from": {
+     "name": "Ellen Marsh",
+     "email": "ellen.marsh@hartleybrook-audit.co.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-10T13:40",
+    "body": "Dear Sirs,\n\nAs part of our audit of Avica Public Technology Ltd for the year ended 30 September 2026, please could you provide the customer ledger listing and the Corvus aged debt report as at 30/09/2026, together with after-date cash receipts to 31/10/2026.\n\nWe would be grateful for these by 4 December.\n\nKind regards,\nEllen Marsh\nAudit Senior, Hartley Brook LLP"
+   }
+  ],
+  "triage": {
+   "category": "Audit request",
+   "priority": "Normal",
+   "route_to": "P014",
+   "action": "Financial Controller to provide the listings via the audit portal (not email) by 04/12/2026.",
+   "sla": "5 working days",
+   "flags": [
+    "audit",
+    "confidential"
+   ],
+   "notes": "Send through the secure audit portal, not as email attachments."
+  }
+ },
+ {
+  "id": "inb-ar-14",
+  "type": "email",
+  "mailbox": "accounts.receivable@avica-publictech.co.uk",
+  "subject": "Invoices must be submitted on our supplier portal",
+  "summary": "Stannerley Teaching Hospitals will only accept invoices via its portal; INV-2611-20269 is disputed until resubmitted.",
+  "messages": [
+   {
+    "from": {
+     "name": "Craig Dunmore",
+     "email": "craig.dunmore@stannerleyteachinghospitals.org.uk"
+    },
+    "to": [
+     {
+      "name": "Avica Accounts Receivable",
+      "email": "accounts.receivable@avica-publictech.co.uk"
+     }
+    ],
+    "date": "2026-11-16T15:55",
+    "body": "Dear supplier,\n\nWe have received invoice INV-2611-20269 by email. From 1 November the Trust only accepts invoices submitted through our supplier e-invoicing portal. Emailed invoices are not processed and the invoice has been marked as disputed.\n\nPlease register on the portal and resubmit. Payment terms run from the date of portal submission.\n\nAccounts Payable\nStannerley Teaching Hospitals NHS Trust"
+   }
+  ],
+  "triage": {
+   "category": "Billing query",
+   "priority": "High",
+   "route_to": "P016",
+   "action": "Register on the Trust's e-invoicing portal and resubmit INV-2611-20269 (£197,303.04); add the portal rule to the customer record.",
+   "sla": "1 working day",
+   "flags": [
+    "process change",
+    "dispute"
+   ],
+   "notes": "INV-2611-20269 shows as Disputed."
+  }
+ }
+]

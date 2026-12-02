@@ -1,0 +1,315 @@
+﻿query_id,received_at,from_name,from_email,customer_id,customer_name,product_code,subject,body,category,priority,route_to,sla,flags,action,notes
+MBX-001,2026-11-23T07:52:00,Diane Holroyd,diane.holroyd@westmere-council.org.uk,CUS1001,Westmere Borough Council,RWB,Recovery notices batch - did it run last night?,"Hi Service Desk,
+
+After last month's problem with the overnight recovery batch, can you confirm the reminder and final notice run completed last night? Our recovery team are due to print this morning and I don't want a repeat of October, when we found out two days later.
+
+If it did fail, please call me before 9.30.
+
+Thanks,
+Diane Holroyd
+Head of Revenues & Benefits",Incident report,High,P031,4 working hours,repeat issue,"Check the batch job log in Ratewise Cloud, log a P3 ticket and reply to confirm. Link to problem record from MI-127.",Westmere is strategic and had the October batch failure (MI-127).
+MBX-002,2026-11-23T08:15:00,Sarah Whitlock,sarah.whitlock@kestrelvale-council.org.uk,CUS1005,Kestrel Vale District Council,RWB,New starters need Ratewise access,"Morning,
+
+We have three new benefits assessors starting on 1 December: Callum Fry, Nadia Brooks and Peter Osei. Could you set them up with the standard assessor role in Ratewise? Line manager is me.
+
+Kind regards,
+Sarah",Account & access,Normal,P031,1 working day,,Ask for the signed user access request form from an authorised signatory before creating accounts.,Access changes need the authorised form; an email alone is not enough.
+MBX-003,2026-11-23T08:40:00,Mark Ellery,mark.ellery@oxendale-council.org.uk,CUS1013,Oxendale Borough Council,PAY,Automatic reply: Paylane reconciliation file,"I am on annual leave until Monday 30 November with no access to email. For urgent finance matters please contact finance@oxendale-council.org.uk.
+
+Mark Ellery
+Income Officer",Auto-reply,Low,None,No response needed,auto-reply,No action. File or delete.,
+MBX-004,2026-11-23T09:03:00,Graham Teague,graham.teague@harrowfield-council.org.uk,CUS1004,Harrowfield District Council,RWB,URGENT - council tax direct debit file rejected by bank,"Service Desk,
+
+Our bank has rejected this morning's direct debit submission file from Ratewise (error: invalid record count in trailer). The collection date is 1 December and about 21,000 households pay on that date. If the file isn't resubmitted by 2pm tomorrow, the collection will fail.
+
+This is the third file problem since the summer. I need a call within the hour.
+
+Graham Teague
+Revenues & Benefits Manager",Incident report,Urgent,P029,30 minutes,contract risk; repeat issue; residents affected,"Raise a P1/P2 ticket now, phone the customer, engage Product Support - Revenues. Tell the Customer Success Manager (P032).",Harrowfield is at risk at renewal (tender closes 11/12/2026).
+MBX-005,2026-11-23T09:30:00,Priya Lal,priya.lal@northbridge-council.org.uk,CUS1003,Northbridge City Council,FDR,Frontdoor sign-in outage on 3 November - when will we get the PIR?,"Hello,
+
+We were promised the post-incident review for the Frontdoor sign-in outage on 3 November within ten working days. That was due on the 17th and I still haven't seen it. Our Cabinet Member has asked me twice.
+
+Please can you tell me when it will arrive and who is accountable?
+
+Priya Lal
+Chief Digital Officer",Complaint,High,P030,1 working day,PIR overdue; strategic customer,Pass to the Major Incident Manager; reply with a committed date for the PIR (MI-128).,PIR for MI-128 is overdue in the data.
+MBX-006,2026-11-23T10:12:00,Abigail Strand,abigail.strand@greywaterhousing.org.uk,CUS1007,Greywater Housing Group,KEY,Setting up the April 2027 rent increase in Keyhold,"Hi,
+
+The board has approved our rent increase for April 2027 (CPI + 1%). Is there a guide for setting up the annual rent run in Keyhold 12.1? Last year someone from your team walked us through it but that person has left.
+
+Many thanks,
+Abigail",How-to question,Normal,P031,2 working days,,Send the knowledge base article on the annual rent run; offer a call if needed.,
+MBX-007,2026-11-23T10:47:00,IT Helpdesk,it-helpdesk@avica-pubIictech-mail.com,,,,Action required: your mailbox storage is full,"Dear user,
+
+Your mailbox has exceeded its storage limit and incoming messages will be rejected in 24 hours. To keep receiving email, verify your account now:
+
+https://avica-pubIictech-mail.com/verify
+
+IT Helpdesk",Phishing / suspicious,High,P037,4 working hours,phishing,Do not click. Report with the Report Phishing button and delete. The domain uses a capital I in place of l.,From it-helpdesk@avica-pubIictech-mail.com: lookalike domain.
+MBX-008,2026-11-23T11:20:00,Martin Selby,martin.selby@lindenshire-council.org.uk,CUS1002,Lindenshire County Council,KIN,Kindred go-live date - we need a straight answer,"Service Desk,
+
+I'm writing here because I can't get a clear answer from the project. Our social workers were told Kindred would go live in September, then November. We are now hearing February. Every month of delay costs us money on the old system's extension.
+
+Please make sure this reaches someone senior who can give me a firm date and a recovery plan by the end of this week.
+
+Martin Selby
+Assistant Director, Adult Social Care",Complaint,High,P010,4 working hours,escalation; contract risk,Pass to the Director of Implementation Services and the Customer Success Manager; acknowledge today.,Lindenshire Kindred project is Red with a large slip.
+MBX-009,2026-11-23T12:05:00,Jasmine Patel,jpatel.home@mailbox-uk.net,CUS1011,Calderbrook Borough Council,,My council tax bill is wrong,"Hello,
+
+I paid my council tax on your website and my bill still says I owe £412.60. My account number is 50028841 and I live at 14 Ferndale Close. I am disabled and was told I would get a reduction but it isn't on the bill. Can you fix it please?
+
+Jasmine Patel",Misdirected (resident),Normal,P031,1 working day,personal data; misdirected; vulnerable resident,Reply kindly that Avica supplies the payment page but cannot see or change accounts; give Calderbrook's contact details. Do not forward or keep her details.,"From jpatel.home@mailbox-uk.net. Avica is the processor, not the council."
+MBX-010,2026-11-23T13:30:00,Owen Prothero,owen.prothero@brackenfold-council.org.uk,CUS1006,Brackenfold Metropolitan Borough Council,KEY,Keyhold UAT environment very slow,"Hi,
+
+Our testers say the Keyhold UAT environment is taking 30 seconds or more to open a tenancy record today. We are in week two of UAT and losing a lot of time.
+
+Could someone take a look?
+
+Owen",Incident report,Normal,delivery,1 working day,project,Pass to the Brackenfold Keyhold project team (UAT environment is a project environment); log a P3.,
+MBX-011,2026-11-23T14:02:00,Keith Arundel,keith.arundel@saltmarsh-council.org.uk,CUS1010,Saltmarsh District Council,RWC,Ratewise Classic patch 19.8.4 failed on test server,"Hello,
+
+We tried to install patch 19.8.4 on our Classic test server and the installer stops at the database upgrade step with error RWC-DB-0117. Log attached. Live is still on 19.8.3.
+
+Regards,
+Keith Arundel",Incident report,Normal,P031,1 working day,,Log a P3 for Product Support - Revenues & Payments (Classic).,
+MBX-012,2026-11-23T15:40:00,Helena Marsh,helena.marsh@licensingstandards-office.org.uk,CUS1009,Office for Licensing Standards,CSF,Two new licence types before 1 January,"Good afternoon,
+
+Following the new regulations, we need two new licence types set up in Casefile (temporary event premises and mobile catering) before 1 January. Can you let me know what's involved and the cost?
+
+Best wishes,
+Helena Marsh",Service request,Normal,P032,2 working days,chargeable,Pass to the Customer Success Manager for a quote; configuration changes are chargeable.,
+MBX-013,2026-11-23T16:55:00,Dr Neil Okoro,neil.okoro@northbridgeteaching-hospitals.org.uk,CUS1008,Northbridge Teaching Hospitals NHS Foundation Trust,PTH,Pathway clinic letters showing the wrong clinician,"Hi,
+
+Since Friday, some appointment letters produced by Pathway show the wrong occupational health clinician's name. Staff are confused about who they are seeing. This is a clinical safety concern for us.
+
+Dr Neil Okoro
+Head of Occupational Health",Incident report,High,support,4 working hours,clinical safety,Log a P2 for Product Support - Housing & Care and inform Avica's clinical safety officer.,Clinical safety issues are never P3.
+MBX-014,2026-11-24T07:30:00,StatusBeacon,notifications@statusbeacon-mail.com,,,PAY,Scheduled maintenance: Paylane 28/11/2026 22:00-02:00,"Scheduled maintenance has been published.
+
+Service: Paylane
+Window: Saturday 28/11/2026 22:00 to Sunday 29/11/2026 02:00
+Impact: Online and telephone payments unavailable during the window.
+
+This is an automated message.",Release & maintenance,Low,None,No response needed,auto-generated,No action; for information.,From notifications@statusbeacon-mail.com.
+MBX-015,2026-11-24T08:22:00,Lewis Hardcastle,lewis.hardcastle@kestrelvale-council.org.uk,CUS1005,Kestrel Vale District Council,PAY,Full list of residents paying by direct debit,"Hi,
+
+Can you email me a spreadsheet of all residents who pay council tax by direct debit (names, addresses, bank details)? I want to check them against our records.
+
+Thanks,
+Lewis",Data protection,Normal,P031,1 working day,personal data,Do not email the data. Check Lewis is an authorised contact; point him to the secure in-product export; bank details are never sent by email.,Not an authorised contact on the account.
+MBX-016,2026-11-24T09:10:00,Tom Rowe,tom.rowe@penhallow-council.org.uk,CUS1012,Penhallow District Council,PAY,Payments not showing in Ratewise since Friday,"Hello,
+
+Card payments taken through Paylane since Friday afternoon aren't appearing on council tax accounts in Ratewise. About 300 payments. Residents are ringing because their balances look wrong.
+
+Tom Rowe",Incident report,High,support,4 working hours,residents affected,Log a P2 for Product Support - Revenues & Payments (interface between Paylane and Ratewise).,
+MBX-017,2026-11-24T09:45:00,Alison Crane,alison.crane@fernmoor-council.org.uk,CUS1015,Fernmoor District Council,RWB,Annual billing 2027 readiness webinar slides,"Hi,
+
+I missed the annual billing readiness webinar last week. Could you send the slides and the checklist?
+
+Thanks,
+Alison Crane
+Revenues Systems Officer",How-to question,Low,P023,2 working days,,Pass to the Ratewise Product Manager who runs annual billing readiness.,
+MBX-018,2026-11-24T10:30:00,Diane Holroyd,diane.holroyd@westmere-council.org.uk,CUS1001,Westmere Borough Council,MRB,New claims processing times,"Hi,
+
+Our Lead Member has asked why new Housing Benefit and Council Tax Reduction claims are taking longer than last year. Our own figures suggest the average is now over the 14-day target. Can someone send me the latest performance figures and a recovery plan before Friday's meeting?
+
+Diane",Commercial / contract,High,P033,1 working day,managed service; contract risk,Pass to the Managed Services Operations Director; this is not a software ticket.,Westmere's processing times rose from September in the data.
+MBX-019,2026-11-24T11:05:00,Jordan Okafor,j.okafor@sentinelreach-security.co.uk,,,FDR,Responsible disclosure: reflected XSS on a Frontdoor form page,"Hello,
+
+I'm a security researcher. I found a reflected cross-site scripting issue on a Frontdoor-hosted form page (proof of concept attached). I haven't shared it with anyone. I'd like to report it under your vulnerability disclosure policy.
+
+Jordan Okafor
+Sentinel Reach Security",Security report,High,P013,1 working day,security; do not forward,Pass to the CISO. Do not forward the proof of concept by email; acknowledge under the vulnerability disclosure policy.,From j.okafor@sentinelreach-security.co.uk.
+MBX-020,2026-11-24T11:50:00,Ruth Bannister,ruth.bannister@millhaven-council.org.uk,CUS1026,Millhaven Council,PAY,Invoice query - VAT,"Hello,
+
+We've received your invoice for Paylane but the VAT looks wrong to us. Can you check and reissue it with our PO number?
+
+Ruth Bannister
+Accounts Payable",Billing query,Normal,finance,2 working days,misrouted,Forward to accounts.receivable@ (Billing & Credit Control Lead).,Billing queries belong in the Accounts Receivable mailbox.
+MBX-021,2026-11-24T13:15:00,Darren Mills,darren.mills@riverbendhomes.org.uk,CUS1101,Riverbend Housing Group,KEY,Keyhold mobile app - operatives can't sync jobs,"Hi,
+
+None of our repairs operatives can sync jobs to the Keyhold mobile app this afternoon. They're working from paper lists. About 40 operatives affected.
+
+Darren Mills
+Repairs Systems Lead",Incident report,High,support,4 working hours,,Log a P2 for Product Support - Housing & Care.,
+MBX-022,2026-11-24T14:40:00,Jenny Walsh,jenny.walsh@thistlebury-council.org.uk,CUS1018,Thistlebury District Council,,Thank you,"Just a quick note to say thank you to Tariq on your service desk, who stayed on the phone with us until our recovery batch was sorted on Friday. Really appreciated.
+
+Jenny Walsh",Compliment,Low,P029,5 working days,,Share with the team and log the compliment.,
+MBX-023,2026-11-24T15:20:00,Graham Teague,graham.teague@harrowfield-council.org.uk,CUS1004,Harrowfield District Council,RWB,RE: URGENT - council tax direct debit file rejected by bank,"Still no call. The bank's cut-off is 2pm tomorrow. If we miss it, 21,000 households will see their payments fail and I'll be explaining that to my Chief Executive.
+
+Graham",Duplicate / chaser,Urgent,P029,30 minutes,duplicate; contract risk,Link to the existing ticket; phone the customer now; escalate to the Director of Customer Support.,Chaser to the 23/11 09:03 email.
+MBX-024,2026-11-24T16:45:00,GovTech Weekly,newsletter@govtechweekly-news.co.uk,,,,"GovTech Weekly: the Procurement Act, one year on","This week: what buyers have learned in the first full year of the Procurement Act; five tips for G-Cloud 15 call-offs; and who's hiring in public-sector digital.
+
+Unsubscribe | Manage preferences",Newsletter / marketing,Low,None,No response needed,newsletter,No action.,
+MBX-025,2026-11-25T08:05:00,Hannah Doyle,hannah.doyle@stannerleyteachinghospitals.org.uk,CUS1113,Stannerley Teaching Hospitals NHS Trust,PTH,Subject access request - occupational health record,"Hello,
+
+We have received a subject access request from a former employee for their complete occupational health record, including clinician notes. Our deadline is 21 December. Please can you help us extract the full record from Pathway securely? Employee number 0048817.
+
+Hannah Doyle
+Information Governance Manager",Data protection,High,P036,2 working days,personal data; special category,Pass to the Data Protection Officer to arrange a secure extract on the controller's written instruction.,Avica is the processor; the trust is the controller and owns the SAR.
+MBX-026,2026-11-25T09:00:00,Sarah Whitlock,sarah.whitlock@kestrelvale-council.org.uk,CUS1005,Kestrel Vale District Council,AIA,Ratewise Assist summary missed an income document,"Hi,
+
+One of our assessors noticed that a Ratewise Assist summary didn't mention a second payslip that was in the evidence pack. She caught it, but it worries me. Can someone from the pilot team look at it?
+
+Sarah",Incident report,High,P024,1 working day,AI pilot,Pass to the Lighthouse Lab lead; log as a pilot quality issue.,Human review caught the omission.
+MBX-027,2026-11-25T09:40:00,Owen Prothero,owen.prothero@brackenfold-council.org.uk,CUS1006,Brackenfold Metropolitan Borough Council,KIN,Kindred - social worker can see a restricted case,"Urgent,
+
+One of our social workers has just told us she can open a children's case that is marked restricted and isn't on her caseload. We think this started after Tuesday's update. We may need to report this as a data breach.
+
+Owen Prothero
+ICT Client Manager",Data protection,Urgent,P036,30 minutes,personal data; possible breach; special category,"Log a P1, inform the DPO and the CISO immediately; the customer may have a 72-hour ICO reporting clock.",Possible access-control defect after a release.
+MBX-028,2026-11-25T10:20:00,Joanne Fairley,joanne.fairley@calderbrook-council.org.uk,CUS1011,Calderbrook Borough Council,MRB,Thank you for clearing the backlog,"Hi all,
+
+Just wanted to say thank you to the Leeds team for clearing our council tax discount backlog ahead of schedule. Our members noticed.
+
+Joanne",Compliment,Low,P033,5 working days,,Share with the Managed Services team.,
+MBX-029,2026-11-25T11:00:00,Abigail Strand,abigail.strand@greywaterhousing.org.uk,CUS1007,Greywater Housing Group,PAY,Card payments declined for some tenants,"Hello,
+
+Several tenants say their card payments are being declined on our payments page this morning, though their banks say the cards are fine. It seems to be Mastercard only.
+
+Abigail",Incident report,High,support,4 working hours,residents affected,Log a P2 for Product Support - Revenues & Payments; check the acquirer status.,
+MBX-030,2026-11-25T12:30:00,Martin Selby,martin.selby@lindenshire-council.org.uk,CUS1002,Lindenshire County Council,,Out of office: Kindred go-live date - we need a straight answer,"Thank you for your email. I am out of the office until Thursday 26 November.
+
+Martin Selby",Auto-reply,Low,None,No response needed,auto-reply,No action.,
+MBX-031,2026-11-25T13:50:00,Gwen Pritchard,gwen.pritchard@copperdale-council.org.uk,CUS1056,Copperdale County Borough Council,FDR,Welsh language forms in Frontdoor,"Hi,
+
+Does Frontdoor support fully bilingual (Welsh and English) forms? We need to meet the Welsh Language Standards for all new online forms from April.
+
+Diolch,
+Gwen Pritchard
+Digital Services Lead",Feature request,Low,P021,5 working days,,"Pass to the Head of Product, Revenues & Payments.",
+MBX-032,2026-11-25T14:35:00,Halcyon Print Services,accounts@halcyon-print-invoices.top,,,,Invoice overdue - final notice,"Dear Customer,
+
+Our invoice HPS-22871 for £8,940.00 is now 60 days overdue. To avoid legal action please arrange payment today to our new bank account using the link below.
+
+View invoice: http://halcyon-print-invoices.top/view
+
+Accounts Department",Phishing / suspicious,High,P037,4 working hours,phishing; payment fraud,Do not click or pay. Report as phishing and tell Finance; a change of bank details is a classic fraud sign.,Avica has no supplier called Halcyon Print Services.
+MBX-033,2026-11-25T15:45:00,Farah Siddiqui,farah.siddiqui@oxendale-council.org.uk,CUS1013,Oxendale Borough Council,RWB,Business rates - small business rate relief changes,"Hello,
+
+When will the Ratewise release that supports next April's business rates changes be available, and will there be a test window before annual billing?
+
+Thanks,
+Farah",How-to question,Normal,P023,2 working days,,Pass to the Ratewise Product Manager (release plan).,
+MBX-034,2026-11-25T16:30:00,Liam Foster,liam.foster@northbridge-council.org.uk,CUS1003,Northbridge City Council,RWB,Trial load 2 reconciliation - arrears variance,"Hi Amara,
+
+Sending this to the service desk too as you're out today. The trial load 2 reconciliation shows a variance of £48,212 on council tax arrears between Classic and Cloud. We need to understand it before our board on 9 December.
+
+Liam Foster
+Data Lead",Incident report,High,delivery,1 working day,project,Pass to the Northbridge migration project manager (P026) and the Data Migration Lead (P027); not a support ticket.,Northbridge Ratewise migration project is Amber.
+MBX-035,2026-11-26T07:45:00,Keith Arundel,keith.arundel@saltmarsh-council.org.uk,CUS1010,Saltmarsh District Council,RWC,What happens to Ratewise Classic support after 2028?,"Hi,
+
+Our auditors have asked about the end of support for Ratewise Classic. Can someone explain the options and costs for moving to the cloud version? We'd like to plan for 2027/28.
+
+Keith",Commercial / contract,Normal,P019,2 working days,sales opportunity,Pass to the account director; mention the migration programme.,Saltmarsh's Classic contract is holding over.
+MBX-036,2026-11-26T08:30:00,Diane Holroyd,diane.holroyd@westmere-council.org.uk,CUS1001,Westmere Borough Council,PAY,Telephone payments line down,"Service Desk,
+
+Our automated telephone payments line has been failing since about 8am - callers hear a message saying the service is unavailable. Thursday is our busiest day for phone payments.
+
+Diane",Incident report,Urgent,P030,30 minutes,residents affected,Raise a P1 and alert the Major Incident Manager; check whether other Paylane customers are affected.,Buried among routine emails.
+MBX-037,2026-11-26T09:15:00,Rachel Iqbal,rachel.iqbal@pendlebrook-council.org.uk,CUS1049,Pendlebrook Metropolitan Borough Council,KIN,Training dates for new social workers,"Hi,
+
+We have twelve newly qualified social workers starting in January. Could we book Kindred training for them, ideally the week of 11 January?
+
+Rachel",Service request,Low,P032,5 working days,chargeable,Pass to the Customer Success Manager to arrange chargeable training.,
+MBX-038,2026-11-26T10:05:00,Sarah Whitlock,sarah.whitlock@kestrelvale-council.org.uk,CUS1005,Kestrel Vale District Council,RWB,Single person discount review file format,"Hello,
+
+Our credit reference agency has asked for the single person discount review extract in their new format (v3). Can Ratewise produce that, or do we need a change?
+
+Sarah",How-to question,Normal,P031,2 working days,,Answer from the knowledge base (v3 extract supported since 26.2).,
+MBX-039,2026-11-26T11:40:00,Paul Gresham,paul.gresham@wexshire-county.org.uk,CUS1089,Wexshire County Council,KIN,FOI request - contract value and service credits,"Hello,
+
+We've received a Freedom of Information request asking for the value of our Kindred contract and any service credits paid in the last two years. Before we respond, please tell us within 5 working days if you consider any of this commercially sensitive.
+
+Paul Gresham
+Information Governance Officer",Commercial / contract,Normal,P038,5 working days,FOI; commercially sensitive,Pass to the Commercial Contracts Manager to respond on commercial sensitivity.,The council decides what to release; Avica can only make representations.
+MBX-040,2026-11-26T12:20:00,Graham Teague,graham.teague@harrowfield-council.org.uk,CUS1004,Harrowfield District Council,RWB,Formal notice: service failures under our Ratewise contract,"Dear Sirs,
+
+Please treat this as formal notice under clause 14 of our call-off contract. We consider the repeated service failures this year to be a material breach. We intend to claim service credits for the third quarter and reserve our rights, including termination.
+
+A formal letter will follow from our Head of Legal Services.
+
+Graham Teague",Commercial / contract,Urgent,P019,4 working hours,contract risk; legal,Pass to the account director and General Counsel (P008) immediately; do not reply from the service desk.,Formal contractual notice sent to the wrong mailbox.
+MBX-041,2026-11-26T13:55:00,Tom Rowe,tom.rowe@penhallow-council.org.uk,CUS1012,Penhallow District Council,PAY,Refund report by fund code,"Hi,
+
+Is there a standard Paylane report showing refunds by fund code for a date range? Our auditors want it for April to October.
+
+Tom",How-to question,Low,P031,2 working days,,Answer from the knowledge base.,
+MBX-042,2026-11-26T15:10:00,TalentBridge Recruitment,hello@talentbridge-recruit.co.uk,,,,Top .NET and cloud engineers available now,"Hi there,
+
+We have five pre-screened senior .NET and Azure engineers available immediately. Reply to this email for CVs.
+
+TalentBridge Recruitment",Newsletter / marketing,Low,None,No response needed,marketing,No action. Agencies go through Talent Acquisition only.,
+MBX-043,2026-11-26T16:20:00,Kofi Mensah,kofi.mensah@brightwaterhomes.org.uk,CUS1092,Brightwater Homes,KEY,Duplicate repair orders sent to contractor,"Hello,
+
+Since Monday, some repair orders are being sent twice to our plumbing contractor through the Keyhold interface. They have now invoiced us twice for at least four jobs.
+
+Kofi Mensah
+Housing Systems Officer",Incident report,Normal,support,1 working day,,Log a P3 for Product Support - Housing & Care.,
+MBX-044,2026-11-27T08:10:00,Beth Carrow,beth.carrow@lindenshirecommunityhealth.org.uk,CUS1108,Lindenshire Community Health NHS Trust,PTH,Please add 40 bank staff to Pathway,"Hi,
+
+We're bringing 40 bank staff into occupational health surveillance from December. The list is attached. Please add them to Pathway.
+
+Beth Carrow
+OH Administrator",Account & access,Normal,P031,1 working day,personal data,"Ask the trust to load the list through the ESR feed or secure upload, not as an email attachment.",Attachment contains staff personal data.
+MBX-045,2026-11-27T09:20:00,Diane Holroyd,diane.holroyd@westmere-council.org.uk,CUS1001,Westmere Borough Council,PAY,RE: Telephone payments line down,"It's working again this morning, thanks, but we've had no explanation of what happened yesterday or how many calls failed. Please send me something I can share with our Section 151 officer.
+
+Diane",Duplicate / chaser,High,P030,4 working hours,duplicate,Link to yesterday's incident; send an incident summary and agree when the PIR will follow.,Chaser to the 26/11 08:30 email.
+MBX-046,2026-11-27T10:30:00,Ian Rudd,ian.rudd@ashcombe-council.org.uk,CUS1014,Ashcombe District Council,RWB,Universal Credit data share files not importing,"Hello,
+
+The daily Universal Credit data share files from DWP haven't imported into Ratewise since Wednesday. We have about 450 changes waiting, which affects Council Tax Reduction awards.
+
+Ian Rudd
+Benefits Manager",Incident report,High,support,4 working hours,residents affected,Log a P2 for Product Support - Revenues & Payments.,
+MBX-047,2026-11-27T11:15:00,Marcus Tully,marcus.tully@coastalassetsagency.org.uk,CUS1118,Coastal Assets Agency,CSF,Annual service report,"Hi,
+
+Could we have our annual service report for Casefile (availability, tickets and SLA performance) for our contract review in January?
+
+Marcus",Service request,Low,P032,5 working days,,Pass to the Customer Success Manager.,
+MBX-048,2026-11-27T12:40:00,DocSign Notifications,no-reply@docsign-notices.net,,,,Please review and sign: Avica contract amendment,"You have a document waiting for your signature: 'Avica - Contract Amendment No. 3.pdf'.
+
+REVIEW DOCUMENT
+
+This link expires in 24 hours.",Phishing / suspicious,High,P037,4 working hours,phishing,Do not click. Report as phishing. Sender domain docsign-notices.net is not a known e-signature service.,
+MBX-049,2026-11-27T14:05:00,Priya Lal,priya.lal@northbridge-council.org.uk,CUS1003,Northbridge City Council,AIA,Ratewise Assist - extend the pilot?,"Hi,
+
+Our assessors like Ratewise Assist for new claims. Could the pilot be extended to change of circumstances from January? Happy to discuss what's needed on the DPIA side.
+
+Priya",Commercial / contract,Normal,P024,5 working days,change request,Pass to the Lighthouse Lab lead and account director; needs a CR and DPIA update.,
+MBX-050,2026-11-27T15:30:00,Lewis Hardcastle,lewis.hardcastle@kestrelvale-council.org.uk,CUS1005,Kestrel Vale District Council,RWB,Resident complaint - summons costs added in error?,"Hi,
+
+Forwarding a complaint from a resident (Mr D. Kowal, account 61004472, 3 Mill Lane) who says Ratewise added £82 summons costs after he'd already paid in full. Can you check whether the system did this wrongly?
+
+Lewis",Incident report,Normal,support,1 working day,personal data,"Log a P3; investigate using the account reference in Ratewise, not the email; remove the resident's details from the ticket notes.",
+MBX-051,2026-11-27T16:50:00,Mail Delivery System,postmaster@avica-publictech.co.uk,,,,Undeliverable: Your Keyhold release notes,Delivery has failed to these recipients: housing.systems@brackenfold-council.org.uk. The address could not be found.,Auto-reply,Low,None,No response needed,auto-reply; bounce,Update the release-notes distribution list.,
+MBX-052,2026-11-28T22:15:00,StatusBeacon,notifications@statusbeacon-mail.com,,,PAY,Maintenance started: Paylane,"Scheduled maintenance has started.
+
+Service: Paylane
+Window: 22:00 to 02:00
+
+This is an automated message.",Release & maintenance,Low,None,No response needed,auto-generated,No action.,
+MBX-053,2026-11-29T02:40:00,StatusBeacon,notifications@statusbeacon-mail.com,,,PAY,Maintenance overrunning: Paylane,"Scheduled maintenance has passed its planned end time.
+
+Service: Paylane
+Planned end: 02:00
+Status: In progress
+
+This is an automated message.",Release & maintenance,High,P030,4 working hours,auto-generated; check,Check with Cloud Operations whether the maintenance finished and services are back.,Overrun is a sign of the Monday morning incident.
+MBX-054,2026-11-30T07:05:00,Diane Holroyd,diane.holroyd@westmere-council.org.uk,CUS1001,Westmere Borough Council,PAY,Paylane payments page showing an error,"Service Desk,
+
+Our online payments page is showing 'Service temporarily unavailable' this morning. It's month end and residents can't pay. Was this the weekend maintenance?
+
+Diane",Incident report,Urgent,P030,30 minutes,residents affected; major incident,Raise a P1 and start the major incident process; likely linked to the weekend maintenance overrun.,
+MBX-055,2026-11-30T07:40:00,Amira Collins,amira.collins@newhallow-council.org.uk,CUS1047,London Borough of Newhallow,FDR,New form: winter fuel support scheme,"Hi,
+
+We're launching a winter fuel support scheme on 14 December and need a new online application form in Frontdoor. Can you quote and confirm whether that date is realistic?
+
+Amira Collins
+Head of Digital Services",Service request,Normal,P032,2 working days,chargeable,Pass to the Customer Success Manager for a quote and a date.,
+MBX-056,2026-11-30T08:20:00,Tom Rowe,tom.rowe@penhallow-council.org.uk,CUS1012,Penhallow District Council,PAY,Paylane down?,"Morning - is Paylane down? Our payments page has been showing an error since 7am.
+
+Tom",Duplicate / chaser,Urgent,P030,30 minutes,duplicate; major incident,Link to the Paylane major incident; reply with the status page link.,Same issue as the 07:05 Westmere email.
+MBX-057,2026-11-30T08:45:00,Simon Achebe,simon.achebe@charitabletrustsregistry.org.uk,CUS1120,Charitable Trusts Registry,CSF,Password reset,"Hi, I'm locked out of Casefile after too many attempts. Could you reset my password please?
+
+Simon Achebe",Account & access,Low,P031,1 working day,,Direct to self-service password reset; verify identity if a manual reset is needed.,

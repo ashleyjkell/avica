@@ -1,0 +1,73 @@
+[
+ {
+  "id": "F22",
+  "title": "Summarise an email thread and draft the reply",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P012",
+  "context": "David Okonjo has a long thread about Westmere's processing times and must reply to the customer before the service review.",
+  "goal": "Use Copilot to summarise the thread, check the figures against the data, and draft a calm, accountable reply.",
+  "task_steps": [
+   "Open the 'New claims processing times' thread.",
+   "Ask Copilot to summarise it and list the customer's questions.",
+   "Check the monthly figures against monthly_processing.",
+   "Draft the reply, then edit the tone and check the facts."
+  ],
+  "sample_prompts": [
+   "Summarise this thread in five bullets and list what Diane has asked for.",
+   "Has the processing time really doubled? Use the figures in the thread.",
+   "Draft a reply to Diane that acknowledges we should have told her earlier, gives the figures and summarises the recovery plan."
+  ],
+  "success_criteria": [
+   "Identifies that times have not doubled (peak {{fact:em_wm_peak_days}} days against about 10.8 in the summer), but within-target has roughly halved.",
+   "Reply apologises for not raising the problem in September, gives the monthly figures and the end-of-January target.",
+   "No figures in the reply that are not in the data."
+  ],
+  "data_sources": [
+   "em-westmere-processing",
+   "em-westmere-processing-sp",
+   "monthly_processing"
+  ],
+  "fact_ids": [
+   "em_wm_peak_days"
+  ],
+  "trainer_notes": "Good to show Copilot challenging a customer's framing politely. 'Doubled' is wrong, but the within-target rate is the real problem."
+ },
+ {
+  "id": "I23",
+  "title": "Harrowfield: every open issue across email",
+  "level": "Intermediate",
+  "module": "Copilot Chat: cross-source summaries",
+  "persona": "P019",
+  "context": "Laura Kendrick is preparing for a difficult call with Harrowfield. Issues are spread across several threads: the invoice dispute, the formal breach notice, the MI-128 PIR and the tender.",
+  "goal": "Ask Copilot to bring together all open Harrowfield issues from the email threads into one briefing, with owners and next dates.",
+  "task_steps": [
+   "Ask Copilot for every open issue with Harrowfield in your email and the archived threads.",
+   "Group the issues as commercial, legal, service and bid, with owner and next date.",
+   "Check the disputed amount against the invoices data.",
+   "Note what must NOT be discussed on the call (the legal notice and the tender are kept apart)."
+  ],
+  "sample_prompts": [
+   "What are all the open issues with Harrowfield District Council across my emails? Give owner and next date for each.",
+   "How much is Harrowfield disputing and why?",
+   "Draft talking points for my call with Graham Teague. Leave out anything about the legal notice or the tender evaluation."
+  ],
+  "success_criteria": [
+   "Disputed total {{fact:em_hf_disputed_total}} across two invoices, with both reasons ({{fact:em_hf_dispute_reasons}}).",
+   "Includes the formal breach notice (response due within 10 working days, led by Legal) and the overdue MI-128 PIR (meeting 08/12).",
+   "Respects the information barrier between the legal response and the bid team."
+  ],
+  "data_sources": [
+   "em-harrowfield-dispute",
+   "em-harrowfield-breach-notice",
+   "em-mi128-pir-chase",
+   "invoices"
+  ],
+  "fact_ids": [
+   "em_hf_disputed_total",
+   "em_hf_dispute_reasons",
+   "em_mi128_pir_due"
+  ],
+  "trainer_notes": "A good discussion point: Copilot will happily combine legal and bid material. Learners must apply the information barrier themselves."
+ }
+]

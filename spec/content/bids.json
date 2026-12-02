@@ -1,0 +1,3009 @@
+[
+ {
+  "id": "bid-governance",
+  "type": "docx",
+  "title": "Bid Governance and Approval Process",
+  "site": "bids",
+  "library": "Sales Playbook",
+  "category": "Procedure",
+  "author": "P017",
+  "owner": "P003",
+  "approved_by": "P003",
+  "created": "2025-02-10",
+  "modified": "2026-06-30",
+  "version": "3.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-06-30",
+  "tags": [
+   "bid governance",
+   "Procurement Act 2023",
+   "bid/no-bid",
+   "approvals"
+  ],
+  "summary": "How Avica decides whether to bid, who approves solutions and prices, and the Procurement Act 2023 declarations every bid needs.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2025-02-10",
+    "by": "P017",
+    "change": "Rewritten for the Procurement Act 2023 (in force 24/02/2025)"
+   },
+   {
+    "version": "3.1",
+    "date": "2026-06-30",
+    "by": "P017",
+    "change": "Added AI content rule and evidence check before final sign-off"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "This procedure applies to every tender, framework further competition, G-Cloud clarification response and request for quotation above £50,000 total contract value (TCV). It makes sure we bid for work we can win and deliver, that our answers are true, and that we comply with the Procurement Act 2023."
+   },
+   {
+    "h1": "2. Gates"
+   },
+   {
+    "table": {
+     "columns": [
+      "Gate",
+      "When",
+      "Decision",
+      "Approver"
+     ],
+     "rows": [
+      [
+       "Gate 0 - Qualify",
+       "Within 3 working days of notice",
+       "Pursue or ignore",
+       "Account Director"
+      ],
+      [
+       "Gate 1 - Bid/no-bid",
+       "Within 5 working days of tender documents",
+       "Bid or no bid, resources",
+       "Head of Bids + CRO (TCV over £2m: CEO)"
+      ],
+      [
+       "Gate 2 - Solution",
+       "Before Pink review",
+       "Solution, implementation approach, risks",
+       "Head of Product + Director of Implementation"
+      ],
+      [
+       "Gate 3 - Price",
+       "Before Red review",
+       "Price and discount",
+       "See approval matrix"
+      ],
+      [
+       "Gate 4 - Final sign-off",
+       "48 hours before deadline",
+       "Submit",
+       "CRO; General Counsel for contract deviations"
+      ]
+     ],
+     "caption": "Table 1 - bid gates"
+    }
+   },
+   {
+    "h1": "3. Bid/no-bid criteria"
+   },
+   {
+    "p": "We do not bid where any of the following apply, unless the CRO records a reason to override:"
+   },
+   {
+    "bullets": [
+     "Functional fit below 80% against the buyer's mandatory requirements.",
+     "Price ceiling below our cost to deliver.",
+     "Timescale that our delivery team cannot meet.",
+     "Incumbent strongly favoured and no relationship with the buyer."
+    ]
+   },
+   {
+    "p": "Since 01/12/2025 we have declined {{sql:SELECT COUNT(*) FROM bids WHERE status='No bid' AND submission_deadline>='2025-12-01'}} opportunities under these rules."
+   },
+   {
+    "h1": "4. Pricing approval matrix"
+   },
+   {
+    "table": {
+     "columns": [
+      "Discount from list price",
+      "Approver"
+     ],
+     "rows": [
+      [
+       "Up to 5%",
+       "Account Director"
+      ],
+      [
+       "5% to 10%",
+       "Chief Revenue Officer"
+      ],
+      [
+       "10% to 15%",
+       "Chief Financial Officer"
+      ],
+      [
+       "Over 15%, or any loss-making price",
+       "Chair (via CFO paper)"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Procurement Act 2023 requirements"
+   },
+   {
+    "bullets": [
+     "Check the central digital platform notice and register Avica's supplier information before the deadline.",
+     "Complete the conflicts of interest declaration: anyone who has worked for the buyer in the last three years must be declared to the Head of Bids.",
+     "Confirm that no exclusion grounds apply and that no associated person or subcontractor is on the debarment list.",
+     "During the procedure, all contact with the buyer about the tender goes through the portal's clarification function. Account teams must not discuss the tender in service meetings.",
+     "Record any assessment summary received and request debrief within the standstill period."
+    ]
+   },
+   {
+    "h1": "6. Evidence and accuracy"
+   },
+   {
+    "p": "Every statistic or claim in a bid must be traceable to a source: a report, a database, a certificate or a reference customer. Bid managers must complete the evidence check in TenderTrack before Gate 4. Claims about availability, SLA performance or incident numbers must come from the Customer Support service reports, not from marketing material."
+   },
+   {
+    "callout": "AI tools, including Microsoft 365 Copilot, may be used to draft answers from approved library content. A person must check every AI-drafted answer against its sources. Never paste a buyer's tender documents into an AI tool outside Microsoft 365.",
+    "title": "Using Copilot in bids"
+   },
+   {
+    "h1": "7. Reviews"
+   },
+   {
+    "p": "Pink review (storyboard and first draft) at 50% of the bid period; Red review (complete draft, priced) at 80%; Gold review (final, CRO sign-off) 48 hours before the deadline."
+   }
+  ]
+ },
+ {
+  "id": "bid-library-index",
+  "type": "xlsx",
+  "title": "Bid Answer Library Index",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Bid Library",
+  "category": "Register",
+  "author": "P017",
+  "owner": "P017",
+  "modified_by": "P018",
+  "created": "2025-03-01",
+  "modified": "2026-11-12",
+  "classification": "Internal",
+  "tags": [
+   "bid library",
+   "standard answers",
+   "TenderTrack"
+  ],
+  "summary": "Index of 60 standard bid answers in TenderTrack with category, owner, last review date and usage; five answers are overdue for annual review.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Standard answers are held in TenderTrack and exported here monthly.",
+     "Every answer must be reviewed by its owner at least every 12 months.",
+     "Answers marked Overdue must not be used without the owner's confirmation.",
+     "Export date: 12/11/2026."
+    ]
+   },
+   {
+    "name": "Library",
+    "columns": [
+     "Ref",
+     "Category",
+     "Answer",
+     "Owner",
+     "Last reviewed",
+     "Review status",
+     "Times used (12 months)"
+    ],
+    "rows": [
+     [
+      "LIB-001",
+      "Company",
+      "Company overview",
+      "Kathryn Shaw",
+      "2026-04-22",
+      "Current",
+      16
+     ],
+     [
+      "LIB-002",
+      "Company",
+      "Financial standing",
+      "Kathryn Shaw",
+      "2026-06-09",
+      "Current",
+      7
+     ],
+     [
+      "LIB-003",
+      "Company",
+      "Insurance",
+      "Kathryn Shaw",
+      "2026-08-18",
+      "Current",
+      21
+     ],
+     [
+      "LIB-004",
+      "Company",
+      "Ownership and PSC",
+      "Kathryn Shaw",
+      "2026-09-30",
+      "Current",
+      12
+     ],
+     [
+      "LIB-005",
+      "Company",
+      "Modern slavery statement",
+      "Kathryn Shaw",
+      "2026-10-21",
+      "Current",
+      3
+     ],
+     [
+      "LIB-006",
+      "Company",
+      "Equality and diversity",
+      "Kathryn Shaw",
+      "2026-02-14",
+      "Current",
+      17
+     ],
+     [
+      "LIB-007",
+      "Security",
+      "Information security management",
+      "Owen Pritchard",
+      "2026-04-22",
+      "Current",
+      8
+     ],
+     [
+      "LIB-008",
+      "Security",
+      "Cyber Essentials Plus",
+      "Owen Pritchard",
+      "2026-06-09",
+      "Current",
+      22
+     ],
+     [
+      "LIB-009",
+      "Security",
+      "Penetration testing",
+      "Owen Pritchard",
+      "2026-08-18",
+      "Current",
+      13
+     ],
+     [
+      "LIB-010",
+      "Security",
+      "Business continuity (ISO 22301)",
+      "Owen Pritchard",
+      "2026-09-30",
+      "Current",
+      4
+     ],
+     [
+      "LIB-011",
+      "Security",
+      "Incident response",
+      "Owen Pritchard",
+      "2026-10-21",
+      "Current",
+      18
+     ],
+     [
+      "LIB-012",
+      "Security",
+      "Vulnerability management",
+      "Owen Pritchard",
+      "2026-02-14",
+      "Current",
+      9
+     ],
+     [
+      "LIB-013",
+      "Security",
+      "Access control and MFA",
+      "Owen Pritchard",
+      "2026-04-22",
+      "Current",
+      23
+     ],
+     [
+      "LIB-014",
+      "Security",
+      "Hosting and data location",
+      "Owen Pritchard",
+      "2026-06-09",
+      "Current",
+      14
+     ],
+     [
+      "LIB-015",
+      "Data protection",
+      "Data protection and UK GDPR",
+      "Natalie Vaughan",
+      "2026-08-18",
+      "Current",
+      5
+     ],
+     [
+      "LIB-016",
+      "Data protection",
+      "Data processing locations and offshore access",
+      "Natalie Vaughan",
+      "2024-09-12",
+      "Overdue",
+      19
+     ],
+     [
+      "LIB-017",
+      "Data protection",
+      "Sub-processors",
+      "Natalie Vaughan",
+      "2025-03-04",
+      "Overdue",
+      10
+     ],
+     [
+      "LIB-018",
+      "Data protection",
+      "Breach notification",
+      "Natalie Vaughan",
+      "2026-02-14",
+      "Current",
+      24
+     ],
+     [
+      "LIB-019",
+      "Data protection",
+      "DPIA support",
+      "Natalie Vaughan",
+      "2026-04-22",
+      "Current",
+      15
+     ],
+     [
+      "LIB-020",
+      "Data protection",
+      "Data retention and deletion",
+      "Natalie Vaughan",
+      "2026-06-09",
+      "Current",
+      6
+     ],
+     [
+      "LIB-021",
+      "Data protection",
+      "Subject access request support",
+      "Natalie Vaughan",
+      "2026-08-18",
+      "Current",
+      20
+     ],
+     [
+      "LIB-022",
+      "Service",
+      "Service management and SLAs",
+      "Nicola Barnes",
+      "2026-09-30",
+      "Current",
+      11
+     ],
+     [
+      "LIB-023",
+      "Service",
+      "Major incident management",
+      "Nicola Barnes",
+      "2026-10-21",
+      "Current",
+      2
+     ],
+     [
+      "LIB-024",
+      "Service",
+      "Availability and resilience",
+      "Nicola Barnes",
+      "2025-01-20",
+      "Overdue",
+      16
+     ],
+     [
+      "LIB-025",
+      "Service",
+      "Release management",
+      "Nicola Barnes",
+      "2026-04-22",
+      "Current",
+      7
+     ],
+     [
+      "LIB-026",
+      "Service",
+      "Customer success model",
+      "Nicola Barnes",
+      "2026-06-09",
+      "Current",
+      21
+     ],
+     [
+      "LIB-027",
+      "Service",
+      "Service reporting",
+      "Nicola Barnes",
+      "2026-08-18",
+      "Current",
+      12
+     ],
+     [
+      "LIB-028",
+      "Implementation",
+      "Implementation methodology",
+      "Simon Ashworth",
+      "2026-09-30",
+      "Current",
+      3
+     ],
+     [
+      "LIB-029",
+      "Implementation",
+      "Data migration",
+      "Simon Ashworth",
+      "2026-10-21",
+      "Current",
+      17
+     ],
+     [
+      "LIB-030",
+      "Implementation",
+      "Testing approach",
+      "Simon Ashworth",
+      "2026-02-14",
+      "Current",
+      8
+     ],
+     [
+      "LIB-031",
+      "Implementation",
+      "Training",
+      "Simon Ashworth",
+      "2026-04-22",
+      "Current",
+      22
+     ],
+     [
+      "LIB-032",
+      "Implementation",
+      "Go-live and hypercare",
+      "Simon Ashworth",
+      "2026-06-09",
+      "Current",
+      13
+     ],
+     [
+      "LIB-033",
+      "Implementation",
+      "Project governance",
+      "Simon Ashworth",
+      "2026-08-18",
+      "Current",
+      4
+     ],
+     [
+      "LIB-034",
+      "Implementation",
+      "Risk management",
+      "Simon Ashworth",
+      "2026-09-30",
+      "Current",
+      18
+     ],
+     [
+      "LIB-035",
+      "Social value",
+      "Social value - local employment",
+      "Priya Raman",
+      "2026-10-21",
+      "Current",
+      9
+     ],
+     [
+      "LIB-036",
+      "Social value",
+      "Social value - skills and apprenticeships",
+      "Priya Raman",
+      "2026-02-14",
+      "Current",
+      23
+     ],
+     [
+      "LIB-037",
+      "Social value",
+      "Social value - environment and net zero",
+      "Priya Raman",
+      "2026-04-22",
+      "Current",
+      14
+     ],
+     [
+      "LIB-038",
+      "Social value",
+      "Carbon Reduction Plan",
+      "Priya Raman",
+      "2026-06-09",
+      "Current",
+      5
+     ],
+     [
+      "LIB-039",
+      "Social value",
+      "Volunteering and community",
+      "Priya Raman",
+      "2026-08-18",
+      "Current",
+      19
+     ],
+     [
+      "LIB-040",
+      "Social value",
+      "SME supply chain",
+      "Priya Raman",
+      "2026-09-30",
+      "Current",
+      10
+     ],
+     [
+      "LIB-041",
+      "Product - Ratewise",
+      "Ratewise overview",
+      "Megan Foley",
+      "2026-10-21",
+      "Current",
+      24
+     ],
+     [
+      "LIB-042",
+      "Product - Ratewise",
+      "Council tax",
+      "Megan Foley",
+      "2026-02-14",
+      "Current",
+      15
+     ],
+     [
+      "LIB-043",
+      "Product - Ratewise",
+      "Business rates",
+      "Megan Foley",
+      "2026-04-22",
+      "Current",
+      6
+     ],
+     [
+      "LIB-044",
+      "Product - Ratewise",
+      "Housing Benefit and CTR",
+      "Megan Foley",
+      "2026-06-09",
+      "Current",
+      20
+     ],
+     [
+      "LIB-045",
+      "Product - Ratewise",
+      "DWP and Universal Credit interfaces",
+      "Megan Foley",
+      "2026-08-18",
+      "Current",
+      11
+     ],
+     [
+      "LIB-046",
+      "Product - Ratewise",
+      "Annual billing",
+      "Megan Foley",
+      "2026-09-30",
+      "Current",
+      2
+     ],
+     [
+      "LIB-047",
+      "Product - Ratewise",
+      "Recovery",
+      "Megan Foley",
+      "2026-10-21",
+      "Current",
+      16
+     ],
+     [
+      "LIB-048",
+      "Product - Paylane",
+      "Paylane overview",
+      "Megan Foley",
+      "2026-02-14",
+      "Current",
+      7
+     ],
+     [
+      "LIB-049",
+      "Product - Paylane",
+      "PCI DSS compliance",
+      "Megan Foley",
+      "2026-04-22",
+      "Current",
+      21
+     ],
+     [
+      "LIB-050",
+      "Product - Paylane",
+      "Direct debit",
+      "Megan Foley",
+      "2026-06-09",
+      "Current",
+      12
+     ],
+     [
+      "LIB-051",
+      "Product - Paylane",
+      "Telephone payments",
+      "Megan Foley",
+      "2026-08-18",
+      "Current",
+      3
+     ],
+     [
+      "LIB-052",
+      "Product - Paylane",
+      "Reconciliation",
+      "Megan Foley",
+      "2026-09-30",
+      "Current",
+      17
+     ],
+     [
+      "LIB-053",
+      "Product - other",
+      "Frontdoor overview",
+      "Zoe Harcourt",
+      "2026-10-21",
+      "Current",
+      8
+     ],
+     [
+      "LIB-054",
+      "Product - other",
+      "Accessibility (WCAG 2.2 AA)",
+      "Zoe Harcourt",
+      "2026-02-14",
+      "Current",
+      22
+     ],
+     [
+      "LIB-055",
+      "Product - other",
+      "Welsh language",
+      "Zoe Harcourt",
+      "2024-11-30",
+      "Overdue",
+      13
+     ],
+     [
+      "LIB-056",
+      "Product - other",
+      "Keyhold overview",
+      "Zoe Harcourt",
+      "2026-06-09",
+      "Current",
+      4
+     ],
+     [
+      "LIB-057",
+      "Product - other",
+      "Kindred overview",
+      "Zoe Harcourt",
+      "2026-08-18",
+      "Current",
+      18
+     ],
+     [
+      "LIB-058",
+      "Product - other",
+      "Casefile overview",
+      "Zoe Harcourt",
+      "2026-09-30",
+      "Current",
+      9
+     ],
+     [
+      "LIB-059",
+      "Product - other",
+      "Pathway overview",
+      "Zoe Harcourt",
+      "2026-10-21",
+      "Current",
+      23
+     ],
+     [
+      "LIB-060",
+      "Managed services",
+      "Managed R&B service overview",
+      "Andrea Clarke",
+      "2026-02-14",
+      "Current",
+      14
+     ],
+     [
+      "LIB-061",
+      "Managed services",
+      "Processing performance",
+      "Andrea Clarke",
+      "2025-06-02",
+      "Overdue",
+      5
+     ],
+     [
+      "LIB-062",
+      "Managed services",
+      "Quality assurance",
+      "Andrea Clarke",
+      "2026-06-09",
+      "Current",
+      19
+     ],
+     [
+      "LIB-063",
+      "Managed services",
+      "TUPE and workforce",
+      "Andrea Clarke",
+      "2026-08-18",
+      "Current",
+      10
+     ],
+     [
+      "LIB-064",
+      "Managed services",
+      "Business continuity for processing",
+      "Andrea Clarke",
+      "2026-09-30",
+      "Current",
+      24
+     ]
+    ],
+    "format": {
+     "Last reviewed": "date"
+    }
+   },
+   {
+    "name": "By category",
+    "columns": [
+     "Category",
+     "Answers"
+    ],
+    "rows": [
+     [
+      "Company",
+      6
+     ],
+     [
+      "Security",
+      8
+     ],
+     [
+      "Data protection",
+      7
+     ],
+     [
+      "Service",
+      6
+     ],
+     [
+      "Implementation",
+      7
+     ],
+     [
+      "Social value",
+      6
+     ],
+     [
+      "Product - Ratewise",
+      7
+     ],
+     [
+      "Product - Paylane",
+      5
+     ],
+     [
+      "Product - other",
+      7
+     ],
+     [
+      "Managed services",
+      5
+     ]
+    ],
+    "chart": {
+     "type": "bar",
+     "cat_col": "Category",
+     "val_cols": [
+      "Answers"
+     ],
+     "title": "Answers by category"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bid-standard-security",
+  "type": "docx",
+  "title": "Standard Answer - Information Security",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Bid Library/Security",
+  "category": "Standard Answer",
+  "author": "P037",
+  "owner": "P037",
+  "approved_by": "P013",
+  "created": "2025-04-02",
+  "modified": "2026-09-30",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "bid library",
+   "security",
+   "ISO 27001",
+   "Cyber Essentials Plus"
+  ],
+  "summary": "Approved standard bid answer (LIB-008) on information security: ISMS, certifications, hosting, testing and incident response.",
+  "blocks": [
+   {
+    "callout": "Library ref LIB-008. Word count 480. Tailor the first paragraph to the buyer; do not change certification details without the Information Security Manager.",
+    "title": "How to use"
+   },
+   {
+    "h1": "Answer"
+   },
+   {
+    "p": "Avica operates an Information Security Management System certified to ISO/IEC 27001:2022, covering all products, hosting, support and managed services from our offices in London, Leeds, Bristol, Belfast and Altrincham. We also hold ISO 22301 for business continuity and Cyber Essentials Plus, renewed annually. Paylane is assessed as a PCI DSS Level 1 service provider."
+   },
+   {
+    "p": "All customer services are hosted in Microsoft Azure UK South, with disaster recovery in UK West. Customer data is encrypted in transit (TLS 1.2 or above) and at rest (AES-256). We follow the NCSC Cloud Security Principles and can provide our self-assessment against all 14 principles on request."
+   },
+   {
+    "p": "Access to customer environments is limited to named, security-screened staff using multi-factor authentication and privileged access management, with all sessions logged. Access rights are reviewed quarterly."
+   },
+   {
+    "p": "An independent CREST-accredited tester carries out annual penetration tests on every product and after major releases. Critical vulnerabilities are fixed within 14 days and high within 30 days. A 24x7 security operations centre monitors our platforms."
+   },
+   {
+    "p": "Security incidents are managed under our incident response plan. Where an incident affects customer personal data, we notify the customer (as controller) without undue delay and in any case within 24 hours of becoming aware, so the customer can meet its 72-hour obligation to the ICO."
+   },
+   {
+    "h1": "Evidence available"
+   },
+   {
+    "bullets": [
+     "ISO 27001 and ISO 22301 certificates",
+     "Cyber Essentials Plus certificate",
+     "PCI DSS Attestation of Compliance (Paylane)",
+     "Penetration test executive summary (under NDA)",
+     "NCSC Cloud Security Principles self-assessment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bid-standard-dp",
+  "type": "docx",
+  "title": "Standard Answer - Data Protection and Data Location",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Bid Library/Data Protection",
+  "category": "Standard Answer",
+  "author": "P036",
+  "owner": "P036",
+  "approved_by": "P008",
+  "created": "2024-09-12",
+  "modified": "2024-09-12",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2025-09-12",
+  "tags": [
+   "bid library",
+   "data protection",
+   "UK GDPR",
+   "offshore",
+   "data location"
+  ],
+  "summary": "Standard bid answer (LIB-022/023) on UK GDPR, processor obligations and data location. States that there is no offshore access to customer data. Last reviewed 12/09/2024 - overdue.",
+  "blocks": [
+   {
+    "callout": "Library refs LIB-022 and LIB-023. Review was due 12/09/2025 and is OVERDUE. Confirm with the DPO before use.",
+    "title": "How to use"
+   },
+   {
+    "h1": "Answer"
+   },
+   {
+    "p": "Avica acts as a processor on behalf of the customer, who remains the controller of all personal data. Our standard contract terms include the clauses required by Article 28 of the UK GDPR: we process only on documented instructions, ensure confidentiality, apply appropriate technical and organisational measures, use sub-processors only with prior written authorisation, assist with data subject rights and DPIAs, and delete or return data at the end of the contract."
+   },
+   {
+    "p": "**Data location.** All customer personal data is stored and processed in the United Kingdom, in Microsoft Azure UK South and UK West. **There is no offshore access to customer data:** all support, engineering and managed service staff with access to customer environments are based in the UK. We do not transfer personal data outside the UK."
+   },
+   {
+    "p": "**Sub-processors.** Our only sub-processors with access to customer personal data are Microsoft (hosting) and our UK print and post partner (bills and notices). We will give at least 30 days' notice of any new sub-processor."
+   },
+   {
+    "p": "**Breaches.** We notify the customer without undue delay and within 24 hours of becoming aware of a personal data breach, with the information the customer needs to decide whether to report to the ICO."
+   },
+   {
+    "p": "**DPIAs.** We complete a supplier DPIA input for every implementation and support the customer's own DPIA, including for any AI functionality."
+   },
+   {
+    "h1": "Evidence available"
+   },
+   {
+    "bullets": [
+     "Standard data processing schedule",
+     "Sub-processor list",
+     "Record of processing activities (processor) extract",
+     "DPO contact: dpo@avica-publictech.co.uk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bid-standard-social-value",
+  "type": "docx",
+  "title": "Standard Answer - Social Value",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Bid Library/Social Value",
+  "category": "Standard Answer",
+  "author": "P007",
+  "owner": "P007",
+  "approved_by": "P017",
+  "created": "2025-05-14",
+  "modified": "2026-11-06",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "bid library",
+   "social value",
+   "net zero",
+   "apprenticeships"
+  ],
+  "summary": "Standard social value answer aligned to the government's social value themes, refreshed with FY2026 results.",
+  "blocks": [
+   {
+    "callout": "Social value was the deciding factor in several recent losses. Tailor to the buyer's local priorities; commit to specific, measurable local outcomes that the account team has agreed.",
+    "title": "How to use"
+   },
+   {
+    "h1": "Answer"
+   },
+   {
+    "h3": "Tackling economic inequality"
+   },
+   {
+    "p": "We will recruit at least two apprentices or work placements from the council's area for every £1m of contract value, supported by our apprenticeship programme (38 apprentices on programme in FY2026). 46% of our supplier spend is with UK SMEs and we pay all suppliers within 30 days."
+   },
+   {
+    "h3": "Fighting climate change"
+   },
+   {
+    "p": "All services are hosted in Microsoft Azure UK regions. Our Scope 1 and 2 emissions fell 13% in FY2026 to 358 tCO2e, and our Carbon Reduction Plan commits us to net zero by 2040."
+   },
+   {
+    "h3": "Wellbeing and community"
+   },
+   {
+    "p": "Every colleague has two paid volunteering days. In FY2026 colleagues gave 734 days, and our 'Benefits Ready' sessions helped 1,200 residents learn to apply online for support. For this contract we will deliver at least four Benefits Ready sessions a year in the council's area."
+   },
+   {
+    "h3": "Equal opportunity"
+   },
+   {
+    "p": "We pay the Real Living Wage to all staff and contractors, and 40% of our senior roles are held by women."
+   },
+   {
+    "h1": "Measurement"
+   },
+   {
+    "p": "We report social value quarterly against agreed KPIs in the contract management meeting."
+   }
+  ]
+ },
+ {
+  "id": "bid-harrowfield-itt-summary",
+  "type": "docx",
+  "title": "Harrowfield ITT Summary and Compliance Matrix (BID-2463)",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2463 Harrowfield",
+  "category": "Bid Document",
+  "author": "P017",
+  "owner": "P017",
+  "modified_by": "P018",
+  "created": "2026-10-26",
+  "modified": "2026-11-13",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "BID-2463",
+   "ITT",
+   "compliance matrix",
+   "competitive flexible procedure"
+  ],
+  "summary": "Summary of Harrowfield District Council's Revenues and Benefits System tender (BID-2463): procedure, timetable, evaluation, questions and compliance matrix.",
+  "blocks": [
+   {
+    "h1": "1. Key facts"
+   },
+   {
+    "kv": [
+     [
+      "Buyer",
+      "Harrowfield District Council"
+     ],
+     [
+      "Opportunity",
+      "Revenues and Benefits System"
+     ],
+     [
+      "Avica ref",
+      "BID-2463"
+     ],
+     [
+      "Procedure",
+      "Competitive flexible procedure (Procurement Act 2023), two stages"
+     ],
+     [
+      "Tender notice published",
+      "{{sql:SELECT notice_published FROM bids WHERE bid_id='BID-2463'|date}}"
+     ],
+     [
+      "Clarification deadline",
+      "{{sql:SELECT clarification_deadline FROM bids WHERE bid_id='BID-2463'|date}}"
+     ],
+     [
+      "Submission deadline",
+      "{{fact:bid_2463_deadline}}, 12:00"
+     ],
+     [
+      "Contract term",
+      "5 years + 2 optional years (7 years)"
+     ],
+     [
+      "Estimated value",
+      "{{fact:bid_2463_value}} (whole life)"
+     ],
+     [
+      "Evaluation",
+      "Quality 70% / Price 30%"
+     ],
+     [
+      "Award expected",
+      "{{sql:SELECT outcome_date FROM bids WHERE bid_id='BID-2463'|date}}; contract start 01/04/2027"
+     ],
+     [
+      "Bid manager",
+      "Kathryn Shaw (Samir Haddad supporting)"
+     ],
+     [
+      "Sales lead",
+      "Laura Kendrick"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Stages"
+   },
+   {
+    "p": "**Stage 1 (completed):** conditions of participation - financial standing, insurance, ISO 27001, Cyber Essentials Plus and two references from councils of similar size. Avica passed Stage 1 on 13/11/2026."
+   },
+   {
+    "p": "**Stage 2 (current):** written quality response, pricing schedule, and a scripted demonstration in the week of 11/01/2027 for the shortlisted suppliers."
+   },
+   {
+    "h1": "3. Quality questions (70%)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Q",
+      "Topic",
+      "Weight",
+      "Word limit",
+      "Writer",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Q1",
+       "Functional fit (requirements schedule)",
+       "20%",
+       "Schedule",
+       "Megan Foley",
+       "Draft complete"
+      ],
+      [
+       "Q2",
+       "Implementation and data migration",
+       "10%",
+       "1,500",
+       "Simon Ashworth",
+       "Draft complete"
+      ],
+      [
+       "Q3",
+       "Hosting, security and data protection",
+       "8%",
+       "1,000",
+       "Owen Pritchard",
+       "In review"
+      ],
+      [
+       "Q4",
+       "Service management, SLAs and continuous improvement",
+       "12%",
+       "1,500",
+       "Samir Haddad",
+       "Draft v0.3 - evidence issues"
+      ],
+      [
+       "Q5",
+       "Annual billing and peak resilience",
+       "8%",
+       "1,000",
+       "Ravi Chandran",
+       "Not started"
+      ],
+      [
+       "Q6",
+       "Social value",
+       "7%",
+       "750",
+       "Priya Raman",
+       "Draft complete"
+      ],
+      [
+       "Q7",
+       "Exit and transition",
+       "5%",
+       "750",
+       "Unassigned",
+       "Not started"
+      ]
+     ],
+     "caption": "Table 1 - quality questions"
+    }
+   },
+   {
+    "callout": "Q4 and Q5 carry 20% of the total marks between them and are where the council's dissatisfaction is greatest. The evaluation panel will include the Revenues & Benefits Manager, who raised most of the escalations.",
+    "title": "Where we can win or lose"
+   },
+   {
+    "h1": "4. Price (30%)"
+   },
+   {
+    "p": "Price is scored on whole-life cost relative to the lowest compliant bid. The pricing schedule asks for annual subscription, implementation (upgrade to the latest Ratewise Cloud release), training and optional managed print. Pricing approval route: see the Harrowfield retention plan (CFO or Chair, depending on discount)."
+   },
+   {
+    "h1": "5. Compliance matrix (extract)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Requirement",
+      "Mandatory",
+      "Compliant",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Hosting in the UK",
+       "Yes",
+       "Yes",
+       "Azure UK South/West"
+      ],
+      [
+       "No offshore access to personal data",
+       "Yes",
+       "Yes",
+       "See standard answer - CONFIRM WITH DPO (offshore support proposal in progress)"
+      ],
+      [
+       "Cyber Essentials Plus",
+       "Yes",
+       "Yes",
+       "Certificate valid"
+      ],
+      [
+       "P1 response within 30 minutes, 24x7",
+       "Yes",
+       "Partly",
+       "Standard SLA is business hours; Enhanced schedule needed"
+      ],
+      [
+       "Availability 99.9% monthly",
+       "Yes",
+       "Yes",
+       "Need evidence from service reports"
+      ],
+      [
+       "Service credits uncapped for repeated P1s",
+       "No",
+       "No",
+       "Our cap is 10%; deviation to be reviewed by Legal"
+      ],
+      [
+       "Welsh language",
+       "No",
+       "N/A",
+       ""
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Clarifications log"
+   },
+   {
+    "p": "Clarification Q&A 14 (published 20/11/2026) confirmed that the council will score 'evidence of performance over the last 24 months' in Q4, including performance on the incumbent contract. This means our own service history with Harrowfield will be visible to the panel."
+   }
+  ]
+ },
+ {
+  "id": "bid-harrowfield-plan",
+  "type": "xlsx",
+  "title": "Harrowfield Bid Plan (BID-2463)",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2463 Harrowfield",
+  "category": "Plan",
+  "author": "P018",
+  "owner": "P017",
+  "created": "2026-10-27",
+  "modified": "2026-11-27",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "bid plan",
+   "reviews"
+  ],
+  "summary": "Bid plan for BID-2463: milestones, writers, review dates and open gaps at 27/11/2026.",
+  "sheets": [
+   {
+    "name": "Milestones",
+    "columns": [
+     "Milestone",
+     "Date",
+     "Owner",
+     "Status"
+    ],
+    "rows": [
+     [
+      "Bid/no-bid (Gate 1)",
+      "2026-10-26",
+      "Fiona Gallagher",
+      "Done"
+     ],
+     [
+      "Stage 1 submission",
+      "2026-11-06",
+      "Kathryn Shaw",
+      "Done"
+     ],
+     [
+      "Stage 1 result",
+      "2026-11-13",
+      "-",
+      "Passed"
+     ],
+     [
+      "Clarification deadline",
+      "2026-11-07",
+      "Samir Haddad",
+      "Done"
+     ],
+     [
+      "Solution gate (Gate 2)",
+      "2026-11-20",
+      "Megan Foley",
+      "Done"
+     ],
+     [
+      "Pink review",
+      "2026-11-27",
+      "Kathryn Shaw",
+      "Done - see actions"
+     ],
+     [
+      "Pricing gate (Gate 3)",
+      "2026-12-02",
+      "Anand Mistry",
+      "At risk - discount above CFO limit"
+     ],
+     [
+      "Red review",
+      "2026-12-04",
+      "Fiona Gallagher",
+      "Planned"
+     ],
+     [
+      "Gold review / sign-off",
+      "2026-12-09",
+      "Fiona Gallagher",
+      "Planned"
+     ],
+     [
+      "Submission",
+      "2026-12-11",
+      "Kathryn Shaw",
+      "Planned"
+     ]
+    ],
+    "format": {
+     "Date": "date"
+    }
+   },
+   {
+    "name": "Pink review actions",
+    "columns": [
+     "#",
+     "Finding",
+     "Question",
+     "Owner",
+     "Due",
+     "Status"
+    ],
+    "rows": [
+     [
+      1,
+      "Availability figure of 99.95% has no source - replace with evidenced figure",
+      "Q4",
+      "Samir Haddad",
+      "2026-12-01",
+      "Open"
+     ],
+     [
+      2,
+      "No mention of the escalations - panel will know; address them honestly",
+      "Q4",
+      "Samir Haddad",
+      "2026-12-01",
+      "Open"
+     ],
+     [
+      3,
+      "Annual billing answer not started; needs capacity test evidence",
+      "Q5",
+      "Ravi Chandran",
+      "2026-12-02",
+      "Open"
+     ],
+     [
+      4,
+      "Exit and transition writer not assigned",
+      "Q7",
+      "Kathryn Shaw",
+      "2026-11-28",
+      "Open"
+     ],
+     [
+      5,
+      "Offshore access statement must be confirmed by DPO",
+      "Q3",
+      "Owen Pritchard",
+      "2026-12-01",
+      "Open"
+     ],
+     [
+      6,
+      "Social value commitments need local figures agreed by Laura",
+      "Q6",
+      "Priya Raman",
+      "2026-12-02",
+      "In progress"
+     ]
+    ],
+    "format": {
+     "Due": "date"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bid-harrowfield-win-themes-v1",
+  "type": "pptx",
+  "title": "Harrowfield Win Themes v1 (superseded)",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2463 Harrowfield/Superseded",
+  "category": "Presentation",
+  "author": "P019",
+  "owner": "P017",
+  "created": "2026-10-28",
+  "modified": "2026-10-30",
+  "version": "0.1",
+  "status": "Superseded",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "win themes",
+   "superseded"
+  ],
+  "summary": "SUPERSEDED first draft of the Harrowfield win themes from the kick-off. Contains unevidenced claims later removed in v2.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Harrowfield - win themes",
+    "subtitle": "Kick-off workshop, 28/10/2026",
+    "meta": "DRAFT v0.1"
+   },
+   {
+    "layout": "bullets",
+    "title": "Win themes",
+    "bullets": [
+     "Best-in-class reliability: 99.95% availability for Ratewise Cloud.",
+     "16 years of partnership - nobody knows Harrowfield better.",
+     "Zero-risk upgrade: no migration needed.",
+     "Market-leading AI with Ratewise Assist."
+    ],
+    "notes": "Laura's initial view from the kick-off - needs evidence."
+   },
+   {
+    "layout": "bullets",
+    "title": "Competitor ghosting",
+    "bullets": [
+     "Others will need a full data migration.",
+     "Others have no UK public sector track record at this scale."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bid-harrowfield-win-themes",
+  "type": "pptx",
+  "title": "Harrowfield Win Themes v2",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2463 Harrowfield",
+  "category": "Presentation",
+  "author": "P017",
+  "owner": "P017",
+  "modified_by": "P003",
+  "created": "2026-11-23",
+  "modified": "2026-11-27",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "win themes",
+   "BID-2463"
+  ],
+  "summary": "Agreed win themes for the Harrowfield tender after the Pink review: honest about service problems, evidence-led, with a costed improvement plan.",
+  "version_history": [
+   {
+    "version": "0.1",
+    "date": "2026-10-28",
+    "by": "P019",
+    "change": "Kick-off draft"
+   },
+   {
+    "version": "2.0",
+    "date": "2026-11-27",
+    "by": "P017",
+    "change": "Rewritten after Pink review: unevidenced claims removed"
+   }
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Harrowfield - win themes",
+    "subtitle": "BID-2463 Revenues and Benefits System",
+    "meta": "v2.0, agreed at Pink review 27/11/2026",
+    "notes": "Replaces v0.1. Key change: we do not claim reliability we cannot evidence."
+   },
+   {
+    "layout": "steps",
+    "title": "Four win themes",
+    "steps": [
+     {
+      "label": "1. We have listened",
+      "text": "We acknowledge the last 18 months and show what has already changed under the service improvement plan."
+     },
+     {
+      "label": "2. Lowest-risk transition",
+      "text": "No data migration; upgrade to the latest Ratewise Cloud release with the council's configuration intact."
+     },
+     {
+      "label": "3. Ready for annual billing",
+      "text": "Capacity tested at the council's own volumes before March 2027."
+     },
+     {
+      "label": "4. Value for money",
+      "text": "Seven-year price with transparent CPI uplift and service credits that apply automatically."
+     }
+    ],
+    "notes": "Theme 1 is new and essential: Q&A 14 confirmed the panel will score our performance on the current contract."
+   },
+   {
+    "layout": "two_column",
+    "title": "Evidence we will use",
+    "left": {
+     "heading": "Facts",
+     "bullets": [
+      "{{fact:bid_harrowfield_sla_12m}} of Harrowfield tickets resolved within SLA (12 months)",
+      "SIP commitments delivered on time since 16/11/2026",
+      "Peak capacity test plan (January 2027)"
+     ]
+    },
+    "right": {
+     "heading": "What we will not claim",
+     "bullets": [
+      "Availability above what the service reports show",
+      "That there have been no major incidents",
+      "AI functionality not yet generally available"
+     ]
+    },
+    "notes": "The 99.95% figure from v0.1 is removed - Support could not evidence it and Ratewise had Sev 1 and Sev 2 incidents in the last 12 months."
+   },
+   {
+    "layout": "bullets",
+    "title": "Competitor view",
+    "bullets": [
+     "Meridian Public Software is the most likely challenger - wins on implementation scores.",
+     "Corvid Systems likely to price aggressively.",
+     "Any competitor needs a full data migration before annual billing 2028 - a real risk for the council."
+    ],
+    "notes": "Ghost the migration risk factually; do not disparage competitors."
+   }
+  ]
+ },
+ {
+  "id": "bid-harrowfield-draft-q4",
+  "type": "docx",
+  "title": "DRAFT - Harrowfield Q4 Service Management Response",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2463 Harrowfield/Responses",
+  "category": "Bid Response",
+  "author": "P018",
+  "owner": "P017",
+  "modified_by": "P011",
+  "created": "2026-11-18",
+  "modified": "2026-11-27",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "BID-2463",
+   "Q4",
+   "service management",
+   "draft"
+  ],
+  "summary": "Draft v0.3 of the Q4 answer (service management, SLAs, continuous improvement, 12% weighting) with Pink review comments. Contains an unsupported 99.95% availability claim.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Question",
+      "Q4 - Describe how you will manage the service, meet the SLAs and continuously improve. Provide evidence of performance over the last 24 months."
+     ],
+     [
+      "Weighting",
+      "12%"
+     ],
+     [
+      "Word limit",
+      "1,500"
+     ],
+     [
+      "Current word count",
+      "1,180"
+     ]
+    ]
+   },
+   {
+    "h1": "Our approach"
+   },
+   {
+    "p": "Avica's Customer Service Desk, based in Altrincham, provides a single point of contact for all Ratewise, Paylane and Frontdoor support through our portal, email and telephone. Tickets are logged in Helmsman ITSM and prioritised P1 to P4 according to impact on residents and statutory deadlines."
+   },
+   {
+    "p": "Ratewise Cloud has delivered **99.95% availability** over the last 24 months, with no unplanned outages affecting Harrowfield's revenues service.",
+    "comment": [
+     {
+      "by": "P011",
+      "text": "Where does 99.95% come from? Our service reports don't publish an availability figure at that level and there were Ratewise major incidents in this period (MI-116, MI-119, MI-127). Please remove or replace with something we can evidence."
+     },
+     {
+      "by": "P017",
+      "text": "Agree with Nicola - Q&A 14 says the panel will check performance on the current contract. An unsupported claim here could cost us the whole question."
+     }
+    ]
+   },
+   {
+    "h1": "Service levels"
+   },
+   {
+    "table": {
+     "columns": [
+      "Priority",
+      "Definition",
+      "Response",
+      "Resolution target"
+     ],
+     "rows": [
+      [
+       "P1",
+       "Service unavailable or statutory deadline at risk",
+       "30 minutes",
+       "4 hours"
+      ],
+      [
+       "P2",
+       "Major function impaired",
+       "1 hour",
+       "8 hours"
+      ],
+      [
+       "P3",
+       "Minor function impaired, workaround available",
+       "4 hours",
+       "40 hours"
+      ],
+      [
+       "P4",
+       "Question or minor issue",
+       "1 working day",
+       "80 hours"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In the last 12 months, {{fact:bid_harrowfield_sla_12m}} of Harrowfield's tickets were resolved within these targets.",
+    "comment": {
+     "by": "P003",
+     "text": "This is honest but below our 92% target. Pair it with what has changed since the SIP started rather than leaving it bare."
+    }
+   },
+   {
+    "h1": "Continuous improvement"
+   },
+   {
+    "p": "Every major incident is followed by a post-incident review within 14 days, shared with affected customers. Problems are tracked to root cause in our problem register, and trends are reviewed monthly by the Director of Customer Support."
+   },
+   {
+    "p": "For Harrowfield specifically, our service improvement plan (agreed 18/11/2026) commits to a named support lead, fortnightly service reviews, proactive incident notification within 30 minutes, a release regression pack for the council's configuration, and an annual billing capacity test at the council's volumes in January 2027.",
+    "comment": {
+     "by": "P018",
+     "text": "Need confirmation from Ravi that the capacity test date is firm before we commit to it in writing."
+    }
+   },
+   {
+    "h1": "Evidence"
+   },
+   {
+    "bullets": [
+     "Monthly service reports (example attached)",
+     "PIR template and example",
+     "Service improvement plan (Harrowfield)",
+     "[TO ADD] customer reference for service turnaround"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bid-highfold-bid-no-bid",
+  "type": "docx",
+  "title": "Bid/No-Bid Paper - Highfold MBC Revenues and Benefits Processing (BID-2464)",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "2026/BID-2464 Highfold",
+  "category": "Decision Paper",
+  "author": "P003",
+  "owner": "P003",
+  "approved_by": "P001",
+  "created": "2026-11-02",
+  "modified": "2026-11-06",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Highfold",
+   "BID-2464",
+   "bid/no-bid",
+   "managed services"
+  ],
+  "summary": "Gate 1 paper recommending that Avica bids for Highfold MBC's revenues and benefits processing service (BID-2464, {{fact:bid_2464_value}}), with conditions on capacity.",
+  "blocks": [
+   {
+    "h1": "1. Opportunity"
+   },
+   {
+    "kv": [
+     [
+      "Buyer",
+      "Highfold Metropolitan Borough Council (existing Paylane customer)"
+     ],
+     [
+      "Service",
+      "Revenues and Benefits Processing Support Service"
+     ],
+     [
+      "Route",
+      "Competitive flexible procedure (Procurement Act 2023)"
+     ],
+     [
+      "Deadline",
+      "{{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2464'|date}}"
+     ],
+     [
+      "Value",
+      "{{fact:bid_2464_value}} over 5 years"
+     ],
+     [
+      "Bid manager",
+      "Gareth Newman"
+     ],
+     [
+      "Sales lead",
+      "Kate Freeman"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Why bid"
+   },
+   {
+    "bullets": [
+     "Largest opportunity in the pipeline - would add about £2.4m ARR, a 30% increase in managed services revenue.",
+     "Strong track record: we have won {{sql:SELECT COUNT(*) FROM bids WHERE product_code='MRB' AND status='Won'}} managed service bids, most recently Ashcombe District Council.",
+     "Existing relationship through Paylane. The council uses another supplier's revenues system, so our processors would work on the council's platform rather than Ratewise."
+    ]
+   },
+   {
+    "h1": "3. Why not"
+   },
+   {
+    "bullets": [
+     "Capacity: Westmere's processing times have been above target since August ({{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE month='2026-10' AND customer_name LIKE 'Westmere%'}} days for new claims in October). Taking on Highfold without fixing Westmere risks both.",
+     "Recruitment: five Leeds processor vacancies are still open.",
+     "Working on a competitor's system requires training and licences we do not control."
+    ]
+   },
+   {
+    "h1": "4. Scoring against bid/no-bid criteria"
+   },
+   {
+    "table": {
+     "columns": [
+      "Criterion",
+      "Score (1-5)",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Functional fit",
+       "4",
+       "Processing service, not software"
+      ],
+      [
+       "Ability to deliver",
+       "2",
+       "Capacity constraint - see conditions"
+      ],
+      [
+       "Price competitiveness",
+       "4",
+       "Benchmark from recent wins"
+      ],
+      [
+       "Relationship",
+       "3",
+       "Paylane customer; no processing relationship"
+      ],
+      [
+       "Strategic value",
+       "5",
+       "Managed services growth pillar"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Recommendation"
+   },
+   {
+    "p": "**Bid**, subject to three conditions: (1) Managed Services presents a credible recovery of Westmere performance before the Gold review; (2) the bid includes a separate Highfold processing team, recruited before go-live, not shared with existing clients; (3) the CFO approves a price that covers recruitment and training costs in year one."
+   },
+   {
+    "p": "Approved by the CEO on 06/11/2026 with the conditions above."
+   }
+  ]
+ },
+ {
+  "id": "bid-pipeline",
+  "type": "xlsx",
+  "title": "Sales Pipeline - November 2026",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Pipeline",
+  "category": "Report",
+  "author": "P017",
+  "owner": "P003",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "classification": "Confidential",
+  "tags": [
+   "pipeline",
+   "bids",
+   "renewals"
+  ],
+  "summary": "Open bids, renewals due and bid outcomes since 01/12/2025, prepared for the December sales review.",
+  "sheets": [
+   {
+    "name": "Open bids",
+    "sql": "SELECT b.bid_id AS \"Opportunity\", b.buyer_name AS Buyer, b.buyer_sector AS Sector, p.product_name AS Product, b.opportunity_title AS Title, b.procurement_route AS Route, b.submission_deadline AS Deadline, b.tcv_gbp AS TCV, b.status AS Stage, COALESCE(bm.full_name,'') AS \"Bid manager\", COALESCE(sl.full_name,'') AS \"Sales lead\" FROM bids b JOIN products p USING(product_code) LEFT JOIN employees bm ON bm.employee_id=b.bid_manager_id LEFT JOIN employees sl ON sl.employee_id=b.sales_lead_id WHERE b.status IN ('Writing','Submitted - awaiting outcome') ORDER BY b.submission_deadline",
+    "format": {
+     "Deadline": "date",
+     "TCV": "gbp"
+    },
+    "totals": [
+     "TCV"
+    ]
+   },
+   {
+    "name": "Renewals due",
+    "sql": "SELECT contract_id AS Contract, customer_name AS Customer, product_name AS Product, end_date AS \"End date\", status AS Status, annual_value_gbp AS ARR FROM contracts WHERE status LIKE 'Renewal due%' OR status='Expired - holding over' ORDER BY end_date",
+    "format": {
+     "End date": "date",
+     "ARR": "gbp"
+    },
+    "totals": [
+     "ARR"
+    ]
+   },
+   {
+    "name": "Outcomes",
+    "sql": "SELECT status AS Outcome, COUNT(*) AS Bids, SUM(tcv_gbp) AS TCV FROM bids WHERE submission_deadline>='2025-12-01' AND status IN ('Won','Lost','No bid') GROUP BY 1 ORDER BY 2 DESC",
+    "format": {
+     "TCV": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Outcome",
+     "val_cols": [
+      "Bids"
+     ],
+     "title": "Outcomes since 01/12/2025"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bid-pipeline-export",
+  "type": "xlsx",
+  "title": "Pipewell CRM opportunity export",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Pipeline/Raw exports",
+  "category": "Data Export",
+  "author": "P018",
+  "owner": "P018",
+  "created": "2026-11-28",
+  "modified": "2026-11-28",
+  "classification": "Confidential",
+  "tags": [
+   "Pipewell",
+   "export",
+   "messy data",
+   "pipeline"
+  ],
+  "summary": "Raw export of all opportunities from Pipewell CRM (2024-2026) before clean-up: inconsistent dates, text numbers, typos and duplicates.",
+  "sheets": [
+   {
+    "name": "Opportunities",
+    "sql": "SELECT b.bid_id AS OppID, b.buyer_name AS Account, b.buyer_sector AS Sector, b.product_code AS ProductCode, b.opportunity_title AS OppName, b.procurement_route AS Route, b.notice_published AS NoticeDate, b.submission_deadline AS CloseDate, b.tcv_gbp AS TCV_GBP, b.status AS Stage, b.quality_score_pct AS QualityScore, b.price_score_pct AS PriceScore, b.winning_supplier AS Winner, b.loss_reason AS LossReason, b.effort_days AS BidEffortDays FROM bids b ORDER BY b.bid_id",
+    "messy": {
+     "rate": 0.07,
+     "duplicates": 0.04,
+     "skip_columns": [
+      "OppID"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "bid-gcloud-15-lot",
+  "type": "docx",
+  "title": "G-Cloud 15 Service Definition - Avica Ratewise Cloud",
+  "site": "bids",
+  "library": "Frameworks",
+  "folder": "G-Cloud 15",
+  "category": "Service Definition",
+  "author": "P021",
+  "owner": "P017",
+  "approved_by": "P003",
+  "created": "2025-10-20",
+  "modified": "2026-01-12",
+  "version": "1.0",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "G-Cloud 15",
+   "service definition",
+   "Ratewise"
+  ],
+  "summary": "Published G-Cloud 15 service definition for Ratewise Cloud (Cloud Software lot): features, hosting, onboarding, pricing basis and service levels.",
+  "blocks": [
+   {
+    "h1": "Service overview"
+   },
+   {
+    "p": "Avica Ratewise Cloud is a revenues and benefits system for UK councils covering council tax, business rates (NNDR), Housing Benefit and Council Tax Reduction. It is delivered as software as a service from Microsoft Azure UK South, with disaster recovery in UK West. Ratewise Cloud has been listed on G-Cloud since 2023 and on G-Cloud 15 since January 2026."
+   },
+   {
+    "h1": "Features"
+   },
+   {
+    "bullets": [
+     "Council tax billing, discounts, exemptions and recovery to enforcement",
+     "Business rates billing, reliefs and appeals",
+     "Housing Benefit and Council Tax Reduction assessment",
+     "Daily DWP and Universal Credit data-share processing",
+     "Annual billing with print-ready output",
+     "Integration with Avica Paylane and Avica Frontdoor",
+     "Open APIs for council systems"
+    ]
+   },
+   {
+    "h1": "Onboarding"
+   },
+   {
+    "p": "Typical implementation takes {{sql:SELECT typical_duration_days FROM products WHERE product_code='RWB'}} days for a new customer, including data migration with three trial loads, and less for customers migrating from Ratewise Classic."
+   },
+   {
+    "h1": "Pricing"
+   },
+   {
+    "p": "Annual subscription based on the number of chargeable dwellings, including hosting, support and upgrades. Implementation is priced on a fixed-fee basis using the G-Cloud 15 rate card. List price for a council with 60,000 dwellings: {{sql:SELECT base_annual_fee_gbp FROM products WHERE product_code='RWB'|gbp}} a year."
+   },
+   {
+    "h1": "Service levels"
+   },
+   {
+    "p": "Support is available 08:00-18:00 Monday to Friday (Standard) or 24x7 for P1 (Enhanced). Target availability 99.9% a month excluding planned maintenance. Service credits apply if availability or P1 resolution targets are missed, capped at 10% (Standard) or 15% (Enhanced) of annual charges."
+   },
+   {
+    "h1": "Security"
+   },
+   {
+    "p": "ISO 27001, ISO 22301, Cyber Essentials Plus. Data held in the UK only."
+   }
+  ]
+ },
+ {
+  "id": "bid-competitor-notes",
+  "type": "docx",
+  "title": "Competitor Notes - November 2026",
+  "site": "bids",
+  "library": "Sales Playbook",
+  "category": "Market Intelligence",
+  "author": "P017",
+  "owner": "P003",
+  "created": "2026-11-16",
+  "modified": "2026-11-20",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "competitors",
+   "market intelligence",
+   "win/loss"
+  ],
+  "summary": "Notes on the five competitors we meet most often, with our win/loss record against each. Based on published contract award notices and buyer debriefs only.",
+  "blocks": [
+   {
+    "callout": "Use only public information (contract award notices, published assessment summaries, buyer debriefs). Never use information obtained from a competitor's former employees about their bids.",
+    "title": "Ethics"
+   },
+   {
+    "h1": "1. Losses by competitor"
+   },
+   {
+    "table": {
+     "sql": "SELECT winning_supplier AS Competitor, COUNT(*) AS \"Bids lost to them\", SUM(tcv_gbp) AS \"TCV lost\", GROUP_CONCAT(DISTINCT product_code) AS Products FROM bids WHERE status='Lost' GROUP BY 1 ORDER BY 2 DESC",
+     "format": {
+      "TCV lost": "gbp"
+     },
+     "caption": "Table 1 - bids lost by winning supplier (all time)"
+    }
+   },
+   {
+    "h1": "2. Competitor profiles"
+   },
+   {
+    "h3": "Meridian Public Software"
+   },
+   {
+    "p": "Our most frequent winner against us ({{sql:SELECT COUNT(*) FROM bids WHERE winning_supplier='Meridian Public Software'}} losses). Strong on social care and implementation methodology; scores highly on implementation approach. Mid-market pricing."
+   },
+   {
+    "h3": "Corvid Systems"
+   },
+   {
+    "p": "Revenues and benefits specialist with a modern cloud platform. Prices aggressively to win reference sites. Wins where buyers prioritise price or want to change supplier."
+   },
+   {
+    "h3": "Capstone Civic Solutions"
+   },
+   {
+    "p": "Digital and portal focus; beat us twice on implementation approach for Frontdoor and Ratewise. Smaller delivery team - watch for delivery issues post-award."
+   },
+   {
+    "h3": "Brightgate GovTech"
+   },
+   {
+    "p": "Housing specialist; strong social value offer with local apprenticeship commitments."
+   },
+   {
+    "h3": "Halberd Digital"
+   },
+   {
+    "p": "Payments specialist; very low prices for small Paylane-type opportunities."
+   },
+   {
+    "h1": "3. Why we lose"
+   },
+   {
+    "table": {
+     "sql": "SELECT loss_reason AS Reason, COUNT(*) AS Bids FROM bids WHERE status='Lost' GROUP BY 1 ORDER BY 2 DESC",
+     "caption": "Table 2 - loss reasons"
+    }
+   },
+   {
+    "p": "Implementation approach and social value together account for more losses than price. Both are within our control."
+   }
+  ]
+ },
+ {
+  "id": "bid-account-plan-westmere",
+  "type": "docx",
+  "title": "Strategic Account Plan - Westmere Borough Council FY2027",
+  "site": "bids",
+  "library": "Account Plans",
+  "category": "Plan",
+  "author": "P019",
+  "owner": "P019",
+  "approved_by": "P003",
+  "created": "2026-10-05",
+  "modified": "2026-11-23",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Westmere",
+   "account plan",
+   "strategic account"
+  ],
+  "summary": "Account plan for Westmere Borough Council, Avica's largest customer: contracts, relationship map, risks (processing times) and growth.",
+  "blocks": [
+   {
+    "h1": "1. Account summary"
+   },
+   {
+    "kv": [
+     [
+      "Customer",
+      "Westmere Borough Council (CUS1001), unitary authority, North West"
+     ],
+     [
+      "Customer since",
+      "2008"
+     ],
+     [
+      "ARR",
+      "{{fact:bid_westmere_arr}}"
+     ],
+     [
+      "Health",
+      "{{sql:SELECT csm_health_rag FROM customers WHERE customer_id='CUS1001'}}"
+     ],
+     [
+      "Main contact",
+      "Diane Holroyd, Head of Revenues & Benefits"
+     ],
+     [
+      "Account director",
+      "Laura Kendrick"
+     ],
+     [
+      "Executive sponsor",
+      "Rebecca Thorne"
+     ]
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT contract_id AS Contract, product_name AS Product, start_date AS Start, end_date AS \"End\", annual_value_gbp AS ARR, status AS Status FROM contracts WHERE customer_id='CUS1001' ORDER BY annual_value_gbp DESC",
+     "format": {
+      "Start": "date",
+      "End": "date",
+      "ARR": "gbp"
+     },
+     "caption": "Table 1 - Westmere contracts"
+    }
+   },
+   {
+    "h1": "2. Relationship health"
+   },
+   {
+    "p": "The relationship is long and broadly positive, but under strain. The managed service has missed its processing targets since August: average days to process new claims rose to {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE month='2026-10' AND customer_name LIKE 'Westmere%'}} in October, with only {{sql:SELECT pct_within_target FROM monthly_processing WHERE month='2026-10' AND customer_name LIKE 'Westmere%'}}% within target. The October Ratewise batch failure (MI-127) delayed recovery notices. Diane Holroyd has asked for weekly performance reporting."
+   },
+   {
+    "h1": "3. Risks"
+   },
+   {
+    "bullets": [
+     "Service credits under the managed service SLA if performance does not recover.",
+     "Ratewise Assist pilot renewal (CON-20005) due 01/03/2027 - depends on the pilot evaluation.",
+     "Council budget pressures: the council's medium-term plan assumes a 5% saving on contracted services."
+    ]
+   },
+   {
+    "h1": "4. Opportunities"
+   },
+   {
+    "bullets": [
+     "Ratewise Assist general availability (from April 2027).",
+     "Frontdoor forms for the council's housing service.",
+     "Extension of the managed service to business rates (2028)."
+    ]
+   },
+   {
+    "h1": "5. Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Weekly processing performance report to Diane Holroyd",
+      "owner": "P033",
+      "due": "2026-12-18",
+      "status": "In progress"
+     },
+     {
+      "action": "Quarterly executive meeting (CEO and council's Director of Resources)",
+      "owner": "P001",
+      "due": "2027-01-20",
+      "status": "Open"
+     },
+     {
+      "action": "Ratewise Assist renewal proposal",
+      "owner": "P019",
+      "due": "2027-01-31",
+      "status": "Open"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bid-account-plan-harrowfield",
+  "type": "docx",
+  "title": "Account Plan - Harrowfield District Council FY2027",
+  "site": "bids",
+  "library": "Account Plans",
+  "category": "Plan",
+  "author": "P019",
+  "owner": "P019",
+  "created": "2026-09-08",
+  "modified": "2026-11-04",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Harrowfield",
+   "account plan"
+  ],
+  "summary": "Account plan for Harrowfield District Council: contracts, history of escalations, invoice disputes and the retender.",
+  "blocks": [
+   {
+    "h1": "1. Account summary"
+   },
+   {
+    "table": {
+     "sql": "SELECT contract_id AS Contract, product_name AS Product, route AS Route, end_date AS \"End\", annual_value_gbp AS ARR, status AS Status FROM contracts WHERE customer_id='CUS1004'",
+     "format": {
+      "End": "date",
+      "ARR": "gbp"
+     },
+     "caption": "Table 1 - Harrowfield contracts"
+    }
+   },
+   {
+    "p": "Total ARR {{fact:exe_harrowfield_arr}}. Health Red. The Ratewise contract ends on {{fact:bid_harrowfield_rwb_end}} and the council has chosen to retender rather than extend."
+   },
+   {
+    "h1": "2. History"
+   },
+   {
+    "p": "Harrowfield has been a customer since 2010. Satisfaction fell sharply after the 2025 annual billing period, when capacity problems slowed bill production, and a series of release regressions followed. Escalations by year:"
+   },
+   {
+    "table": {
+     "sql": "SELECT substr(raised_date,1,4) AS Year, COUNT(*) AS Escalations, SUM(CASE WHEN level LIKE 'Level 3%' THEN 1 ELSE 0 END) AS \"Executive level\" FROM escalations WHERE customer_id='CUS1004' GROUP BY 1"
+    }
+   },
+   {
+    "h1": "3. Finance"
+   },
+   {
+    "table": {
+     "sql": "SELECT invoice_no AS Invoice, invoice_date AS Date, description AS Description, gross_gbp AS Gross, status AS Status, COALESCE(dispute_reason,'') AS \"Dispute reason\" FROM invoices WHERE customer_id='CUS1004' AND invoice_date>='2026-01-01' ORDER BY invoice_date",
+     "format": {
+      "Date": "date",
+      "Gross": "gbp2"
+     }
+    }
+   },
+   {
+    "p": "The council's finance team requires a PO on every invoice. Two invoices are currently disputed ({{fact:exe_harrowfield_disputed}})."
+   },
+   {
+    "h1": "4. Stakeholders"
+   },
+   {
+    "bullets": [
+     "Graham Teague, Revenues & Benefits Manager - day-to-day lead; raised most escalations.",
+     "Director of Finance - budget holder; will chair the evaluation.",
+     "Head of ICT - supportive of cloud hosting."
+    ]
+   },
+   {
+    "h1": "5. Plan"
+   },
+   {
+    "p": "See the executive retention plan (Board & Strategy site) and the BID-2463 folder. Account team to keep all tender discussion within the procurement portal."
+   }
+  ]
+ },
+ {
+  "id": "bid-case-study-brackenfold",
+  "type": "pdf",
+  "title": "Case Study - Brackenfold MBC: Paylane live in five months",
+  "site": "bids",
+  "library": "Case Studies",
+  "category": "Case Study",
+  "author": "P019",
+  "owner": "P017",
+  "approved_by": "P003",
+  "created": "2026-02-10",
+  "modified": "2026-02-24",
+  "version": "1.0",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "case study",
+   "Brackenfold",
+   "Paylane",
+   "reference"
+  ],
+  "summary": "Customer-approved case study: Brackenfold Metropolitan Borough Council's Paylane implementation, live on 21/11/2025 under budget.",
+  "blocks": [
+   {
+    "h1": "The challenge"
+   },
+   {
+    "p": "Brackenfold Metropolitan Borough Council collects over £300m a year from residents and businesses. Its old income management system was out of support, could not take card payments through the council's new website, and needed manual reconciliation every morning."
+   },
+   {
+    "h1": "The solution"
+   },
+   {
+    "p": "The council chose Avica Paylane through a G-Cloud 14 call-off in June 2025, alongside its existing Ratewise, Kindred and Keyhold services. Paylane gives residents online, telephone and direct debit payment options and posts payments automatically to the council's systems."
+   },
+   {
+    "h1": "Delivery"
+   },
+   {
+    "bullets": [
+     "Project started 20/06/2025; live on 21/11/2025 - about five months.",
+     "Delivered in {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3011'}} consultant days against a budget of {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3011'}}.",
+     "PCI DSS scope reduced: card data never touches council systems."
+    ]
+   },
+   {
+    "h1": "The results"
+   },
+   {
+    "bullets": [
+     "Daily reconciliation time reduced from three hours to 20 minutes.",
+     "Online payments up 22% in the first three months.",
+     "One supplier for revenues, payments, housing and social care systems."
+    ]
+   },
+   {
+    "quote": "Paylane went in on time and under budget, and our cashiers noticed the difference in the first week.",
+    "by": "Owen Prothero, ICT Client Manager, Brackenfold MBC"
+   }
+  ]
+ },
+ {
+  "id": "bid-sales-playbook",
+  "type": "pptx",
+  "title": "Sales Playbook FY2027",
+  "site": "bids",
+  "library": "Sales Playbook",
+  "category": "Presentation",
+  "author": "P003",
+  "owner": "P003",
+  "created": "2026-10-01",
+  "modified": "2026-10-20",
+  "version": "2.0",
+  "classification": "Internal",
+  "tags": [
+   "sales",
+   "playbook",
+   "qualification",
+   "pricing"
+  ],
+  "summary": "Sales playbook for account directors and managers: qualification, frameworks, pricing approvals and what good looks like in FY2027.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Sales playbook FY2027",
+    "subtitle": "How we win and keep public sector customers",
+    "meta": "Owner: Fiona Gallagher, CRO",
+    "notes": "Used at the October sales kick-off."
+   },
+   {
+    "layout": "kpis",
+    "title": "FY2026 in numbers",
+    "kpis": [
+     {
+      "value": "{{fact:bid_won_since_dec25}}",
+      "label": "Bids won since 01/12/2025"
+     },
+     {
+      "value": "{{fact:bid_win_rate}}",
+      "label": "Win rate (decided bids)"
+     },
+     {
+      "value": "{{fact:bid_open_pipeline}}",
+      "label": "Open bid pipeline (TCV)"
+     },
+     {
+      "value": "{{fact:arr_total}}",
+      "label": "ARR"
+     }
+    ],
+    "notes": "Win rate = won / (won + lost), excluding no-bids."
+   },
+   {
+    "layout": "steps",
+    "title": "Qualify every opportunity",
+    "steps": [
+     {
+      "label": "Metrics",
+      "text": "What outcome does the buyer need to measure?"
+     },
+     {
+      "label": "Economic buyer",
+      "text": "Who holds the budget?"
+     },
+     {
+      "label": "Decision criteria",
+      "text": "How will it be scored? Quality:price split?"
+     },
+     {
+      "label": "Decision process",
+      "text": "Which procedure and timetable?"
+     },
+     {
+      "label": "Pain",
+      "text": "Why now?"
+     },
+     {
+      "label": "Champion",
+      "text": "Who wants us to win?"
+     }
+    ],
+    "notes": "A lighter version of MEDDPICC for public sector."
+   },
+   {
+    "layout": "table",
+    "title": "Routes to market",
+    "table": {
+     "sql": "SELECT route AS Route, COUNT(*) AS Contracts, SUM(annual_value_gbp) AS ARR FROM contracts GROUP BY 1 ORDER BY 3 DESC",
+     "format": {
+      "ARR": "gbp"
+     }
+    },
+    "notes": "G-Cloud call-offs account for most contracts by number."
+   },
+   {
+    "layout": "bullets",
+    "title": "Pricing approvals",
+    "bullets": [
+     "Up to 5%: Account Director",
+     "5-10%: CRO",
+     "10-15%: CFO",
+     "Over 15% or loss-making: Chair"
+    ],
+    "notes": "See Bid Governance and Approval Process."
+   },
+   {
+    "layout": "bullets",
+    "title": "Procurement Act 2023 - the rules for account teams",
+    "bullets": [
+     "Once a procedure starts, talk about the tender only through the portal.",
+     "Declare conflicts of interest early.",
+     "Never promise what the bid does not say.",
+     "Ask for the assessment summary and use it."
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Why we lose",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT loss_reason, COUNT(*) AS Bids FROM bids WHERE status='Lost' GROUP BY 1 ORDER BY 2 DESC"
+    },
+    "notes": "Implementation approach and social value are fixable."
+   }
+  ]
+ },
+ {
+  "id": "bid-references-register",
+  "type": "xlsx",
+  "title": "Customer References Register",
+  "site": "bids",
+  "library": "Case Studies",
+  "category": "Register",
+  "author": "P018",
+  "owner": "P017",
+  "created": "2025-06-01",
+  "modified": "2026-11-19",
+  "classification": "Confidential",
+  "tags": [
+   "references",
+   "referees",
+   "case studies"
+  ],
+  "summary": "Customers who have agreed to act as referees, by product, with last use and permission status.",
+  "sheets": [
+   {
+    "name": "References",
+    "columns": [
+     "Customer",
+     "Product",
+     "Referee",
+     "Role",
+     "Agreed",
+     "Last used",
+     "Times used (12 months)",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Westmere Borough Council",
+      "Ratewise / Managed service",
+      "Diane Holroyd",
+      "Head of Revenues & Benefits",
+      "2024-05-01",
+      "2026-04-10",
+      4,
+      "Do not use until processing times recover - asked to pause 11/2026"
+     ],
+     [
+      "Brackenfold Metropolitan Borough Council",
+      "Paylane / Keyhold",
+      "Owen Prothero",
+      "ICT Client Manager",
+      "2025-12-01",
+      "2026-11-03",
+      3,
+      "Happy to host site visits"
+     ],
+     [
+      "Northbridge City Council",
+      "Ratewise / Frontdoor",
+      "Priya Lal",
+      "Chief Digital Officer",
+      "2023-09-15",
+      "2026-07-22",
+      2,
+      "Not for Ratewise until migration completes"
+     ],
+     [
+      "Calderbrook Borough Council",
+      "Managed service",
+      "Joanne Fairley",
+      "Head of Revenues & Benefits",
+      "2026-03-01",
+      "2026-10-02",
+      2,
+      "Strong on transition"
+     ],
+     [
+      "Penhallow District Council",
+      "Managed service / Paylane",
+      "Tom Rowe",
+      "Customer Services & Revenues Manager",
+      "2025-06-01",
+      "2026-06-22",
+      1,
+      ""
+     ],
+     [
+      "Office for Licensing Standards",
+      "Casefile / Paylane",
+      "Helena Marsh",
+      "Head of Licensing Operations",
+      "2024-11-01",
+      "2026-05-08",
+      2,
+      "Central government reference"
+     ],
+     [
+      "Northbridge Teaching Hospitals NHS Foundation Trust",
+      "Pathway / Casefile",
+      "Dr Neil Okoro",
+      "Head of Occupational Health",
+      "2025-02-01",
+      "2026-10-25",
+      1,
+      "Used for Eastwold bid"
+     ],
+     [
+      "Greywater Housing Group",
+      "Keyhold",
+      "(to confirm)",
+      "",
+      "",
+      "",
+      0,
+      "Request sent 14/11/2026"
+     ],
+     [
+      "Harrowfield District Council",
+      "Ratewise",
+      "Graham Teague",
+      "Revenues & Benefits Manager",
+      "2019-04-01",
+      "2024-02-15",
+      0,
+      "WITHDRAWN - do not use"
+     ]
+    ],
+    "format": {
+     "Agreed": "date",
+     "Last used": "date"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bid-page-bid-library",
+  "type": "page",
+  "site": "bids",
+  "title": "Bid library: how to find a standard answer",
+  "author": "P017",
+  "created": "2026-11-12",
+  "page_name": "bid-library-how-to",
+  "summary": "How to find, check and reuse a standard answer from the bid library - and how to use Copilot safely when you do.",
+  "blocks": [
+   {
+    "p": "The bid library holds {{sql:SELECT 60}} approved standard answers covering company information, security, data protection, service, implementation, social value and every product. Using them saves time and keeps our bids consistent - but only if the answer is current and true for the buyer in front of you."
+   },
+   {
+    "h2": "Find the answer"
+   },
+   {
+    "numbered": [
+     "Open the **Bid Answer Library Index** in the Bids & Tenders library (Bid Library folder) and search for the topic.",
+     "Note the reference (for example LIB-022) and the owner.",
+     "Check the **Review status** column. If it says Overdue, email the owner before you use it.",
+     "Open the standard answer document in the matching Bid Library sub-folder."
+    ]
+   },
+   {
+    "h2": "Tailor it"
+   },
+   {
+    "bullets": [
+     "Rewrite the first paragraph for the buyer's question and scoring criteria.",
+     "Replace generic examples with the buyer's own context.",
+     "Check every number against its source (service reports, the ESG report, certificates).",
+     "Never copy a claim you cannot evidence."
+    ]
+   },
+   {
+    "h2": "Using Copilot"
+   },
+   {
+    "p": "Copilot can draft from library answers quickly. Try: *'Using the standard answers on security and data protection, draft a 1,000-word response to Q3 of the Harrowfield ITT.'* Then check the draft line by line. Copilot will repeat what the library says - including anything out of date. For example, the data protection answer was last reviewed in September 2024."
+   },
+   {
+    "callout": "Never paste tender documents or buyer data into AI tools outside Microsoft 365.",
+    "title": "Rule"
+   },
+   {
+    "h2": "Questions"
+   },
+   {
+    "p": "Contact Kathryn Shaw (Head of Bids) or Samir Haddad (Bid Manager)."
+   }
+  ]
+ },
+ {
+  "id": "bid-debriefs",
+  "type": "series",
+  "site": "bids",
+  "library": "Bids & Tenders",
+  "folder": "Bid Records/{{row.buyer_name}}",
+  "sql": "SELECT b.*, p.product_name, COALESCE(bm.full_name,'') AS bm_name, COALESCE(bm.job_title,'') AS bm_title, COALESCE(sl.full_name,'') AS sl_name, CASE b.existing_customer WHEN 1 THEN 'Existing customer' ELSE 'New customer' END AS cust_type, CASE WHEN b.procurement_route LIKE 'G-Cloud%' OR b.procurement_route LIKE 'Framework%' THEN '60:40' ELSE '70:30' END AS weighting, CASE WHEN b.quality_score_pct IS NULL THEN 'Not yet published' ELSE printf('%.1f%%', b.quality_score_pct) END AS q_txt, CASE WHEN b.price_score_pct IS NULL THEN 'Not yet published' ELSE printf('%.1f%%', b.price_score_pct) END AS p_txt, CASE WHEN b.quality_score_pct IS NULL THEN 'Not yet published' ELSE printf('%.1f%%', CASE WHEN b.procurement_route LIKE 'G-Cloud%' OR b.procurement_route LIKE 'Framework%' THEN b.quality_score_pct*0.6+b.price_score_pct*0.4 ELSE b.quality_score_pct*0.7+b.price_score_pct*0.3 END) END AS w_txt, CASE WHEN b.rank IS NULL THEN 'Not yet published' ELSE CAST(b.rank AS TEXT) END AS rank_txt, CASE b.status WHEN 'Won' THEN 'Won - awarded to Avica' WHEN 'Lost' THEN 'Lost - awarded to ' || b.winning_supplier ELSE 'Submitted - awaiting outcome' END AS outcome_line, CASE b.status WHEN 'Submitted - awaiting outcome' THEN b.submission_deadline ELSE b.outcome_date END AS doc_date, CASE b.status  WHEN 'Won' THEN 'Avica was ranked first and has been awarded the contract. ' || CASE WHEN b.quality_score_pct >= b.price_score_pct THEN 'The win was quality-led: our quality score (' || printf('%.1f', b.quality_score_pct) || '%) was the strongest element, which suggests the buyer valued our implementation approach and product fit above price.' ELSE 'The win was price-led: our price score (' || printf('%.1f', b.price_score_pct) || '%) was stronger than our quality score (' || printf('%.1f', b.quality_score_pct) || '%), so we should not assume our written answers were outstanding.' END  WHEN 'Lost' THEN 'Avica was ranked ' || b.rank || ' and the contract was awarded to ' || b.winning_supplier || '. The buyer''s assessment summary gives the main reason as: ' || lower(b.loss_reason) || '.'  ELSE 'The bid was submitted on time. The buyer expects to announce the outcome by ' || strftime('%d/%m/%Y', b.outcome_date) || '. This record will be updated with scores and the assessment summary when received.' END AS outcome_para, CASE  WHEN b.status='Won' THEN 'Hand over to Implementation Services within five working days; share the buyer''s assessment summary with the delivery team so commitments made in the bid are honoured.'  WHEN b.loss_reason='Price' THEN 'Our price was not competitive. Review the pricing model and price-to-win analysis for this product before the next comparable bid; check whether we over-specified the solution.'  WHEN b.loss_reason='Social value' THEN 'Our social value answer was generic. Future bids need specific, measurable local commitments agreed with the account team, using FY2026 results from the ESG report.'  WHEN b.loss_reason='Implementation approach scored lower' THEN 'Our implementation answer scored below the winner''s. Involve the Head of PMO at storyboard stage and use evidence from recent go-lives (named milestones, data migration results).'  WHEN b.loss_reason='Incumbent retained' THEN 'The incumbent was retained. Consider earlier engagement before the notice is published and a clearer case for change in future.'  WHEN b.loss_reason LIKE 'Functionality gap%' THEN 'The buyer wanted AI and automation features that are not yet generally available. Share with Product for the roadmap.'  ELSE 'Await outcome. Prepare for clarification questions or presentation.' END AS lesson FROM bids b JOIN products p USING(product_code) LEFT JOIN employees bm ON bm.employee_id=b.bid_manager_id LEFT JOIN employees sl ON sl.employee_id=b.sales_lead_id WHERE b.status IN ('Won','Lost','Submitted - awaiting outcome') AND b.submission_deadline >= '2025-12-01' ORDER BY b.submission_deadline",
+  "filename": "Bid Summary and Outcome - {{row.bid_id}} {{row.buyer_name}}",
+  "author": "P017",
+  "classification": "Confidential",
+  "category": "Bid Record",
+  "doc_type_label": "Bid Summary and Outcome",
+  "tags": [
+   "bid record",
+   "win/loss",
+   "debrief"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Bid Summary and Outcome - {{row.bid_id}} {{row.buyer_name}}",
+   "created": "{{row.submission_deadline}}",
+   "modified": "{{row.doc_date}}",
+   "status": "Final",
+   "version": "1.0",
+   "summary": "{{row.bid_id}}: {{row.opportunity_title}} for {{row.buyer_name}} ({{row.product_name}}, {{row.tcv_gbp|gbp}}). Outcome: {{row.outcome_line}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Bid reference",
+       "{{row.bid_id}}"
+      ],
+      [
+       "Buyer",
+       "{{row.buyer_name}} ({{row.buyer_sector}}, {{row.cust_type}})"
+      ],
+      [
+       "Opportunity",
+       "{{row.opportunity_title}}"
+      ],
+      [
+       "Product",
+       "{{row.product_name}}"
+      ],
+      [
+       "Procurement route",
+       "{{row.procurement_route}}"
+      ],
+      [
+       "Notice published",
+       "{{row.notice_published|date}}"
+      ],
+      [
+       "Submission deadline",
+       "{{row.submission_deadline|date}}"
+      ],
+      [
+       "Term",
+       "{{row.term_years}} years"
+      ],
+      [
+       "Total contract value",
+       "{{row.tcv_gbp|gbp}}"
+      ],
+      [
+       "Bid manager",
+       "{{row.bm_name}}"
+      ],
+      [
+       "Sales lead",
+       "{{row.sl_name}}"
+      ],
+      [
+       "Bid effort",
+       "{{row.effort_days}} days"
+      ],
+      [
+       "Outcome",
+       "{{row.outcome_line}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Evaluation"
+    },
+    {
+     "table": {
+      "columns": [
+       "Element",
+       "Result"
+      ],
+      "rows": [
+       [
+        "Quality:price weighting",
+        "{{row.weighting}}"
+       ],
+       [
+        "Quality score",
+        "{{row.q_txt}}"
+       ],
+       [
+        "Price score",
+        "{{row.p_txt}}"
+       ],
+       [
+        "Weighted score (estimated)",
+        "{{row.w_txt}}"
+       ],
+       [
+        "Rank",
+        "{{row.rank_txt}}"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "2. Outcome"
+    },
+    {
+     "p": "{{row.outcome_para}}"
+    },
+    {
+     "h1": "3. Lessons and next steps"
+    },
+    {
+     "p": "{{row.lesson}}"
+    },
+    {
+     "h1": "4. Bid history with this buyer"
+    },
+    {
+     "table": {
+      "sql": "SELECT bid_id AS Bid, opportunity_title AS Opportunity, product_code AS Product, submission_deadline AS Deadline, tcv_gbp AS TCV, status AS Status FROM bids WHERE buyer_name='{{row.buyer_name}}' ORDER BY submission_deadline",
+      "format": {
+       "Deadline": "date",
+       "TCV": "gbp"
+      }
+     }
+    },
+    {
+     "h1": "5. Current contracts with this buyer"
+    },
+    {
+     "table": {
+      "sql": "SELECT contract_id AS Contract, product_name AS Product, end_date AS \"End date\", annual_value_gbp AS ARR FROM contracts WHERE customer_name='{{row.buyer_name}}' UNION ALL SELECT 'None', 'No current contracts', '', '' WHERE NOT EXISTS (SELECT 1 FROM contracts WHERE customer_name='{{row.buyer_name}}')",
+      "format": {
+       "End date": "date",
+       "ARR": "gbp"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "bid-order-forms",
+  "type": "series",
+  "site": "bids",
+  "library": "Contracts & Order Forms",
+  "folder": "{{row.customer_name}}",
+  "sql": "SELECT c.*, cu.contact_name, cu.contact_title, cu.contact_email, cu.region, cu.org_type, p.description AS product_desc, p.pricing_basis, COALESCE(am.full_name,'') AS am_name, 'OF-' || substr(c.contract_id,5) || '-' || substr(c.start_date,3,2) AS order_ref, date(c.start_date,'-24 days') AS signed_date, c.annual_value_gbp*c.term_years AS tcv, CASE c.billing_frequency WHEN 'Annual in advance' THEN c.annual_value_gbp WHEN 'Quarterly in advance' THEN c.annual_value_gbp/4.0 ELSE c.annual_value_gbp/12.0 END AS period_fee, CASE WHEN c.route LIKE 'G-Cloud%' THEN 'This Order Form is a call-off contract under the Crown Commercial Service ' || replace(c.route,' call-off','') || ' framework, Cloud Software lot. The framework terms and the call-off terms apply, with the order-specific details below.'  WHEN c.route LIKE 'Framework%' THEN 'This Order Form is placed under a public sector framework agreement (' || lower(c.route) || '). The framework terms and conditions apply, with the order-specific details below.'  ELSE 'This Order Form is issued following a ' || c.route || ' run by the Customer. The contract comprises this Order Form, the Customer''s terms and conditions and Avica''s tender response.' END AS route_text, CASE c.sla_schedule WHEN 'Enhanced (24x7 P1 cover)' THEN 'Enhanced: P1 incidents 24 hours a day, 7 days a week (response 30 minutes, resolution 4 hours); P2-P4 08:00-18:00 working days.' ELSE 'Standard: 08:00-18:00 working days for all priorities (P1 response 30 minutes, resolution 4 working hours).' END AS sla_text, CASE WHEN c.discount_pct > 0 THEN printf('%.1f%% discount from list price', c.discount_pct) ELSE 'No discount (list price)' END AS discount_text FROM contracts c JOIN customers cu USING(customer_id) JOIN products p ON p.product_code=c.product_code LEFT JOIN employees am ON am.employee_id=c.account_manager_id WHERE c.start_date >= '2026-07-01' ORDER BY c.start_date",
+  "filename": "Order Form - {{row.order_ref}} {{row.customer_name}} - {{row.product_name}}",
+  "author": "P038",
+  "owner": "P003",
+  "classification": "Confidential",
+  "category": "Contract",
+  "doc_type_label": "Order Form",
+  "tags": [
+   "order form",
+   "contract",
+   "call-off"
+  ],
+  "template": {
+   "type": "pdf",
+   "title": "Order Form {{row.order_ref}} - {{row.product_name}} for {{row.customer_name}}",
+   "created": "{{row.signed_date}}",
+   "modified": "{{row.signed_date}}",
+   "version": "Signed",
+   "status": "Executed",
+   "summary": "Signed order form {{row.order_ref}} ({{row.contract_id}}): {{row.product_name}} for {{row.customer_name}} from {{row.start_date|date}} for {{row.term_years}} years at {{row.annual_value_gbp|gbp}} a year via {{row.route}}.",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Order reference",
+       "{{row.order_ref}}"
+      ],
+      [
+       "Contract ID",
+       "{{row.contract_id}}"
+      ],
+      [
+       "Supplier",
+       "Avica Public Technology Ltd (company number {{company.company_number}}), Linnet House, 18 Mermaid Court, London SE1 1HR"
+      ],
+      [
+       "Customer",
+       "{{row.customer_name}} ({{row.org_type}}, {{row.region}})"
+      ],
+      [
+       "Customer contact",
+       "{{row.contact_name}}, {{row.contact_title}} ({{row.contact_email}})"
+      ],
+      [
+       "Contract type",
+       "{{row.contract_kind}}"
+      ],
+      [
+       "Route to market",
+       "{{row.route}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Basis of contract"
+    },
+    {
+     "p": "{{row.route_text}}"
+    },
+    {
+     "h1": "2. Services"
+    },
+    {
+     "p": "**{{row.product_name}}** - {{row.product_desc}}"
+    },
+    {
+     "kv": [
+      [
+       "Hosting / delivery",
+       "{{row.hosting}}"
+      ],
+      [
+       "Pricing basis",
+       "{{row.pricing_basis}}"
+      ],
+      [
+       "Support schedule",
+       "{{row.sla_text}}"
+      ]
+     ]
+    },
+    {
+     "h1": "3. Term"
+    },
+    {
+     "kv": [
+      [
+       "Start date",
+       "{{row.start_date|date}}"
+      ],
+      [
+       "Initial term",
+       "{{row.term_years}} years"
+      ],
+      [
+       "Expiry date",
+       "{{row.end_date|date}}"
+      ],
+      [
+       "Notice period",
+       "{{row.notice_period_months}} months' written notice before expiry"
+      ]
+     ]
+    },
+    {
+     "h1": "4. Charges"
+    },
+    {
+     "table": {
+      "columns": [
+       "Item",
+       "Amount"
+      ],
+      "rows": [
+       [
+        "Annual list price",
+        "{{row.list_price_gbp|gbp}}"
+       ],
+       [
+        "Discount",
+        "{{row.discount_text}}"
+       ],
+       [
+        "Annual charge (excluding VAT)",
+        "{{row.annual_value_gbp|gbp}}"
+       ],
+       [
+        "Invoicing",
+        "{{row.billing_frequency}}"
+       ],
+       [
+        "Charge per invoice period (excluding VAT)",
+        "{{row.period_fee|gbp2}}"
+       ],
+       [
+        "Total contract value over the initial term",
+        "{{row.tcv|gbp}}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Charges are subject to an annual uplift on 1 April by CPI (12 months to the preceding December). Invoices are payable within 30 days and must quote the Customer's purchase order number."
+    },
+    {
+     "h1": "5. Service credits"
+    },
+    {
+     "p": "If Avica misses the availability or P1 resolution targets in a month, service credits apply as set out in the service level schedule, up to a maximum of **{{row.service_credit_cap_pct}}%** of the annual charge in any contract year. Service credits are applied to the next invoice."
+    },
+    {
+     "h1": "6. Data protection"
+    },
+    {
+     "p": "The Customer is the controller and Avica is the processor of personal data processed under this Order Form. The data processing schedule (Article 28 UK GDPR) applies. Personal data is stored and processed in the UK."
+    },
+    {
+     "h1": "7. Other contracts held by the Customer"
+    },
+    {
+     "table": {
+      "sql": "SELECT contract_id AS Contract, product_name AS Product, start_date AS Start, end_date AS \"End\", annual_value_gbp AS \"Annual charge\", status AS Status FROM contracts WHERE customer_id='{{row.customer_id}}' AND contract_id != '{{row.contract_id}}' UNION ALL SELECT '-', 'None', '', '', '', '' WHERE NOT EXISTS (SELECT 1 FROM contracts WHERE customer_id='{{row.customer_id}}' AND contract_id != '{{row.contract_id}}')",
+      "format": {
+       "Start": "date",
+       "End": "date",
+       "Annual charge": "gbp"
+      }
+     }
+    },
+    {
+     "h1": "Signatures"
+    },
+    {
+     "p": "Signed for and on behalf of the Customer: **{{row.contact_name}}**, {{row.contact_title}}, on {{row.signed_date|date}}."
+    },
+    {
+     "signature": "P003",
+     "date": "{{row.signed_date}}"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,161 @@
+﻿cr_id,project_id,customer_name,product_code,project_manager_id,cr_number,raised_date,title,category,requested_by,impact_days,schedule_impact_days,chargeable,cost_gbp,status,decision_date,approver_id,customer_approver,invoiced
+CR-5001,PRJ-3001,Westmere Borough Council,PAY,E10244,1,2025-11-25,Recurring card payments for garden waste,Training,Customer,1,0,1,975,Approved,2025-11-30,E10244,Jemma Cooper,1
+CR-5002,PRJ-3001,Westmere Borough Council,PAY,E10244,2,2025-12-26,Extra reconciliation file format,Configuration,Avica,10,0,0,0,Approved,2026-01-16,E10244,Frederick Ward,0
+CR-5003,PRJ-3002,Westmere Borough Council,AIA,P026,1,2026-04-25,Extend pilot to change of circumstances,Training,Customer,4,30,1,3900,Implemented,2026-05-03,P026,Donna Howarth,0
+CR-5004,PRJ-3002,Westmere Borough Council,AIA,P026,2,2026-06-22,Additional evaluation sample,Training,Customer,8,16,1,7800,Implemented,2026-07-05,P026,Elliot Ahmed,0
+CR-5005,PRJ-3002,Westmere Borough Council,AIA,P026,3,2026-07-10,Extend pilot to change of circumstances,Configuration,Avica,8,0,0,0,Rejected,2026-07-25,P026,Carol Martin,0
+CR-5006,PRJ-3003,Lindenshire County Council,KIN,E10327,1,2025-10-06,Children's services workflow redesign,Configuration,Customer,12,0,1,11700,Implemented,2025-10-22,P010,Deborah Read,0
+CR-5007,PRJ-3003,Lindenshire County Council,KIN,E10327,2,2025-11-13,Migration of archived case notes,Timeline,Avica,5,29,0,0,Implemented,2025-12-07,E10327,Matthew Hancock,0
+CR-5008,PRJ-3003,Lindenshire County Council,KIN,E10327,3,2026-02-07,Migration of archived case notes,Configuration,Customer,8,28,1,7800,Implemented,2026-02-26,E10327,Barry Edwards,1
+CR-5009,PRJ-3004,Lindenshire County Council,PAY,E10147,1,2026-05-19,Recurring card payments for garden waste,Scope,Avica,4,0,0,0,Implemented,2026-06-01,E10147,Derek Walker,0
+CR-5010,PRJ-3005,Northbridge City Council,RWB,P026,1,2026-05-10,Additional council tax discount type configuration,Data migration,Customer,8,32,1,7800,Implemented,2026-05-22,P026,Roger Rees,1
+CR-5011,PRJ-3005,Northbridge City Council,RWB,P026,2,2026-06-20,Additional trial data load,Scope,Customer,30,23,1,29250,Implemented,2026-06-30,P010,Dylan Rees,1
+CR-5012,PRJ-3005,Northbridge City Council,RWB,P026,3,2026-08-17,Additional trial data load,Training,Customer,14,18,0,0,Implemented,2026-09-01,P026,Frank Richardson,0
+CR-5013,PRJ-3005,Northbridge City Council,RWB,P026,4,2026-10-07,Single person discount review interface,Integration,Customer,2,0,1,1950,Approved,2026-10-16,P026,Scott Cooper,1
+CR-5014,PRJ-3008,Kestrel Vale District Council,PAY,E10402,1,2026-10-13,Kiosk payment integration,Configuration,Customer,4,0,1,3900,Implemented,2026-10-18,E10402,Aaron Edwards,0
+CR-5015,PRJ-3008,Kestrel Vale District Council,PAY,E10402,2,2026-10-22,Additional payment fund codes,Scope,Avica,8,0,0,0,Approved,2026-11-05,E10402,Mohamed West,0
+CR-5016,PRJ-3008,Kestrel Vale District Council,PAY,E10402,3,2026-11-05,Extra reconciliation file format,Scope,Customer,12,0,0,0,Approved,2026-11-18,E10402,Shannon Lewis,0
+CR-5017,PRJ-3008,Kestrel Vale District Council,PAY,E10402,4,2026-11-10,Recurring card payments for garden waste,Scope,Customer,15,0,1,14625,Approved,2026-11-23,P010,Eric Hargreaves,1
+CR-5018,PRJ-3009,Kestrel Vale District Council,AIA,P026,1,2026-05-18,Additional evaluation sample,Scope,Avica,6,21,0,0,Approved,2026-06-02,P026,Natasha Williams,0
+CR-5019,PRJ-3010,Brackenfold Metropolitan Borough Council,KEY,E10214,1,2025-12-17,Additional rent arrears letter set,Timeline,Customer,11,27,1,10725,Implemented,2026-01-01,P010,Carole Powell,1
+CR-5020,PRJ-3011,Brackenfold Metropolitan Borough Council,PAY,E10322,1,2025-07-19,Additional payment fund codes,Timeline,Customer,18,0,1,17550,Approved,2025-08-03,P010,Raymond Jackson,1
+CR-5021,PRJ-3011,Brackenfold Metropolitan Borough Council,PAY,E10322,2,2025-08-25,Kiosk payment integration,Configuration,Customer,1,27,1,975,Implemented,2025-09-01,E10322,Lorraine Butler,0
+CR-5022,PRJ-3012,Brackenfold Metropolitan Borough Council,FDR,E10206,1,2026-08-18,Welsh language versions of forms,Configuration,Avica,10,0,0,0,Approved,2026-08-30,E10206,Holly Marshall,0
+CR-5023,PRJ-3012,Brackenfold Metropolitan Borough Council,FDR,E10206,2,2026-09-28,"Additional online forms (garden waste, bulky waste)",Timeline,Customer,26,0,1,25350,Implemented,2026-10-02,P010,Dominic Hall,0
+CR-5024,PRJ-3012,Brackenfold Metropolitan Borough Council,FDR,E10206,3,2026-10-17,"Additional online forms (garden waste, bulky waste)",Training,Customer,3,0,1,2925,Approved,2026-10-31,E10206,Sheila Lee,0
+CR-5025,PRJ-3012,Brackenfold Metropolitan Borough Council,FDR,E10206,4,2026-11-05,Single sign-on with council identity provider,Integration,Customer,9,0,0,0,Rejected,2026-11-12,E10206,Paul Thompson,0
+CR-5026,PRJ-3012,Brackenfold Metropolitan Borough Council,FDR,E10206,5,2026-11-12,"Additional online forms (garden waste, bulky waste)",Data migration,Avica,1,32,0,0,Approved,2026-11-26,E10206,Nathan Hammond,0
+CR-5027,PRJ-3013,Northbridge Teaching Hospitals NHS Foundation Trust,CSF,E10244,1,2026-08-23,Additional licence types,Scope,Customer,11,0,1,10725,Implemented,2026-09-01,P010,Keith Gray,0
+CR-5028,PRJ-3014,Office for Licensing Standards,PAY,E10428,1,2025-12-13,Extra reconciliation file format,Scope,Customer,10,0,1,9750,Approved,2025-12-18,E10428,Adrian Williams,1
+CR-5029,PRJ-3015,Office for Licensing Standards,FDR,E10066,1,2026-05-09,Welsh language versions of forms,Configuration,Customer,4,0,1,3900,Implemented,2026-05-21,E10066,Bernard Hayward,1
+CR-5030,PRJ-3016,Calderbrook Borough Council,RWB,E10322,1,2025-03-07,Additional council tax discount type configuration,Scope,Customer,8,28,1,7800,Approved,2025-03-20,E10322,Barry Parker,1
+CR-5031,PRJ-3017,Calderbrook Borough Council,MRB,P026,1,2025-11-01,Additional processing of discretionary housing payments,Scope,Avica,7,30,0,0,Approved,2025-11-06,P026,Gerald Yates,0
+CR-5032,PRJ-3018,Fernmoor District Council,RWB,E10451,1,2025-11-29,"Business rates relief scheme setup (retail, hospitality & leisure)",Scope,Customer,10,25,1,9750,Rejected,2025-12-11,E10451,Lynda Anderson,0
+CR-5033,PRJ-3018,Fernmoor District Council,RWB,E10451,2,2026-01-31,Additional trial data load,Scope,Customer,23,21,1,22425,Implemented,2026-02-11,P010,Leanne Hewitt,1
+CR-5034,PRJ-3019,Wexcombe Borough Council,FDR,E10208,1,2025-05-06,Welsh language versions of forms,Scope,Customer,7,10,1,6825,Approved,2025-05-14,E10208,Melanie Hughes,1
+CR-5035,PRJ-3019,Wexcombe Borough Council,FDR,E10208,2,2025-06-07,Welsh language versions of forms,Training,Avica,4,35,0,0,Approved,2025-06-12,E10208,Joyce Frost,0
+CR-5036,PRJ-3019,Wexcombe Borough Council,FDR,E10208,3,2025-06-17,Single sign-on with council identity provider,Data migration,Customer,17,0,1,16575,Rejected,2025-07-05,P010,Zoe Day,0
+CR-5037,PRJ-3020,Thistlebury District Council,PAY,E10322,1,2025-10-08,Kiosk payment integration,Scope,Avica,3,9,0,0,Implemented,2025-10-30,E10322,Mohammed O'Brien,0
+CR-5038,PRJ-3020,Thistlebury District Council,PAY,E10322,2,2025-11-20,Recurring card payments for garden waste,Training,Avica,2,0,0,0,Approved,2025-11-25,E10322,Kathryn White,0
+CR-5039,PRJ-3020,Thistlebury District Council,PAY,E10322,3,2025-12-21,Recurring card payments for garden waste,Data migration,Customer,1,0,1,975,Approved,2026-01-08,E10322,Abigail Hall,1
+CR-5040,PRJ-3020,Thistlebury District Council,PAY,E10322,4,2026-01-21,Recurring card payments for garden waste,Timeline,Customer,4,0,1,3900,Implemented,2026-01-30,E10322,Jack Kaur,1
+CR-5041,PRJ-3020,Thistlebury District Council,PAY,E10322,5,2026-03-06,Kiosk payment integration,Configuration,Customer,2,29,1,1950,Implemented,2026-03-21,E10322,Jessica Bailey,1
+CR-5042,PRJ-3021,Corriemoor Council,KEY,E10147,1,2026-10-29,Additional rent arrears letter set,Scope,Customer,9,31,1,8775,Approved,2026-11-21,E10147,Paige Gilbert,0
+CR-5043,PRJ-3022,Corriemoor Council,PAY,E10066,1,2026-05-19,Additional payment fund codes,Configuration,Customer,14,0,0,0,Approved,2026-05-23,E10066,Declan Macdonald,0
+CR-5044,PRJ-3022,Corriemoor Council,PAY,E10066,2,2026-06-25,Additional payment fund codes,Scope,Customer,6,0,1,5850,Implemented,2026-07-05,E10066,Gareth Vincent,0
+CR-5045,PRJ-3022,Corriemoor Council,PAY,E10066,3,2026-08-19,Recurring card payments for garden waste,Integration,Customer,6,5,0,0,Implemented,2026-09-12,E10066,Holly Wood,0
+CR-5046,PRJ-3023,Corriemoor Council,CSF,E10322,1,2024-12-24,FOI workflow changes,Data migration,Customer,23,28,1,22425,Implemented,2025-01-15,P010,Linda Foster,0
+CR-5047,PRJ-3024,Foxhollow District Council,RWB,E10451,1,2025-07-15,Single person discount review interface,Timeline,Avica,15,28,0,0,Implemented,2025-07-21,E10451,Julia Smith,0
+CR-5048,PRJ-3024,Foxhollow District Council,RWB,E10451,2,2025-10-03,Bespoke arrears report for finance,Training,Customer,12,9,0,0,Implemented,2025-10-25,E10451,Graeme Mitchell,0
+CR-5049,PRJ-3025,Kelderby District Council,RWB,E10066,1,2026-09-21,Bespoke arrears report for finance,Data migration,Customer,8,0,0,0,Rejected,2026-09-28,E10066,Hollie Ward,0
+CR-5050,PRJ-3025,Kelderby District Council,RWB,E10066,2,2026-10-03,Bespoke arrears report for finance,Integration,Customer,3,0,1,2925,Rejected,2026-10-25,E10066,Denis Fitzgerald,0
+CR-5051,PRJ-3025,Kelderby District Council,RWB,E10066,3,2026-10-28,"Business rates relief scheme setup (retail, hospitality & leisure)",Data migration,Customer,2,0,0,0,Rejected,2026-11-16,E10066,Mohamed Barber,0
+CR-5052,PRJ-3027,Millhaven Council,PAY,E10451,1,2025-02-22,Additional payment fund codes,Integration,Avica,2,26,0,0,Approved,2025-03-06,E10451,Molly Lane,0
+CR-5053,PRJ-3029,Pelham Vale District Council,PAY,E10244,1,2026-08-06,Recurring card payments for garden waste,Data migration,Customer,6,0,1,5850,Rejected,2026-08-28,E10244,Graeme Pearce,0
+CR-5054,PRJ-3030,Quenbury District Council,RWB,E10214,1,2026-03-12,Bespoke arrears report for finance,Scope,Customer,3,21,1,2925,Approved,2026-03-17,E10214,Tony Armstrong,1
+CR-5055,PRJ-3030,Quenbury District Council,RWB,E10214,2,2026-04-28,"Business rates relief scheme setup (retail, hospitality & leisure)",Data migration,Avica,7,34,0,0,Approved,2026-05-06,E10214,Brenda Bryan,0
+CR-5056,PRJ-3033,Wilderby District Council,CSF,E10147,1,2025-01-18,FOI workflow changes,Integration,Customer,4,0,1,3900,Implemented,2025-01-24,E10147,Nicola Hughes,0
+CR-5057,PRJ-3033,Wilderby District Council,CSF,E10147,2,2025-02-28,Extra document migration batch,Scope,Customer,2,0,1,1950,Implemented,2025-03-24,E10147,Damian Cartwright,1
+CR-5058,PRJ-3033,Wilderby District Council,CSF,E10147,3,2025-04-20,FOI workflow changes,Scope,Avica,11,0,0,0,Implemented,2025-05-01,E10147,James Johnson,0
+CR-5059,PRJ-3033,Wilderby District Council,CSF,E10147,4,2025-05-18,Additional licence types,Data migration,Avica,7,0,0,0,Implemented,2025-05-23,E10147,Claire O'Donnell,0
+CR-5060,PRJ-3033,Wilderby District Council,CSF,E10147,5,2025-07-04,FOI workflow changes,Timeline,Customer,4,0,0,0,Implemented,2025-07-11,E10147,Wendy Smith,0
+CR-5061,PRJ-3034,Yardleigh Borough Council,PAY,E10451,1,2026-02-03,Additional payment fund codes,Scope,Customer,6,0,1,5850,Approved,2026-02-18,E10451,Timothy Howells,0
+CR-5062,PRJ-3035,Amberleigh Council,PAY,E10446,1,2025-10-20,Kiosk payment integration,Integration,Avica,9,0,0,0,Approved,2025-10-27,E10446,Denis Thomas,0
+CR-5063,PRJ-3037,Eastmarsh District Council,KEY,E10428,1,2026-10-28,Additional rent arrears letter set,Scope,Customer,3,0,1,2925,Approved,2026-11-20,E10428,Hazel Saunders,1
+CR-5064,PRJ-3037,Eastmarsh District Council,KEY,E10428,2,2026-10-31,Additional rent arrears letter set,Configuration,Customer,3,0,1,2925,Approved,2026-11-12,E10428,Josephine Johnson,0
+CR-5065,PRJ-3038,Eastmarsh District Council,FDR,E10402,1,2025-02-23,"Additional online forms (garden waste, bulky waste)",Scope,Customer,18,0,1,17550,Implemented,2025-03-09,P010,Robin Brown,0
+CR-5066,PRJ-3040,Ironmere Borough Council,PAY,E10147,1,2024-12-28,Additional payment fund codes,Training,Customer,1,0,1,975,Approved,2025-01-20,E10147,Alan McCarthy,1
+CR-5067,PRJ-3041,Juniper Vale District Council,KEY,E10257,1,2026-03-10,Repairs contractor schedule of rates import,Integration,Customer,8,0,1,7800,Implemented,2026-03-15,E10257,Sally John,0
+CR-5068,PRJ-3042,Juniper Vale District Council,FDR,P026,1,2025-07-07,"Additional online forms (garden waste, bulky waste)",Configuration,Avica,11,13,0,0,Approved,2025-07-27,P026,Russell Ward,0
+CR-5069,PRJ-3042,Juniper Vale District Council,FDR,P026,2,2025-07-23,Welsh language versions of forms,Scope,Customer,12,22,1,11700,Approved,2025-08-01,P010,Thomas Hall,1
+CR-5070,PRJ-3044,Kingsmoor Council,CSF,E10206,1,2025-09-10,Additional licence types,Scope,Customer,3,0,1,2925,Approved,2025-10-03,E10206,Alexander Smith,1
+CR-5071,PRJ-3044,Kingsmoor Council,CSF,E10206,2,2025-10-12,Extra document migration batch,Training,Avica,1,0,0,0,Rejected,2025-11-02,E10206,Steven Evans,0
+CR-5072,PRJ-3046,Oakhallow Borough Council,KEY,E10446,1,2026-10-01,Service charge apportionment rules,Training,Avica,1,6,0,0,Approved,2026-10-08,E10446,Stacey Doyle,0
+CR-5073,PRJ-3046,Oakhallow Borough Council,KEY,E10446,2,2026-10-12,Additional rent arrears letter set,Scope,Customer,1,16,0,0,Implemented,2026-10-19,E10446,Iain Ward,0
+CR-5074,PRJ-3048,Ravensmere County Borough Council,RWB,E10338,1,2026-01-10,Additional council tax discount type configuration,Integration,Avica,8,7,0,0,Approved,2026-01-20,E10338,Carl Fleming,0
+CR-5075,PRJ-3048,Ravensmere County Borough Council,RWB,E10338,2,2026-02-09,Single person discount review interface,Scope,Customer,9,22,0,0,Implemented,2026-02-16,E10338,Jonathan Winter,0
+CR-5076,PRJ-3049,Silverbeck District Council,RWB,E10402,1,2026-10-06,Additional trial data load,Integration,Customer,15,34,1,14625,Approved,2026-10-29,P010,Angela Fraser,1
+CR-5077,PRJ-3050,Draycombe District Council,PAY,E10206,1,2024-12-07,Extra reconciliation file format,Scope,Customer,8,0,1,7800,Rejected,2024-12-27,E10206,Lindsey Ball,0
+CR-5078,PRJ-3050,Draycombe District Council,PAY,E10206,2,2025-01-03,Recurring card payments for garden waste,Data migration,Customer,1,0,1,975,Approved,2025-01-07,E10206,Trevor Hughes,0
+CR-5079,PRJ-3051,Easterleigh Borough Council,RWB,P026,1,2024-12-12,Extend parallel run by one billing cycle,Integration,Customer,1,28,1,975,Approved,2024-12-28,P026,Angela Jones,1
+CR-5080,PRJ-3051,Easterleigh Borough Council,RWB,P026,2,2025-01-28,Extra recovery letter templates,Configuration,Customer,12,0,1,11700,Approved,2025-02-13,P010,Abbie Collier,1
+CR-5081,PRJ-3052,Grangeford Metropolitan Borough Council,KEY,E10322,1,2026-08-03,Additional rent arrears letter set,Scope,Customer,1,0,1,975,Implemented,2026-08-25,E10322,Danny Palmer,0
+CR-5082,PRJ-3053,Grangeford Metropolitan Borough Council,KIN,E10322,1,2025-12-14,Extra social worker training days,Scope,Customer,10,31,1,9750,Implemented,2025-12-28,E10322,Chelsea Howard,0
+CR-5083,PRJ-3054,London Borough of Heronmere,PAY,E10244,1,2026-06-30,Kiosk payment integration,Integration,Customer,21,0,1,20475,Implemented,2026-07-09,P010,Elizabeth Rees,1
+CR-5084,PRJ-3055,Kilnworth Borough Council,RWB,E10338,1,2025-04-13,Extra recovery letter templates,Scope,Customer,2,7,1,1950,Implemented,2025-04-21,E10338,Lewis Butler,0
+CR-5085,PRJ-3056,Kilnworth Borough Council,PAY,P026,1,2025-12-11,Recurring card payments for garden waste,Scope,Customer,26,17,1,25350,Implemented,2025-12-16,P010,Hayley Stephens,1
+CR-5086,PRJ-3056,Kilnworth Borough Council,PAY,P026,2,2025-12-15,Recurring card payments for garden waste,Scope,Avica,5,5,0,0,Implemented,2025-12-22,P026,Katy Hill,0
+CR-5087,PRJ-3057,Lowmarsh District Council,PAY,E10208,1,2024-10-29,Kiosk payment integration,Training,Avica,2,20,0,0,Approved,2024-11-08,E10208,William Bell,0
+CR-5088,PRJ-3058,Netherfold Council,CSF,E10257,1,2026-07-24,Additional licence types,Configuration,Customer,3,34,1,2925,Rejected,2026-08-13,E10257,Victor Holden,0
+CR-5089,PRJ-3059,London Borough of Rookhaven,RWB,E10147,1,2026-08-21,Single person discount review interface,Data migration,Customer,1,27,0,0,Rejected,2026-08-27,E10147,Janet Taylor,0
+CR-5090,PRJ-3059,London Borough of Rookhaven,RWB,E10147,2,2026-09-01,Single person discount review interface,Timeline,Avica,8,29,0,0,Rejected,2026-09-16,E10147,Jill Roberts,0
+CR-5091,PRJ-3061,Bramblemoor District Council,RWB,E10391,1,2026-07-15,Extend parallel run by one billing cycle,Scope,Customer,12,0,1,11700,Rejected,2026-08-06,P010,Tracy Simpson,0
+CR-5092,PRJ-3061,Bramblemoor District Council,RWB,E10391,2,2026-08-15,Additional council tax discount type configuration,Integration,Customer,1,16,1,975,Implemented,2026-08-20,E10391,Craig Robson,1
+CR-5093,PRJ-3061,Bramblemoor District Council,RWB,E10391,3,2026-09-17,Bespoke arrears report for finance,Data migration,Customer,7,32,1,6825,Approved,2026-09-29,E10391,Sophie Lewis,1
+CR-5094,PRJ-3062,Cresswater Council,PAY,E10257,1,2025-05-18,Recurring card payments for garden waste,Configuration,Customer,12,26,1,11700,Implemented,2025-05-25,P010,Carol Ali,1
+CR-5095,PRJ-3063,Dovecombe District Council,RWB,E10327,1,2026-05-31,Additional council tax discount type configuration,Scope,Customer,1,8,1,975,Approved,2026-06-11,E10327,Jean Rogers,0
+CR-5096,PRJ-3063,Dovecombe District Council,RWB,E10327,2,2026-07-05,Extra recovery letter templates,Scope,Avica,5,0,0,0,Approved,2026-07-16,E10327,Albert Lloyd,0
+CR-5097,PRJ-3064,Eldermoor County Borough Council,FDR,P026,1,2026-03-24,"Additional online forms (garden waste, bulky waste)",Timeline,Customer,9,0,0,0,Implemented,2026-04-13,P026,Jacob Williams,0
+CR-5098,PRJ-3064,Eldermoor County Borough Council,FDR,P026,2,2026-04-08,Single sign-on with council identity provider,Timeline,Customer,2,0,1,1950,Implemented,2026-04-19,P026,Gerald Frost,1
+CR-5099,PRJ-3065,Fenmere District Council,PAY,E10391,1,2025-11-21,Extra reconciliation file format,Scope,Customer,4,0,1,3900,Implemented,2025-11-28,E10391,Shaun Bailey,1
+CR-5100,PRJ-3067,Ivyhallow District Council,KEY,E10338,1,2025-12-23,Service charge apportionment rules,Configuration,Customer,12,6,0,0,Implemented,2026-01-07,E10338,Guy Saunders,0
+CR-5101,PRJ-3067,Ivyhallow District Council,KEY,E10338,2,2026-01-30,Repairs contractor schedule of rates import,Integration,Customer,2,0,1,1950,Implemented,2026-02-18,E10338,Julia Smith,1
+CR-5102,PRJ-3067,Ivyhallow District Council,KEY,E10338,3,2026-03-13,Additional rent arrears letter set,Integration,Avica,4,0,0,0,Implemented,2026-03-25,E10338,Scott Manning,0
+CR-5103,PRJ-3067,Ivyhallow District Council,KEY,E10338,4,2026-04-16,Extra data cleanse of tenancy records,Timeline,Customer,19,0,1,18525,Implemented,2026-05-08,P010,Naomi Bowen,1
+CR-5104,PRJ-3068,Lanterndale Council,FDR,E10428,1,2025-02-02,Welsh language versions of forms,Scope,Customer,3,0,1,2925,Approved,2025-02-11,E10428,Abbie Watkins,0
+CR-5105,PRJ-3068,Lanterndale Council,FDR,E10428,2,2025-02-18,"Additional online forms (garden waste, bulky waste)",Scope,Avica,9,6,0,0,Implemented,2025-03-03,E10428,Lauren Adams,0
+CR-5106,PRJ-3069,Otterhallow Council,PAY,E10338,1,2025-11-17,Extra reconciliation file format,Configuration,Customer,3,0,0,0,Approved,2025-12-01,E10338,Paige Rhodes,0
+CR-5107,PRJ-3070,Pinemoor Borough Council,RWB,E10214,1,2026-11-06,Additional trial data load,Data migration,Customer,12,25,1,11700,Approved,2026-11-10,P010,Mark Robson,1
+CR-5108,PRJ-3070,Pinemoor Borough Council,RWB,E10214,2,2026-11-14,Extend parallel run by one billing cycle,Timeline,Customer,3,24,1,2925,Approved,2026-11-24,E10214,Garry Kemp,1
+CR-5109,PRJ-3070,Pinemoor Borough Council,RWB,E10214,3,2026-11-18,Additional trial data load,Configuration,Customer,5,23,1,4875,Under assessment,,,,0
+CR-5110,PRJ-3070,Pinemoor Borough Council,RWB,E10214,4,2026-11-21,Single person discount review interface,Integration,Customer,1,0,1,975,Under assessment,,,,0
+CR-5111,PRJ-3071,Redwater Borough Council,RWB,E10627,1,2026-03-08,Additional trial data load,Scope,Customer,21,0,1,20475,Implemented,2026-03-23,P010,Kyle Allen,1
+CR-5112,PRJ-3072,Redwater Borough Council,CSF,E10627,1,2025-11-16,Extra document migration batch,Scope,Customer,1,35,1,975,Approved,2025-11-24,E10627,Leonard Steele,1
+CR-5113,PRJ-3072,Redwater Borough Council,CSF,E10627,2,2025-12-06,FOI workflow changes,Data migration,Avica,3,17,0,0,Rejected,2025-12-26,E10627,Carole Powell,0
+CR-5114,PRJ-3072,Redwater Borough Council,CSF,E10627,3,2025-12-12,Extra document migration batch,Configuration,Customer,7,18,1,6825,Approved,2025-12-23,E10627,Claire Khan,1
+CR-5115,PRJ-3073,Wolfstead Borough Council,PAY,E10402,1,2024-11-30,Additional payment fund codes,Configuration,Avica,8,0,0,0,Rejected,2024-12-14,E10402,Declan Taylor,0
+CR-5116,PRJ-3073,Wolfstead Borough Council,PAY,E10402,2,2024-12-29,Additional payment fund codes,Configuration,Avica,3,0,0,0,Approved,2025-01-07,E10402,Karl Parkin,0
+CR-5117,PRJ-3073,Wolfstead Borough Council,PAY,E10402,3,2025-01-04,Extra reconciliation file format,Integration,Customer,9,29,1,8775,Implemented,2025-01-24,E10402,Denise Bailey,1
+CR-5118,PRJ-3073,Wolfstead Borough Council,PAY,E10402,4,2025-01-22,Extra reconciliation file format,Training,Avica,12,0,0,0,Approved,2025-02-14,E10402,Suzanne Harrison,0
+CR-5119,PRJ-3074,Yewmere District Council,PAY,E10327,1,2026-10-15,Recurring card payments for garden waste,Scope,Avica,12,13,0,0,Approved,2026-10-28,E10327,Dawn Ali,0
+CR-5120,PRJ-3074,Yewmere District Council,PAY,E10327,2,2026-10-26,Additional payment fund codes,Training,Customer,11,0,1,10725,Approved,2026-11-17,P010,Diana Baker,1
+CR-5121,PRJ-3075,Wexshire County Council,PAY,E10322,1,2026-06-29,Extra reconciliation file format,Scope,Customer,3,0,0,0,Implemented,2026-07-07,E10322,Dorothy Humphreys,0
+CR-5122,PRJ-3075,Wexshire County Council,PAY,E10322,2,2026-08-09,Extra reconciliation file format,Scope,Customer,5,8,1,4875,Approved,2026-08-14,E10322,Barbara Doyle,0
+CR-5123,PRJ-3075,Wexshire County Council,PAY,E10322,3,2026-08-31,Recurring card payments for garden waste,Integration,Avica,6,0,0,0,Approved,2026-09-06,E10322,Caroline Anderson,0
+CR-5124,PRJ-3076,Brantshire County Council,KIN,E10359,1,2024-12-08,Care finance charging rule changes,Data migration,Customer,6,0,1,5850,Approved,2024-12-17,E10359,Sam Ward,1
+CR-5125,PRJ-3076,Brantshire County Council,KIN,E10359,2,2025-04-09,Children's services workflow redesign,Data migration,Customer,9,16,1,8775,Approved,2025-04-24,E10359,Mohamed Miles,1
+CR-5126,PRJ-3077,Brantshire County Council,PAY,E10327,1,2026-08-01,Recurring card payments for garden waste,Timeline,Avica,7,0,0,0,Approved,2026-08-05,E10327,Danny Williams,0
+CR-5127,PRJ-3077,Brantshire County Council,PAY,E10327,2,2026-09-03,Kiosk payment integration,Configuration,Customer,2,0,1,1950,Implemented,2026-09-27,E10327,Kirsty Davies,1
+CR-5128,PRJ-3077,Brantshire County Council,PAY,E10327,3,2026-10-06,Extra reconciliation file format,Configuration,Avica,11,16,0,0,Approved,2026-10-18,E10327,Jeffrey Evans,0
+CR-5129,PRJ-3078,Fernshire County Council,PAY,E10066,1,2026-09-19,Extra reconciliation file format,Configuration,Customer,6,20,1,5850,Implemented,2026-10-11,E10066,Joyce Ward,1
+CR-5130,PRJ-3078,Fernshire County Council,PAY,E10066,2,2026-10-15,Additional payment fund codes,Configuration,Avica,20,0,0,0,Implemented,2026-11-07,E10066,Hilary Ali,0
+CR-5131,PRJ-3079,Brightwater Homes,KEY,E10338,1,2025-10-23,Repairs contractor schedule of rates import,Scope,Avica,9,0,0,0,Rejected,2025-11-15,E10338,Danielle Kaur,0
+CR-5132,PRJ-3079,Brightwater Homes,KEY,E10338,2,2025-12-16,Additional rent arrears letter set,Timeline,Customer,12,34,1,11700,Rejected,2025-12-20,P010,Colin Brooks,0
+CR-5133,PRJ-3082,Moorbeck Homes,PAY,E10338,1,2025-12-09,Kiosk payment integration,Data migration,Customer,16,0,1,15600,Approved,2025-12-13,P010,Gordon Long,1
+CR-5134,PRJ-3082,Moorbeck Homes,PAY,E10338,2,2026-01-13,Kiosk payment integration,Integration,Avica,10,21,0,0,Implemented,2026-02-05,E10338,Guy Sullivan,0
+CR-5135,PRJ-3082,Moorbeck Homes,PAY,E10338,3,2026-02-25,Extra reconciliation file format,Timeline,Customer,8,0,1,7800,Approved,2026-03-09,E10338,Abdul Fowler,1
+CR-5136,PRJ-3084,Kingfisher Vale Housing,KEY,E10208,1,2026-03-17,Service charge apportionment rules,Integration,Customer,1,0,1,975,Implemented,2026-03-24,E10208,Rita Hussain,1
+CR-5137,PRJ-3084,Kingfisher Vale Housing,KEY,E10208,2,2026-04-19,Extra data cleanse of tenancy records,Integration,Customer,7,10,1,6825,Rejected,2026-05-03,E10208,Gary Higgins,0
+CR-5138,PRJ-3084,Kingfisher Vale Housing,KEY,E10208,3,2026-06-01,Additional rent arrears letter set,Scope,Avica,11,21,0,0,Implemented,2026-06-06,E10208,Tracey Barton,0
+CR-5139,PRJ-3086,Stonemere Community Homes,PAY,E10206,1,2025-09-17,Kiosk payment integration,Training,Customer,12,33,1,11700,Implemented,2025-09-26,P010,Alex Holmes,1
+CR-5140,PRJ-3086,Stonemere Community Homes,PAY,E10206,2,2025-10-03,Recurring card payments for garden waste,Configuration,Customer,2,0,0,0,Approved,2025-10-25,E10206,Sharon Pope,0
+CR-5141,PRJ-3086,Stonemere Community Homes,PAY,E10206,3,2025-10-14,Additional payment fund codes,Data migration,Avica,8,24,0,0,Implemented,2025-10-27,E10206,Kim Thomas,0
+CR-5142,PRJ-3087,Alder & Ash Housing Association,KEY,E10257,1,2025-02-09,Extra data cleanse of tenancy records,Integration,Customer,15,0,1,14625,Implemented,2025-02-24,P010,Jeremy Gray,0
+CR-5143,PRJ-3088,Alder & Ash Housing Association,FDR,E10402,1,2025-02-01,Extra accessibility remediation,Timeline,Customer,29,7,1,28275,Rejected,2025-02-08,P010,Deborah Hayward,0
+CR-5144,PRJ-3089,Alder & Ash Housing Association,CSF,P026,1,2026-09-22,Extra document migration batch,Configuration,Customer,3,31,1,2925,Rejected,2026-10-13,P026,Stewart Newton,0
+CR-5145,PRJ-3089,Alder & Ash Housing Association,CSF,P026,2,2026-10-06,Additional licence types,Training,Customer,4,19,1,3900,Approved,2026-10-17,P026,Gary Ryan,0
+CR-5146,PRJ-3089,Alder & Ash Housing Association,CSF,P026,3,2026-10-27,Extra document migration batch,Scope,Customer,6,0,1,5850,Approved,2026-11-08,P026,Jason Tomlinson,0
+CR-5147,PRJ-3089,Alder & Ash Housing Association,CSF,P026,4,2026-11-07,Additional licence types,Configuration,Avica,3,0,0,0,Approved,2026-11-20,P026,Bryan Lees,0
+CR-5148,PRJ-3090,Peakview Homes,PAY,E10338,1,2026-08-17,Additional payment fund codes,Configuration,Customer,4,28,0,0,Approved,2026-09-02,E10338,Kayleigh Turner,0
+CR-5149,PRJ-3090,Peakview Homes,PAY,E10338,2,2026-09-09,Kiosk payment integration,Scope,Customer,7,0,1,6825,Implemented,2026-09-23,E10338,Patrick Clayton,0
+CR-5150,PRJ-3090,Peakview Homes,PAY,E10338,3,2026-10-09,Recurring card payments for garden waste,Scope,Customer,3,0,1,2925,Approved,2026-10-29,E10338,Norman Hall,1
+CR-5151,PRJ-3091,Orchardway Housing,KEY,E10147,1,2026-11-21,Repairs contractor schedule of rates import,Integration,Avica,6,0,0,0,Proposed,,,,0
+CR-5152,PRJ-3091,Orchardway Housing,KEY,E10147,2,2026-11-24,Repairs contractor schedule of rates import,Configuration,Customer,3,0,1,2925,Under assessment,,,,0
+CR-5153,PRJ-3093,Linkwell Housing Association,PAY,E10066,1,2026-04-13,Recurring card payments for garden waste,Configuration,Customer,8,0,0,0,Approved,2026-04-22,E10066,Allan Stephenson,0
+CR-5154,PRJ-3093,Linkwell Housing Association,PAY,E10066,2,2026-05-05,Recurring card payments for garden waste,Scope,Avica,22,11,0,0,Rejected,2026-05-19,E10066,Rita Brown,0
+CR-5155,PRJ-3093,Linkwell Housing Association,PAY,E10066,3,2026-05-20,Extra reconciliation file format,Timeline,Avica,2,0,0,0,Rejected,2026-06-09,E10066,Malcolm Norman,0
+CR-5156,PRJ-3096,Easterleigh Ambulance Service NHS Trust,PTH,E10627,1,2026-01-19,ESR interface field changes,Scope,Customer,7,0,1,6825,Approved,2026-02-05,E10627,Lisa Norton,1
+CR-5157,PRJ-3096,Easterleigh Ambulance Service NHS Trust,PTH,E10627,2,2026-01-25,ESR interface field changes,Scope,Customer,3,0,1,2925,Implemented,2026-02-06,E10627,Caroline Smith,0
+CR-5158,PRJ-3096,Easterleigh Ambulance Service NHS Trust,PTH,E10627,3,2026-02-26,Additional health surveillance programmes,Scope,Customer,5,0,1,4875,Rejected,2026-03-16,E10627,Pamela Lamb,0
+CR-5159,PRJ-3098,National Grants Agency,FDR,E10428,1,2025-12-02,Extra accessibility remediation,Integration,Customer,3,27,1,2925,Implemented,2025-12-12,E10428,Christian Baldwin,1
+CR-5160,PRJ-3098,National Grants Agency,FDR,E10428,2,2025-12-26,Extra accessibility remediation,Timeline,Customer,5,6,1,4875,Implemented,2026-01-10,E10428,Joyce Green,1

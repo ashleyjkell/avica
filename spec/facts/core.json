@@ -1,0 +1,10 @@
+[
+ {"id": "arr_total", "category": "Finance", "question": "What is Avica's annual recurring revenue (ARR) across all live contracts?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts", "format": "gbp", "sources": ["contracts", "arr_by_product"], "notes": "As at 30/11/2026, contracts register."},
+ {"id": "customers_active", "category": "Commercial", "question": "How many public bodies have a live contract with Avica?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM contracts", "format": "int", "sources": ["customers", "contracts"]},
+ {"id": "sla_met_12m", "category": "Support", "question": "What percentage of support tickets resolved in the last 12 months met their SLA?",
+  "sql": "SELECT AVG(sla_met) FROM support_tickets WHERE opened_at >= '2025-12-01' AND sla_met IS NOT NULL", "format": "pct", "sources": ["support_tickets", "monthly_support"], "notes": "Tickets opened 01/12/2025-29/11/2026."},
+ {"id": "projects_in_flight", "category": "Implementation", "question": "How many implementation projects are in flight (not closed)?",
+  "sql": "SELECT COUNT(*) FROM implementation_projects WHERE status != 'Closed'", "format": "int", "sources": ["implementation_projects"]}
+]

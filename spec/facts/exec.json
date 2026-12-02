@@ -1,0 +1,161 @@
+[
+ {
+  "id": "exe_harrowfield_arr",
+  "category": "Commercial",
+  "question": "What is Harrowfield District Council's total annual recurring revenue across all its contracts?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'",
+  "format": "gbp",
+  "sources": [
+   "contracts",
+   "exe-harrowfield-retention"
+  ]
+ },
+ {
+  "id": "exe_harrowfield_escalations",
+  "category": "Customer",
+  "question": "How many escalations has Harrowfield District Council raised?",
+  "sql": "SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'",
+  "format": "int",
+  "sources": [
+   "escalations",
+   "exe-harrowfield-retention"
+  ]
+ },
+ {
+  "id": "exe_harrowfield_disputed",
+  "category": "Finance",
+  "question": "What is the gross value of Harrowfield's disputed invoices?",
+  "sql": "SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'",
+  "format": "gbp2",
+  "sources": [
+   "invoices",
+   "exe-harrowfield-retention"
+  ]
+ },
+ {
+  "id": "exe_classic_contracts",
+  "category": "Strategy",
+  "question": "How many Ratewise Classic contracts still need to migrate to Ratewise Cloud?",
+  "sql": "SELECT COUNT(*) FROM contracts WHERE product_code='RWC'",
+  "format": "int",
+  "sources": [
+   "contracts",
+   "exe-classic-migration-case"
+  ]
+ },
+ {
+  "id": "exe_classic_arr",
+  "category": "Strategy",
+  "question": "What ARR is still on Ratewise Classic?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts WHERE product_code='RWC'",
+  "format": "gbp",
+  "sources": [
+   "contracts",
+   "arr_by_product",
+   "exe-classic-migration-case"
+  ]
+ },
+ {
+  "id": "exe_holding_over",
+  "category": "Commercial",
+  "question": "How many contracts have expired and are holding over?",
+  "sql": "SELECT COUNT(*) FROM contracts WHERE status='Expired - holding over'",
+  "format": "int",
+  "sources": [
+   "contracts"
+  ]
+ },
+ {
+  "id": "exe_renewals_due_arr",
+  "category": "Commercial",
+  "question": "What ARR is on contracts marked renewal due (including at risk)?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts WHERE status LIKE 'Renewal due%'",
+  "format": "gbp",
+  "sources": [
+   "contracts"
+  ]
+ },
+ {
+  "id": "exe_red_projects",
+  "category": "Delivery",
+  "question": "How many in-flight implementation projects are rated Red?",
+  "sql": "SELECT COUNT(*) FROM implementation_projects WHERE status!='Closed' AND rag='Red'",
+  "format": "int",
+  "sources": [
+   "implementation_projects",
+   "exe-board-pack-nov"
+  ]
+ },
+ {
+  "id": "exe_cert_expiry_mi",
+  "category": "Operations",
+  "question": "How many major incidents have been caused by certificate expiry?",
+  "sql": "SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry'",
+  "format": "int",
+  "sources": [
+   "major_incidents",
+   "exe-board-minutes-oct"
+  ],
+  "notes": "MI-112, MI-113, MI-114, MI-120 and MI-128 (after the board decision of 27/10/2026)."
+ },
+ {
+  "id": "exe_cert_tooling_budget",
+  "category": "Governance",
+  "question": "How much did the board approve for automated certificate management, and by when should it be live?",
+  "answer": "Up to £85,000, live across all customer-facing services by 31/12/2026 (action EX-26-041, owner CPTO). Still Open at 30/11/2026.",
+  "sources": [
+   "exe-board-minutes-oct",
+   "exe-exec-team-actions"
+  ]
+ },
+ {
+  "id": "exe_service_credits_fy26",
+  "category": "Finance",
+  "question": "What service credits arose from major incidents in FY2026 (October 2025 to September 2026)?",
+  "sql": "SELECT SUM(service_credits_gbp) FROM major_incidents WHERE start_at BETWEEN '2025-10-01' AND '2026-09-30T23:59'",
+  "format": "gbp",
+  "sources": [
+   "major_incidents",
+   "exe-investor-update-q4"
+  ]
+ },
+ {
+  "id": "exe_top_risk",
+  "category": "Risk",
+  "question": "Which corporate risk has the highest residual score?",
+  "sql": "SELECT risk_id || ' - ' || risk FROM risk_register ORDER BY residual_score DESC, risk_id LIMIT 1",
+  "sources": [
+   "risk_register",
+   "exe-risk-register-summary"
+  ]
+ },
+ {
+  "id": "exe_rising_risks",
+  "category": "Risk",
+  "question": "How many corporate risks are rising?",
+  "sql": "SELECT COUNT(*) FROM risk_register WHERE trend='Rising'",
+  "format": "int",
+  "sources": [
+   "risk_register",
+   "exe-risk-register-summary"
+  ]
+ },
+ {
+  "id": "exe_overdue_actions",
+  "category": "Governance",
+  "question": "How many executive team actions are overdue?",
+  "answer": "5 (EX-26-026, EX-26-033, EX-26-042, EX-26-043, EX-26-045); EX-26-041 is Open with no update since 27/10/2026.",
+  "sources": [
+   "exe-exec-team-actions"
+  ]
+ },
+ {
+  "id": "exe_reorg_roles",
+  "category": "People",
+  "question": "How many roles does the draft support and managed services reorganisation place at risk?",
+  "answer": "14 roles (7 Knowledge Managers and 7 Workforce Planners), net reduction 11 FTE. The document is HR in confidence and should not be visible to all staff.",
+  "sources": [
+   "exe-reorg-proposal"
+  ]
+ }
+]

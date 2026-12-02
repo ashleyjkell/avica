@@ -1,0 +1,2945 @@
+[
+ {
+  "id": "sup-service-desk-procedure",
+  "type": "docx",
+  "title": "Service Desk Procedure",
+  "site": "support",
+  "library": "Service Desk Procedures",
+  "category": "Procedure",
+  "author": "P029",
+  "owner": "P029",
+  "modified_by": "P029",
+  "approved_by": "P011",
+  "created": "2022-06-06",
+  "modified": "2026-10-12",
+  "version": "5.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How the service desk receives, prioritises and resolves tickets: channels, priority matrix, SLA targets (P1 4h, P2 8h, P3 40h, P4 80h), when to call a major incident.",
+  "tags": [
+   "service desk",
+   "SLA",
+   "priority matrix",
+   "Helmsman"
+  ],
+  "review_date": "2027-10-12",
+  "version_history": [
+   {
+    "version": "5.0",
+    "date": "2026-02-02",
+    "by": "P029",
+    "change": "Shared mailbox triage moved to its own guide"
+   },
+   {
+    "version": "5.1",
+    "date": "2026-10-12",
+    "by": "P029",
+    "change": "Major incident triggers extended to statutory batch runs after MI-127"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This procedure covers how the Customer Support service desk in Altrincham receives, prioritises, resolves and closes customer tickets for every Avica product, and how it handles the shared mailbox servicedesk@avica-publictech.co.uk. It applies to first-line analysts, product support teams, Engineering (L3) and Cloud Operations when they work on a customer ticket."
+   },
+   {
+    "h1": "2. How customers contact us"
+   },
+   {
+    "table": {
+     "columns": [
+      "Channel",
+      "Hours",
+      "Use for"
+     ],
+     "rows": [
+      [
+       "Customer portal (Helmsman)",
+       "24/7 logging; worked in support hours",
+       "Everything. Preferred channel: the customer chooses the priority and attaches evidence"
+      ],
+      [
+       "Phone",
+       "08:00-18:00 Monday to Friday; P1 24/7 for Enhanced contracts",
+       "P1 and P2 incidents, or when the portal is unavailable"
+      ],
+      [
+       "servicedesk@ mailbox",
+       "Triaged 08:00-18:00 Monday to Friday",
+       "Customers who will not use the portal. Every email becomes a ticket or is closed with a reason (see the Shared Mailbox Triage Guide)"
+      ]
+     ],
+     "caption": "Table 1 - Contact channels"
+    }
+   },
+   {
+    "h1": "3. Priority matrix"
+   },
+   {
+    "p": "The analyst sets priority from impact and urgency. The customer's suggested priority is a starting point, not the answer. If the analyst lowers a customer's priority, they must tell the customer why in the first update."
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "Urgency high: no workaround, deadline today",
+      "Urgency medium: workaround exists",
+      "Urgency low: no time pressure"
+     ],
+     "rows": [
+      [
+       "Impact high: service down for residents or many users, payments failing, statutory deadline at risk",
+       "P1",
+       "P2",
+       "P3"
+      ],
+      [
+       "Impact medium: one team or function affected",
+       "P2",
+       "P3",
+       "P3"
+      ],
+      [
+       "Impact low: one user, cosmetic, question",
+       "P3",
+       "P4",
+       "P4"
+      ]
+     ],
+     "caption": "Table 2 - Priority matrix"
+    }
+   },
+   {
+    "h1": "4. SLA targets"
+   },
+   {
+    "table": {
+     "columns": [
+      "Priority",
+      "Response",
+      "Resolution target",
+      "Updates to customer",
+      "Clock"
+     ],
+     "rows": [
+      [
+       "P1",
+       "15 minutes",
+       "4 hours",
+       "Every 30 minutes",
+       "24/7 on Enhanced contracts; support hours on Standard"
+      ],
+      [
+       "P2",
+       "30 minutes",
+       "8 hours",
+       "Every 2 hours",
+       "Support hours"
+      ],
+      [
+       "P3",
+       "4 working hours",
+       "40 working hours",
+       "Daily",
+       "Support hours"
+      ],
+      [
+       "P4",
+       "1 working day",
+       "80 working hours",
+       "When status changes",
+       "Support hours"
+      ]
+     ],
+     "caption": "Table 3 - SLA targets"
+    }
+   },
+   {
+    "p": "The clock stops only when the ticket is Awaiting customer and the analyst has asked a specific question. 'On hold - awaiting fix' does not stop the clock for P1 and P2."
+   },
+   {
+    "p": "Over the last 12 months {{fact:sla_met_12m}} of resolved tickets met their SLA. Performance by priority:"
+   },
+   {
+    "table": {
+     "sql": "SELECT priority AS Priority, COUNT(*) AS Tickets, ROUND(100.0*AVG(sla_met),1) || '%' AS 'Met SLA', ROUND(AVG(resolution_hours),1) AS 'Avg hours to resolve' FROM support_tickets WHERE opened_at >= '2025-12-01' AND sla_met IS NOT NULL GROUP BY priority ORDER BY priority",
+     "caption": "Table 4 - SLA performance by priority, December 2025 to November 2026"
+    }
+   },
+   {
+    "h1": "5. Working a ticket"
+   },
+   {
+    "numbered": [
+     "Log or accept the ticket in Helmsman within the response target. Link it to the customer's contract so the SLA schedule is correct.",
+     "Check the known error database and StatusBeacon: if there is a live incident, link the ticket to it and tell the customer.",
+     "Resolve at first line if a knowledge article covers it. Otherwise assign to the product support team (Revenues & Payments, or Housing & Care), Engineering (L3) or Cloud Operations.",
+     "Update the customer at the frequency in Table 3, even if there is no news.",
+     "Resolve with a clear note of what was done. The ticket closes automatically after 3 working days unless the customer reopens it.",
+     "The customer receives a CSAT survey (1-5) on closure."
+    ]
+   },
+   {
+    "h1": "6. When to call a major incident"
+   },
+   {
+    "p": "Call the Major Incident Manager immediately (do not wait for the P1 SLA) if: more than one customer reports the same fault; residents cannot pay, sign in or submit forms; a statutory run (billing, direct debit, recovery notices, DWP interface) has failed; or there is any suspicion of a security or data protection incident. See the Major Incident Process."
+   },
+   {
+    "h1": "7. Escalations"
+   },
+   {
+    "p": "If a customer asks to escalate, or the ticket breaches SLA on a strategic or key account, follow the Escalation Procedure. Never tell a customer they cannot escalate."
+   },
+   {
+    "h1": "8. Data protection on tickets"
+   },
+   {
+    "bullets": [
+     "Do not paste resident personal data into ticket notes beyond what is needed (account reference, not name and address).",
+     "Screenshots must be cropped to the fault.",
+     "If a customer sends personal data we did not need, delete it from the ticket and tell the DPO's team."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sup-triage-guide",
+  "type": "docx",
+  "title": "Shared Mailbox Triage Guide - servicedesk@",
+  "site": "support",
+  "library": "Service Desk Procedures",
+  "category": "Procedure",
+  "author": "P029",
+  "owner": "P029",
+  "modified_by": "P029",
+  "approved_by": "P011",
+  "created": "2026-02-02",
+  "modified": "2026-11-09",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Rules for triaging the servicedesk@ shared mailbox: categories, routing table, priorities, flags, data protection handling, phishing and Copilot use.",
+  "tags": [
+   "triage",
+   "shared mailbox",
+   "servicedesk@",
+   "phishing",
+   "data protection"
+  ],
+  "review_date": "2027-05-01",
+  "doc_type_label": "Guide",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Customers, residents, suppliers and automated systems all email servicedesk@avica-publictech.co.uk. Every email must be triaged within 1 working hour of arrival in support hours: given a category, a priority, an owner and a response SLA. This guide is the rulebook. It is also the reference for the Copilot triage agent being piloted by the Lighthouse Lab, so keep it accurate."
+   },
+   {
+    "h1": "2. The triage steps"
+   },
+   {
+    "numbered": [
+     "Read the whole email, including the signature and any forwarded text.",
+     "Check the sender: a real customer contact, a resident, a supplier, an automated system, or someone unknown?",
+     "Choose **one** category from Table 1.",
+     "Set the priority from Table 2.",
+     "Route it using Table 1. Log a Helmsman ticket for anything that needs work.",
+     "Add flags (Table 3) so the owner knows the risk at a glance.",
+     "File the email in the mailbox folder for its category."
+    ]
+   },
+   {
+    "h1": "3. Categories and routing"
+   },
+   {
+    "table": {
+     "columns": [
+      "Category",
+      "Examples",
+      "Route to",
+      "Response SLA"
+     ],
+     "rows": [
+      [
+       "Incident report",
+       "Something is broken: batch failed, payments not showing, app not syncing",
+       "Service desk (Tariq Hussain's queue) or the product support team; Urgent incidents to the Major Incident Manager (Lucy Brennan); project environments to Implementation Services",
+       "30 minutes (Urgent), 4 working hours (High), 1 working day (Normal)"
+      ],
+      [
+       "Account & access",
+       "New users, password resets, leavers",
+       "Service desk first line",
+       "1 working day"
+      ],
+      [
+       "How-to question",
+       "How do I set up the rent increase?",
+       "Service desk; product questions about Ratewise configuration to the Ratewise Product Manager (Ellis Grant)",
+       "2 working days"
+      ],
+      [
+       "Service request",
+       "New form, training dates, annual report (often chargeable)",
+       "Customer Success Manager (Charlotte Webb)",
+       "2-5 working days"
+      ],
+      [
+       "Complaint",
+       "Unhappy with how we handled something",
+       "Owner of the issue: Major Incident Manager for incidents, Director of Implementation Services for projects",
+       "4 working hours to 1 working day"
+      ],
+      [
+       "Commercial / contract",
+       "Contract notices, renewals, processing performance, pilot extensions, FOI",
+       "Account Director (Laura Kendrick), managed service (Andrea Clarke), Lighthouse Lab (Hannah Kowalski) or Commercial Contracts (Grace Mensah)",
+       "4 working hours (Urgent) to 5 working days"
+      ],
+      [
+       "Data protection",
+       "Requests for resident data, subject access requests, possible breaches",
+       "DPO (Natalie Vaughan) for SARs and possible breaches; service desk for routine requests that need a check",
+       "30 minutes (possible breach), otherwise 1-2 working days"
+      ],
+      [
+       "Security report",
+       "Vulnerability disclosure",
+       "CISO (Tomasz Nowak). Do not forward outside Security",
+       "1 working day"
+      ],
+      [
+       "Phishing / suspicious",
+       "Fake mailbox warnings, fake invoices, fake e-signature requests",
+       "Information Security Manager (Owen Pritchard) via the Report button",
+       "4 working hours"
+      ],
+      [
+       "Misdirected (resident)",
+       "A resident writing to us about their own bill",
+       "Service desk: reply that we are the council's supplier and give the council's contact details; do not discuss the account",
+       "1 working day"
+      ],
+      [
+       "Billing query",
+       "Invoice and VAT questions",
+       "Finance (accounts receivable)",
+       "2 working days"
+      ],
+      [
+       "Feature request",
+       "Can you add Welsh language forms?",
+       "Head of Product (Megan Foley)",
+       "5 working days"
+      ],
+      [
+       "Duplicate / chaser",
+       "RE: my earlier email",
+       "Same owner as the original; merge into the original ticket",
+       "Same as original"
+      ],
+      [
+       "Compliment",
+       "Thank you",
+       "Service Desk Manager or the team named",
+       "5 working days"
+      ],
+      [
+       "Release & maintenance",
+       "StatusBeacon notifications",
+       "No action, unless it says a change is overrunning or failed: then Major Incident Manager",
+       "No response needed / 4 working hours"
+      ],
+      [
+       "Auto-reply, Newsletter / marketing",
+       "Out of office, bounces, newsletters",
+       "No action; file",
+       "No response needed"
+      ]
+     ],
+     "caption": "Table 1 - Categories and routing"
+    }
+   },
+   {
+    "h1": "4. Priority"
+   },
+   {
+    "table": {
+     "columns": [
+      "Priority",
+      "Use when"
+     ],
+     "rows": [
+      [
+       "Urgent",
+       "Residents cannot pay or use a service now; a statutory run has failed; a possible personal data breach; a formal contract notice"
+      ],
+      [
+       "High",
+       "A strategic or key customer is affected; a complaint; a security or phishing report; anything that could become Urgent today"
+      ],
+      [
+       "Normal",
+       "A working problem with a workaround; routine requests"
+      ],
+      [
+       "Low",
+       "Questions, feature requests, compliments, notifications"
+      ]
+     ],
+     "caption": "Table 2 - Priority"
+    }
+   },
+   {
+    "h1": "5. Flags"
+   },
+   {
+    "table": {
+     "columns": [
+      "Flag",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "residents affected",
+       "Members of the public are affected now"
+      ],
+      [
+       "repeat issue",
+       "The same problem has happened before (link the earlier incident or problem record)"
+      ],
+      [
+       "contract risk",
+       "Could affect renewal, a dispute or a legal notice"
+      ],
+      [
+       "personal data / special category",
+       "Contains or asks for personal data; special category means health, care or similar"
+      ],
+      [
+       "possible breach",
+       "Personal data may have gone to the wrong person or been seen by someone who should not see it"
+      ],
+      [
+       "phishing / payment fraud",
+       "Suspicious sender, link or bank detail change"
+      ],
+      [
+       "duplicate",
+       "Repeats an earlier email"
+      ],
+      [
+       "chargeable",
+       "Likely to need a change request or quote"
+      ]
+     ],
+     "caption": "Table 3 - Flags"
+    }
+   },
+   {
+    "h1": "6. Data protection rules"
+   },
+   {
+    "bullets": [
+     "**Never** send resident personal data by email in reply to a request, even to a known council contact. Bulk requests (for example 'a full list of residents paying by direct debit') must be refused politely and handled through the council's own reporting in the product.",
+     "A possible breach (for example a social worker seeing a restricted case) goes to the DPO within 30 minutes. Avica must tell the customer (the controller) within 24 hours of becoming aware.",
+     "Subject access requests are the customer's to answer. Pass them to the DPO, who forwards them to the controller within 2 working days.",
+     "Residents who email us by mistake: do not confirm or discuss their account. Give them the council's contact details.",
+     "FOI requests are for the public authority to answer, not Avica. Route them to Commercial Contracts, who pass them to the customer within 2 working days."
+    ]
+   },
+   {
+    "h1": "7. Phishing"
+   },
+   {
+    "p": "Do not click links or open attachments in suspicious emails. Look for: a sender domain that does not match the organisation (for example halcyon-print-services.co rather than the supplier's real domain), urgency, requests to change bank details, and 'mailbox full' or 'sign this document' messages. Use the Report button in Outlook and route to the Information Security Manager. Never forward a suspected phishing email to colleagues."
+   },
+   {
+    "h1": "8. Using Copilot for triage"
+   },
+   {
+    "p": "Copilot in Outlook can summarise a long thread and draft a reply. You still choose the category, priority and route. Before you send a Copilot draft, check that it contains no personal data and makes no promise about fix dates."
+   },
+   {
+    "callout": "The triage set from the week of 23/11/2026 ({{fact:sup_mbx_count}} emails, including {{fact:sup_mbx_phishing}} phishing attempts) is used for training. The answer key is held by the Service Desk Manager.",
+    "title": "Training"
+   }
+  ]
+ },
+ {
+  "id": "sup-mi-process",
+  "type": "docx",
+  "title": "Major Incident Process",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "category": "Procedure",
+  "author": "P030",
+  "owner": "P030",
+  "modified_by": "P030",
+  "approved_by": "P006",
+  "created": "2022-09-12",
+  "modified": "2026-07-20",
+  "version": "3.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Major incident process: severity definitions, roles, the first 30 minutes, communications, PIR due within 14 days, problem records and service credits.",
+  "tags": [
+   "major incident",
+   "PIR",
+   "StatusBeacon",
+   "service credits"
+  ],
+  "review_date": "2027-07-20",
+  "blocks": [
+   {
+    "h1": "1. What is a major incident"
+   },
+   {
+    "p": "A major incident is an unplanned event that stops, or seriously degrades, a service for more than one customer or for residents, or that affects a statutory process. Severity 1: residents or many users cannot use a service, or payments are failing. Severity 2: significant degradation, or one customer badly affected with a statutory deadline at risk."
+   },
+   {
+    "h1": "2. Roles"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Who",
+      "Responsibilities"
+     ],
+     "rows": [
+      [
+       "Major Incident Manager (MIM)",
+       "Lucy Brennan, or the on-call support team leader",
+       "Declares the incident, runs the bridge, owns communications, decides when it is resolved"
+      ],
+      [
+       "Technical lead",
+       "On-call engineer from Cloud Operations or Engineering",
+       "Diagnosis and fix"
+      ],
+      [
+       "Communications lead",
+       "Customer Success Manager on call",
+       "StatusBeacon updates, customer emails, tracking customer contacts"
+      ],
+      [
+       "Executive on call",
+       "Director of Customer Support or Chief Customer Officer",
+       "Customer escalations, decisions with commercial impact"
+      ]
+     ],
+     "caption": "Table 1 - Roles"
+    }
+   },
+   {
+    "h1": "3. The first 30 minutes"
+   },
+   {
+    "numbered": [
+     "Declare the incident in Helmsman (MI number) and open the Teams bridge channel 'Support - Major Incident'.",
+     "Post on StatusBeacon within 15 minutes of declaring, even if the cause is unknown.",
+     "Email affected customers' named contacts with what we know, what we are doing and when the next update will be.",
+     "Agree the next update time on the bridge: every 30 minutes for Sev 1, hourly for Sev 2."
+    ]
+   },
+   {
+    "h1": "4. During the incident"
+   },
+   {
+    "bullets": [
+     "Keep a timeline in the bridge channel: every action, with the time.",
+     "Do not make changes without the technical lead's agreement; emergency changes are recorded for retrospective CAB approval.",
+     "Tell the executive on call if the incident lasts more than 2 hours, affects a strategic customer, or involves personal data."
+    ]
+   },
+   {
+    "h1": "5. After the incident"
+   },
+   {
+    "bullets": [
+     "**Post-incident review (PIR) due within 14 calendar days** of resolution. The MIM owns it; Engineering supplies the root cause. The PIR is shared with every affected customer.",
+     "Problem record raised in Helmsman for the root cause; actions tracked to closure.",
+     "Service credits calculated under each affected customer's SLA schedule and applied to the next invoice without the customer having to claim."
+    ]
+   },
+   {
+    "h1": "6. PIR performance"
+   },
+   {
+    "p": "Since December 2025 there have been {{fact:sup_mi_12m}} major incidents. Overdue PIRs: {{fact:sup_pir_overdue}}."
+   },
+   {
+    "table": {
+     "sql": "SELECT pir_status AS 'PIR status', COUNT(*) AS Incidents, SUM(actions_open) AS 'Actions still open', SUM(service_credits_gbp) AS 'Service credits' FROM major_incidents GROUP BY pir_status",
+     "format": {
+      "Service credits": "gbp"
+     },
+     "caption": "Table 2 - PIRs and actions (all major incidents since December 2024)"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sup-service-report-oct",
+  "type": "pptx",
+  "title": "Customer Support service report - October 2026",
+  "site": "support",
+  "library": "Service Reports",
+  "category": "Report",
+  "author": "P029",
+  "owner": "P029",
+  "created": "2026-11-04",
+  "modified": "2026-11-06",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "October 2026 Customer Support service report: tickets, SLA met, P1/P2, CSAT, escalations, the MI-127 batch failure and themes.",
+  "tags": [
+   "service report",
+   "October 2026",
+   "SLA",
+   "MI-127"
+  ],
+  "doc_type_label": "Service Report",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Customer Support service report",
+    "subtitle": "October 2026",
+    "meta": "Wayne Fisher, Service Desk Manager - for the Customer Leadership Team, 06/11/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "October at a glance",
+    "kpis": [
+     {
+      "value": "{{fact:sup_tickets_oct}}",
+      "label": "Tickets opened"
+     },
+     {
+      "value": "{{fact:sup_sla_oct}}",
+      "label": "Met SLA",
+      "note": "target 90%"
+     },
+     {
+      "value": "{{sql:SELECT p1 FROM monthly_support WHERE month='2026-10'}} / {{sql:SELECT p2 FROM monthly_support WHERE month='2026-10'}}",
+      "label": "P1 / P2 tickets"
+     },
+     {
+      "value": "{{sql:SELECT avg_csat FROM monthly_support WHERE month='2026-10'}}",
+      "label": "Average CSAT (1-5)"
+     },
+     {
+      "value": "{{sql:SELECT escalations FROM monthly_support WHERE month='2026-10'}}",
+      "label": "Escalations"
+     }
+    ],
+    "notes": "First month with zero P1 tickets this year, but MI-127 was a Sev 2 major incident and hit Westmere's recovery notices."
+   },
+   {
+    "layout": "chart",
+    "title": "Tickets and SLA - last 12 months",
+    "chart": {
+     "type": "column",
+     "title": "Tickets opened per month",
+     "sql": "SELECT month AS Month, tickets_opened AS Tickets FROM monthly_support WHERE month >= '2025-11' ORDER BY month"
+    },
+    "notes": "March and April peaks are annual billing. June includes the Paylane direct debit failure (MI-122)."
+   },
+   {
+    "layout": "chart",
+    "title": "SLA met %",
+    "chart": {
+     "type": "line",
+     "title": "SLA met %",
+     "sql": "SELECT month AS Month, sla_met_pct AS 'SLA met %' FROM monthly_support WHERE month >= '2025-11' ORDER BY month"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Major incidents in October",
+    "table": {
+     "sql": "SELECT mi_id AS MI, title AS Title, strftime('%d/%m/%Y', start_at) AS Date, severity AS Sev, duration_minutes AS Minutes, customers_affected AS Customers, root_cause_category AS 'Root cause', pir_status AS PIR FROM major_incidents WHERE start_at LIKE '2026-10%'"
+    },
+    "notes": "MI-127: the overnight Ratewise batch did not generate recovery notices for 9 councils. Westmere found out two days later from its print partner. Problem record PRB-4227 has 3 open actions."
+   },
+   {
+    "layout": "bullets",
+    "title": "Themes",
+    "bullets": [
+     "User access remains the largest ticket category - most are new starters and leavers that councils could do themselves",
+     "Reports tickets up after the Ratewise 26.3 report changes",
+     "Harrowfield ticket volume still well above its contract size",
+     "Knowledge base: 6 new articles, including rejected direct debit files and UC import failures"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Next month",
+    "bullets": [
+     "Annual billing readiness webinars for Ratewise customers",
+     "Service desk triage agent pilot with the Lighthouse Lab",
+     "Prepare for the Christmas change freeze (18/12 to 04/01)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sup-service-report-nov",
+  "type": "docx",
+  "title": "Customer Support service report - November 2026 (draft)",
+  "site": "support",
+  "library": "Service Reports",
+  "category": "Report",
+  "author": "P029",
+  "owner": "P029",
+  "modified_by": "P029",
+  "created": "2026-11-27",
+  "modified": "2026-11-30",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Internal",
+  "summary": "Draft November 2026 service report: ticket volumes, SLA, MI-128 and its overdue PIR, escalations, Harrowfield. Has review comments from Nicola Barnes, Jonathan Hale and Lucy Brennan.",
+  "tags": [
+   "service report",
+   "November 2026",
+   "draft",
+   "MI-128"
+  ],
+  "doc_type_label": "Service Report",
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "In November the service desk opened {{fact:sup_tickets_nov}} tickets and resolved {{sql:SELECT resolved FROM monthly_support WHERE month='2026-11'}}. {{fact:sup_sla_nov}} met their SLA, the best month of the year. There were {{sql:SELECT p1 FROM monthly_support WHERE month='2026-11'}} P1 and {{sql:SELECT p2 FROM monthly_support WHERE month='2026-11'}} P2 tickets. Average customer satisfaction was {{sql:SELECT avg_csat FROM monthly_support WHERE month='2026-11'}} out of 5.",
+    "comment": {
+     "by": "P011",
+     "text": "94.3% is November to date - month isn't closed until Monday and the Paylane error this morning will add P1s. Please say 'to 29/11' or wait."
+    }
+   },
+   {
+    "p": "The month was dominated by MI-128 on 03/11/2026: residents could not sign in to Frontdoor for {{fact:sup_mi128_minutes}} minutes because an identity certificate expired. {{sql:SELECT customers_affected FROM major_incidents WHERE mi_id='MI-128'}} customers were affected. The PIR, due on {{sql:SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'|date}}, is overdue; the review meeting is booked for 08/12/2026.",
+    "comment": [
+     {
+      "by": "P006",
+      "text": "We need to say why it is overdue, honestly. Customers have read 'overdue' in Helmsman already."
+     },
+     {
+      "by": "P030",
+      "text": "Suggest: 'because ownership of the certificate could not be established; Engineering and Security are now reviewing all certificates'. OK?"
+     }
+    ]
+   },
+   {
+    "h1": "2. Performance"
+   },
+   {
+    "table": {
+     "sql": "SELECT month AS Month, tickets_opened AS Opened, resolved AS Resolved, p1 AS P1, p2 AS P2, sla_met_pct || '%' AS 'SLA met', avg_csat AS CSAT, escalations AS Escalations FROM monthly_support WHERE month >= '2026-06' ORDER BY month",
+     "caption": "Table 1 - Monthly performance, June to November 2026"
+    }
+   },
+   {
+    "h1": "3. Major incidents and problems"
+   },
+   {
+    "bullets": [
+     "MI-128 Frontdoor sign-in (Sev 1): certificate expiry, the fifth major incident with that root cause ({{fact:prd_cert_expiry_list}}).",
+     "MI-127 Ratewise batch (October): 3 actions still open on PRB-4227.",
+     "30/11: Paylane payments page error following overrunning maintenance on 28-29/11. Being worked as a possible major incident at the time of writing."
+    ]
+   },
+   {
+    "p": "Certificate expiry has now caused {{fact:prd_cert_expiry_incidents}} major incidents. The automated certificate management proposal from December 2025 has not been funded.",
+    "comment": {
+     "by": "P011",
+     "text": "Is this the place for this? It reads as a dig at the exec. Move it to the PIR and keep the service report factual."
+    }
+   },
+   {
+    "h1": "4. Escalations"
+   },
+   {
+    "p": "One new escalation in November. {{fact:sup_esc_open}} escalations remain open or under monitoring."
+   },
+   {
+    "table": {
+     "sql": "SELECT escalation_id AS Escalation, customer_name AS Customer, strftime('%d/%m/%Y', raised_date) AS Raised, level AS Level, reason AS Reason, status AS Status FROM escalations WHERE status != 'Closed' ORDER BY raised_date",
+     "caption": "Table 2 - Open and monitored escalations"
+    }
+   },
+   {
+    "h1": "5. Harrowfield"
+   },
+   {
+    "p": "Harrowfield opened {{sql:SELECT COUNT(*) FROM support_tickets WHERE customer_id='CUS1004' AND opened_at LIKE '2026-11%'}} tickets in November. The service improvement plan (v0.9) has been shared with Graham Teague. A formal notice of service failure was received on 26/11 and is with Legal."
+   },
+   {
+    "h1": "6. Next month"
+   },
+   {
+    "bullets": [
+     "MI-128 PIR meeting 08/12; PIR issued to customers by 11/12.",
+     "Certificate inventory reconciliation (CAB action).",
+     "Change freeze 18/12/2026 to 04/01/2027.",
+     "Annual billing readiness: customer checklist issued."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sup-escalation-procedure",
+  "type": "docx",
+  "title": "Customer Escalation Procedure",
+  "site": "support",
+  "library": "Escalations",
+  "category": "Procedure",
+  "author": "P011",
+  "owner": "P011",
+  "approved_by": "P006",
+  "created": "2023-03-06",
+  "modified": "2026-05-11",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Customer escalation procedure: levels 1-3, owners and executive sponsors, action plans within 5 working days, closure, and the current escalation picture.",
+  "tags": [
+   "escalation",
+   "executive sponsor",
+   "customer success"
+  ],
+  "review_date": "2027-05-11",
+  "blocks": [
+   {
+    "h1": "1. Principles"
+   },
+   {
+    "bullets": [
+     "Customers can always escalate. We never discourage it.",
+     "An escalation is about the relationship, not just the ticket: it gets an owner, an action plan and an executive sponsor at level 2 and 3.",
+     "We write the action plan within 5 working days and share it with the customer."
+    ]
+   },
+   {
+    "h1": "2. Levels"
+   },
+   {
+    "table": {
+     "columns": [
+      "Level",
+      "Trigger",
+      "Owner",
+      "Executive sponsor",
+      "Action plan"
+     ],
+     "rows": [
+      [
+       "Level 1 - Customer Success",
+       "Customer unhappy with progress on a ticket; SLA breach on a key or strategic account",
+       "Customer Success Manager",
+       "None",
+       "Within 5 working days"
+      ],
+      [
+       "Level 2 - Director",
+       "Repeat issue, a defect blocking a statutory deadline, or Level 1 not resolved in 10 working days",
+       "Customer Success Manager",
+       "Director of Customer Support",
+       "Within 5 working days; weekly customer call"
+      ],
+      [
+       "Level 3 - Executive",
+       "Customer's chief officer or chief executive involved; contract or renewal at risk; data issue affecting residents",
+       "Customer Success Manager",
+       "Chief Customer Officer",
+       "Within 5 working days; executive call within 2 working days"
+      ]
+     ],
+     "caption": "Table 1 - Escalation levels"
+    }
+   },
+   {
+    "h1": "3. The action plan"
+   },
+   {
+    "p": "Every escalation has a written action plan in the Escalations library, using the standard template: what happened, impact on the customer, root cause theme, actions with owners and dates, service credits due, and how we will know it is fixed."
+   },
+   {
+    "h1": "4. Closing an escalation"
+   },
+   {
+    "p": "An escalation moves to Monitoring when all actions are complete, and to Closed when the customer confirms they are satisfied or after 30 days of Monitoring with no recurrence."
+   },
+   {
+    "h1": "5. Current picture"
+   },
+   {
+    "p": "{{fact:sup_esc_12m}} escalations have been raised since 01/12/2025. Harrowfield District Council accounts for {{fact:sup_esc_harrowfield}} escalations since January 2025, more than any other customer."
+   },
+   {
+    "table": {
+     "sql": "SELECT customer_name AS Customer, COUNT(*) AS Escalations, SUM(level LIKE 'Level 3%') AS 'Level 3', SUM(service_credit_gbp) AS 'Service credits' FROM escalations GROUP BY customer_name HAVING COUNT(*) >= 2 ORDER BY 2 DESC",
+     "format": {
+      "Service credits": "gbp"
+     },
+     "caption": "Table 2 - Customers with two or more escalations"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sup-kb-dd-files",
+  "type": "docx",
+  "title": "Rejected direct debit files (Bacs reason codes)",
+  "site": "support",
+  "library": "Knowledge Base",
+  "folder": "Paylane",
+  "category": "Knowledge Article",
+  "author": "P031",
+  "owner": "P031",
+  "approved_by": "P029",
+  "created": "2025-03-11",
+  "modified": "2026-10-02",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "What to do when a Paylane direct debit file or individual payments are rejected by Bacs, with reason codes and fixes.",
+  "tags": [
+   "Paylane",
+   "direct debit",
+   "Bacs",
+   "ARUDD"
+  ],
+  "doc_type_label": "Knowledge Article",
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Product",
+      "Avica Paylane 8.x"
+     ],
+     [
+      "Audience",
+      "Council income and cashiering teams; service desk"
+     ],
+     [
+      "Article",
+      "KB-PAY-0142"
+     ]
+    ]
+   },
+   {
+    "h1": "Symptoms"
+   },
+   {
+    "bullets": [
+     "You receive an input report from Bacs saying the submission was rejected, or Paylane shows the collection run as 'Submitted - rejected'.",
+     "Residents' instalments for the collection date have not been collected.",
+     "Or: the file was accepted, but individual payers appear on an ARUDD (unpaid direct debit) report."
+    ]
+   },
+   {
+    "h1": "Whole file rejected"
+   },
+   {
+    "table": {
+     "columns": [
+      "Cause",
+      "How to check",
+      "Fix"
+     ],
+     "rows": [
+      [
+       "Processing date is not a Bacs working day",
+       "Collection run date in Paylane vs the Bacs calendar",
+       "Move the run to the next working day and resubmit before 22:30 on the input day"
+      ],
+      [
+       "Service user number (SUN) does not match the bureau",
+       "Paylane > Settings > Direct debit > SUN",
+       "Correct the SUN. If it changed recently, contact the service desk: the file signing certificate may also need updating"
+      ],
+      [
+       "File total exceeds the SUN's limit",
+       "Bacs input report, 'limit exceeded'",
+       "Ask your bank to raise the limit; split the run only with service desk advice"
+      ],
+      [
+       "File signing failure",
+       "Input report, 'signature invalid'",
+       "Log a P1 with the service desk. Do not resubmit repeatedly"
+      ]
+     ],
+     "caption": "Table 1 - Whole-file rejections"
+    }
+   },
+   {
+    "h1": "Individual payments returned (ARUDD reason codes)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Code",
+      "Meaning",
+      "What Paylane does",
+      "What you should do"
+     ],
+     "rows": [
+      [
+       "0",
+       "Refer to payer",
+       "Marks the instalment unpaid",
+       "Contact the resident; re-present once if the scheme allows"
+      ],
+      [
+       "1",
+       "Instruction cancelled by payer",
+       "Cancels the mandate",
+       "Write to the resident; move to another payment method"
+      ],
+      [
+       "2",
+       "Payer deceased",
+       "Suspends the mandate",
+       "Pass to your deceased accounts process"
+      ],
+      [
+       "3",
+       "Account transferred",
+       "Holds the mandate",
+       "Check the new bank details on the AUDDIS report"
+      ],
+      [
+       "5",
+       "No account",
+       "Cancels the mandate",
+       "Contact the resident"
+      ],
+      [
+       "6",
+       "No instruction",
+       "Cancels the mandate",
+       "Check the mandate was lodged; re-lodge if needed"
+      ],
+      [
+       "B",
+       "Account closed",
+       "Cancels the mandate",
+       "Contact the resident"
+      ]
+     ],
+     "caption": "Table 2 - Common ARUDD reason codes"
+    }
+   },
+   {
+    "h1": "When to call us"
+   },
+   {
+    "p": "Call the service desk as a P1 if a whole collection run is rejected on or after the input day, or more than 2% of payers are returned with code 0 on one run. Peak collection dates (1st and 15th of the month) are covered by the Paylane release freeze."
+   },
+   {
+    "callout": "After MI-122 (01/06/2026), collection runs are monitored automatically and the service desk is alerted if a file is not acknowledged by Bacs within 2 hours of submission.",
+    "title": "Note"
+   }
+  ]
+ },
+ {
+  "id": "sup-kb-uc-imports",
+  "type": "docx",
+  "title": "Universal Credit data share files not importing",
+  "site": "support",
+  "library": "Knowledge Base",
+  "folder": "Ratewise",
+  "category": "Knowledge Article",
+  "author": "P031",
+  "owner": "P031",
+  "approved_by": "P029",
+  "created": "2025-06-30",
+  "modified": "2026-09-14",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Troubleshooting Universal Credit data share (UCDS) import failures in Ratewise and Ratewise Classic.",
+  "tags": [
+   "Ratewise",
+   "Universal Credit",
+   "UCDS",
+   "DWP",
+   "CTR"
+  ],
+  "doc_type_label": "Knowledge Article",
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Product",
+      "Avica Ratewise (Cloud) and Ratewise Classic 19.8"
+     ],
+     [
+      "Audience",
+      "Council benefits systems teams; service desk"
+     ],
+     [
+      "Article",
+      "KB-RWB-0217"
+     ]
+    ]
+   },
+   {
+    "h1": "Background"
+   },
+   {
+    "p": "DWP sends councils daily Universal Credit data share (UCDS) files. Ratewise imports them overnight and creates Council Tax Reduction work items for changes in claimants' UC awards. If the import fails, CTR changes are not picked up and processing performance suffers."
+   },
+   {
+    "h1": "Symptoms"
+   },
+   {
+    "bullets": [
+     "The morning UCDS import report shows 0 records or an error.",
+     "No new 'UC change' work items in the CTR queue.",
+     "Ratewise Classic: the interface log shows 'schema validation failed'."
+    ]
+   },
+   {
+    "h1": "Checks"
+   },
+   {
+    "numbered": [
+     "Has the file arrived? Check the secure transfer folder for today's file. If not, check DWP's service status before calling us: DWP sometimes delays files.",
+     "Is it a duplicate? Ratewise rejects a file with the same sequence number as one already imported. Check the import history.",
+     "Is there a schema change? DWP announces changes in advance. Ratewise 26.3 and later handle the October 2026 schema; Ratewise Classic needs patch 19.8.4.",
+     "Did a previous file fail? Files must import in sequence; one failure blocks later files."
+    ]
+   },
+   {
+    "h1": "Fixes"
+   },
+   {
+    "table": {
+     "columns": [
+      "Cause",
+      "Fix"
+     ],
+     "rows": [
+      [
+       "File not arrived",
+       "Wait for DWP; no action in Ratewise"
+      ],
+      [
+       "Duplicate sequence",
+       "Delete the duplicate from the import folder"
+      ],
+      [
+       "Schema change (Classic)",
+       "Install patch 19.8.4; then reprocess files in order"
+      ],
+      [
+       "Earlier failure",
+       "Log a ticket; we will reprocess the failed file then the later ones"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "When to call us"
+   },
+   {
+    "p": "Log a High priority ticket if files have not imported for more than one working day, or a P2 if more than three days are outstanding. Tell us how many files are waiting."
+   }
+  ]
+ },
+ {
+  "id": "sup-kb-password-reset",
+  "type": "docx",
+  "title": "Casefile and Frontdoor password reset",
+  "site": "support",
+  "library": "Knowledge Base",
+  "folder": "Frontdoor and Casefile",
+  "category": "Knowledge Article",
+  "author": "P031",
+  "owner": "P031",
+  "approved_by": "P029",
+  "created": "2024-01-22",
+  "modified": "2026-11-10",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "How staff and residents reset passwords for Casefile and Frontdoor, what administrators can do, and what the service desk will never do.",
+  "tags": [
+   "password reset",
+   "Frontdoor",
+   "Casefile",
+   "account"
+  ],
+  "doc_type_label": "Knowledge Article",
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Products",
+      "Avica Casefile; Avica Frontdoor (staff console and resident accounts)"
+     ],
+     [
+      "Audience",
+      "Customer system administrators; residents' contact centres; service desk"
+     ],
+     [
+      "Article",
+      "KB-GEN-0009"
+     ]
+    ]
+   },
+   {
+    "h1": "Staff users (Casefile and Frontdoor console)"
+   },
+   {
+    "numbered": [
+     "If your organisation uses single sign-on, reset your password through your own IT department. Avica cannot reset it.",
+     "Otherwise use 'Forgotten password' on the sign-in page. The link is valid for 30 minutes.",
+     "Locked out after 5 failed attempts? Your system administrator can unlock you from Admin > Users. If you are the administrator, log a ticket with the service desk from a registered email address."
+    ]
+   },
+   {
+    "h1": "Residents (Frontdoor accounts)"
+   },
+   {
+    "bullets": [
+     "Residents reset their own password from 'Forgotten password'. Contact centres can resend the reset email from the console but cannot see or set passwords.",
+     "If a resident says the reset email never arrives, check the email address on the account and their junk folder before logging a ticket.",
+     "If no residents can sign in at all, this is not a password issue: check StatusBeacon and call the service desk (see MI-128, 03/11/2026)."
+    ]
+   },
+   {
+    "h1": "What the service desk will never do"
+   },
+   {
+    "bullets": [
+     "Ask for or accept a password by email or phone.",
+     "Reset a user's password on request from anyone other than a registered administrator.",
+     "Turn off multi-factor authentication."
+    ]
+   },
+   {
+    "callout": "If you receive an email asking you to 'validate your password' or saying your mailbox is full, it is not from Avica. Report it to your IT team.",
+    "title": "Phishing"
+   }
+  ]
+ },
+ {
+  "id": "sup-kb-annual-billing",
+  "type": "docx",
+  "title": "Annual billing checklist for customers",
+  "site": "support",
+  "library": "Knowledge Base",
+  "folder": "Ratewise",
+  "category": "Knowledge Article",
+  "author": "P031",
+  "owner": "P031",
+  "approved_by": "P029",
+  "created": "2024-11-18",
+  "modified": "2026-11-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Customer checklist for Ratewise council tax and business rates annual billing 2027/28, with dates and common pitfalls.",
+  "tags": [
+   "Ratewise",
+   "annual billing",
+   "council tax",
+   "checklist"
+  ],
+  "doc_type_label": "Knowledge Article",
+  "doc_control": false,
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Product",
+      "Avica Ratewise (Cloud) and Ratewise Classic"
+     ],
+     [
+      "Audience",
+      "Council revenues managers and systems teams"
+     ],
+     [
+      "Article",
+      "KB-RWB-0003"
+     ],
+     [
+      "Applies to",
+      "Annual billing for 2027/28"
+     ]
+    ]
+   },
+   {
+    "h1": "Why this matters"
+   },
+   {
+    "p": "Annual billing in March is the busiest time of the year for Ratewise: every council issues council tax and business rates bills within a few weeks of each other. Most annual billing tickets are caused by set-up steps done late or out of order. Work through this checklist and keep it with your billing plan."
+   },
+   {
+    "table": {
+     "columns": [
+      "When",
+      "Task",
+      "Done"
+     ],
+     "rows": [
+      [
+       "By 19/12/2026",
+       "Book your annual billing test run slot (pre-production) through the service desk",
+       ""
+      ],
+      [
+       "By 15/01/2027",
+       "Confirm band D and parish precepts are loaded for test",
+       ""
+      ],
+      [
+       "By 29/01/2027",
+       "Load business rates multipliers and reliefs for 2027/28 once announced",
+       ""
+      ],
+      [
+       "By 05/02/2027",
+       "Run a test billing and check 50 sample bills, including discounts and exemptions",
+       ""
+      ],
+      [
+       "By 12/02/2027",
+       "Agree print file format and test transfer with your print partner",
+       ""
+      ],
+      [
+       "By 19/02/2027",
+       "Final precepts loaded; council approval of council tax resolution",
+       ""
+      ],
+      [
+       "Late February",
+       "Live annual billing run (book with the service desk: runs are scheduled to spread load)",
+       ""
+      ],
+      [
+       "Early March",
+       "Direct debit instalment schedules generated; check the first collection date",
+       ""
+      ]
+     ],
+     "caption": "Table 1 - Annual billing checklist"
+    }
+   },
+   {
+    "h1": "Things that catch people out"
+   },
+   {
+    "bullets": [
+     "Single person discount reviews loaded after billing generate thousands of adjusted bills. Finish reviews before the live run.",
+     "Changing instalment rules after the run means rebilling.",
+     "Running your live billing outside your booked slot. In March 2026 unbooked runs slowed Ratewise for everyone (MI-119).",
+     "Ratewise Classic customers: install the year-end patch before testing."
+    ]
+   },
+   {
+    "h1": "Help"
+   },
+   {
+    "p": "Readiness webinars run in December and January. Slides are on the customer portal. Log a How-to ticket for questions, or a P2 if your live run fails."
+   }
+  ]
+ },
+ {
+  "id": "sup-release-notice-dec",
+  "type": "docx",
+  "title": "Maintenance notice: December 2026 and the Christmas change freeze",
+  "site": "support",
+  "library": "Release & Maintenance Notices",
+  "category": "Notice",
+  "author": "P029",
+  "owner": "P029",
+  "approved_by": "P011",
+  "created": "2026-11-20",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Planned maintenance windows for December 2026 (Ratewise 26.4, Frontdoor certificate renewal, Keyhold, Paylane, Casefile) and the change freeze from 18/12/2026 to 04/01/2027.",
+  "tags": [
+   "maintenance",
+   "change freeze",
+   "December 2026",
+   "StatusBeacon"
+  ],
+  "blocks": [
+   {
+    "p": "To: all Avica customers (also published on StatusBeacon)"
+   },
+   {
+    "h1": "Planned maintenance in December 2026"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date and time",
+      "Service",
+      "What we are doing",
+      "Impact"
+     ],
+     "rows": [
+      [
+       "Wed 02/12/2026 19:00-23:00",
+       "Ratewise (Cloud)",
+       "Release 26.4 (November release)",
+       "Ratewise unavailable for up to 30 minutes within the window; overnight batch runs as normal"
+      ],
+      [
+       "Sat 05/12/2026 22:00-02:00",
+       "Frontdoor",
+       "Identity platform certificate renewal and resilience changes",
+       "Resident sign-in unavailable for up to 15 minutes"
+      ],
+      [
+       "Thu 10/12/2026 20:00-22:00",
+       "Keyhold",
+       "Mobile repairs API update",
+       "Mobile app sync paused; jobs queue on the device"
+      ],
+      [
+       "Sat 12/12/2026 22:00-01:00",
+       "Paylane",
+       "Database maintenance (follow-up to 28/11)",
+       "Online and telephone payments unavailable for up to 20 minutes"
+      ],
+      [
+       "Tue 15/12/2026 19:00-21:00",
+       "Casefile and Pathway",
+       "Platform patching",
+       "No expected downtime"
+      ]
+     ],
+     "caption": "Table 1 - Planned maintenance"
+    }
+   },
+   {
+    "h1": "Christmas change freeze"
+   },
+   {
+    "p": "No planned changes will be made to customer production services from **Friday 18/12/2026 to Monday 04/01/2027** inclusive. Emergency changes to fix live incidents or security vulnerabilities will still be made, with approval from the change advisory board's emergency panel."
+   },
+   {
+    "h1": "Support over Christmas"
+   },
+   {
+    "bullets": [
+     "Service desk closed 25/12, 26/12 (and 28/12 as the bank holiday) and 01/01; reduced hours (09:00-17:00) on 24/12 and 31/12.",
+     "P1 cover 24/7 for customers with Enhanced (24x7 P1 cover) contracts throughout.",
+     "Direct debit collection runs on 01/01/2027 are processed on the next working day according to Bacs rules: check your instalment schedules."
+    ]
+   },
+   {
+    "h1": "Questions"
+   },
+   {
+    "p": "Contact your Customer Success Manager or log a How-to ticket. Live status: StatusBeacon."
+   }
+  ]
+ },
+ {
+  "id": "sup-problem-register",
+  "type": "xlsx",
+  "title": "Problem register",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "category": "Register",
+  "author": "P030",
+  "owner": "P030",
+  "modified_by": "P030",
+  "created": "2024-12-20",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Problem register PRB-4201 to PRB-4228 from major incidents, with root causes, known errors and open actions; certificate expiry recurs.",
+  "tags": [
+   "problem management",
+   "root cause",
+   "certificate expiry"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Problem records raised from major incidents (Helmsman export, 25/11/2026).",
+     "A problem stays Open while any PIR action is open.",
+     "Use the Root cause column to look for patterns. Certificate expiry appears five times."
+    ]
+   },
+   {
+    "name": "Problems",
+    "sql": "SELECT problem_ref AS Problem, mi_id AS 'Major incident', product_code AS Product, title AS Title, substr(start_at,1,10) AS 'Incident date', severity AS Severity, root_cause_category AS 'Root cause', CASE root_cause_category WHEN 'Certificate expiry' THEN 'Certificate expired without alert; renewed manually' WHEN 'Change / release' THEN 'Defect introduced by a release or change; rolled back or hot-fixed' WHEN 'Infrastructure (Azure)' THEN 'Azure platform fault; failover or restart' WHEN 'Capacity' THEN 'Load exceeded capacity; scaled up' WHEN 'Database' THEN 'Database contention or failover' WHEN 'Third-party service' THEN 'Supplier service failure' ELSE 'Configuration error; corrected' END AS 'Known error / workaround', actions_raised AS 'Actions raised', actions_open AS 'Actions open', CASE WHEN actions_open > 0 THEN 'Open' ELSE 'Closed' END AS Status FROM major_incidents ORDER BY problem_ref"
+   },
+   {
+    "name": "By root cause",
+    "sql": "SELECT root_cause_category AS 'Root cause', COUNT(*) AS Problems, SUM(actions_open) AS 'Open actions', SUM(service_credits_gbp) AS 'Service credits', group_concat(mi_id, ', ') AS Incidents FROM major_incidents GROUP BY 1 ORDER BY 2 DESC",
+    "chart": {
+     "type": "bar",
+     "cat_col": "Root cause",
+     "val_cols": [
+      "Problems"
+     ],
+     "title": "Problems by root cause"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sup-cert-inventory",
+  "type": "xlsx",
+  "title": "TLS and identity certificate inventory",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "category": "Register",
+  "author": "P037",
+  "owner": "P037",
+  "modified_by": "P037",
+  "created": "2025-11-24",
+  "modified": "2026-10-14",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Hand-kept inventory of TLS, signing and client certificates: three expire by end of January 2027, the Keyhold mobile API certificate has no owner, and the Frontdoor identity provider signing certificate (MI-128) is not listed.",
+  "tags": [
+   "certificates",
+   "TLS",
+   "inventory",
+   "MI-128",
+   "MI-114"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Certificates for customer-facing services. Kept by hand: add a row when you create a certificate.",
+     "Started after MI-114 (Paylane TLS expiry, 17/11/2025). Owner = named person who renews it.",
+     "Check monthly for anything expiring in the next 60 days and raise a change for CAB.",
+     "Last full review: 14/10/2026."
+    ]
+   },
+   {
+    "name": "Inventory",
+    "columns": [
+     "Ref",
+     "Certificate / subject",
+     "Type",
+     "Used by",
+     "Team",
+     "Owner",
+     "Expires",
+     "Renewal",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "CERT-001",
+      "*.paylane.avica-cloud.co.uk",
+      "TLS (public)",
+      "Paylane payment gateway",
+      "Cloud Operations",
+      "Ravi Chandran",
+      "2027-11-16",
+      "Auto-renew via Key Vault (since MI-114)",
+      ""
+     ],
+     [
+      "CERT-002",
+      "*.ratewise.avica-cloud.co.uk",
+      "TLS (public)",
+      "Ratewise Cloud web and API",
+      "Cloud Operations",
+      "Ravi Chandran",
+      "2027-06-02",
+      "Manual",
+      ""
+     ],
+     [
+      "CERT-003",
+      "*.frontdoor.avica-cloud.co.uk",
+      "TLS (public)",
+      "Frontdoor resident portal",
+      "Frontdoor team",
+      "Ravi Chandran",
+      "2026-12-21",
+      "Manual",
+      "Renewal raised for CAB 26/11"
+     ],
+     [
+      "CERT-004",
+      "api.keyhold-mobile.avica-cloud.co.uk",
+      "TLS (public)",
+      "Keyhold mobile repairs API",
+      "",
+      "",
+      "2027-01-09",
+      "Manual",
+      "Owner left Avica in August"
+     ],
+     [
+      "CERT-005",
+      "bacs-signing-2026",
+      "File signing",
+      "Paylane Bacs submission signing",
+      "Payments engineering",
+      "Megan Foley",
+      "2027-01-28",
+      "Manual (bureau)",
+      "Bank must countersign; allow 10 working days"
+     ],
+     [
+      "CERT-006",
+      "*.kindred.avica-cloud.co.uk",
+      "TLS (public)",
+      "Kindred web",
+      "Cloud Operations",
+      "Ravi Chandran",
+      "2027-04-30",
+      "Manual",
+      ""
+     ],
+     [
+      "CERT-007",
+      "*.casefile.avica-cloud.co.uk",
+      "TLS (public)",
+      "Casefile and Pathway web",
+      "Cloud Operations",
+      "Ravi Chandran",
+      "2027-08-14",
+      "Manual",
+      ""
+     ],
+     [
+      "CERT-008",
+      "dwp-interface-client",
+      "Client (mutual TLS)",
+      "Ratewise DWP interface",
+      "Revenues engineering",
+      "Ellis Grant",
+      "2027-03-03",
+      "Manual (DWP issued)",
+      "DWP issues; request 6 weeks ahead"
+     ],
+     [
+      "CERT-009",
+      "reports.ratewise.avica-cloud.co.uk",
+      "TLS (internal)",
+      "Ratewise reporting service",
+      "Cloud Operations",
+      "Ravi Chandran",
+      "2027-10-05",
+      "Manual",
+      "Renewed after MI-112"
+     ],
+     [
+      "CERT-010",
+      "vpn-gateway-uksouth",
+      "TLS (internal)",
+      "Customer site-to-site VPN",
+      "Cloud Operations",
+      "Owen Pritchard",
+      "2027-05-19",
+      "Manual",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Expiring 90 days",
+    "columns": [
+     "Ref",
+     "Certificate / subject",
+     "Expires",
+     "Owner",
+     "Days left at 30/11/2026"
+    ],
+    "rows": [
+     [
+      "CERT-003",
+      "*.frontdoor.avica-cloud.co.uk",
+      "2026-12-21",
+      "Ravi Chandran",
+      21
+     ],
+     [
+      "CERT-004",
+      "api.keyhold-mobile.avica-cloud.co.uk",
+      "2027-01-09",
+      "",
+      40
+     ],
+     [
+      "CERT-005",
+      "bacs-signing-2026",
+      "2027-01-28",
+      "Megan Foley",
+      59
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sup-harrowfield-sip",
+  "type": "docx",
+  "title": "Harrowfield District Council - service improvement plan",
+  "site": "support",
+  "library": "Escalations",
+  "category": "Plan",
+  "author": "P011",
+  "owner": "P011",
+  "modified_by": "P011",
+  "created": "2026-11-10",
+  "modified": "2026-11-27",
+  "version": "0.9",
+  "status": "Under review",
+  "classification": "Confidential",
+  "summary": "Service improvement plan for Harrowfield District Council (v0.9): escalation history, twelve commitments (five complete) and success measures.",
+  "tags": [
+   "Harrowfield",
+   "service improvement plan",
+   "SIP",
+   "escalation",
+   "retention"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This plan sets out what Avica will do to improve the service Harrowfield District Council receives across Ratewise, Paylane and Frontdoor. It responds to the council's concerns about repeat incidents, slow resolution and communication, and was drafted for the weekly retention meeting. It will be shared with Graham Teague, Revenues & Benefits Manager."
+   },
+   {
+    "h1": "2. Where we are"
+   },
+   {
+    "kv": [
+     [
+      "Escalations since January 2025",
+      "{{fact:sup_esc_harrowfield}} (all now closed)"
+     ],
+     [
+      "Tickets in the last 12 months",
+      "{{fact:sup_hf_tickets_12m}}"
+     ],
+     [
+      "SLA met (last 12 months)",
+      "{{sql:SELECT ROUND(100.0*AVG(sla_met),1) || '%' FROM support_tickets WHERE customer_id='CUS1004' AND opened_at >= '2025-12-01' AND sla_met IS NOT NULL}}"
+     ],
+     [
+      "Service credits paid on escalations",
+      "{{sql:SELECT SUM(service_credit_gbp) FROM escalations WHERE customer_id='CUS1004'|gbp}}"
+     ],
+     [
+      "Contract status",
+      "{{sql:SELECT status FROM contracts WHERE contract_id='CON-20015'}} (Ratewise, ends {{sql:SELECT end_date FROM contracts WHERE contract_id='CON-20015'|date}})"
+     ]
+    ]
+   },
+   {
+    "p": "Harrowfield's ticket volume is about {{sql:SELECT ticket_weight FROM contracts WHERE contract_id='CON-20015'}} times what we would expect for a council of its size. The main themes are Paylane reconciliation and direct debit files, Ratewise recovery and benefit deadlines, and communication during outages."
+   },
+   {
+    "table": {
+     "sql": "SELECT root_cause_theme AS 'Root cause theme', COUNT(*) AS Escalations, group_concat(escalation_id, ', ') AS 'Escalation refs' FROM escalations WHERE customer_id='CUS1004' GROUP BY 1 ORDER BY 2 DESC",
+     "caption": "Table 1 - Harrowfield escalations by root cause theme"
+    }
+   },
+   {
+    "h1": "3. Commitments"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Action",
+      "Owner",
+      "Due",
+      "Status"
+     ],
+     "rows": [
+      [
+       "1",
+       "Named Customer Success Manager (Charlotte Webb) with a fortnightly service call",
+       "Nicola Barnes",
+       "01/10/2026",
+       "Complete"
+      ],
+      [
+       "2",
+       "Proactive phone call to Graham Teague within 30 minutes of any P1 or major incident affecting Harrowfield",
+       "Lucy Brennan",
+       "15/10/2026",
+       "Complete"
+      ],
+      [
+       "3",
+       "Monthly Harrowfield service report (tickets, SLA, open problems)",
+       "Wayne Fisher",
+       "06/11/2026",
+       "Complete"
+      ],
+      [
+       "4",
+       "Direct debit file monitoring alerts (after MI-122) applied to Harrowfield's collection runs",
+       "Megan Foley",
+       "30/09/2026",
+       "Complete"
+      ],
+      [
+       "5",
+       "Knowledge session for the service desk on Harrowfield's Paylane fund codes",
+       "Wayne Fisher",
+       "13/11/2026",
+       "Complete"
+      ],
+      [
+       "6",
+       "Review of Harrowfield's 10 most frequent ticket types with their team; council self-service for user access",
+       "Charlotte Webb",
+       "11/12/2026",
+       "In progress"
+      ],
+      [
+       "7",
+       "Health check of Ratewise recovery batch configuration (after MI-127)",
+       "Ellis Grant",
+       "11/12/2026",
+       "In progress"
+      ],
+      [
+       "8",
+       "Send the MI-128 PIR on the day it is issued",
+       "Lucy Brennan",
+       "11/12/2026",
+       "Open"
+      ],
+      [
+       "9",
+       "Agree availability and SLA reporting by product for Harrowfield",
+       "Nicola Barnes",
+       "18/12/2026",
+       "Open"
+      ],
+      [
+       "10",
+       "Paylane reconciliation file timing: move delivery to 06:00",
+       "Megan Foley",
+       "15/01/2027",
+       "Open"
+      ],
+      [
+       "11",
+       "Quarterly executive review (Chief Customer Officer and Harrowfield's Director of Resources)",
+       "Jonathan Hale",
+       "22/01/2027",
+       "Open"
+      ],
+      [
+       "12",
+       "Joint review of this plan after three months",
+       "Nicola Barnes",
+       "26/02/2027",
+       "Open"
+      ]
+     ],
+     "caption": "Table 2 - Commitments (five complete)"
+    }
+   },
+   {
+    "h1": "4. How we will measure success"
+   },
+   {
+    "bullets": [
+     "No Harrowfield P1 or P2 tickets breach SLA for three consecutive months.",
+     "Ticket volume trending down towards the norm for a district council.",
+     "No new escalation above Level 1 in the next quarter.",
+     "Graham Teague's satisfaction score at the fortnightly call."
+    ]
+   },
+   {
+    "callout": "Do not include commercial or tender information in the customer copy. Pricing and the tender (BID-2463) are handled by the account team.",
+    "title": "Note for the customer version"
+   }
+  ]
+ },
+ {
+  "id": "sup-csat-commentary",
+  "type": "docx",
+  "title": "CSAT verbatims - Q3 2026",
+  "site": "support",
+  "library": "Service Reports",
+  "category": "Report",
+  "author": "P032",
+  "owner": "P032",
+  "created": "2026-10-07",
+  "modified": "2026-10-09",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Selected customer satisfaction comments for Q3 2026 with themes and actions. Note: one comment includes a resident's name and address that should have been removed.",
+  "tags": [
+   "CSAT",
+   "customer feedback",
+   "Q3 2026"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Overview"
+   },
+   {
+    "p": "Customers rate each closed ticket from 1 to 5 and can leave a comment. This note collects a selection of comments from July to September 2026, anonymised to the customer type, for the Customer Leadership Team. Average CSAT by month:"
+   },
+   {
+    "table": {
+     "sql": "SELECT month AS Month, avg_csat AS 'Average CSAT', tickets_opened AS Tickets FROM monthly_support WHERE month BETWEEN '2026-07' AND '2026-09' ORDER BY month",
+     "caption": "Table 1 - CSAT, Q3 2026"
+    }
+   },
+   {
+    "h1": "2. What customers liked"
+   },
+   {
+    "bullets": [
+     "\"Tariq stayed on the phone until the direct debit file went through. Brilliant.\" - district council, Paylane (5)",
+     "\"Clear explanation of why the report was slow and a workaround the same day.\" - metropolitan borough, Ratewise (5)",
+     "\"Proactive call about the outage before we noticed. That's what we want.\" - housing association, Keyhold (5)"
+    ]
+   },
+   {
+    "h1": "3. What customers did not like"
+   },
+   {
+    "bullets": [
+     "\"Third time this year the recovery batch has let us down. We found out from our print partner.\" - unitary authority, Ratewise (1)",
+     "\"Ticket closed while we were still waiting for the fix.\" - county council, Kindred (2)",
+     "\"Your analyst asked me to send screenshots of a resident's account again - we'd already sent them.\" - district council, Ratewise (2)",
+     "\"The resident in question, Mrs Joan Pickering at 14 Mill Lane, has now been chased for arrears twice because the arrangement didn't save. She is 84 and very distressed. Please treat this as urgent.\" - district council, Ratewise (1)",
+     "\"Support hours don't suit care teams who work weekends.\" - county council, Kindred (3)"
+    ]
+   },
+   {
+    "h1": "4. Themes and actions"
+   },
+   {
+    "table": {
+     "columns": [
+      "Theme",
+      "Action",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Finding out about failures from third parties",
+       "Batch failure alerts to customers (after MI-127)",
+       "Lucy Brennan"
+      ],
+      [
+       "Tickets closed too early",
+       "Resolution note must say how the customer can confirm the fix",
+       "Wayne Fisher"
+      ],
+      [
+       "Repeated requests for evidence",
+       "Check the ticket history before asking",
+       "Wayne Fisher"
+      ]
+     ],
+     "caption": "Table 2 - Themes"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sup-rota-dec",
+  "type": "xlsx",
+  "title": "On-call rota - December 2026",
+  "site": "support",
+  "library": "Service Desk Procedures",
+  "category": "Rota",
+  "author": "P029",
+  "owner": "P029",
+  "created": "2026-11-16",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "December 2026 on-call rota: major incident manager, engineer and executive on call each day, with the change freeze and bank holidays.",
+  "tags": [
+   "rota",
+   "on-call",
+   "December 2026"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "On-call rota for December 2026. Major incident manager on call covers 18:00-08:00 weekdays and all weekend.",
+     "Swaps: agree with the other person and tell Wayne Fisher by email; update this sheet.",
+     "P1 cover 24/7 for Enhanced contracts. Phone numbers are in Helmsman, not here."
+    ]
+   },
+   {
+    "name": "Rota",
+    "columns": [
+     "Date",
+     "Day",
+     "MIM on call",
+     "Engineer on call",
+     "Executive on call",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "2026-12-01",
+      "Tuesday",
+      "Lucy Brennan",
+      "Ravi Chandran",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-02",
+      "Wednesday",
+      "Kenneth Davison",
+      "Ravi Chandran",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-03",
+      "Thursday",
+      "Dean Parkin",
+      "Cloud Ops engineer A",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-04",
+      "Friday",
+      "Diana Baker",
+      "Cloud Ops engineer A",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-05",
+      "Saturday",
+      "Pamela Fitzgerald",
+      "Cloud Ops engineer B",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-06",
+      "Sunday",
+      "Lynn Patel",
+      "Cloud Ops engineer B",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-07",
+      "Monday",
+      "Lucy Brennan",
+      "Cloud Ops engineer C",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-08",
+      "Tuesday",
+      "Kenneth Davison",
+      "Cloud Ops engineer C",
+      "Jonathan Hale",
+      "MI-128 PIR meeting 14:00"
+     ],
+     [
+      "2026-12-09",
+      "Wednesday",
+      "Dean Parkin",
+      "Ravi Chandran",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-10",
+      "Thursday",
+      "Diana Baker",
+      "Ravi Chandran",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-11",
+      "Friday",
+      "Pamela Fitzgerald",
+      "Cloud Ops engineer A",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-12",
+      "Saturday",
+      "Lynn Patel",
+      "Cloud Ops engineer A",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-13",
+      "Sunday",
+      "Lucy Brennan",
+      "Cloud Ops engineer B",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-14",
+      "Monday",
+      "Kenneth Davison",
+      "Cloud Ops engineer B",
+      "Jonathan Hale",
+      ""
+     ],
+     [
+      "2026-12-15",
+      "Tuesday",
+      "Dean Parkin",
+      "Cloud Ops engineer C",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-16",
+      "Wednesday",
+      "Diana Baker",
+      "Cloud Ops engineer C",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-17",
+      "Thursday",
+      "Pamela Fitzgerald",
+      "Ravi Chandran",
+      "Nicola Barnes",
+      ""
+     ],
+     [
+      "2026-12-18",
+      "Friday",
+      "Lynn Patel",
+      "Ravi Chandran",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-19",
+      "Saturday",
+      "Lucy Brennan",
+      "Cloud Ops engineer A",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-20",
+      "Sunday",
+      "Kenneth Davison",
+      "Cloud Ops engineer A",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-21",
+      "Monday",
+      "Dean Parkin",
+      "Cloud Ops engineer B",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-22",
+      "Tuesday",
+      "Diana Baker",
+      "Cloud Ops engineer B",
+      "Jonathan Hale",
+      "Change freeze"
+     ],
+     [
+      "2026-12-23",
+      "Wednesday",
+      "Pamela Fitzgerald",
+      "Cloud Ops engineer C",
+      "Jonathan Hale",
+      "Change freeze"
+     ],
+     [
+      "2026-12-24",
+      "Thursday",
+      "Lynn Patel",
+      "Cloud Ops engineer C",
+      "Jonathan Hale",
+      "Change freeze"
+     ],
+     [
+      "2026-12-25",
+      "Friday",
+      "Lucy Brennan",
+      "Ravi Chandran",
+      "Jonathan Hale",
+      "Bank holiday - service desk closed; P1 cover only"
+     ],
+     [
+      "2026-12-26",
+      "Saturday",
+      "Kenneth Davison",
+      "Ravi Chandran",
+      "Jonathan Hale",
+      "Bank holiday - service desk closed; P1 cover only"
+     ],
+     [
+      "2026-12-27",
+      "Sunday",
+      "Dean Parkin",
+      "Cloud Ops engineer A",
+      "Jonathan Hale",
+      "Change freeze"
+     ],
+     [
+      "2026-12-28",
+      "Monday",
+      "Diana Baker",
+      "Cloud Ops engineer A",
+      "Jonathan Hale",
+      "Bank holiday - service desk closed; P1 cover only"
+     ],
+     [
+      "2026-12-29",
+      "Tuesday",
+      "Pamela Fitzgerald",
+      "Cloud Ops engineer B",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-30",
+      "Wednesday",
+      "Lynn Patel",
+      "Cloud Ops engineer B",
+      "Nicola Barnes",
+      "Change freeze"
+     ],
+     [
+      "2026-12-31",
+      "Thursday",
+      "Lucy Brennan",
+      "Cloud Ops engineer C",
+      "Nicola Barnes",
+      "Change freeze"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sup-mi122-customer-letter",
+  "type": "docx",
+  "title": "Customer letter: Paylane direct debit incident on 01/06/2026",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "category": "Letter",
+  "author": "P011",
+  "owner": "P011",
+  "approved_by": "P006",
+  "created": "2026-06-03",
+  "modified": "2026-06-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Letter to Paylane direct debit customers explaining the MI-122 collection run failure on 01/06/2026, impact on residents, fixes and automatic service credits.",
+  "tags": [
+   "MI-122",
+   "Paylane",
+   "direct debit",
+   "customer letter"
+  ],
+  "blocks": [
+   {
+    "p": "To: Heads of Revenues and Income, all Paylane direct debit customers"
+   },
+   {
+    "p": "Date: 16/06/2026"
+   },
+   {
+    "h1": "Paylane direct debit collection run failure, 01/06/2026 (MI-122)"
+   },
+   {
+    "p": "Dear colleague,"
+   },
+   {
+    "p": "I am writing to explain what happened to the direct debit collection run on 1 June, what we have done about it, and what happens next. I am sorry. Your residents trusted that their instalments would be collected on time, and on 1 June we let you, and them, down."
+   },
+   {
+    "h2": "What happened"
+   },
+   {
+    "p": "At 06:10 on Monday 1 June our service desk saw a pattern of calls from councils whose collection files had not been acknowledged by Bacs. The overnight file generation for 1 June instalments had failed for {{fact:sup_mi122_customers}} customers after a Paylane release the previous week changed how files were signed. The incident lasted {{sql:SELECT duration_minutes FROM major_incidents WHERE mi_id='MI-122'}} minutes until a corrected file was submitted for each customer."
+   },
+   {
+    "h2": "What it meant for residents"
+   },
+   {
+    "bullets": [
+     "Collections due on 1 June were taken on 2 or 3 June, depending on your bank's processing.",
+     "No resident was charged twice. Some residents saw the payment a day or two late.",
+     "Residents who called about late collections were told it was a technical issue and would not affect their account."
+    ]
+   },
+   {
+    "h2": "What we have done"
+   },
+   {
+    "numbered": [
+     "Corrected and resubmitted every affected file on the day.",
+     "Added automatic monitoring: the service desk is alerted if Bacs has not acknowledged a file within 2 hours.",
+     "Introduced a release freeze for Paylane in the 5 working days before the 1st and 15th of each month.",
+     "Completed a post-incident review on 14/06/2026, available on request from your Customer Success Manager."
+    ]
+   },
+   {
+    "h2": "Service credits"
+   },
+   {
+    "p": "Service credits under your SLA schedule will be applied to your next Paylane invoice automatically. You do not need to claim. Across all customers, credits total {{fact:sup_mi122_credits}}."
+   },
+   {
+    "p": "If you would like to talk this through, please contact your Customer Success Manager or me directly."
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "signature": "P011",
+    "date": "2026-06-16"
+   }
+  ]
+ },
+ {
+  "id": "sup-mi128-timeline",
+  "type": "docx",
+  "title": "MI-128 timeline - working notes (draft)",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "category": "Notes",
+  "author": "P030",
+  "owner": "P030",
+  "created": "2026-11-04",
+  "modified": "2026-11-20",
+  "version": "0.2",
+  "status": "Draft",
+  "classification": "Internal",
+  "summary": "Draft working notes for the overdue MI-128 PIR: timeline of the Frontdoor sign-in outage on 03/11/2026 (identity certificate expiry), open questions and links to earlier certificate incidents.",
+  "tags": [
+   "MI-128",
+   "timeline",
+   "PIR",
+   "certificate expiry",
+   "Frontdoor"
+  ],
+  "doc_type_label": "Working Notes",
+  "doc_control": false,
+  "blocks": [
+   {
+    "callout": "Working notes for the MI-128 PIR. Not reviewed. Times from the Teams bridge channel, StatusBeacon and Helmsman. Gaps marked ???. The PIR itself has not been started.",
+    "title": "Draft"
+   },
+   {
+    "kv": [
+     [
+      "Incident",
+      "MI-128 - {{sql:SELECT title FROM major_incidents WHERE mi_id='MI-128'}}"
+     ],
+     [
+      "Severity",
+      "{{sql:SELECT severity FROM major_incidents WHERE mi_id='MI-128'}}"
+     ],
+     [
+      "Start",
+      "{{sql:SELECT start_at FROM major_incidents WHERE mi_id='MI-128'|date}} 07:45 (first customer report)"
+     ],
+     [
+      "Duration",
+      "{{fact:sup_mi128_minutes}} minutes"
+     ],
+     [
+      "Customers affected",
+      "{{sql:SELECT customers_affected FROM major_incidents WHERE mi_id='MI-128'}}"
+     ],
+     [
+      "Incident manager",
+      "Dean Parkin (on shift); Lucy Brennan ran communications from 08:10"
+     ],
+     [
+      "PIR due",
+      "{{sql:SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'|date}} - {{sql:SELECT pir_status FROM major_incidents WHERE mi_id='MI-128'}}"
+     ],
+     [
+      "Problem record",
+      "{{sql:SELECT problem_ref FROM major_incidents WHERE mi_id='MI-128'}}"
+     ]
+    ]
+   },
+   {
+    "h1": "Timeline"
+   },
+   {
+    "table": {
+     "columns": [
+      "Time (03/11/2026)",
+      "What happened",
+      "Source"
+     ],
+     "rows": [
+      [
+       "00:00",
+       "Frontdoor identity provider signing certificate expires. No alert: not in monitoring or the inventory",
+       "Engineering, after the event"
+      ],
+      [
+       "07:31",
+       "Token validation failures start in the identity service logs as cached sessions time out",
+       "Identity service logs"
+      ],
+      [
+       "07:45",
+       "First customer report: council contact centre phones the service desk",
+       "Helmsman"
+      ],
+      [
+       "07:52",
+       "Tariq Hussain posts on the bridge: three calls in ten minutes (Westmere, Northbridge and others)",
+       "Bridge chat"
+      ],
+      [
+       "07:58",
+       "Dean Parkin (incident manager on shift) declares MI-128, Sev 1",
+       "Bridge chat"
+      ],
+      [
+       "08:04",
+       "Six more customers; every Frontdoor tenant on the shared identity service affected. Staff sign-in to Ratewise unaffected",
+       "Bridge chat"
+      ],
+      [
+       "08:10",
+       "Lucy Brennan joins and takes communications; first StatusBeacon update",
+       "Bridge chat / StatusBeacon"
+      ],
+      [
+       "08:15",
+       "Engineering (Ravi Chandran) on the bridge; no deployments since Friday",
+       "Bridge chat"
+      ],
+      [
+       "08:27",
+       "Cause found: IdP signing certificate expired at 00:00",
+       "Bridge chat"
+      ],
+      [
+       "08:33",
+       "Owen Pritchard: certificate is not on the inventory; created in 2024 outside the normal process",
+       "Bridge chat"
+      ],
+      [
+       "08:44",
+       "Emergency change approved by Nicola Barnes as CAB chair delegate",
+       "Bridge chat"
+      ],
+      [
+       "09:00",
+       "StatusBeacon update 2: cause identified, fix in progress",
+       "StatusBeacon"
+      ],
+      [
+       "09:48",
+       "New certificate deployed; sign-in works on test tenant",
+       "Bridge chat"
+      ],
+      [
+       "10:05",
+       "Two customers with their own SAML federation for staff must reimport metadata (residents unaffected)",
+       "Bridge chat"
+      ],
+      [
+       "10:30",
+       "Service restored. Incident resolved",
+       "Helmsman"
+      ],
+      [
+       "???",
+       "When was the first customer email sent? Northbridge and Harrowfield say they heard nothing until late morning",
+       "-"
+      ]
+     ],
+     "caption": "Table 1 - Timeline (draft)"
+    }
+   },
+   {
+    "h1": "Questions for the PIR"
+   },
+   {
+    "bullets": [
+     "Who owned the certificate? Frontdoor team thought Platform; Platform thought Frontdoor.",
+     "Why wasn't it in the certificate inventory? (Owen: it isn't.)",
+     "Same root cause as MI-112, MI-113, MI-114 and MI-120. Why did the actions from MI-114 not cover identity certificates?",
+     "Status of the December 2025 certificate automation proposal (never funded) and the October 2026 board action.",
+     "Customer comms: Northbridge and Harrowfield say they had no email until late morning. Check Helmsman.",
+     "Three more certificates found missing from the inventory since (Owen, 19/11); two expire in January. ",
+     "Service credits: {{sql:SELECT service_credits_gbp FROM major_incidents WHERE mi_id='MI-128'|gbp}} calculated so far."
+    ]
+   },
+   {
+    "h1": "PIR actions so far"
+   },
+   {
+    "p": "{{sql:SELECT actions_raised FROM major_incidents WHERE mi_id='MI-128'}} actions identified, {{sql:SELECT actions_open FROM major_incidents WHERE mi_id='MI-128'}} still open. List to be finalised at the PIR meeting on 08/12/2026."
+   }
+  ]
+ },
+ {
+  "id": "sup-page-major-incidents",
+  "type": "page",
+  "site": "support",
+  "news": false,
+  "title": "How we run major incidents",
+  "author": "P030",
+  "created": "2026-07-21",
+  "summary": "What happens when a service goes down, who does what, and how you can help, in two minutes.",
+  "blocks": [
+   {
+    "p": "A major incident is any unplanned problem that stops a service for residents or for more than one customer, or puts a statutory process at risk: payments failing, residents unable to sign in, or a council tax or benefits batch not running. When that happens we stop treating it as a ticket and run it as an incident."
+   },
+   {
+    "h2": "Who does what"
+   },
+   {
+    "bullets": [
+     "**Major Incident Manager** (Lucy Brennan or the on-call team leader): declares it, runs the Teams bridge, owns communication.",
+     "**Technical lead**: diagnoses and fixes. Nobody else changes anything without them.",
+     "**Communications lead**: StatusBeacon within 15 minutes, then customer updates every 30 minutes (Sev 1) or hourly (Sev 2).",
+     "**Executive on call**: customer escalations and commercial decisions."
+    ]
+   },
+   {
+    "h2": "If you spot one"
+   },
+   {
+    "p": "Call the service desk and say 'possible major incident'. Don't wait to be sure, and don't email. If customers are phoning you directly, log each contact in Helmsman against the incident so we know who has been told what."
+   },
+   {
+    "h2": "Afterwards"
+   },
+   {
+    "p": "Every major incident gets a post-incident review within 14 days, shared with affected customers. PIRs are blameless: they look for the gap in the system, not the person on call. Five incidents in two years have been caused by expired certificates, which is why the certificate inventory matters."
+   },
+   {
+    "callout": "Use Copilot to turn a bridge chat into a timeline, but check every time against Helmsman before it goes into a PIR.",
+    "title": "Tip"
+   }
+  ]
+ },
+ {
+  "id": "sup-page-change-freeze",
+  "type": "page",
+  "site": "support",
+  "news": true,
+  "title": "Christmas change freeze: 18 December to 4 January",
+  "author": "P029",
+  "created": "2026-11-26",
+  "summary": "No planned changes to customer production services from Friday 18/12/2026 to Monday 04/01/2027.",
+  "blocks": [
+   {
+    "p": "Every year we freeze changes over Christmas. Support is thinner, customers' own IT teams are on leave, and councils run important processes in early January, including the first direct debit collections and preparation for annual billing."
+   },
+   {
+    "h2": "What it means for you"
+   },
+   {
+    "bullets": [
+     "Get changes to the CAB by 10/12 if they must go in before the freeze.",
+     "Emergency changes (live incidents, security fixes) still go through the CAB emergency panel.",
+     "Project go-lives are not scheduled during the freeze. Corriemoor Paylane is being reviewed at its go/no-go on 01/12.",
+     "Certificates expiring during or just after the freeze must be renewed before 18/12. The Frontdoor certificate is booked for 05/12."
+    ]
+   },
+   {
+    "h2": "Support over Christmas"
+   },
+   {
+    "p": "The service desk closes on the bank holidays and on 1 January, with reduced hours on Christmas Eve and New Year's Eve. P1 cover continues 24/7 for Enhanced contracts. The December on-call rota is in the Service Desk Procedures library."
+   },
+   {
+    "p": "Thank you to everyone on call over the holidays."
+   }
+  ]
+ },
+ {
+  "id": "ser-pir",
+  "type": "series",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "folder": "PIRs/{{row.year}}",
+  "sql": "SELECT m.*, COALESCE(e.full_name, m.incident_manager_id) AS mim_name,\n CASE WHEN m.incident_manager_id LIKE 'P%' THEN m.incident_manager_id ELSE 'P030' END AS author_id,\n p.product_name, substr(m.start_at, 12, 5) AS start_time, substr(m.resolved_at, 12, 5) AS end_time,\n printf('%dh %02dm', m.duration_minutes / 60, m.duration_minutes % 60) AS duration_txt,\n CASE m.detected_by WHEN 'Monitoring alert' THEN 'Detected by our monitoring before customers reported it.' WHEN 'Customer report' THEN 'Detected when customers reported it: our monitoring did not alert first. This is itself a finding.' ELSE 'Detected by the service desk from a pattern of similar tickets.' END AS detection_text,\n CASE m.root_cause_category\n   WHEN 'Certificate expiry' THEN 'A certificate expired and was not renewed in time. There was no automated alert for this certificate and no clear owner.'\n   WHEN 'Change / release' THEN 'A change or release introduced a fault that was not caught in testing.'\n   WHEN 'Infrastructure (Azure)' THEN 'An Azure platform fault in UK South affected the service; failover did not complete automatically.'\n   WHEN 'Capacity' THEN 'Demand exceeded the capacity provisioned for the service at that time.'\n   WHEN 'Database' THEN 'Database contention caused requests to time out.'\n   WHEN 'Third-party service' THEN 'A third-party service the product depends on failed.'\n   ELSE 'A configuration error was made in production.' END AS cause_text,\n CASE m.root_cause_category\n   WHEN 'Certificate expiry' THEN 'Add the certificate to the inventory with a named owner; alert 60 and 30 days before expiry; fund automated discovery and renewal (see the automated certificate management proposal).'\n   WHEN 'Change / release' THEN 'Strengthen pre-release regression testing for this area; apply release freezes around customer peak dates; rehearse rollback.'\n   WHEN 'Infrastructure (Azure)' THEN 'Automate failover to UK West and test it in the next DR exercise.'\n   WHEN 'Capacity' THEN 'Set autoscaling thresholds against peak dates; schedule heavy customer runs.'\n   WHEN 'Database' THEN 'Index and query tuning; add contention alerts.'\n   WHEN 'Third-party service' THEN 'Agree incident notification terms with the supplier; add a health check and fallback.'\n   ELSE 'Peer review for production configuration changes; add a configuration drift check.' END AS prevent_text,\n CASE m.change_related WHEN 1 THEN 'Yes - the incident followed a change. The change record is linked in Helmsman.' ELSE 'No' END AS change_txt,\n CASE WHEN m.pir_completed_date > m.pir_due THEN 'Completed ' || CAST(julianday(m.pir_completed_date) - julianday(m.pir_due) AS INTEGER) || ' day(s) late.' ELSE 'Completed on time.' END AS timeliness,\n CASE WHEN m.actions_open > 0 THEN m.actions_open || ' of ' || m.actions_raised || ' actions are still open. The problem record stays open until they are closed.' ELSE 'All ' || m.actions_raised || ' actions are closed.' END AS actions_text,\n (SELECT COUNT(*) FROM major_incidents x WHERE x.root_cause_category = m.root_cause_category AND x.start_at < m.start_at) AS prior_same,\n (SELECT COUNT(*) FROM support_tickets t WHERE t.product_code = m.product_code AND t.opened_at BETWEEN m.start_at AND datetime(m.start_at, '+1 day')) AS tickets_24h, substr(m.resolved_at, 1, 10) AS created_d, substr(m.start_at,1,4) AS year FROM major_incidents m LEFT JOIN employees e ON e.employee_id = m.incident_manager_id LEFT JOIN products p ON p.product_code = m.product_code WHERE m.pir_status = 'Complete' ORDER BY m.mi_id",
+  "filename": "PIR - {{row.mi_id}} {{row.title}}",
+  "author": "{{row.author_id}}",
+  "owner": "P030",
+  "classification": "Internal",
+  "category": "Report",
+  "doc_type_label": "Post-Incident Review",
+  "tags": [
+   "PIR",
+   "major incident",
+   "{{row.root_cause_category}}",
+   "{{row.product_code}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Post-incident review - {{row.mi_id}}: {{row.title}}",
+   "summary": "PIR for {{row.mi_id}} ({{row.severity}}, {{row.start_at|date}}): {{row.title}}. Root cause {{row.root_cause_category}}; {{row.customers_affected}} customers; credits {{row.service_credits_gbp|gbp}}.",
+   "created": "{{row.created_d}}",
+   "modified": "{{row.pir_completed_date}}",
+   "version": "1.0",
+   "status": "Approved",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Major incident",
+       "{{row.mi_id}} - {{row.title}}"
+      ],
+      [
+       "Product",
+       "{{row.product_name}}"
+      ],
+      [
+       "Severity",
+       "{{row.severity}}"
+      ],
+      [
+       "Start / resolved",
+       "{{row.start_at|date}} {{row.start_time}} to {{row.resolved_at|date}} {{row.end_time}} ({{row.duration_txt}})"
+      ],
+      [
+       "Customers affected",
+       "{{row.customers_affected}}"
+      ],
+      [
+       "Service impact",
+       "{{row.service_impact}}"
+      ],
+      [
+       "Major incident manager",
+       "{{row.mim_name}}"
+      ],
+      [
+       "Problem record",
+       "{{row.problem_ref}}"
+      ],
+      [
+       "PIR due / completed",
+       "{{row.pir_due|date}} / {{row.pir_completed_date|date}}. {{row.timeliness}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "On {{row.start_at|date}} at {{row.start_time}}, {{row.title}}. The incident lasted {{row.duration_txt}} and affected {{row.customers_affected}} customers. Impact: {{row.service_impact}}. {{row.detection_text}}"
+    },
+    {
+     "h1": "2. Root cause"
+    },
+    {
+     "p": "Root cause category: **{{row.root_cause_category}}**. {{row.cause_text}} Change-related: {{row.change_txt}}"
+    },
+    {
+     "p": "There were {{row.prior_same}} earlier major incident(s) with the same root cause category (see Table 2)."
+    },
+    {
+     "h1": "3. Timeline"
+    },
+    {
+     "table": {
+      "sql": "SELECT strftime('%d/%m/%Y %H:%M', start_at) AS Time, 'Incident starts; detected by ' || lower(detected_by) AS Event FROM major_incidents WHERE mi_id='{{row.mi_id}}' UNION ALL SELECT strftime('%d/%m/%Y %H:%M', datetime(start_at, '+10 minutes')), 'Major incident declared; Teams bridge opened' FROM major_incidents WHERE mi_id='{{row.mi_id}}' UNION ALL SELECT strftime('%d/%m/%Y %H:%M', datetime(start_at, '+22 minutes')), 'StatusBeacon notice published; affected customers emailed' FROM major_incidents WHERE mi_id='{{row.mi_id}}' UNION ALL SELECT strftime('%d/%m/%Y %H:%M', datetime(start_at, '+' || (duration_minutes / 2) || ' minutes')), 'Cause identified; fix agreed by technical lead' FROM major_incidents WHERE mi_id='{{row.mi_id}}' UNION ALL SELECT strftime('%d/%m/%Y %H:%M', resolved_at), 'Service restored; incident resolved' FROM major_incidents WHERE mi_id='{{row.mi_id}}'",
+      "caption": "Table 1 - Timeline"
+     }
+    },
+    {
+     "p": "Tickets logged for this product in the 24 hours after the incident started: {{row.tickets_24h}}."
+    },
+    {
+     "h1": "4. Related incidents"
+    },
+    {
+     "table": {
+      "sql": "SELECT mi_id AS MI, strftime('%d/%m/%Y', start_at) AS Date, product_code AS Product, title AS Title, problem_ref AS Problem FROM major_incidents WHERE root_cause_category='{{row.root_cause_category}}' AND mi_id != '{{row.mi_id}}' ORDER BY start_at",
+      "caption": "Table 2 - Other major incidents with the same root cause category"
+     }
+    },
+    {
+     "h1": "5. Preventing a repeat"
+    },
+    {
+     "p": "{{row.prevent_text}}"
+    },
+    {
+     "p": "{{row.actions_text}}"
+    },
+    {
+     "h1": "6. Service credits"
+    },
+    {
+     "p": "Service credits of {{row.service_credits_gbp|gbp}} were calculated under affected customers' SLA schedules and applied to their next invoices."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ser-pir-draft",
+  "type": "series",
+  "site": "support",
+  "library": "Major Incidents & PIRs",
+  "folder": "PIRs/2026",
+  "sql": "SELECT m.*, COALESCE(e.full_name, m.incident_manager_id) AS mim_name,\n CASE WHEN m.incident_manager_id LIKE 'P%' THEN m.incident_manager_id ELSE 'P030' END AS author_id,\n p.product_name, substr(m.start_at, 12, 5) AS start_time, substr(m.resolved_at, 12, 5) AS end_time,\n printf('%dh %02dm', m.duration_minutes / 60, m.duration_minutes % 60) AS duration_txt,\n CASE m.detected_by WHEN 'Monitoring alert' THEN 'Detected by our monitoring before customers reported it.' WHEN 'Customer report' THEN 'Detected when customers reported it: our monitoring did not alert first. This is itself a finding.' ELSE 'Detected by the service desk from a pattern of similar tickets.' END AS detection_text,\n CASE m.root_cause_category\n   WHEN 'Certificate expiry' THEN 'A certificate expired and was not renewed in time. There was no automated alert for this certificate and no clear owner.'\n   WHEN 'Change / release' THEN 'A change or release introduced a fault that was not caught in testing.'\n   WHEN 'Infrastructure (Azure)' THEN 'An Azure platform fault in UK South affected the service; failover did not complete automatically.'\n   WHEN 'Capacity' THEN 'Demand exceeded the capacity provisioned for the service at that time.'\n   WHEN 'Database' THEN 'Database contention caused requests to time out.'\n   WHEN 'Third-party service' THEN 'A third-party service the product depends on failed.'\n   ELSE 'A configuration error was made in production.' END AS cause_text,\n CASE m.root_cause_category\n   WHEN 'Certificate expiry' THEN 'Add the certificate to the inventory with a named owner; alert 60 and 30 days before expiry; fund automated discovery and renewal (see the automated certificate management proposal).'\n   WHEN 'Change / release' THEN 'Strengthen pre-release regression testing for this area; apply release freezes around customer peak dates; rehearse rollback.'\n   WHEN 'Infrastructure (Azure)' THEN 'Automate failover to UK West and test it in the next DR exercise.'\n   WHEN 'Capacity' THEN 'Set autoscaling thresholds against peak dates; schedule heavy customer runs.'\n   WHEN 'Database' THEN 'Index and query tuning; add contention alerts.'\n   WHEN 'Third-party service' THEN 'Agree incident notification terms with the supplier; add a health check and fallback.'\n   ELSE 'Peer review for production configuration changes; add a configuration drift check.' END AS prevent_text,\n CASE m.change_related WHEN 1 THEN 'Yes - the incident followed a change. The change record is linked in Helmsman.' ELSE 'No' END AS change_txt,\n CASE WHEN m.pir_completed_date > m.pir_due THEN 'Completed ' || CAST(julianday(m.pir_completed_date) - julianday(m.pir_due) AS INTEGER) || ' day(s) late.' ELSE 'Completed on time.' END AS timeliness,\n CASE WHEN m.actions_open > 0 THEN m.actions_open || ' of ' || m.actions_raised || ' actions are still open. The problem record stays open until they are closed.' ELSE 'All ' || m.actions_raised || ' actions are closed.' END AS actions_text,\n (SELECT COUNT(*) FROM major_incidents x WHERE x.root_cause_category = m.root_cause_category AND x.start_at < m.start_at) AS prior_same,\n (SELECT COUNT(*) FROM support_tickets t WHERE t.product_code = m.product_code AND t.opened_at BETWEEN m.start_at AND datetime(m.start_at, '+1 day')) AS tickets_24h, substr(m.resolved_at, 1, 10) AS created_d FROM major_incidents m LEFT JOIN employees e ON e.employee_id = m.incident_manager_id LEFT JOIN products p ON p.product_code = m.product_code WHERE m.pir_status = 'Overdue' ORDER BY m.mi_id",
+  "filename": "PIR - {{row.mi_id}} {{row.title}} - DRAFT",
+  "author": "P030",
+  "owner": "P030",
+  "classification": "Internal",
+  "category": "Report",
+  "doc_type_label": "Post-Incident Review",
+  "tags": [
+   "PIR",
+   "overdue",
+   "draft",
+   "{{row.mi_id}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Post-incident review - {{row.mi_id}}: {{row.title}}",
+   "summary": "DRAFT - not started. PIR for {{row.mi_id}} was due {{row.pir_due|date}} and is overdue.",
+   "created": "{{row.created_d}}",
+   "modified": "2026-11-20",
+   "version": "0.1",
+   "status": "Draft",
+   "doc_control": false,
+   "blocks": [
+    {
+     "callout": "DRAFT - not started. This PIR was due on {{row.pir_due|date}} and is overdue. The root cause owner has not been confirmed. Working notes are in 'MI-128 timeline - working notes (draft)' in this library. The PIR meeting is booked for 08/12/2026.",
+     "title": "Status"
+    },
+    {
+     "kv": [
+      [
+       "Major incident",
+       "{{row.mi_id}} - {{row.title}}"
+      ],
+      [
+       "Severity",
+       "{{row.severity}}"
+      ],
+      [
+       "Start",
+       "{{row.start_at|date}} {{row.start_time}}"
+      ],
+      [
+       "Customers affected",
+       "{{row.customers_affected}}"
+      ],
+      [
+       "Major incident manager",
+       "{{row.mim_name}}"
+      ],
+      [
+       "Problem record",
+       "{{row.problem_ref}}"
+      ],
+      [
+       "PIR due",
+       "{{row.pir_due|date}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "[To be written]"
+    },
+    {
+     "h1": "2. Root cause"
+    },
+    {
+     "p": "[Awaiting Engineering input - certificate ownership not established]"
+    },
+    {
+     "h1": "3. Timeline"
+    },
+    {
+     "p": "[See working notes]"
+    },
+    {
+     "h1": "4. Actions"
+    },
+    {
+     "p": "[{{row.actions_raised}} actions identified so far; owners to be agreed]"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ser-escalation",
+  "type": "series",
+  "site": "support",
+  "library": "Escalations",
+  "folder": "{{row.customer_name}}",
+  "sql": "SELECT e.*, t.opened_at, t.category AS ticket_category, t.channel, t.assigned_team, t.sla_target_hours, t.resolution_hours, t.status AS ticket_status, t.known_defect_ref,\n COALESCE(o.full_name, e.owner_id) AS owner_name, COALESCE(x.full_name, 'None (Level 1)') AS sponsor_name,\n CASE WHEN e.owner_id LIKE 'P%' THEN e.owner_id ELSE 'P011' END AS author_id,\n p.product_name, c.tier, c.account_manager_id,\n CASE WHEN t.sla_met = 1 THEN 'met' WHEN t.sla_met = 0 THEN 'missed' ELSE 'not yet measured' END AS sla_txt,\n CASE e.reason\n   WHEN 'Poor communication during outage' THEN 'The customer did not receive timely or clear updates while the service was affected.'\n   WHEN 'Slow resolution' THEN 'The ticket took longer than the customer expected, or longer than its SLA, to resolve.'\n   WHEN 'Workaround not acceptable' THEN 'The workaround offered was not workable for the customer''s team.'\n   WHEN 'Repeated incidents' THEN 'The same or a similar problem has happened more than once.'\n   WHEN 'Defect blocking a statutory deadline' THEN 'A defect put a statutory deadline at risk (for example billing, benefit processing or recovery).'\n   WHEN 'Data issue affecting residents' THEN 'Incorrect or missing data affected residents directly.'\n   ELSE 'A new release changed behaviour the customer relied on.' END AS reason_text,\n CASE e.root_cause_theme\n   WHEN 'Release defect' THEN 'Add regression tests for the affected function; confirm the fix in the next release notes.'\n   WHEN 'Configuration error' THEN 'Correct the configuration; peer-review customer configuration changes for 3 months.'\n   WHEN 'Third-party interface' THEN 'Agree monitoring of the interface and a contact route with the third party.'\n   WHEN 'Infrastructure / hosting' THEN 'Cloud Operations to confirm the hosting fix and add alerting.'\n   WHEN 'Capacity during peak' THEN 'Schedule the customer''s heavy runs and review capacity before the next peak.'\n   WHEN 'Data quality' THEN 'Correct the affected records with the customer and add a validation check.'\n   ELSE 'Knowledge article and service desk briefing; check first-line triage of this ticket type.' END AS fix_text,\n CASE e.level WHEN 'Level 3 - Executive' THEN 'Executive call within 2 working days; weekly update to the customer''s chief officer until closed.'\n              WHEN 'Level 2 - Director' THEN 'Weekly call with the customer until the action plan is complete.'\n              ELSE 'Customer Success Manager calls the customer within 1 working day and agrees the plan.' END AS comms_text,\n CASE e.status WHEN 'Closed' THEN 'Closed on ' || strftime('%d/%m/%Y', e.closed_date) || ' after ' || CAST(julianday(e.closed_date) - julianday(e.raised_date) AS INTEGER) || ' days.'\n               WHEN 'Monitoring' THEN 'Actions complete; monitoring for recurrence before closure.'\n               ELSE 'Open: actions in progress.' END AS status_text, MIN(e.action_plan_due, '2026-11-30') AS mod_date\nFROM escalations e\nJOIN support_tickets t ON t.ticket_id = e.ticket_id\nLEFT JOIN employees o ON o.employee_id = e.owner_id\nLEFT JOIN employees x ON x.employee_id = e.exec_sponsor_id\nLEFT JOIN products p ON p.product_code = e.product_code\nLEFT JOIN (SELECT customer_id, MAX(tier) AS tier, MAX(account_manager_id) AS account_manager_id FROM contracts GROUP BY customer_id) c ON c.customer_id = e.customer_id\nWHERE e.raised_date >= '2025-12-01'\nORDER BY e.escalation_id",
+  "filename": "{{row.escalation_id}} - {{row.customer_name}} - action plan",
+  "author": "{{row.author_id}}",
+  "owner": "P011",
+  "classification": "Confidential",
+  "category": "Plan",
+  "doc_type_label": "Escalation Action Plan",
+  "tags": [
+   "escalation",
+   "{{row.customer_name}}",
+   "{{row.level}}",
+   "{{row.status}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Escalation action plan - {{row.escalation_id}}, {{row.customer_name}}",
+   "summary": "{{row.escalation_id}} ({{row.level}}) raised {{row.raised_date|date}} by {{row.raised_by}}: {{row.reason}} on {{row.product_name}}. Status {{row.status}}.",
+   "created": "{{row.raised_date}}",
+   "modified": "{{row.mod_date}}",
+   "version": "1.0",
+   "status": "Approved",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Escalation",
+       "{{row.escalation_id}}"
+      ],
+      [
+       "Customer",
+       "{{row.customer_name}} ({{row.tier}} account)"
+      ],
+      [
+       "Raised by",
+       "{{row.raised_by}}"
+      ],
+      [
+       "Raised",
+       "{{row.raised_date|date}}"
+      ],
+      [
+       "Level",
+       "{{row.level}}"
+      ],
+      [
+       "Owner",
+       "{{row.owner_name}}"
+      ],
+      [
+       "Executive sponsor",
+       "{{row.sponsor_name}}"
+      ],
+      [
+       "Action plan due",
+       "{{row.action_plan_due|date}}"
+      ],
+      [
+       "Status",
+       "{{row.status}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. What happened"
+    },
+    {
+     "p": "{{row.customer_name}} escalated ticket {{row.ticket_id}} ({{row.priority}}, {{row.product_name}}, category '{{row.ticket_category}}') on {{row.raised_date|date}}. Reason: **{{row.reason}}**. {{row.reason_text}}"
+    },
+    {
+     "p": "Customer impact: {{row.customer_impact}}."
+    },
+    {
+     "h1": "2. The ticket"
+    },
+    {
+     "table": {
+      "sql": "SELECT ticket_id AS Ticket, strftime('%d/%m/%Y %H:%M', opened_at) AS Opened, priority AS Priority, category AS Category, channel AS Channel, assigned_team AS Team, sla_target_hours || 'h' AS 'SLA target', COALESCE(resolution_hours || 'h', '-') AS 'Time to resolve', status AS Status, COALESCE(known_defect_ref, '-') AS Defect FROM support_tickets WHERE ticket_id='{{row.ticket_id}}'",
+      "caption": "Table 1 - Escalated ticket (Helmsman)"
+     }
+    },
+    {
+     "p": "The ticket's SLA was {{row.sla_txt}}."
+    },
+    {
+     "h1": "3. Root cause and fix"
+    },
+    {
+     "p": "Root cause theme: **{{row.root_cause_theme}}**. {{row.fix_text}}"
+    },
+    {
+     "h1": "4. Customer communication"
+    },
+    {
+     "p": "{{row.comms_text}}"
+    },
+    {
+     "h1": "5. Service credits"
+    },
+    {
+     "p": "Service credit agreed: {{row.service_credit_gbp|gbp}}."
+    },
+    {
+     "h1": "6. History with this customer"
+    },
+    {
+     "table": {
+      "sql": "SELECT escalation_id AS Escalation, strftime('%d/%m/%Y', raised_date) AS Raised, product_code AS Product, level AS Level, reason AS Reason, status AS Status FROM escalations WHERE customer_id='{{row.customer_id}}' ORDER BY raised_date",
+      "caption": "Table 2 - All escalations from this customer"
+     }
+    },
+    {
+     "h1": "7. Status"
+    },
+    {
+     "p": "{{row.status_text}}"
+    }
+   ]
+  }
+ }
+]

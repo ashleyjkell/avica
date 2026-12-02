@@ -1,0 +1,122 @@
+﻿customer_id,customer_name,tier,account_manager_id,csm_health_rag,arr_gbp,next_contract_end,tickets_12m,p1_p2_12m,sla_met_pct_12m,open_escalations,red_projects,overdue_gbp
+CUS1001,Westmere Borough Council,Strategic,P019,Amber,2877200,2027-03-01,31,1,87.1,0,0,0.0
+CUS1013,Oxendale Borough Council,Key,P019,Green,2041000,2028-08-01,22,1,95.5,0,0,175773.16
+CUS1005,Kestrel Vale District Council,Key,P019,Amber,1990400,2026-11-30,13,1,92.3,0,0,0.0
+CUS1011,Calderbrook Borough Council,Key,P019,Green,1782300,2028-04-26,11,2,81.8,0,0,144946.27
+CUS1006,Brackenfold Metropolitan Borough Council,Key,P019,Green,1603300,2028-07-01,54,6,83.0,0,0,566280.0
+CUS1090,Brantshire County Council,Key,E10207,Green,1379300,2027-04-28,60,5,86.2,0,1,0.0
+CUS1012,Penhallow District Council,Key,P019,Green,1368800,2028-01-14,12,2,72.7,0,0,118172.81
+CUS1002,Lindenshire County Council,Strategic,P019,Red,1298500,2027-11-09,54,4,90.6,0,1,0.0
+CUS1060,Grangeford Metropolitan Borough Council,Key,E10142,Green,1255600,2026-08-13,68,6,89.6,0,0,0.0
+CUS1049,Pendlebrook Metropolitan Borough Council,Key,E10271,Green,1228300,2027-10-01,70,7,91.4,0,0,251735.76
+CUS1003,Northbridge City Council,Strategic,P019,Green,1078100,2027-03-01,56,5,87.0,1,0,0.0
+CUS1044,Kingsmoor Council,Standard,E10399,Green,1060800,2028-07-23,43,5,95.2,1,0,0.0
+CUS1019,Corriemoor Council,Key,E10271,Green,1049400,2026-12-27,39,3,86.5,0,1,0.0
+CUS1089,Wexshire County Council,Standard,E10207,Green,1042400,2029-04-30,50,4,93.8,0,0,0.0
+CUS1047,London Borough of Newhallow,Key,E10271,Red,1020900,2028-03-20,30,2,86.7,0,0,0.0
+CUS1066,London Borough of Rookhaven,Key,E10399,Amber,931000,2027-09-18,33,5,97.0,1,0,0.0
+CUS1099,Alder & Ash Housing Association,Standard,P020,Green,743400,2027-12-16,31,2,77.4,0,0,0.0
+CUS1048,Oakhallow Borough Council,Standard,E10207,Green,714600,2027-12-14,24,3,95.8,0,1,0.0
+CUS1050,Ravensmere County Borough Council,Standard,E10564,Amber,677400,2027-02-19,30,4,96.7,0,0,0.0
+CUS1027,Nethercombe District Council,Standard,E10142,Green,662600,2027-07-20,38,3,91.9,1,0,137790.48
+CUS1068,Alderhaven Borough Council,Standard,E10152,Green,619100,2028-01-23,44,7,81.4,0,0,0.0
+CUS1039,Eastmarsh District Council,Standard,E10046,Green,600300,2028-01-17,20,4,90.0,0,0,0.0
+CUS1074,Glassbrook Metropolitan Borough Council,Standard,E10399,Green,584600,2029-11-22,22,3,90.5,0,0,0.0
+CUS1093,Larkhaven Housing Trust,Standard,P020,Green,580700,2028-09-06,17,1,94.1,0,0,0.0
+CUS1028,Orrisford Borough Council,Standard,E10046,Green,563900,2027-11-29,26,2,84.0,0,0,0.0
+CUS1040,Gorsemoor District Council,Standard,E10564,Green,555900,2027-11-12,30,2,83.3,0,0,169101.12
+CUS1100,Peakview Homes,Standard,P020,Amber,555200,2026-08-20,22,1,95.5,0,0,24120.0
+CUS1023,Hollinsford Metropolitan Borough Council,Key,E10211,Green,552500,2027-07-30,23,3,77.3,0,0,0.0
+CUS1032,Stannerley Metropolitan Borough Council,Standard,E10152,Green,549300,2028-10-02,18,2,83.3,0,0,0.0
+CUS1094,Moorbeck Homes,Standard,P020,Green,531800,2028-10-01,22,3,100.0,0,0,0.0
+CUS1025,Langmere Borough Council,Standard,E10142,Amber,512000,2030-06-24,20,1,90.0,0,0,0.0
+CUS1083,Redwater Borough Council,Standard,E10142,Amber,480100,2028-03-15,19,1,89.5,0,0,0.0
+CUS1061,London Borough of Heronmere,Key,E10046,Amber,478700,2026-11-13,29,1,82.8,0,0,0.0
+CUS1102,Willowmere Housing Trust,Standard,P020,Green,473400,2027-12-06,22,1,95.5,0,0,0.0
+CUS1098,Stonemere Community Homes,Standard,P020,Green,458600,2028-05-10,24,4,91.7,0,0,0.0
+CUS1115,Easterleigh Ambulance Service NHS Trust,Standard,P020,Amber,452200,2029-05-25,13,0,100.0,0,0,0.0
+CUS1103,Seaholme Housing,Key,P020,Green,451400,2026-08-15,25,4,100.0,0,0,0.0
+CUS1008,Northbridge Teaching Hospitals NHS Foundation Trust,Key,P020,Amber,448200,2027-09-12,11,1,90.9,0,0,0.0
+CUS1072,Eldermoor County Borough Council,Standard,E10564,Green,442600,2028-12-26,25,1,87.5,0,0,0.0
+CUS1075,Hawkmere Borough Council,Standard,E10152,Amber,440800,2026-09-23,21,2,90.5,0,0,0.0
+CUS1015,Fernmoor District Council,Standard,E10211,Red,439000,2028-05-12,16,2,93.8,1,0,0.0
+CUS1056,Copperdale County Borough Council,Key,E10207,Green,437000,2026-11-09,18,2,77.8,0,0,0.0
+CUS1071,Dovecombe District Council,Standard,E10564,Green,427100,2030-04-07,14,1,85.7,0,0,0.0
+CUS1108,Lindenshire Community Health NHS Trust,Standard,P020,Red,422900,2027-02-18,9,2,62.5,0,0,0.0
+CUS1043,Juniper Vale District Council,Standard,E10207,Green,420600,2026-09-28,29,1,93.1,0,0,0.0
+CUS1017,Wexcombe Borough Council,Standard,E10207,Green,420400,2027-10-03,20,2,78.9,1,0,0.0
+CUS1004,Harrowfield District Council,Key,P019,Red,415800,2027-03-31,48,11,89.4,0,0,167408.64
+CUS1107,Linkwell Housing Association,Standard,P020,Green,412300,2028-07-17,21,0,90.0,0,0,396120.0
+CUS1113,Stannerley Teaching Hospitals NHS Trust,Key,P020,Green,412000,2028-11-15,11,0,90.9,0,0,197303.04
+CUS1105,Orchardway Housing,Standard,P020,Green,408300,2028-12-18,19,1,89.5,0,0,93420.0
+CUS1007,Greywater Housing Group,Key,P020,Green,405100,2026-09-06,13,1,84.6,0,0,0.0
+CUS1097,Kingfisher Vale Housing,Standard,P020,Green,379900,2031-01-11,14,1,85.7,0,0,0.0
+CUS1077,Lanterndale Council,Standard,E10207,Green,379100,2027-12-23,23,4,100.0,0,0,0.0
+CUS1064,Merriton Council,Key,E10046,Red,377300,2026-12-13,21,0,100.0,0,0,82440.0
+CUS1058,Easterleigh Borough Council,Standard,E10207,Green,361100,2028-11-04,16,2,86.7,0,0,0.0
+CUS1026,Millhaven Council,Key,E10152,Green,360200,2028-03-20,37,5,91.7,0,0,0.0
+CUS1106,Heathermoor Homes,Standard,P020,Green,356300,2028-01-19,21,2,90.5,0,0,0.0
+CUS1036,Wilderby District Council,Standard,E10271,Amber,348900,2028-12-25,18,2,100.0,0,0,0.0
+CUS1091,Fernshire County Council,Key,E10046,Green,344400,2028-10-26,22,1,86.4,0,0,0.0
+CUS1024,Kelderby District Council,Standard,E10399,Green,343800,2028-11-02,8,0,75.0,0,0,113225.04
+CUS1062,Kilnworth Borough Council,Standard,E10564,Amber,340000,2028-02-26,15,0,73.3,0,0,113280.0
+CUS1076,Ivyhallow District Council,Key,E10211,Green,336700,2028-03-24,18,1,72.2,0,0,0.0
+CUS1021,Elmsworth Borough Council,Standard,E10207,Amber,331500,2027-12-24,7,1,100.0,0,0,0.0
+CUS1054,Wychmere Council,Key,E10142,Amber,329100,2026-08-06,27,2,77.8,0,0,259333.92
+CUS1109,Westmere and Kelderby Hospitals NHS Trust,Key,P020,Red,317400,2028-05-17,9,1,100.0,0,0,0.0
+CUS1092,Brightwater Homes,Standard,P020,Green,317100,2029-08-20,8,2,75.0,0,0,0.0
+CUS1065,Netherfold Council,Standard,E10399,Green,308700,2028-07-05,21,2,100.0,0,0,172680.0
+CUS1081,Pinemoor Borough Council,Standard,E10207,Amber,307000,2028-03-21,9,1,100.0,0,0,65910.0
+CUS1063,Lowmarsh District Council,Standard,E10142,Green,303300,2027-09-07,17,1,88.2,0,0,22576.5
+CUS1052,Thornmere Borough Council,Standard,E10142,Green,300400,2026-08-06,26,1,92.0,1,0,0.0
+CUS1112,Highfold and Grangeford NHS Foundation Trust,Standard,P020,Green,298600,2030-09-26,4,1,100.0,0,0,0.0
+CUS1095,Harbourline Housing,Standard,P020,Green,294600,2029-03-06,11,1,90.9,0,0,0.0
+CUS1069,Bramblemoor District Council,Key,E10399,Green,289400,2027-06-19,9,1,100.0,0,1,0.0
+CUS1111,Corriemoor Hospitals NHS Foundation Trust,Standard,P020,Green,286100,2032-02-19,10,1,80.0,0,0,0.0
+CUS1022,Foxhollow District Council,Standard,E10046,Red,281400,2027-07-28,15,2,100.0,0,0,17340.0
+CUS1116,Millhaven Community and Mental Health NHS Trust,Key,P020,Green,276900,2029-11-21,7,0,85.7,0,0,0.0
+CUS1104,Valewood Homes,Standard,P020,Green,269600,2032-05-31,8,1,87.5,0,0,0.0
+CUS1009,Office for Licensing Standards,Key,P020,Green,261700,2029-03-20,14,1,92.9,0,0,51930.0
+CUS1014,Ashcombe District Council,Standard,E10399,Green,257200,2028-06-25,11,2,90.9,0,0,84202.56
+CUS1033,Tarnside District Council,Standard,E10564,Green,245000,2028-09-23,10,3,88.9,0,0,0.0
+CUS1030,Quenbury District Council,Standard,E10564,Green,244500,2028-12-30,4,0,75.0,0,0,0.0
+CUS1067,Sedgemere District Council,Standard,E10211,Green,243200,2030-06-21,6,1,83.3,0,0,0.0
+CUS1029,Pelham Vale District Council,Standard,E10271,Green,240900,2027-08-09,8,0,100.0,0,0,55398.06
+CUS1046,Moorbeck District Council,Standard,E10211,Amber,233300,2027-09-15,13,2,92.3,0,0,0.0
+CUS1087,Wolfstead Borough Council,Standard,E10046,Green,229000,2028-10-16,14,1,100.0,0,0,0.0
+CUS1086,Underbeck District Council,Standard,E10046,Green,221900,2026-12-26,16,2,93.8,0,0,0.0
+CUS1070,Cresswater Council,Key,E10564,Amber,219200,2029-03-23,25,1,95.8,0,0,0.0
+CUS1037,Yardleigh Borough Council,Standard,E10207,Green,217500,2030-05-24,19,3,84.2,0,0,0.0
+CUS1035,Vennick Council,Standard,E10564,Green,214200,2027-09-19,21,0,94.7,0,0,0.0
+CUS1042,Ironmere Borough Council,Standard,E10152,Amber,212400,2028-07-23,16,2,93.3,0,0,0.0
+CUS1041,Highfold Metropolitan Borough Council,Key,E10211,Green,200600,2027-10-23,20,0,100.0,0,0,0.0
+CUS1059,Fallowmere District Council,Standard,E10399,Green,199500,2027-10-23,10,0,90.0,0,0,0.0
+CUS1101,Riverbend Housing Group,Key,P020,Amber,191600,2026-09-21,5,1,80.0,0,0,0.0
+CUS1084,London Borough of Stonemere,Key,E10211,Green,191400,2029-12-04,15,2,92.9,0,0,0.0
+CUS1114,Wychmere Healthcare NHS Trust,Standard,P020,Green,190700,2031-09-28,0,0,,0,0,0.0
+CUS1096,Northlight Homes,Standard,P020,Green,190600,2030-01-01,8,0,75.0,0,0,0.0
+CUS1110,Marlowe Vale Mental Health NHS Foundation Trust,Standard,P020,Green,178400,2029-11-27,6,0,83.3,0,0,214080.0
+CUS1053,Upperfold District Council,Standard,E10046,Green,177800,2030-03-14,15,1,86.7,0,0,0.0
+CUS1079,Nightingale Vale District Council,Standard,E10142,Green,171800,2031-02-17,1,0,100.0,0,0,0.0
+CUS1010,Saltmarsh District Council,Standard,P019,Amber,171600,2026-03-31,24,4,79.2,0,0,0.0
+CUS1073,Fenmere District Council,Standard,E10142,Green,169200,2027-07-06,8,1,100.0,0,0,0.0
+CUS1051,Silverbeck District Council,Standard,E10399,Green,161400,2030-09-14,4,0,100.0,0,0,0.0
+CUS1038,Amberleigh Council,Standard,E10152,Green,158300,2029-08-05,16,1,100.0,0,0,0.0
+CUS1117,National Grants Agency,Key,P020,Amber,155900,2028-09-29,10,1,90.0,0,0,0.0
+CUS1045,Larkhaven District Council,Standard,E10271,Green,150300,2027-10-30,14,2,85.7,0,0,0.0
+CUS1034,Ulverdale Borough Council,Standard,E10399,Amber,149400,2028-12-07,7,1,85.7,0,0,0.0
+CUS1055,London Borough of Brightwater,Standard,E10271,Green,112800,2032-09-16,10,1,80.0,0,0,135360.0
+CUS1082,Quarrymere Metropolitan Borough Council,Key,E10046,Green,110600,2029-03-25,6,0,83.3,0,0,0.0
+CUS1085,Tidewell District Council,Standard,E10152,Green,102000,2031-10-03,4,1,75.0,0,0,0.0
+CUS1118,Coastal Assets Agency,Standard,P020,Green,99800,2028-08-30,2,0,100.0,0,0,0.0
+CUS1120,Charitable Trusts Registry,Standard,P020,Amber,95500,2027-02-18,4,0,100.0,0,0,0.0
+CUS1078,Mossmere District Council,Key,E10211,Green,90400,2027-10-16,7,0,85.7,0,0,0.0
+CUS1119,Public Lending Commission,Standard,P020,Green,89100,2027-11-03,8,0,100.0,0,0,110982.96
+CUS1020,Dunmere District Council,Key,E10046,Amber,88200,2030-04-05,13,3,100.0,0,0,0.0
+CUS1080,Otterhallow Council,Standard,E10207,Green,87300,2030-10-16,7,1,100.0,0,0,0.0
+CUS1016,Marlowe Vale District Council,Standard,E10271,Green,87000,2032-04-10,8,1,85.7,0,0,0.0
+CUS1057,Draycombe District Council,Standard,E10142,Green,86800,2028-10-14,3,0,100.0,0,0,0.0
+CUS1018,Thistlebury District Council,Key,E10152,Green,66700,2029-08-22,3,0,100.0,0,0,0.0
+CUS1121,Inland Waters Licensing Authority,Standard,P020,Green,64900,2028-05-08,6,2,100.0,0,0,0.0
+CUS1031,Radleigh Borough Council,Standard,E10152,Green,63600,2027-03-08,2,0,100.0,0,0,0.0
+CUS1088,Yewmere District Council,Standard,E10271,Amber,59500,2029-09-03,4,0,100.0,0,0,0.0

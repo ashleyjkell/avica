@@ -1,0 +1,641 @@
+﻿employee_id,full_name,department,job_title,manager_id,location,start_date,email,contract_type,fte,grade,salary_gbp,status,probation_end,probation_status,probation_review_date,rating_2026
+P001,Rebecca Thorne,exec,Chief Executive Officer,,London,2019-01-07,rebecca.thorne@avica-publictech.co.uk,Permanent,0.6,L1 Executive,210500,Active,2019-07-08,Passed,2019-07-05,Meets
+P002,Anand Mistry,finance,Chief Financial Officer,P001,London,2024-07-01,anand.mistry@avica-publictech.co.uk,Permanent,1.0,L1 Executive,217750,Active,2024-12-30,Passed,2024-12-29,Meets
+P003,Fiona Gallagher,bids,Chief Revenue Officer,P001,London,2020-03-02,fiona.gallagher@avica-publictech.co.uk,Permanent,1.0,L1 Executive,186750,Active,2020-08-31,Passed,2020-08-25,Meets
+P004,Marcus Adeyemi,product,Chief Product & Technology Officer,P001,Bristol,2021-09-13,marcus.adeyemi@avica-publictech.co.uk,Permanent,0.6,L1 Executive,195750,Active,2022-03-14,Passed,2022-03-09,Exceeds
+P005,Claire Donnelly,people,Chief People Officer,P001,London,2022-05-16,claire.donnelly@avica-publictech.co.uk,Permanent,1.0,L1 Executive,187000,Active,2022-11-14,Passed,2022-11-10,Partially meets
+P006,Jonathan Hale,support,Chief Customer Officer,P001,Altrincham,2022-10-03,jonathan.hale@avica-publictech.co.uk,Permanent,1.0,L1 Executive,187000,Active,2023-04-03,Passed,2023-03-28,Partially meets
+P007,Priya Raman,exec,Chief of Staff,P001,London,2023-02-06,priya.raman@avica-publictech.co.uk,Permanent,1.0,L1 Executive,220500,Active,2023-08-07,Passed,2023-08-02,Meets
+P008,Edward Langford,trust,General Counsel & Company Secretary,P001,London,2018-04-09,edward.langford@avica-publictech.co.uk,Permanent,0.8,L2 Director,144250,Active,2018-10-08,Passed,2018-10-07,Meets
+P009,Sinead Moran,hub,Head of Internal Communications,P007,London,2021-06-14,sinead.moran@avica-publictech.co.uk,Permanent,1.0,L3 Head of,99000,Active,2021-12-13,Passed,2021-12-05,Exceeds
+P010,Gareth Llewellyn,delivery,Director of Implementation Services,P006,Bristol,2017-08-21,gareth.llewellyn@avica-publictech.co.uk,Permanent,1.0,L2 Director,137750,Active,2018-02-19,Passed,2018-02-18,Exceeds
+P011,Nicola Barnes,support,Director of Customer Support,P006,Altrincham,2016-01-11,nicola.barnes@avica-publictech.co.uk,Permanent,1.0,L2 Director,128500,Active,2016-07-11,Passed,2016-07-03,Partially meets
+P012,David Okonjo,managed,"Managing Director, Managed Services",P001,Leeds,2019-05-07,david.okonjo@avica-publictech.co.uk,Permanent,1.0,L2 Director,154250,Active,2019-11-05,Passed,2019-10-31,Meets
+P013,Tomasz Nowak,trust,Chief Information Security Officer,P004,Belfast,2020-11-02,tomasz.nowak@avica-publictech.co.uk,Permanent,1.0,L1 Executive,168000,Active,2021-05-03,Passed,2021-05-03,Meets
+P014,Helen Pryce,finance,Financial Controller,P002,London,2018-09-03,helen.pryce@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2019-03-04,Passed,2019-02-28,Partially meets
+P015,Oliver Bratt,finance,Commercial Finance Manager,P002,London,2023-04-17,oliver.bratt@avica-publictech.co.uk,Permanent,0.8,L4 Manager,64000,Active,2023-10-16,Passed,2023-10-07,Meets
+P016,Jade Whitfield,finance,Billing & Credit Control Lead,P014,Leeds,2022-02-21,jade.whitfield@avica-publictech.co.uk,Permanent,1.0,L4 Manager,72500,Active,2022-08-22,Passed,2022-08-19,Partially meets
+P017,Kathryn Shaw,bids,Head of Bids & Proposals,P003,Bristol,2019-10-14,kathryn.shaw@avica-publictech.co.uk,Permanent,1.0,L3 Head of,87000,Active,2020-04-13,Passed,2020-04-10,Partially meets
+P018,Samir Haddad,bids,Bid Manager,P017,Bristol,2023-08-29,samir.haddad@avica-publictech.co.uk,Permanent,1.0,L4 Manager,69000,Active,2024-02-27,Passed,2024-02-23,Meets
+P019,Laura Kendrick,bids,"Strategic Account Director, Local Government",P003,Leeds,2018-03-12,laura.kendrick@avica-publictech.co.uk,Permanent,0.6,L3 Head of,93750,Active,2018-09-10,Passed,2018-09-01,Exceeds
+P020,Callum Reid,bids,"Account Director, Health, Housing & Central Government",P003,London,2021-01-18,callum.reid@avica-publictech.co.uk,Permanent,1.0,L3 Head of,96250,Active,2021-07-19,Passed,2021-07-17,Meets
+P021,Megan Foley,product,"Head of Product, Revenues & Payments",P004,Bristol,2019-07-01,megan.foley@avica-publictech.co.uk,Permanent,1.0,L3 Head of,87250,Active,2019-12-30,Passed,2019-12-26,Meets
+P022,Ravi Chandran,product,Head of Engineering,P004,Belfast,2020-02-10,ravi.chandran@avica-publictech.co.uk,Permanent,0.8,L3 Head of,95000,Active,2020-08-10,Passed,2020-08-01,Meets
+P023,Ellis Grant,product,"Product Manager, Ratewise",P021,Bristol,2024-01-08,ellis.grant@avica-publictech.co.uk,Permanent,0.8,L4 Manager,60750,Active,2024-07-08,Passed,2024-06-29,Meets
+P024,Hannah Kowalski,product,AI & Innovation Lead (Lighthouse Lab),P004,Bristol,2023-05-15,hannah.kowalski@avica-publictech.co.uk,Permanent,1.0,L4 Manager,70500,Active,2023-11-13,Passed,2023-11-11,Meets
+P025,Simon Ashworth,delivery,Head of PMO,P010,Bristol,2018-11-05,simon.ashworth@avica-publictech.co.uk,Permanent,1.0,L3 Head of,86250,Active,2019-05-06,Passed,2019-05-02,Meets
+P026,Amara Nwosu,delivery,Senior Project Manager,P025,Home-based (Nottingham),2022-06-06,amara.nwosu@avica-publictech.co.uk,Permanent,1.0,L4 Manager,57000,Active,2022-12-05,Passed,2022-12-03,Meets
+P027,Stuart Mackay,delivery,Data Migration Lead,P010,Altrincham,2017-03-20,stuart.mackay@avica-publictech.co.uk,Permanent,1.0,L4 Manager,76250,Active,2017-09-18,Passed,2017-09-14,Meets
+P028,Bethan Hughes,delivery,Implementation Consultant (Revenues & Benefits),P025,Home-based (Cardiff),2021-09-27,bethan.hughes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40250,Active,2022-03-28,Passed,2022-03-19,Exceeds
+P029,Wayne Fisher,support,Service Desk Manager,P011,Altrincham,2015-04-13,wayne.fisher@avica-publictech.co.uk,Fixed term,1.0,L4 Manager,57250,Active,2015-10-12,Passed,2015-10-10,Meets
+P030,Lucy Brennan,support,Major Incident Manager,P011,Altrincham,2020-08-10,lucy.brennan@avica-publictech.co.uk,Permanent,0.6,L4 Manager,64500,Active,2021-02-08,Passed,2021-02-08,Meets
+P031,Tariq Hussain,support,Customer Support Analyst,P029,Altrincham,2025-03-03,tariq.hussain@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,31250,Active,2025-09-01,Passed,2025-08-27,Meets
+P032,Charlotte Webb,support,Customer Success Manager,P011,Leeds,2021-11-15,charlotte.webb@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66750,Active,2022-05-16,Passed,2022-05-14,Meets
+P033,Andrea Clarke,managed,"Operations Director, Revenues & Benefits Processing",P012,Leeds,2019-06-03,andrea.clarke@avica-publictech.co.uk,Permanent,0.8,L2 Director,122250,Active,2019-12-02,Passed,2019-11-30,Meets
+P034,Kerry Dawson,managed,Processing Team Leader (Benefits),P033,Leeds,2020-01-20,kerry.dawson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,65750,Active,2020-07-20,Passed,2020-07-17,Meets
+P035,Imran Sheikh,managed,"Quality & Compliance Manager, Managed Services",P033,Leeds,2021-04-26,imran.sheikh@avica-publictech.co.uk,Permanent,1.0,L4 Manager,61750,Active,2021-10-25,Passed,2021-10-17,Meets
+P036,Natalie Vaughan,trust,Data Protection Officer,P008,London,2021-02-01,natalie.vaughan@avica-publictech.co.uk,Permanent,0.8,L4 Manager,71750,Active,2021-08-02,Passed,2021-07-26,Partially meets
+P037,Owen Pritchard,trust,Information Security Manager,P013,Belfast,2019-09-09,owen.pritchard@avica-publictech.co.uk,Permanent,1.0,L4 Manager,56000,Active,2020-03-09,Passed,2020-03-06,Partially meets
+P038,Grace Mensah,trust,Commercial Contracts Manager,P008,London,2022-09-12,grace.mensah@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60250,Active,2023-03-13,Passed,2023-03-09,Meets
+P039,Rachel Forsyth,people,Head of People Operations,P005,Leeds,2020-07-06,rachel.forsyth@avica-publictech.co.uk,Permanent,1.0,L3 Head of,96250,Active,2021-01-04,Passed,2020-12-29,Meets
+P040,Joel Ferreira,people,HR Business Partner,P039,Altrincham,2023-10-02,joel.ferreira@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,57250,Active,2024-04-01,Passed,2024-03-23,Meets
+P041,Hollie Marsh,people,Talent Acquisition Partner,P039,Leeds,2024-04-15,hollie.marsh@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,51500,Active,2024-10-14,Passed,2024-10-05,Meets
+P042,Yvonne Achebe,exec,Executive Assistant to the CEO,P007,London,2019-03-04,yvonne.achebe@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29500,Active,2019-09-02,Passed,2019-08-25,Meets
+P043,Liam O'Connor,finance,Finance Assistant (Purchase Ledger & Expenses),P014,London,2025-06-23,liam.oconnor@avica-publictech.co.uk,Permanent,0.6,L7 Associate,30250,Active,2025-12-22,Passed,2025-12-14,Meets
+P044,Margaret Ellison,exec,Chair of the Board (non-executive),,Board member (non-executive),2024-05-01,margaret.ellison@avica-publictech.co.uk,Non-executive,1.0,Non-executive,70000,Active,2024-10-30,Passed,2024-10-23,Not rated
+P045,Zoe Harcourt,product,"Head of Product, Housing & Care",P004,Altrincham,2020-05-11,zoe.harcourt@avica-publictech.co.uk,Permanent,1.0,L3 Head of,87250,Active,2020-11-09,Passed,2020-11-09,Meets
+E10046,Nathan Edwards,bids,"Account Manager, Local Government",P019,Bristol,2020-09-24,nathan.edwards@avica-publictech.co.uk,Permanent,1.0,L4 Manager,70000,Active,2021-03-25,Passed,2021-03-25,Meets
+E10047,Nicole Faulkner,product,Product Owner,P045,Bristol,2020-12-23,nicole.faulkner@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2021-06-23,Passed,2021-06-21,Meets
+E10048,Glen Parkes,support,Support Team Leader,P011,Home-based,2021-02-12,glen.parkes@avica-publictech.co.uk,Permanent,1.0,L4 Manager,71500,Active,2021-08-13,Passed,2021-08-13,Meets
+E10049,Tracey Pearson,product,Data Scientist,P024,Belfast,2020-09-09,tracey.pearson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,70000,Active,2021-03-10,Passed,2021-03-10,Meets
+E10050,Lindsey Roberts,support,Customer Support Analyst,P029,Altrincham,2020-07-15,lindsey.roberts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2021-01-13,Passed,2021-01-09,Meets
+E10051,Rita Thompson,product,Senior Software Engineer,P022,Belfast,2025-11-28,rita.thompson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,45250,Active,2026-05-29,Passed,2026-05-26,Exceeds
+E10052,Iain Rees,people,Reward Analyst,P039,Leeds,2026-08-17,iain.rees@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,32500,Active,2027-02-15,In probation,,Too new to rate
+E10053,Mohamed Cooper,product,Site Reliability Engineer,P022,Bristol,2017-12-25,mohamed.cooper@avica-publictech.co.uk,Fixed term,0.6,L6 Specialist,44250,Active,2018-06-25,Passed,2018-06-25,Meets
+E10054,Shaun O'Sullivan,support,Knowledge Manager,P011,Altrincham,2024-09-01,shaun.osullivan@avica-publictech.co.uk,Permanent,1.0,L4 Manager,58000,Active,2025-03-02,Passed,2025-03-02,Meets
+E10055,Rosemary Jones,managed,Benefits Processor,P034,Home-based,2026-06-08,rosemary.jones@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2026-12-07,In probation,,Too new to rate
+E10056,Gary Day,people,Recruitment Coordinator,P039,London,2025-09-17,gary.day@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35750,Active,2026-03-18,Passed,2026-03-10,Meets
+E10057,Hilary Hall,product,Data Scientist,P024,Bristol,2014-03-09,hilary.hall@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,68750,Active,2014-09-07,Passed,2014-09-03,Meets
+E10058,Tom White,delivery,Project Coordinator,P025,Bristol,2011-11-08,tom.white@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30750,Active,2012-05-08,Passed,2012-05-03,Meets
+E10059,Diane Lewis,managed,Council Tax Processor,P033,Leeds,2022-02-04,diane.lewis@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2022-08-05,Passed,2022-08-04,Partially meets
+E10060,Leanne Mason,product,QA Engineer,P022,Belfast,2025-10-14,leanne.mason@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,48750,Active,2026-04-14,Passed,2026-04-09,Exceeds
+E10061,Anne Begum,managed,Contact Centre Adviser,P033,Home-based,2014-09-26,anne.begum@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25750,Active,2015-03-27,Passed,2015-03-27,Partially meets
+E10062,Marie Todd,support,Product Support Specialist (Ratewise),P011,Altrincham,2025-12-23,marie.todd@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38500,Active,2026-06-23,Passed,2026-06-16,Partially meets
+E10063,Jake Brady,delivery,Solution Architect,P010,Home-based,2017-01-08,jake.brady@avica-publictech.co.uk,Permanent,1.0,L4 Manager,78750,Active,2017-07-09,Passed,2017-07-07,Meets
+E10064,Elliot Jones,managed,Contact Centre Adviser,P033,Leeds,2018-09-06,elliot.jones@avica-publictech.co.uk,Permanent,1.0,L7 Associate,23750,Active,2019-03-07,Passed,2019-03-03,Meets
+E10065,Timothy Bell,managed,Council Tax Processor,P033,Leeds,2023-12-24,timothy.bell@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2024-06-23,Passed,2024-06-21,Partially meets
+E10066,Trevor Roberts,delivery,Project Manager,P025,Home-based,2017-05-03,trevor.roberts@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60500,Active,2017-11-01,Passed,2017-11-01,Meets
+E10067,Duncan Morley,managed,Quality Checker,P035,Leeds,2026-08-26,duncan.morley@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28750,Active,2027-02-24,In probation,,Too new to rate
+E10068,Stephen Joyce,bids,Pre-sales Consultant,P003,Bristol,2026-11-18,stephen.joyce@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46000,Active,2027-05-19,In probation,,Too new to rate
+E10069,Dennis Thomson,product,QA Engineer,P022,Belfast,2025-07-13,dennis.thomson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55500,Active,2026-01-11,Passed,2026-01-09,Meets
+E10070,Abbie Phillips,delivery,Project Coordinator,P025,Bristol,2018-04-25,abbie.phillips@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,34000,Active,2018-10-24,Passed,2018-10-22,Meets
+E10071,Bethan Mitchell,managed,Benefits Processor,P034,Leeds,2026-11-06,bethan.mitchell@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28250,Active,2027-05-07,In probation,,Too new to rate
+E10072,Ian Hutchinson,people,L&D Specialist,P039,London,2022-06-16,ian.hutchinson@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,43250,Active,2022-12-15,Passed,2022-12-08,Partially meets
+E10073,Marion Stephenson,managed,Benefits Processor,P034,Home-based,2019-02-09,marion.stephenson@avica-publictech.co.uk,Permanent,0.8,L7 Associate,25250,Active,2019-08-10,Passed,2019-08-06,Partially meets
+E10074,Michelle Shah,support,Customer Support Analyst,P029,Altrincham,2016-08-17,michelle.shah@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35500,Active,2017-02-15,Passed,2017-02-14,Meets
+E10075,Annette Ball,product,Product Owner,P045,Belfast,2022-02-24,annette.ball@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,35750,Active,2022-08-25,Passed,2022-08-19,Meets
+E10076,Shannon Walker,managed,Benefits Processor,P034,Home-based,2014-05-11,shannon.walker@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28750,Active,2014-11-09,Passed,2014-11-05,Meets
+E10077,Trevor Roberts,product,Senior Software Engineer,P022,Belfast,2026-04-12,trevor.roberts@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,56000,Active,2026-10-11,Extended,2026-10-05,Too new to rate
+E10078,Sylvia Wong,managed,Senior Benefits Processor,P034,Leeds,2025-10-20,sylvia.wong@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,27250,Active,2026-04-20,Passed,2026-04-13,Meets
+E10079,Owen Donnelly,delivery,Solution Architect,P010,Bristol,2021-09-29,owen.donnelly@avica-publictech.co.uk,Permanent,1.0,L4 Manager,84000,Active,2022-03-30,Passed,2022-03-22,Partially meets
+E10080,Craig Parsons,bids,Pre-sales Consultant,P003,Bristol,2026-05-01,craig.parsons@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50500,Active,2026-10-30,Extended,2026-10-28,Too new to rate
+E10081,Jordan Jennings,product,Cloud Engineer,P022,Bristol,2025-04-23,jordan.jennings@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45500,Active,2025-10-22,Passed,2025-10-21,Meets
+E10082,Craig Day,support,Product Support Specialist (Paylane),P011,Altrincham,2018-09-05,craig.day@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35500,Active,2019-03-06,Passed,2019-03-01,Meets
+E10083,Charlotte White,managed,Benefits Processor,P034,Leeds,2017-11-15,charlotte.white@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27500,Active,2018-05-16,Passed,2018-05-13,Exceeds
+E10084,Sean Middleton,product,Release Manager,P022,Belfast,2018-07-13,sean.middleton@avica-publictech.co.uk,Permanent,1.0,L4 Manager,65500,Active,2019-01-11,Passed,2019-01-10,Meets
+E10085,Kimberley Watts,bids,Pre-sales Consultant,P003,London,2017-10-07,kimberley.watts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41000,Active,2018-04-07,Passed,2018-04-07,Partially meets
+E10086,Rachael Perry,managed,Benefits Processor,P034,Leeds,2020-02-07,rachael.perry@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28250,Active,2020-08-07,Passed,2020-08-06,Meets
+E10087,Andrew Bowen,support,Customer Support Analyst,P029,Altrincham,2026-05-28,andrew.bowen@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2026-11-26,Passed,2026-11-26,Too new to rate
+E10088,Eileen Kay,managed,Benefits Processor,P034,Leeds,2013-04-20,eileen.kay@avica-publictech.co.uk,Permanent,0.8,L7 Associate,28750,Active,2013-10-19,Passed,2013-10-12,Exceeds
+E10089,Ben Berry,managed,Senior Benefits Processor,P034,Leeds,2024-12-18,ben.berry@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25750,Active,2025-06-18,Passed,2025-06-15,Meets
+E10090,Naomi Ellis,delivery,Implementation Consultant,P010,Bristol,2012-06-11,naomi.ellis@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48750,Active,2012-12-10,Passed,2012-12-09,Meets
+E10091,Gavin Stewart,managed,Benefits Processor,P034,Leeds,2023-08-11,gavin.stewart@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25000,Active,2024-02-09,Passed,2024-02-06,Meets
+E10092,Richard Holmes,product,Software Engineer,P022,Home-based,2011-05-03,richard.holmes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,54500,Active,2011-11-01,Passed,2011-10-30,Exceeds
+E10093,Jeffrey Carter,product,QA Engineer,P022,Belfast,2011-11-09,jeffrey.carter@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47750,Active,2012-05-09,Passed,2012-05-09,Exceeds
+E10094,Katherine Phillips,support,Customer Support Analyst,P029,Home-based,2011-05-29,katherine.phillips@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37250,Active,2011-11-27,Passed,2011-11-22,Meets
+E10095,Margaret Nixon,hub,Content Designer,P009,Bristol,2016-10-25,margaret.nixon@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43750,Active,2017-04-25,Passed,2017-04-22,Meets
+E10096,Arthur Powell,product,Software Engineer,P022,Belfast,2015-03-19,arthur.powell@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,48000,Active,2015-09-17,Passed,2015-09-16,Exceeds
+E10097,Marc Hughes,bids,Bid Coordinator,P017,Leeds,2021-04-28,marc.hughes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2021-10-27,Passed,2021-10-20,Meets
+E10098,Joanna Griffiths,product,Senior Software Engineer,P022,Bristol,2025-11-04,joanna.griffiths@avica-publictech.co.uk,Fixed term,1.0,L5 Senior specialist,52000,Active,2026-05-05,Passed,2026-05-04,Exceeds
+E10099,Joyce Chadwick,managed,Council Tax Processor,P033,Leeds,2011-09-02,joyce.chadwick@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25000,Active,2012-03-02,Passed,2012-02-23,Meets
+E10100,Kieran Gregory,managed,Council Tax Processor,P033,Leeds,2020-09-06,kieran.gregory@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25000,Active,2021-03-07,Passed,2021-03-05,Exceeds
+E10101,Suzanne Murphy,support,Senior Support Analyst,P029,Altrincham,2026-10-01,suzanne.murphy@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,52000,Active,2027-04-01,In probation,,Too new to rate
+E10102,Howard Bennett,managed,Quality Checker,P035,Leeds,2020-10-21,howard.bennett@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28250,Active,2021-04-21,Passed,2021-04-21,Meets
+E10103,Henry Williams,delivery,Implementation Consultant,P010,Bristol,2022-10-26,henry.williams@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48500,Active,2023-04-26,Passed,2023-04-24,Exceeds
+E10104,Louis Smith,managed,Benefits Processor,P034,Leeds,2010-02-15,louis.smith@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27750,Active,2010-08-16,Passed,2010-08-16,Meets
+E10105,Victor Byrne,delivery,Data Migration Consultant,P027,Leeds,2026-07-23,victor.byrne@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44500,Active,2027-01-21,In probation,,Too new to rate
+E10106,Grace Rogers,product,Software Engineer,P022,Bristol,2020-02-14,grace.rogers@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47750,Active,2020-08-14,Passed,2020-08-11,Meets
+E10107,Daniel Elliott,support,Customer Support Analyst,P029,Altrincham,2021-04-04,daniel.elliott@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33750,Active,2021-10-03,Passed,2021-09-29,Exceeds
+E10108,Max Fitzgerald,bids,Pre-sales Consultant,P003,Home-based,2010-12-22,max.fitzgerald@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42500,Active,2011-06-22,Passed,2011-06-17,Exceeds
+E10109,Lynne Lee,product,Data Scientist,P024,Belfast,2022-11-07,lynne.lee@avica-publictech.co.uk,Permanent,0.8,L5 Senior specialist,71500,Active,2023-05-08,Passed,2023-05-04,Meets
+E10110,Diana Winter,support,Knowledge Manager,P011,Altrincham,2020-01-24,diana.winter@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60000,Active,2020-07-24,Passed,2020-07-20,Meets
+E10111,Denise Davidson,product,Cloud Engineer,P022,Bristol,2011-09-10,denise.davidson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,52000,Active,2012-03-10,Passed,2012-03-09,Meets
+E10112,Joan Russell,product,Senior Software Engineer,P022,Bristol,2020-02-11,joan.russell@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,57750,Active,2020-08-11,Passed,2020-08-04,Meets
+E10113,Alan Wright,delivery,Implementation Consultant,P010,Home-based,2025-06-16,alan.wright@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47750,Active,2025-12-15,Passed,2025-12-11,Exceeds
+E10114,Josh Lewis,product,Senior Software Engineer,P022,Bristol,2017-12-10,josh.lewis@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,49000,Active,2018-06-10,Passed,2018-06-03,Meets
+E10115,Michelle Harris,managed,Workforce Planner,P033,Leeds,2025-11-16,michelle.harris@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,31000,Active,2026-05-17,Passed,2026-05-11,Exceeds
+E10116,Hilary Gould,support,Customer Support Analyst,P029,Altrincham,2014-12-20,hilary.gould@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31750,Active,2015-06-20,Passed,2015-06-12,Meets
+E10117,Holly Baker,product,Cloud Engineer,P022,Belfast,2016-05-23,holly.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,60000,Active,2016-11-21,Passed,2016-11-17,Exceeds
+E10118,Elizabeth Doyle,delivery,Solution Architect,P010,Bristol,2019-06-29,elizabeth.doyle@avica-publictech.co.uk,Permanent,1.0,L4 Manager,82250,Active,2019-12-28,Passed,2019-12-23,Meets
+E10119,Stewart Richards,delivery,Implementation Consultant,P010,Bristol,2025-08-27,stewart.richards@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46000,Active,2026-02-25,Passed,2026-02-17,Meets
+E10120,Garry Carr,managed,Benefits Processor,P034,Leeds,2015-05-31,garry.carr@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25500,Active,2015-11-29,Passed,2015-11-25,Meets
+E10121,Katie Brown,support,Senior Support Analyst,P029,Altrincham,2023-09-17,katie.brown@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,50750,Active,2024-03-17,Passed,2024-03-08,Meets
+E10122,Wayne Hewitt,delivery,Project Coordinator,P025,Home-based,2025-08-08,wayne.hewitt@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31750,Active,2026-02-06,Passed,2026-01-29,Partially meets
+E10123,Danny Thomas,people,HR Advisor,P039,Leeds,2014-04-22,danny.thomas@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37750,Active,2014-10-21,Passed,2014-10-14,Meets
+E10124,Ben Humphries,support,Support Team Leader,P011,Altrincham,2026-04-22,ben.humphries@avica-publictech.co.uk,Permanent,1.0,L4 Manager,64500,Active,2026-10-21,Not passed,2026-10-20,Too new to rate
+E10125,Frank Singh,support,Customer Success Manager,P011,Home-based,2021-03-26,frank.singh@avica-publictech.co.uk,Permanent,0.8,L4 Manager,59250,Active,2021-09-24,Passed,2021-09-17,Exceeds
+E10126,Bruce James,delivery,Senior Implementation Consultant,P010,Bristol,2013-12-18,bruce.james@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,50000,Active,2014-06-18,Passed,2014-06-16,Meets
+E10127,Michael Roberts,delivery,Data Migration Consultant,P027,Home-based,2019-05-21,michael.roberts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43000,Active,2019-11-19,Passed,2019-11-18,Exceeds
+E10128,Kerry Fowler,delivery,Trainer,P010,Home-based,2024-03-06,kerry.fowler@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2024-09-04,Passed,2024-08-27,Meets
+E10129,Laura Macdonald,managed,Benefits Processor,P034,Home-based,2020-12-09,laura.macdonald@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26000,Active,2021-06-09,Passed,2021-06-07,Exceeds
+E10130,Paige Cox,support,Customer Success Manager,P011,Altrincham,2015-10-10,paige.cox@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66000,Active,2016-04-09,Passed,2016-04-07,Exceeds
+E10131,Arthur Booth,managed,Processing Team Leader,P033,Leeds,2014-03-13,arthur.booth@avica-publictech.co.uk,Permanent,1.0,L4 Manager,76250,Active,2014-09-11,Passed,2014-09-08,Meets
+E10132,Hilary Davies,managed,Quality Checker,P035,Home-based,2021-02-28,hilary.davies@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,31250,Active,2021-08-29,Passed,2021-08-29,Meets
+E10133,Edward Wood,managed,Business Rates Officer,P033,Leeds,2024-11-07,edward.wood@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2025-05-08,Passed,2025-05-04,Meets
+E10134,Diane Brown,product,Data Engineer,P022,Belfast,2012-11-28,diane.brown@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,52500,Active,2013-05-29,Passed,2013-05-26,Exceeds
+E10135,Francis Clarke,hub,Content Designer,P009,London,2021-07-13,francis.clarke@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45000,Active,2022-01-11,Passed,2022-01-06,Meets
+E10136,Jasmine Howells,exec,Corporate Development Manager,P007,London,2020-07-17,jasmine.howells@avica-publictech.co.uk,Permanent,1.0,L4 Manager,55000,Active,2021-01-15,Passed,2021-01-11,Meets
+E10137,Paul Wilson,product,Senior Software Engineer,P022,Bristol,2025-10-28,paul.wilson@avica-publictech.co.uk,Fixed term,1.0,L5 Senior specialist,45500,Active,2026-04-28,Passed,2026-04-19,Meets
+E10138,Robin Parry,product,Software Engineer,P022,Bristol,2015-02-09,robin.parry@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,54750,Active,2015-08-10,Passed,2015-08-04,Meets
+E10139,Marion Coates,support,Senior Support Analyst,P029,Altrincham,2025-06-09,marion.coates@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,56000,Active,2025-12-08,Passed,2025-12-07,Meets
+E10140,Natasha Holmes,managed,Workforce Planner,P033,Home-based,2022-02-24,natasha.holmes@avica-publictech.co.uk,Fixed term,0.8,L6 Specialist,37250,Active,2022-08-25,Passed,2022-08-16,Meets
+E10141,Joyce Fraser,trust,Security Analyst,P037,London,2018-11-16,joyce.fraser@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33250,Active,2019-05-17,Passed,2019-05-14,Meets
+E10142,Yvonne Wilson,bids,"Account Manager, Local Government",P019,London,2019-08-08,yvonne.wilson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60250,Active,2020-02-06,Passed,2020-02-02,Exceeds
+E10143,Heather Jones,support,Product Support Specialist (Paylane),P011,Altrincham,2021-08-21,heather.jones@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,43750,Active,2022-02-19,Passed,2022-02-12,Meets
+E10144,Fiona Kaur,support,Customer Support Analyst,P029,Altrincham,2024-03-15,fiona.kaur@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,34500,Active,2024-09-13,Passed,2024-09-13,Meets
+E10145,Adrian Martin,hub,Content Designer,P009,London,2010-10-21,adrian.martin@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43250,Active,2011-04-21,Passed,2011-04-14,Meets
+E10146,Max Walker,managed,Benefits Processor,P034,Leeds,2013-03-23,max.walker@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25250,Active,2013-09-21,Passed,2013-09-13,Meets
+E10147,Luke Johnson,delivery,Project Manager,P025,Bristol,2012-11-04,luke.johnson@avica-publictech.co.uk,Permanent,0.6,L4 Manager,56750,Active,2013-05-05,Passed,2013-04-26,Meets
+E10148,Conor Pearson,managed,Quality Checker,P035,Leeds,2025-08-31,conor.pearson@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,29000,Active,2026-03-01,Passed,2026-02-28,Meets
+E10149,Ryan Mistry,managed,Business Rates Officer,P033,Leeds,2023-09-18,ryan.mistry@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33750,Active,2024-03-18,Passed,2024-03-09,Meets
+E10150,Amanda Connolly,trust,Contracts Administrator,P038,London,2013-12-04,amanda.connolly@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37750,Active,2014-06-04,Passed,2014-06-03,Meets
+E10151,Frank Young,delivery,Technical Consultant,P010,Home-based,2020-08-30,frank.young@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,48750,Active,2021-02-28,Passed,2021-02-22,Exceeds
+E10152,Vanessa Doherty,bids,"Account Manager, Local Government",P019,Leeds,2014-03-15,vanessa.doherty@avica-publictech.co.uk,Permanent,1.0,L4 Manager,71250,Active,2014-09-13,Passed,2014-09-13,Meets
+E10153,Beverley Matthews,managed,Recovery Officer,P033,Leeds,2020-04-05,beverley.matthews@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31250,Active,2020-10-04,Passed,2020-09-29,Meets
+E10154,Kelly Scott,support,Support Team Leader,P011,Altrincham,2025-01-17,kelly.scott@avica-publictech.co.uk,Permanent,1.0,L4 Manager,63250,Active,2025-07-18,Passed,2025-07-13,Meets
+E10155,Lorraine Stevens,delivery,Implementation Consultant,P010,Bristol,2014-07-08,lorraine.stevens@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48500,Active,2015-01-06,Passed,2015-01-03,Meets
+E10156,Anna Palmer,exec,Executive Assistant,P007,London,2019-11-09,anna.palmer@avica-publictech.co.uk,Permanent,1.0,L7 Associate,31250,Active,2020-05-09,Passed,2020-05-01,Meets
+E10157,Tina Smith,managed,Benefits Processor,P034,Home-based,2020-02-26,tina.smith@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2020-08-26,Passed,2020-08-18,Meets
+E10158,Alexander Burton,support,Product Support Specialist (Kindred),P011,Altrincham,2013-08-09,alexander.burton@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,37750,Active,2014-02-07,Passed,2014-02-07,Meets
+E10159,Charles Nicholls,delivery,Data Migration Consultant,P027,Altrincham,2026-10-18,charles.nicholls@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,51750,Active,2027-04-18,In probation,,Too new to rate
+E10160,Rosie Weston,delivery,Senior Implementation Consultant,P010,Bristol,2010-05-16,rosie.weston@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,46750,Active,2010-11-14,Passed,2010-11-11,Meets
+E10161,Janet Collins,managed,Quality Checker,P035,Leeds,2009-12-29,janet.collins@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,29250,Active,2010-06-29,Passed,2010-06-25,Partially meets
+E10162,Graeme Hussain,managed,Council Tax Processor,P033,Leeds,2024-02-14,graeme.hussain@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29500,Active,2024-08-14,Passed,2024-08-13,Meets
+E10163,Katherine Page,managed,Benefits Processor,P034,Leeds,2013-07-10,katherine.page@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28000,Active,2014-01-08,Passed,2014-01-08,Meets
+E10164,Marion Fraser,managed,Business Rates Officer,P033,Home-based,2015-08-18,marion.fraser@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28250,Active,2016-02-16,Passed,2016-02-12,Meets
+E10165,Jordan Tyler,hub,Events Coordinator,P009,London,2022-02-15,jordan.tyler@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32750,Active,2022-08-16,Passed,2022-08-09,Exceeds
+E10166,Vanessa Fraser,support,Customer Support Analyst,P029,Altrincham,2026-01-08,vanessa.fraser@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32500,Active,2026-07-09,Passed,2026-07-07,Meets
+E10167,Daniel Bond,support,Knowledge Manager,P011,Altrincham,2013-07-16,daniel.bond@avica-publictech.co.uk,Permanent,0.8,L4 Manager,53250,Active,2014-01-14,Passed,2014-01-10,Meets
+E10168,Alan Ryan,product,Cloud Engineer,P022,Home-based,2016-10-06,alan.ryan@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,57750,Active,2017-04-06,Passed,2017-04-06,Partially meets
+E10169,Georgina Potts,trust,Contracts Administrator,P038,London,2020-11-13,georgina.potts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37250,Active,2021-05-14,Passed,2021-05-10,Partially meets
+E10170,Hilary Sharp,support,Customer Support Analyst,P029,Altrincham,2026-04-07,hilary.sharp@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,35750,Active,2026-10-06,Passed,2026-10-03,Too new to rate
+E10171,Ann Davies,product,Software Engineer,P022,Bristol,2011-05-22,ann.davies@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2011-11-20,Passed,2011-11-19,Meets
+E10172,Olivia Fowler,managed,Senior Benefits Processor,P034,Leeds,2024-11-09,olivia.fowler@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2025-05-10,Passed,2025-05-07,Meets
+E10173,Natasha Simpson,managed,Council Tax Processor,P033,Leeds,2025-03-04,natasha.simpson@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26000,Active,2025-09-02,Passed,2025-09-02,Meets
+E10174,Tracy Farrell,product,Product Owner,P045,Belfast,2026-10-09,tracy.farrell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31750,Active,2027-04-09,In probation,,Too new to rate
+E10175,Julie Quinn,managed,Council Tax Processor,P033,Leeds,2026-11-02,julie.quinn@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2027-05-03,In probation,,Too new to rate
+E10176,Dale Jones,managed,Contact Centre Adviser,P033,Leeds,2010-10-24,dale.jones@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24250,Active,2011-04-24,Passed,2011-04-16,Meets
+E10177,Francis Watts,managed,Council Tax Processor,P033,Leeds,2024-02-09,francis.watts@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29250,Active,2024-08-09,Passed,2024-08-03,Partially meets
+E10178,Abbie Horton,managed,Quality Checker,P035,Leeds,2010-06-10,abbie.horton@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28750,Active,2010-12-09,Passed,2010-12-02,Exceeds
+E10179,Donna Khan,product,Cloud Engineer,P022,Home-based,2017-01-19,donna.khan@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47750,Active,2017-07-20,Passed,2017-07-11,Meets
+E10180,Julie Foster,hub,Content Designer,P009,Bristol,2018-12-23,julie.foster@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40000,Active,2019-06-23,Passed,2019-06-21,Partially meets
+E10181,Zoe Lewis,delivery,Project Coordinator,P025,Home-based,2017-11-06,zoe.lewis@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35750,Active,2018-05-07,Passed,2018-05-01,Meets
+E10182,Rhys Green,people,HR Administrator,P039,Leeds,2025-12-14,rhys.green@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37750,Active,2026-06-14,Extended,2026-06-08,Meets
+E10183,Ben Wood,product,Release Manager,P022,Belfast,2023-10-01,ben.wood@avica-publictech.co.uk,Permanent,1.0,L4 Manager,59750,Active,2024-03-31,Passed,2024-03-29,Meets
+E10184,Gerard Dean,managed,Workforce Planner,P033,Leeds,2021-06-23,gerard.dean@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,36250,Active,2021-12-22,Passed,2021-12-18,Partially meets
+E10185,Cameron Kerr,managed,Contact Centre Adviser,P033,Home-based,2024-08-22,cameron.kerr@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25000,Active,2025-02-20,Passed,2025-02-11,Meets
+E10186,Daniel Clark,managed,Benefits Processor,P034,Leeds,2025-11-29,daniel.clark@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2026-05-30,Passed,2026-05-27,Meets
+E10187,Lisa Graham,managed,Benefits Processor,P034,Leeds,2023-09-06,lisa.graham@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,27750,Active,2024-03-06,Passed,2024-03-03,Meets
+E10188,Lorraine Kennedy,delivery,Implementation Consultant,P010,Bristol,2020-01-15,lorraine.kennedy@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45250,Active,2020-07-15,Passed,2020-07-12,Meets
+E10189,Leah Hodgson,delivery,Project Coordinator,P025,Home-based,2019-01-25,leah.hodgson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36750,Active,2019-07-26,Passed,2019-07-25,Meets
+E10190,Clifford Marshall,managed,Council Tax Processor,P033,Leeds,2010-12-28,clifford.marshall@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25250,Active,2011-06-28,Passed,2011-06-19,Meets
+E10191,Nicola Ward,product,Release Manager,P022,Home-based,2020-05-10,nicola.ward@avica-publictech.co.uk,Permanent,1.0,L4 Manager,69000,Active,2020-11-08,Passed,2020-11-08,Meets
+E10192,Antony Read,managed,Workforce Planner,P033,Leeds,2021-01-26,antony.read@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,36250,Active,2021-07-27,Passed,2021-07-27,Meets
+E10193,Kenneth Thomson,delivery,Data Migration Consultant,P027,Home-based,2025-12-22,kenneth.thomson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46000,Active,2026-06-22,Passed,2026-06-18,Meets
+E10194,Denise Thompson,support,Product Support Specialist (Kindred),P011,Altrincham,2023-06-09,denise.thompson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36500,Active,2023-12-08,Passed,2023-12-05,Meets
+E10195,Christian Hill,product,Site Reliability Engineer,P022,Belfast,2025-11-11,christian.hill@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42500,Active,2026-05-12,Passed,2026-05-10,Meets
+E10196,Arthur Norris,product,Senior Software Engineer,P022,Bristol,2026-10-17,arthur.norris@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,55500,Active,2027-04-17,In probation,,Too new to rate
+E10197,Dale Collins,managed,Benefits Processor,P034,Home-based,2026-11-17,dale.collins@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29500,Active,2027-05-18,In probation,,Too new to rate
+E10198,Gregory Quinn,support,Product Support Specialist (Keyhold),P011,Altrincham,2021-07-15,gregory.quinn@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40000,Active,2022-01-13,Passed,2022-01-05,Meets
+E10199,Fiona Buckley,managed,Council Tax Processor,P033,Leeds,2013-08-13,fiona.buckley@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24500,Active,2014-02-11,Passed,2014-02-06,Meets
+E10200,Naomi Wilkinson,support,Customer Support Analyst,P029,Altrincham,2021-12-03,naomi.wilkinson@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,34250,Active,2022-06-03,Passed,2022-05-28,Partially meets
+E10201,Christopher Scott,managed,Recovery Officer,P033,Leeds,2026-05-27,christopher.scott@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,32500,Active,2026-11-25,Passed,2026-11-25,Too new to rate
+E10202,Steven Fowler,finance,Billing Analyst,P014,Leeds,2022-10-07,steven.fowler@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36000,Active,2023-04-07,Passed,2023-04-01,Meets
+E10203,Frederick Rose,trust,Paralegal,P038,London,2011-08-01,frederick.rose@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39250,Active,2012-01-30,Passed,2012-01-25,Meets
+E10204,Hayley Kirby,managed,Benefits Processor,P034,Leeds,2014-04-09,hayley.kirby@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26500,Active,2014-10-08,Passed,2014-10-05,Exceeds
+E10205,Garry Jordan,delivery,Technical Consultant,P010,Bristol,2020-02-12,garry.jordan@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,44250,Active,2020-08-12,Passed,2020-08-08,Meets
+E10206,Kathleen Clark,delivery,Project Manager,P025,Home-based,2019-05-07,kathleen.clark@avica-publictech.co.uk,Fixed term,1.0,L4 Manager,63000,Active,2019-11-05,Passed,2019-11-01,Exceeds
+E10207,Justin Porter,bids,"Account Manager, Local Government",P019,Bristol,2016-12-13,justin.porter@avica-publictech.co.uk,Permanent,1.0,L4 Manager,70250,Active,2017-06-13,Passed,2017-06-06,Meets
+E10208,Irene James,delivery,Project Manager,P025,Altrincham,2023-06-30,irene.james@avica-publictech.co.uk,Permanent,0.8,L4 Manager,62500,Active,2023-12-29,Passed,2023-12-22,Partially meets
+E10209,Charlene Griffiths,product,Senior Software Engineer,P022,Belfast,2017-04-06,charlene.griffiths@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,61000,Active,2017-10-05,Passed,2017-09-27,Meets
+E10210,Colin Bell,managed,Benefits Processor,P034,Leeds,2017-05-10,colin.bell@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25500,Active,2017-11-08,Passed,2017-11-04,Meets
+E10211,Kate Freeman,bids,"Account Manager, Local Government",P019,Bristol,2013-07-26,kate.freeman@avica-publictech.co.uk,Permanent,1.0,L4 Manager,57000,Active,2014-01-24,Passed,2014-01-20,Meets
+E10212,Dennis Watson,managed,Contact Centre Adviser,P033,Leeds,2026-11-18,dennis.watson@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24250,Active,2027-05-19,In probation,,Too new to rate
+E10213,Josh Harrison,product,Software Engineer,P022,Belfast,2024-03-05,josh.harrison@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,46750,Active,2024-09-03,Passed,2024-09-01,Meets
+E10214,Ronald Robinson,delivery,Project Manager,P025,Bristol,2011-09-16,ronald.robinson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,55000,Active,2012-03-16,Passed,2012-03-10,Meets
+E10215,Brenda Gibbs,delivery,Solution Architect,P010,Home-based,2013-12-03,brenda.gibbs@avica-publictech.co.uk,Permanent,1.0,L4 Manager,82000,Active,2014-06-03,Passed,2014-05-30,Meets
+E10216,Damien Norris,managed,Processing Team Leader,P033,Leeds,2021-05-02,damien.norris@avica-publictech.co.uk,Fixed term,1.0,L4 Manager,74250,Active,2021-10-31,Passed,2021-10-30,Meets
+E10217,Denis Gill,managed,Processing Team Leader,P033,Leeds,2020-05-03,denis.gill@avica-publictech.co.uk,Permanent,0.8,L4 Manager,67250,Active,2020-11-01,Passed,2020-10-24,Meets
+E10218,Brenda Flynn,delivery,Implementation Consultant,P010,Altrincham,2022-03-27,brenda.flynn@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,51000,Active,2022-09-25,Passed,2022-09-22,Meets
+E10219,Stephen Holmes,support,Product Support Specialist (Paylane),P011,Altrincham,2022-08-20,stephen.holmes@avica-publictech.co.uk,Fixed term,0.8,L6 Specialist,36250,Active,2023-02-18,Passed,2023-02-18,Meets
+E10220,Carl Hope,finance,Management Accountant,P014,Leeds,2019-12-19,carl.hope@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36500,Active,2020-06-18,Passed,2020-06-16,Meets
+E10221,Glen Smith,finance,Credit Controller,P014,Leeds,2018-11-17,glen.smith@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34750,Active,2019-05-18,Passed,2019-05-13,Meets
+E10222,Sandra Harvey,managed,Benefits Processor,P034,Leeds,2023-05-18,sandra.harvey@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2023-11-16,Passed,2023-11-11,Meets
+E10223,Carole Hill,support,Knowledge Manager,P011,Altrincham,2021-09-22,carole.hill@avica-publictech.co.uk,Permanent,1.0,L4 Manager,65750,Active,2022-03-23,Passed,2022-03-20,Partially meets
+E10224,Katherine Allen,managed,Benefits Processor,P034,Leeds,2025-04-09,katherine.allen@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27250,Active,2025-10-08,Passed,2025-10-05,Meets
+E10225,Lee Turnbull,managed,Recovery Officer,P033,Leeds,2023-01-27,lee.turnbull@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29750,Active,2023-07-28,Passed,2023-07-24,Exceeds
+E10226,Bernard Smith,managed,Benefits Processor,P034,Leeds,2026-11-01,bernard.smith@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29250,Active,2027-05-02,In probation,,Too new to rate
+E10227,Claire Glover,delivery,Senior Implementation Consultant,P010,Home-based,2017-06-04,claire.glover@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,61500,Active,2017-12-03,Passed,2017-12-01,Exceeds
+E10228,Sharon Hilton,hub,Internal Communications Officer,P009,Bristol,2011-12-16,sharon.hilton@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29000,Active,2012-06-15,Passed,2012-06-10,Meets
+E10229,Melanie White,managed,Senior Benefits Processor,P034,Leeds,2011-09-17,melanie.white@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2012-03-17,Passed,2012-03-13,Partially meets
+E10230,Heather Reeves,product,Senior Software Engineer,P022,Belfast,2011-05-24,heather.reeves@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,50000,Active,2011-11-22,Passed,2011-11-21,Meets
+E10231,Elliot Marshall,delivery,Technical Consultant,P010,Home-based,2019-07-17,elliot.marshall@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50250,Active,2020-01-15,Passed,2020-01-09,Exceeds
+E10232,Elliot Brown,product,Senior Software Engineer,P022,Belfast,2024-05-21,elliot.brown@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,50000,Active,2024-11-19,Passed,2024-11-17,Meets
+E10233,Ben Black,people,HR Administrator,P039,London,2022-08-12,ben.black@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36750,Active,2023-02-10,Passed,2023-02-01,Meets
+E10234,Hazel Fleming,finance,Procurement Officer,P014,Leeds,2014-12-13,hazel.fleming@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2015-06-13,Passed,2015-06-05,Meets
+E10235,Reece Patel,managed,Workforce Planner,P033,Leeds,2012-07-07,reece.patel@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2013-01-05,Passed,2012-12-30,Partially meets
+E10236,Adam James,finance,Accounts Assistant,P014,London,2012-07-20,adam.james@avica-publictech.co.uk,Fixed term,0.8,L7 Associate,30250,Active,2013-01-18,Passed,2013-01-13,Meets
+E10237,Rhys Roberts,delivery,Implementation Consultant,P010,Altrincham,2018-01-03,rhys.roberts@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,44500,Active,2018-07-04,Passed,2018-07-02,Meets
+E10238,Kenneth Davison,support,Support Team Leader,P011,Altrincham,2012-10-25,kenneth.davison@avica-publictech.co.uk,Fixed term,1.0,L4 Manager,65250,Active,2013-04-25,Passed,2013-04-25,Meets
+E10239,Helen Morgan,support,Customer Support Analyst,P029,Altrincham,2014-12-15,helen.morgan@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29500,Active,2015-06-15,Passed,2015-06-06,Exceeds
+E10240,Amelia Schofield,support,Customer Support Analyst,P029,Altrincham,2023-03-23,amelia.schofield@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,29750,Active,2023-09-21,Passed,2023-09-14,Meets
+E10241,Dylan White,managed,Recovery Officer,P033,Leeds,2015-02-16,dylan.white@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30000,Active,2015-08-17,Passed,2015-08-17,Meets
+E10242,Garry Jackson,product,Senior Software Engineer,P022,Bristol,2017-03-31,garry.jackson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,50750,Active,2017-09-29,Passed,2017-09-28,Meets
+E10243,Gareth Newman,bids,Bid Manager,P017,Leeds,2021-05-30,gareth.newman@avica-publictech.co.uk,Permanent,1.0,L4 Manager,64500,Active,2021-11-28,Passed,2021-11-22,Meets
+E10244,Declan Smith,delivery,Project Manager,P025,Bristol,2019-03-20,declan.smith@avica-publictech.co.uk,Permanent,1.0,L4 Manager,68500,Active,2019-09-18,Passed,2019-09-09,Meets
+E10245,Jean Scott,managed,Senior Benefits Processor,P034,Leeds,2017-04-05,jean.scott@avica-publictech.co.uk,Permanent,0.8,L7 Associate,25500,Active,2017-10-04,Passed,2017-10-02,Exceeds
+E10246,Zoe Jones,managed,Council Tax Processor,P033,Leeds,2014-12-05,zoe.jones@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28000,Active,2015-06-05,Passed,2015-06-03,Meets
+E10247,Trevor Field,managed,Contact Centre Adviser,P033,Leeds,2026-11-09,trevor.field@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24500,Active,2027-05-10,In probation,,Too new to rate
+E10248,Anna Burton,managed,Contact Centre Adviser,P033,Leeds,2014-03-09,anna.burton@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2014-09-07,Passed,2014-09-02,Meets
+E10249,Iain Ali,support,Product Support Specialist (Keyhold),P011,Altrincham,2020-04-20,iain.ali@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36000,Active,2020-10-19,Passed,2020-10-11,Meets
+E10250,Molly Clark,managed,Quality Checker,P035,Leeds,2026-07-03,molly.clark@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30000,Active,2027-01-01,In probation,,Too new to rate
+E10251,Eleanor Smith,delivery,Data Migration Consultant,P027,Altrincham,2016-08-31,eleanor.smith@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43500,Active,2017-03-01,Passed,2017-02-28,Partially meets
+E10252,Amber Rowley,delivery,Data Migration Consultant,P027,Altrincham,2025-11-06,amber.rowley@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,51750,Active,2026-05-07,Passed,2026-05-03,Meets
+E10253,Ross Dawson,managed,Council Tax Processor,P033,Leeds,2026-04-10,ross.dawson@avica-publictech.co.uk,Permanent,0.8,L7 Associate,25250,Active,2026-10-09,Passed,2026-10-05,Too new to rate
+E10254,Brian King,managed,Benefits Processor,P034,Leeds,2024-12-27,brian.king@avica-publictech.co.uk,Permanent,0.6,L7 Associate,26000,Active,2025-06-27,Passed,2025-06-19,Partially meets
+E10255,Martyn Davis,support,Support Team Leader,P011,Altrincham,2025-06-19,martyn.davis@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62250,Active,2025-12-18,Passed,2025-12-16,Meets
+E10256,Malcolm Lee,product,QA Engineer,P022,Home-based,2026-11-24,malcolm.lee@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,42000,Active,2027-05-25,In probation,,Too new to rate
+E10257,Barbara Owen,delivery,Project Manager,P025,Altrincham,2026-02-14,barbara.owen@avica-publictech.co.uk,Permanent,1.0,L4 Manager,68250,Active,2026-08-15,Passed,2026-08-14,Meets
+E10258,William Pearson,product,Software Engineer,P022,Bristol,2016-07-17,william.pearson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,53500,Active,2017-01-15,Passed,2017-01-08,Meets
+E10259,Dean Bates,managed,Contact Centre Adviser,P033,Leeds,2018-03-13,dean.bates@avica-publictech.co.uk,Fixed term,0.6,L7 Associate,25750,Active,2018-09-11,Passed,2018-09-11,Meets
+E10260,Justin Turner,product,QA Engineer,P022,Bristol,2026-02-06,justin.turner@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48250,Active,2026-08-07,Passed,2026-08-07,Meets
+E10261,Melissa Gibson,delivery,Data Migration Consultant,P027,Home-based,2011-11-21,melissa.gibson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45750,Active,2012-05-21,Passed,2012-05-17,Partially meets
+E10262,Dean White,delivery,Data Migration Consultant,P027,Bristol,2020-12-22,dean.white@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40750,Active,2021-06-22,Passed,2021-06-14,Meets
+E10263,Ryan Clements,delivery,Implementation Consultant,P010,Home-based,2010-05-29,ryan.clements@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,51250,Active,2010-11-27,Passed,2010-11-19,Meets
+E10264,Leslie Payne,bids,Sales Operations Analyst,P003,London,2018-08-04,leslie.payne@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2019-02-02,Passed,2019-01-31,Meets
+E10265,Frances Bailey,managed,Quality Checker,P035,Leeds,2025-06-22,frances.bailey@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29500,Active,2025-12-21,Passed,2025-12-20,Exceeds
+E10266,Stuart Slater,support,Problem Manager,P030,Altrincham,2026-03-02,stuart.slater@avica-publictech.co.uk,Permanent,0.8,L4 Manager,63500,Active,2026-08-31,Review overdue,,Meets
+E10267,Craig Palmer,product,Site Reliability Engineer,P022,Belfast,2020-12-13,craig.palmer@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,53250,Active,2021-06-13,Passed,2021-06-06,Exceeds
+E10268,Fiona Holt,bids,Pre-sales Consultant,P003,Bristol,2020-02-15,fiona.holt@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46000,Active,2020-08-15,Passed,2020-08-15,Exceeds
+E10269,Barry Hammond,delivery,Trainer,P010,Altrincham,2018-02-17,barry.hammond@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2018-08-18,Passed,2018-08-11,Exceeds
+E10270,Jasmine Oliver,hub,Internal Communications Officer,P009,Bristol,2026-04-26,jasmine.oliver@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34250,Active,2026-10-25,Passed,2026-10-21,Too new to rate
+E10271,James Brown,bids,"Account Manager, Local Government",P019,London,2012-12-31,james.brown@avica-publictech.co.uk,Permanent,1.0,L4 Manager,56250,Active,2013-07-01,Passed,2013-06-25,Meets
+E10272,Sandra Macdonald,managed,Benefits Processor,P034,Leeds,2021-06-12,sandra.macdonald@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,26250,Active,2021-12-11,Passed,2021-12-10,Partially meets
+E10273,Claire Butler,delivery,Technical Consultant,P010,Bristol,2026-07-20,claire.butler@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45750,Active,2027-01-18,In probation,,Too new to rate
+E10274,Martyn Green,product,UX Designer,P045,Bristol,2012-12-11,martyn.green@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,46750,Active,2013-06-11,Passed,2013-06-11,Exceeds
+E10275,Christian Holmes,finance,Accounts Assistant,P014,Leeds,2025-05-11,christian.holmes@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28750,Active,2025-11-09,Passed,2025-11-09,Meets
+E10276,Charlotte Hopkins,exec,Strategy Analyst,P007,London,2017-05-26,charlotte.hopkins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2017-11-24,Passed,2017-11-23,Meets
+E10277,Elizabeth Thompson,managed,Council Tax Processor,P033,Leeds,2014-09-13,elizabeth.thompson@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2015-03-14,Passed,2015-03-10,Meets
+E10278,Dorothy Lewis,product,Senior Software Engineer,P022,Bristol,2026-11-02,dorothy.lewis@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,54750,Active,2027-05-03,In probation,,Too new to rate
+E10279,Alison Davies,people,Reward Analyst,P039,Altrincham,2026-11-08,alison.davies@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2027-05-09,In probation,,Too new to rate
+E10280,Heather Wilkinson,product,Product Owner,P045,Home-based,2023-01-10,heather.wilkinson@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,35750,Active,2023-07-11,Passed,2023-07-11,Meets
+E10281,Howard Holt,support,Product Support Specialist (Keyhold),P011,Altrincham,2025-07-23,howard.holt@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36500,Active,2026-01-21,Passed,2026-01-12,Exceeds
+E10282,Cameron Gallagher,managed,Benefits Processor,P034,Leeds,2015-04-09,cameron.gallagher@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2015-10-08,Passed,2015-10-06,Meets
+E10283,Callum Johnson,support,Customer Support Analyst,P029,Altrincham,2025-06-17,callum.johnson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30000,Active,2025-12-16,Passed,2025-12-13,Meets
+E10284,Janice Fox,finance,Credit Controller,P014,London,2015-08-14,janice.fox@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2016-02-12,Passed,2016-02-11,Meets
+E10285,Terry Fox,delivery,Trainer,P010,Home-based,2026-11-19,terry.fox@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31250,Active,2027-05-20,In probation,,Too new to rate
+E10286,Lucy May,managed,Senior Benefits Processor,P034,Leeds,2021-02-20,lucy.may@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27500,Active,2021-08-21,Passed,2021-08-14,Meets
+E10287,Mary Coles,managed,Benefits Processor,P034,Leeds,2020-07-20,mary.coles@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27500,Active,2021-01-18,Passed,2021-01-18,Exceeds
+E10288,Michelle Bell,product,Software Engineer,P022,Belfast,2026-02-21,michelle.bell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,59750,Active,2026-08-22,Passed,2026-08-16,Meets
+E10289,June Smith,product,Senior Software Engineer,P022,Bristol,2012-10-12,june.smith@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,53500,Active,2013-04-12,Passed,2013-04-08,Meets
+E10290,Clare Murray,managed,Quality Checker,P035,Leeds,2019-03-04,clare.murray@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29250,Active,2019-09-02,Passed,2019-08-24,Exceeds
+E10291,Frederick Reynolds,product,Software Engineer,P022,Belfast,2020-02-10,frederick.reynolds@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,52000,Active,2020-08-10,Passed,2020-08-07,Meets
+E10292,Marc Ball,product,Data Scientist,P024,Bristol,2018-05-24,marc.ball@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,70500,Active,2018-11-22,Passed,2018-11-22,Meets
+E10293,Marilyn Cooper,support,Product Support Specialist (Kindred),P011,Altrincham,2026-03-13,marilyn.cooper@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35000,Active,2026-09-11,Passed,2026-09-03,Meets
+E10294,Elaine Bell,delivery,Implementation Consultant,P010,Altrincham,2020-11-29,elaine.bell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48750,Active,2021-05-30,Passed,2021-05-24,Meets
+E10295,Timothy Gray,support,Customer Support Analyst,P029,Altrincham,2010-03-05,timothy.gray@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2010-09-03,Passed,2010-08-25,Meets
+E10296,Mohammad Poole,support,Product Support Specialist (Kindred),P011,Altrincham,2025-07-02,mohammad.poole@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37000,Active,2025-12-31,Passed,2025-12-27,Meets
+E10297,Tracey Hughes,support,Customer Support Analyst,P029,Altrincham,2025-02-05,tracey.hughes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30750,Active,2025-08-06,Passed,2025-08-06,Meets
+E10298,Ryan Gibson,product,Software Engineer,P022,Home-based,2014-02-12,ryan.gibson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2014-08-13,Passed,2014-08-06,Meets
+E10299,Ian Collins,product,QA Engineer,P022,Belfast,2019-08-03,ian.collins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55250,Active,2020-02-01,Passed,2020-01-29,Exceeds
+E10300,Diana North,product,Senior Software Engineer,P022,Home-based,2020-05-14,diana.north@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,59750,Active,2020-11-12,Passed,2020-11-03,Meets
+E10301,Joyce Graham,product,Senior Software Engineer,P022,Home-based,2018-04-05,joyce.graham@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,55250,Active,2018-10-04,Passed,2018-09-25,Meets
+E10302,Ann Day,product,Site Reliability Engineer,P022,Home-based,2025-01-27,ann.day@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2025-07-28,Passed,2025-07-19,Meets
+E10303,Anne Jones,support,Knowledge Manager,P011,Altrincham,2015-10-20,anne.jones@avica-publictech.co.uk,Permanent,1.0,L4 Manager,61000,Active,2016-04-19,Passed,2016-04-10,Partially meets
+E10304,Roger Hawkins,hub,Internal Communications Officer,P009,Bristol,2017-08-08,roger.hawkins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,27250,Active,2018-02-06,Passed,2018-02-05,Meets
+E10305,Leigh Patel,managed,Council Tax Processor,P033,Leeds,2020-09-29,leigh.patel@avica-publictech.co.uk,Permanent,0.8,L7 Associate,28000,Active,2021-03-30,Passed,2021-03-21,Meets
+E10306,Carol Green,support,Product Support Specialist (Kindred),P011,Altrincham,2016-06-06,carol.green@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41250,Active,2016-12-05,Passed,2016-11-27,Meets
+E10307,Samuel Shaw,support,Knowledge Manager,P011,Altrincham,2018-11-13,samuel.shaw@avica-publictech.co.uk,Permanent,1.0,L4 Manager,65500,Active,2019-05-14,Passed,2019-05-14,Meets
+E10308,Bryan Morris,managed,Benefits Processor,P034,Leeds,2016-06-12,bryan.morris@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25750,Active,2016-12-11,Passed,2016-12-09,Meets
+E10309,Charlie Kaur,product,Site Reliability Engineer,P022,Bristol,2012-08-10,charlie.kaur@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,58750,Active,2013-02-08,Passed,2013-01-30,Meets
+E10310,Clifford Taylor,delivery,Project Coordinator,P025,Bristol,2026-01-16,clifford.taylor@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,30500,Active,2026-07-17,Passed,2026-07-16,Meets
+E10311,Josh Holmes,managed,Senior Benefits Processor,P034,Leeds,2014-06-14,josh.holmes@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2014-12-13,Passed,2014-12-09,Exceeds
+E10312,Sian Lee,delivery,Technical Consultant,P010,Home-based,2021-02-27,sian.lee@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42750,Active,2021-08-28,Passed,2021-08-20,Meets
+E10313,Cheryl Smith,managed,Contact Centre Adviser,P033,Leeds,2020-06-17,cheryl.smith@avica-publictech.co.uk,Permanent,0.8,L7 Associate,26000,Active,2020-12-16,Passed,2020-12-14,Meets
+E10314,Sophie Griffiths,product,Data Engineer,P022,Belfast,2012-12-28,sophie.griffiths@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,60000,Active,2013-06-28,Passed,2013-06-25,Meets
+E10315,Charlie Marshall,product,Product Owner,P045,Belfast,2021-04-07,charlie.marshall@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37250,Active,2021-10-06,Passed,2021-10-02,Partially meets
+E10316,Brett Roberts,product,Senior Software Engineer,P022,Bristol,2019-09-10,brett.roberts@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,60500,Active,2020-03-10,Passed,2020-03-07,Meets
+E10317,Amy Clark,product,Engineering Manager,P022,Bristol,2024-12-03,amy.clark@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66000,Active,2025-06-03,Passed,2025-05-27,Meets
+E10318,Marcus Saunders,managed,Business Rates Officer,P033,Leeds,2024-01-01,marcus.saunders@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32750,Active,2024-07-01,Passed,2024-07-01,Meets
+E10319,Shaun Khan,product,Product Manager,P021,Belfast,2010-04-18,shaun.khan@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60750,Active,2010-10-17,Passed,2010-10-12,Exceeds
+E10320,Andrea Jones,delivery,Data Migration Consultant,P027,Home-based,2024-09-30,andrea.jones@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48500,Active,2025-03-31,Passed,2025-03-24,Meets
+E10321,Toby Hughes,managed,Benefits Processor,P034,Leeds,2024-03-31,toby.hughes@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27750,Active,2024-09-29,Passed,2024-09-29,Meets
+E10322,Carol Williams,delivery,Project Manager,P025,Home-based,2021-06-03,carol.williams@avica-publictech.co.uk,Permanent,1.0,L4 Manager,71750,Active,2021-12-02,Passed,2021-11-27,Exceeds
+E10323,Jean Jackson,product,Cloud Engineer,P022,Bristol,2021-01-07,jean.jackson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44000,Active,2021-07-08,Passed,2021-06-29,Partially meets
+E10324,Alison Richardson,finance,Billing Analyst,P014,London,2025-04-29,alison.richardson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35000,Active,2025-10-28,Passed,2025-10-24,Partially meets
+E10325,Linda Atkinson,finance,Credit Controller,P014,Leeds,2022-06-02,linda.atkinson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32500,Active,2022-12-01,Passed,2022-11-26,Meets
+E10326,Sheila Walker,product,UX Designer,P045,Home-based,2018-11-04,sheila.walker@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,42500,Active,2019-05-05,Passed,2019-04-29,Exceeds
+E10327,Christian Peacock,delivery,Project Manager,P025,Bristol,2013-10-29,christian.peacock@avica-publictech.co.uk,Permanent,1.0,L4 Manager,56750,Active,2014-04-29,Passed,2014-04-22,Exceeds
+E10328,Francesca Freeman,product,Software Engineer,P022,Belfast,2025-08-23,francesca.freeman@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,58750,Active,2026-02-21,Passed,2026-02-12,Exceeds
+E10329,Stuart O'Neill,managed,Benefits Processor,P034,Leeds,2019-05-15,stuart.oneill@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28500,Active,2019-11-13,Passed,2019-11-13,Meets
+E10330,Leah Bradley,delivery,Implementation Consultant,P010,Leeds,2019-01-29,leah.bradley@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41000,Active,2019-07-30,Passed,2019-07-29,Meets
+E10331,Beth Miller,product,Senior Software Engineer,P022,Belfast,2011-02-20,beth.miller@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,60000,Active,2011-08-21,Passed,2011-08-12,Exceeds
+E10332,Kim Miller,product,Senior Software Engineer,P022,Bristol,2023-06-27,kim.miller@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,52750,Active,2023-12-26,Passed,2023-12-26,Partially meets
+E10333,Jeremy Goddard,delivery,Implementation Consultant,P010,Bristol,2025-10-14,jeremy.goddard@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50250,Active,2026-04-14,Passed,2026-04-05,Partially meets
+E10334,Jay Baker,support,Product Support Specialist (Paylane),P011,Altrincham,2025-04-28,jay.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41000,Active,2025-10-27,Passed,2025-10-19,Partially meets
+E10335,Russell Young,delivery,Technical Consultant,P010,Altrincham,2012-03-25,russell.young@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47500,Active,2012-09-23,Passed,2012-09-23,Partially meets
+E10336,Heather Hammond,delivery,Project Coordinator,P025,Home-based,2026-10-07,heather.hammond@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34500,Active,2027-04-07,In probation,,Too new to rate
+E10337,Kenneth Ford,support,Product Support Specialist (Ratewise),P011,Altrincham,2026-11-18,kenneth.ford@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42000,Active,2027-05-19,In probation,,Too new to rate
+E10338,Amber Haynes,delivery,Project Manager,P025,Altrincham,2024-10-21,amber.haynes@avica-publictech.co.uk,Permanent,1.0,L4 Manager,52750,Active,2025-04-21,Passed,2025-04-20,Meets
+E10339,Dylan Cox,product,Data Engineer,P022,Belfast,2026-07-22,dylan.cox@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44500,Active,2027-01-20,In probation,,Too new to rate
+E10340,Amber Cooke,product,Software Engineer,P022,Bristol,2017-07-11,amber.cooke@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47750,Active,2018-01-09,Passed,2018-01-06,Meets
+E10341,Aimee Robinson,bids,Bid Writer,P017,Leeds,2025-06-10,aimee.robinson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36500,Active,2025-12-09,Passed,2025-12-09,Meets
+E10342,Laura Atkins,managed,Benefits Processor,P034,Leeds,2010-02-13,laura.atkins@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27500,Active,2010-08-14,Passed,2010-08-12,Exceeds
+E10343,Cameron Fitzgerald,trust,Privacy Analyst,P036,Belfast,2018-11-11,cameron.fitzgerald@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2019-05-12,Passed,2019-05-09,Meets
+E10344,Nicholas Barker,finance,Payroll Officer,P014,Leeds,2015-12-12,nicholas.barker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28750,Active,2016-06-11,Passed,2016-06-03,Meets
+E10345,Beverley Thomas,bids,Pre-sales Consultant,P003,Bristol,2023-05-19,beverley.thomas@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42500,Active,2023-11-17,Passed,2023-11-16,Meets
+E10346,Aimee Parsons,trust,Security Engineer,P037,Belfast,2016-06-01,aimee.parsons@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46500,Active,2016-11-30,Passed,2016-11-22,Partially meets
+E10347,Dean Parkin,support,Support Team Leader,P011,Altrincham,2026-09-17,dean.parkin@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62750,Active,2027-03-18,In probation,,Too new to rate
+E10348,Lucy Reynolds,support,Senior Support Analyst,P029,Altrincham,2024-08-04,lucy.reynolds@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,55250,Active,2025-02-02,Passed,2025-01-25,Exceeds
+E10349,Daniel Johnson,managed,Council Tax Processor,P033,Leeds,2014-11-07,daniel.johnson@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2015-05-08,Passed,2015-05-08,Meets
+E10350,Jay Fuller,support,Customer Support Analyst,P029,Altrincham,2025-06-18,jay.fuller@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,29500,Active,2025-12-17,Passed,2025-12-12,Meets
+E10351,Oliver Brooks,product,Engineering Manager,P022,Home-based,2017-04-04,oliver.brooks@avica-publictech.co.uk,Permanent,1.0,L4 Manager,59000,Active,2017-10-03,Passed,2017-09-25,Meets
+E10352,Naomi Webb,exec,Corporate Development Manager,P007,London,2010-01-15,naomi.webb@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66750,Active,2010-07-16,Passed,2010-07-09,Exceeds
+E10353,Maurice Grant,product,Site Reliability Engineer,P022,Bristol,2026-01-13,maurice.grant@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50250,Active,2026-07-14,Passed,2026-07-11,Exceeds
+E10354,Keith Adams,managed,Benefits Processor,P034,Home-based,2016-07-12,keith.adams@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28750,Active,2017-01-10,Passed,2017-01-06,Meets
+E10355,Catherine Scott,managed,Processing Team Leader,P033,Leeds,2010-12-16,catherine.scott@avica-publictech.co.uk,Permanent,1.0,L4 Manager,75500,Active,2011-06-16,Passed,2011-06-16,Meets
+E10356,Joseph Mitchell,finance,Management Accountant,P014,London,2013-02-16,joseph.mitchell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38750,Active,2013-08-17,Passed,2013-08-16,Meets
+E10357,Andrew Coleman,product,UX Designer,P045,Home-based,2023-01-30,andrew.coleman@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2023-07-31,Passed,2023-07-27,Meets
+E10358,Phillip Murphy,support,Product Support Specialist (Ratewise),P011,Altrincham,2024-03-27,phillip.murphy@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39000,Active,2024-09-25,Passed,2024-09-25,Meets
+E10359,Paige Smith,delivery,Project Manager,P025,Home-based,2026-11-18,paige.smith@avica-publictech.co.uk,Permanent,1.0,L4 Manager,60000,Active,2027-05-19,In probation,,Too new to rate
+E10360,Joshua Price,product,Senior Software Engineer,P022,Bristol,2024-02-19,joshua.price@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,46250,Active,2024-08-19,Passed,2024-08-18,Partially meets
+E10361,Martin Grant,product,Product Owner,P045,Belfast,2016-01-20,martin.grant@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30750,Active,2016-07-20,Passed,2016-07-13,Partially meets
+E10362,Brandon Randall,managed,Council Tax Processor,P033,Home-based,2026-07-26,brandon.randall@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2027-01-24,In probation,,Too new to rate
+E10363,Howard Singh,support,Product Support Specialist (Ratewise),P011,Altrincham,2025-09-13,howard.singh@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38500,Active,2026-03-14,Passed,2026-03-07,Exceeds
+E10364,Diana Hill,managed,Benefits Processor,P034,Home-based,2023-07-24,diana.hill@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2024-01-22,Passed,2024-01-17,Partially meets
+E10365,Wendy Lamb,support,Product Support Specialist (Ratewise),P011,Home-based,2022-01-17,wendy.lamb@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36750,Active,2022-07-18,Passed,2022-07-14,Meets
+E10366,Alan Thomas,managed,Benefits Processor,P034,Leeds,2024-07-16,alan.thomas@avica-publictech.co.uk,Permanent,0.8,L7 Associate,24750,Active,2025-01-14,Passed,2025-01-06,Meets
+E10367,Trevor Peacock,managed,Contact Centre Adviser,P033,Leeds,2026-08-21,trevor.peacock@avica-publictech.co.uk,Permanent,1.0,L7 Associate,23750,Active,2027-02-19,In probation,,Too new to rate
+E10368,Laura Whitehead,support,Customer Support Analyst,P029,Altrincham,2020-09-20,laura.whitehead@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2021-03-21,Passed,2021-03-12,Meets
+E10369,Claire Bond,managed,Business Rates Officer,P033,Leeds,2013-02-10,claire.bond@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34750,Active,2013-08-11,Passed,2013-08-03,Exceeds
+E10370,Olivia Collins,managed,Processing Team Leader,P033,Leeds,2025-07-04,olivia.collins@avica-publictech.co.uk,Permanent,1.0,L4 Manager,72500,Active,2026-01-02,Passed,2026-01-01,Meets
+E10371,Alexander Craig,product,Cloud Engineer,P022,Bristol,2026-10-02,alexander.craig@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43250,Active,2027-04-02,In probation,,Too new to rate
+E10372,Georgina Smith,product,Cloud Engineer,P022,Belfast,2017-01-19,georgina.smith@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2017-07-20,Passed,2017-07-20,Meets
+E10373,Lewis Franklin,trust,Security Analyst,P037,London,2010-12-08,lewis.franklin@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,33750,Active,2011-06-08,Passed,2011-06-04,Meets
+E10374,Ben Campbell,delivery,Project Coordinator,P025,Home-based,2017-01-03,ben.campbell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33500,Active,2017-07-04,Passed,2017-07-03,Exceeds
+E10375,Victoria Kerr,managed,Quality Checker,P035,Leeds,2016-02-20,victoria.kerr@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29250,Active,2016-08-20,Passed,2016-08-12,Meets
+E10376,Kenneth Lewis,product,QA Engineer,P022,Bristol,2025-06-26,kenneth.lewis@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,49750,Active,2025-12-25,Passed,2025-12-21,Meets
+E10377,Brenda Taylor,finance,Payroll Officer,P014,Leeds,2011-07-25,brenda.taylor@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2012-01-23,Passed,2012-01-21,Partially meets
+E10378,Judith Mason,support,Product Support Specialist (Ratewise),P011,Altrincham,2026-04-04,judith.mason@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41750,Active,2026-10-03,Not passed,2026-10-03,Too new to rate
+E10379,Maureen O'Brien,support,Product Support Specialist (Keyhold),P011,Home-based,2024-12-06,maureen.obrien@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40000,Active,2025-06-06,Passed,2025-06-05,Partially meets
+E10380,Ellie Ford,finance,Procurement Officer,P014,Leeds,2022-11-02,ellie.ford@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32750,Active,2023-05-03,Passed,2023-04-28,Meets
+E10381,Christian Hunt,managed,Benefits Processor,P034,Leeds,2023-07-20,christian.hunt@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2024-01-18,Passed,2024-01-13,Meets
+E10382,Dorothy Wood,hub,Events Coordinator,P009,London,2015-07-01,dorothy.wood@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39750,Active,2015-12-30,Passed,2015-12-25,Exceeds
+E10383,Max Parry,support,Knowledge Manager,P011,Altrincham,2024-02-25,max.parry@avica-publictech.co.uk,Permanent,1.0,L4 Manager,59500,Active,2024-08-25,Passed,2024-08-25,Exceeds
+E10384,Adam Martin,people,L&D Specialist,P039,Altrincham,2016-08-09,adam.martin@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,36500,Active,2017-02-07,Passed,2017-02-03,Meets
+E10385,Ben Reid,delivery,Implementation Consultant,P010,Home-based,2010-10-27,ben.reid@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42500,Active,2011-04-27,Passed,2011-04-23,Meets
+E10386,Derek Bell,product,Senior Software Engineer,P022,Belfast,2018-07-31,derek.bell@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,52500,Active,2019-01-29,Passed,2019-01-24,Meets
+E10387,Gail Elliott,managed,Council Tax Processor,P033,Leeds,2026-07-22,gail.elliott@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28000,Active,2027-01-20,In probation,,Too new to rate
+E10388,Megan Wells,product,Cloud Engineer,P022,Bristol,2021-06-16,megan.wells@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43750,Active,2021-12-15,Passed,2021-12-09,Meets
+E10389,Margaret Lane,managed,Benefits Processor,P034,Leeds,2018-08-29,margaret.lane@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26000,Active,2019-02-27,Passed,2019-02-23,Exceeds
+E10390,Aimee Dodd,support,Customer Support Analyst,P029,Altrincham,2013-03-25,aimee.dodd@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30500,Active,2013-09-23,Passed,2013-09-15,Exceeds
+E10391,George Marshall,delivery,Project Manager,P025,Altrincham,2018-07-27,george.marshall@avica-publictech.co.uk,Permanent,1.0,L4 Manager,53000,Active,2019-01-25,Passed,2019-01-21,Meets
+E10392,Victoria Sheppard,managed,Contact Centre Adviser,P033,Leeds,2026-07-26,victoria.sheppard@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24250,Active,2027-01-24,In probation,,Too new to rate
+E10393,Antony Williamson,support,Knowledge Manager,P011,Altrincham,2012-10-29,antony.williamson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,54500,Active,2013-04-29,Passed,2013-04-21,Meets
+E10394,Jamie Wright,managed,Benefits Processor,P034,Leeds,2026-06-07,jamie.wright@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28500,Active,2026-12-06,In probation,,Too new to rate
+E10395,Sally Davidson,product,Site Reliability Engineer,P022,Home-based,2016-12-17,sally.davidson@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,53500,Active,2017-06-17,Passed,2017-06-17,Meets
+E10396,Barry Singh,support,Problem Manager,P030,Altrincham,2018-06-10,barry.singh@avica-publictech.co.uk,Permanent,1.0,L4 Manager,68250,Active,2018-12-09,Passed,2018-12-03,Partially meets
+E10397,Terry Knight,bids,Pre-sales Consultant,P003,Leeds,2015-03-15,terry.knight@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2015-09-13,Passed,2015-09-08,Exceeds
+E10398,Aimee Elliott,hub,Events Coordinator,P009,London,2026-10-16,aimee.elliott@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,38750,Active,2027-04-16,In probation,,Too new to rate
+E10399,Jean Ellis,bids,"Account Manager, Local Government",P019,London,2014-07-02,jean.ellis@avica-publictech.co.uk,Permanent,1.0,L4 Manager,61750,Active,2014-12-31,Passed,2014-12-31,Meets
+E10400,Claire Chambers,delivery,Trainer,P010,Home-based,2021-05-12,claire.chambers@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31250,Active,2021-11-10,Passed,2021-11-05,Meets
+E10401,Mohammed McKenzie,managed,Benefits Processor,P034,Leeds,2024-02-23,mohammed.mckenzie@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25250,Active,2024-08-23,Passed,2024-08-19,Meets
+E10402,Diana Scott,delivery,Project Manager,P025,Altrincham,2023-07-06,diana.scott@avica-publictech.co.uk,Permanent,1.0,L4 Manager,57750,Active,2024-01-04,Passed,2023-12-26,Meets
+E10403,Maureen Murphy,finance,Payroll Officer,P014,London,2024-04-15,maureen.murphy@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,30250,Active,2024-10-14,Passed,2024-10-08,Exceeds
+E10404,Lesley Page,managed,Senior Benefits Processor,P034,Leeds,2025-12-12,lesley.page@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,29250,Active,2026-06-12,Extended,2026-06-11,Exceeds
+E10405,Victor Edwards,product,Software Engineer,P022,Belfast,2024-10-22,victor.edwards@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55500,Active,2025-04-22,Passed,2025-04-18,Meets
+E10406,Philip Ferguson,delivery,Technical Consultant,P010,Bristol,2013-09-23,philip.ferguson@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,51000,Active,2014-03-24,Passed,2014-03-18,Partially meets
+E10407,Zoe Scott,product,Cloud Engineer,P022,Belfast,2019-04-13,zoe.scott@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,52500,Active,2019-10-12,Passed,2019-10-04,Meets
+E10408,Justin Baldwin,managed,Benefits Processor,P034,Home-based,2024-12-19,justin.baldwin@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25500,Active,2025-06-19,Passed,2025-06-17,Partially meets
+E10409,Brett Wong,delivery,Implementation Consultant,P010,Home-based,2019-09-23,brett.wong@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45000,Active,2020-03-23,Passed,2020-03-20,Meets
+E10410,Natalie Harrison,support,Customer Support Analyst,P029,Altrincham,2021-07-04,natalie.harrison@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33250,Active,2022-01-02,Passed,2022-01-01,Partially meets
+E10411,Alice Dunn,bids,Bid Writer,P017,Leeds,2025-02-28,alice.dunn@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34250,Active,2025-08-29,Passed,2025-08-24,Meets
+E10412,Susan Clark,managed,Council Tax Processor,P033,Leeds,2023-05-14,susan.clark@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29000,Active,2023-11-12,Passed,2023-11-09,Meets
+E10413,Abigail Newman,managed,Council Tax Processor,P033,Leeds,2023-10-09,abigail.newman@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28250,Active,2024-04-08,Passed,2024-04-06,Meets
+E10414,Marian Bishop,product,Cloud Engineer,P022,Belfast,2011-01-18,marian.bishop@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,57000,Active,2011-07-19,Passed,2011-07-14,Exceeds
+E10415,Ross Fraser,bids,Pre-sales Consultant,P003,London,2022-01-03,ross.fraser@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46500,Active,2022-07-04,Passed,2022-06-30,Meets
+E10416,Alan Moore,support,Product Support Specialist (Kindred),P011,Altrincham,2026-04-06,alan.moore@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39500,Active,2026-10-05,Extended,2026-10-01,Too new to rate
+E10417,Ellie Foster,people,HR Administrator,P039,London,2010-05-10,ellie.foster@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,38750,Active,2010-11-08,Passed,2010-10-30,Meets
+E10418,Kirsty Stevens,support,Support Team Leader,P011,Altrincham,2016-02-21,kirsty.stevens@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62500,Active,2016-08-21,Passed,2016-08-21,Meets
+E10419,Ryan Ingram,delivery,Technical Consultant,P010,Home-based,2015-05-16,ryan.ingram@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43000,Active,2015-11-14,Passed,2015-11-05,Exceeds
+E10420,Sylvia Haynes,product,Site Reliability Engineer,P022,Belfast,2012-03-13,sylvia.haynes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44250,Active,2012-09-11,Passed,2012-09-05,Exceeds
+E10421,Brandon Elliott,managed,Senior Benefits Processor,P034,Leeds,2012-08-23,brandon.elliott@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2013-02-21,Passed,2013-02-21,Exceeds
+E10422,Irene Collins,delivery,Implementation Consultant,P010,Home-based,2021-07-17,irene.collins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48500,Active,2022-01-15,Passed,2022-01-10,Exceeds
+E10423,Melanie Hobbs,product,Cloud Engineer,P022,Bristol,2023-04-07,melanie.hobbs@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50750,Active,2023-10-06,Passed,2023-09-27,Partially meets
+E10424,David George,product,Software Engineer,P022,Belfast,2016-01-20,david.george@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48500,Active,2016-07-20,Passed,2016-07-18,Meets
+E10425,Carly Burns,product,Cloud Engineer,P022,Bristol,2019-03-09,carly.burns@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,58750,Active,2019-09-07,Passed,2019-09-06,Meets
+E10426,Claire Lewis,product,Senior Software Engineer,P022,Belfast,2021-08-04,claire.lewis@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,59000,Active,2022-02-02,Passed,2022-01-24,Partially meets
+E10427,Brenda Taylor,managed,Benefits Processor,P034,Home-based,2024-02-12,brenda.taylor@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29250,Active,2024-08-12,Passed,2024-08-11,Meets
+E10428,Patrick Metcalfe,delivery,Project Manager,P025,Home-based,2019-08-07,patrick.metcalfe@avica-publictech.co.uk,Permanent,1.0,L4 Manager,67500,Active,2020-02-05,Passed,2020-01-28,Meets
+E10429,Bryan Robinson,product,Cloud Engineer,P022,Belfast,2013-07-15,bryan.robinson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44000,Active,2014-01-13,Passed,2014-01-08,Exceeds
+E10430,Albert Humphries,managed,Quality Checker,P035,Leeds,2015-04-16,albert.humphries@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,29250,Active,2015-10-15,Passed,2015-10-10,Meets
+E10431,Barbara Allen,product,Engineering Manager,P022,Belfast,2024-01-18,barbara.allen@avica-publictech.co.uk,Permanent,1.0,L4 Manager,63250,Active,2024-07-18,Passed,2024-07-17,Meets
+E10432,Lynne May,support,Product Support Specialist (Keyhold),P011,Altrincham,2020-04-20,lynne.may@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38250,Active,2020-10-19,Passed,2020-10-12,Meets
+E10433,Robin Barnes,managed,Benefits Processor,P034,Leeds,2024-06-04,robin.barnes@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26500,Active,2024-12-03,Passed,2024-11-24,Meets
+E10434,Hayley Baker,support,Customer Support Analyst,P029,Home-based,2011-02-26,hayley.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29500,Active,2011-08-27,Passed,2011-08-18,Exceeds
+E10435,Leanne Williamson,managed,Benefits Processor,P034,Leeds,2012-04-25,leanne.williamson@avica-publictech.co.uk,Fixed term,0.8,L7 Associate,25000,Active,2012-10-24,Passed,2012-10-23,Exceeds
+E10436,Oliver Winter,support,Senior Support Analyst,P029,Altrincham,2020-04-21,oliver.winter@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,58250,Active,2020-10-20,Passed,2020-10-16,Meets
+E10437,Anthony Myers,managed,Benefits Processor,P034,Home-based,2012-10-31,anthony.myers@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27500,Active,2013-05-01,Passed,2013-04-26,Meets
+E10438,Kathleen Clements,delivery,Technical Consultant,P010,Home-based,2024-10-11,kathleen.clements@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,45250,Active,2025-04-11,Passed,2025-04-10,Meets
+E10439,Christopher Watson,finance,Accounts Assistant,P014,Leeds,2021-11-29,christopher.watson@avica-publictech.co.uk,Permanent,0.8,L7 Associate,29750,Active,2022-05-30,Passed,2022-05-27,Exceeds
+E10440,Beverley Clark,product,Software Engineer,P022,Belfast,2018-05-18,beverley.clark@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50000,Active,2018-11-16,Passed,2018-11-07,Meets
+E10441,Christine Roberts,support,Customer Support Analyst,P029,Home-based,2023-06-24,christine.roberts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2023-12-23,Passed,2023-12-16,Meets
+E10442,Gordon Lewis,support,Customer Support Analyst,P029,Altrincham,2019-07-17,gordon.lewis@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30500,Active,2020-01-15,Passed,2020-01-14,Exceeds
+E10443,Sean Wilson,product,Software Engineer,P022,Belfast,2011-05-07,sean.wilson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44000,Active,2011-11-05,Passed,2011-10-29,Exceeds
+E10444,Stephen Booth,hub,Brand Designer,P009,Bristol,2025-09-23,stephen.booth@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,36500,Active,2026-03-24,Passed,2026-03-17,Meets
+E10445,Claire Hughes,bids,Sales Operations Analyst,P003,Bristol,2017-10-03,claire.hughes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37750,Active,2018-04-03,Passed,2018-03-28,Meets
+E10446,Jacqueline Barnett,delivery,Project Manager,P025,Home-based,2021-07-30,jacqueline.barnett@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62250,Active,2022-01-28,Passed,2022-01-19,Exceeds
+E10447,Jean Parkinson,managed,Benefits Processor,P034,Leeds,2026-03-19,jean.parkinson@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25250,Active,2026-09-17,Passed,2026-09-09,Meets
+E10448,Victor Schofield,product,Senior Software Engineer,P022,Bristol,2014-10-30,victor.schofield@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,60500,Active,2015-04-30,Passed,2015-04-29,Meets
+E10449,Keith Howells,people,HR Advisor,P039,London,2010-12-05,keith.howells@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32500,Active,2011-06-05,Passed,2011-05-28,Meets
+E10450,Neil Bird,managed,Benefits Processor,P034,Leeds,2025-02-24,neil.bird@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2025-08-25,Passed,2025-08-18,Meets
+E10451,Natasha Thomas,delivery,Project Manager,P025,Home-based,2026-09-28,natasha.thomas@avica-publictech.co.uk,Permanent,0.6,L4 Manager,55500,Active,2027-03-29,In probation,,Too new to rate
+E10452,Katie Freeman,support,Product Support Specialist (Kindred),P011,Altrincham,2024-04-03,katie.freeman@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38750,Active,2024-10-02,Passed,2024-09-28,Meets
+E10453,William Roberts,managed,Benefits Processor,P034,Leeds,2010-09-10,william.roberts@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29250,Active,2011-03-11,Passed,2011-03-09,Meets
+E10454,Antony Mitchell,hub,Internal Communications Officer,P009,London,2026-02-03,antony.mitchell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,28500,Active,2026-08-04,Passed,2026-07-27,Meets
+E10455,Charles Harris,delivery,Project Coordinator,P025,Home-based,2019-03-29,charles.harris@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36000,Active,2019-09-27,Passed,2019-09-18,Meets
+E10456,Carl Gibbs,product,Senior Software Engineer,P022,Belfast,2023-06-11,carl.gibbs@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,48250,Active,2023-12-10,Passed,2023-12-10,Meets
+E10457,Catherine Barry,managed,Benefits Processor,P034,Leeds,2026-11-07,catherine.barry@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27250,Active,2027-05-08,In probation,,Too new to rate
+E10458,Katherine Harrison,support,Product Support Specialist (Paylane),P011,Altrincham,2025-10-09,katherine.harrison@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42000,Active,2026-04-09,Passed,2026-04-02,Meets
+E10459,Gregory Brookes,product,Cloud Engineer,P022,Belfast,2023-05-01,gregory.brookes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43500,Active,2023-10-30,Passed,2023-10-28,Meets
+E10460,Mohammad Carr,product,Senior Software Engineer,P022,Belfast,2010-08-06,mohammad.carr@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,52250,Active,2011-02-04,Passed,2011-02-04,Meets
+E10461,Joan Turner,managed,Contact Centre Adviser,P033,Leeds,2025-09-29,joan.turner@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25000,Active,2026-03-30,Passed,2026-03-22,Meets
+E10462,Tony Marshall,product,Senior Software Engineer,P022,Belfast,2022-04-23,tony.marshall@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,58500,Active,2022-10-22,Passed,2022-10-15,Exceeds
+E10463,Irene Daniels,product,Site Reliability Engineer,P022,Belfast,2016-05-26,irene.daniels@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42000,Active,2016-11-24,Passed,2016-11-17,Exceeds
+E10464,Joyce Robinson,support,Customer Support Analyst,P029,Altrincham,2010-06-27,joyce.robinson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2010-12-26,Passed,2010-12-25,Exceeds
+E10465,Brandon Ford,delivery,Implementation Consultant,P010,Bristol,2017-06-14,brandon.ford@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2017-12-13,Passed,2017-12-07,Meets
+E10466,Frank Johnson,support,Senior Support Analyst,P029,Altrincham,2022-12-21,frank.johnson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,50750,Active,2023-06-21,Passed,2023-06-20,Exceeds
+E10467,Emma Barber,delivery,Technical Consultant,P010,Home-based,2020-04-05,emma.barber@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50250,Active,2020-10-04,Passed,2020-09-28,Meets
+E10468,Brenda Cross,delivery,Technical Consultant,P010,Bristol,2023-07-03,brenda.cross@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48250,Active,2024-01-01,Passed,2024-01-01,Exceeds
+E10469,Henry Nicholls,bids,Bid Writer,P017,Home-based,2024-07-14,henry.nicholls@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38250,Active,2025-01-12,Passed,2025-01-03,Meets
+E10470,Joanne Henry,product,Site Reliability Engineer,P022,Bristol,2023-01-26,joanne.henry@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55250,Active,2023-07-27,Passed,2023-07-23,Meets
+E10471,Holly Thomas,hub,Brand Designer,P009,Bristol,2025-07-20,holly.thomas@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42500,Active,2026-01-18,Passed,2026-01-17,Meets
+E10472,Janice Gibson,trust,Privacy Analyst,P036,Belfast,2015-01-08,janice.gibson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29250,Active,2015-07-09,Passed,2015-07-03,Meets
+E10473,Terry Barnes,delivery,Senior Implementation Consultant,P010,Altrincham,2016-07-29,terry.barnes@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,48000,Active,2017-01-27,Passed,2017-01-18,Meets
+E10474,Cameron Clements,support,Product Support Specialist (Ratewise),P011,Home-based,2020-05-16,cameron.clements@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38250,Active,2020-11-14,Passed,2020-11-13,Meets
+E10475,Toby Wilson,delivery,Senior Implementation Consultant,P010,Home-based,2026-02-11,toby.wilson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,49500,Active,2026-08-12,Passed,2026-08-12,Meets
+E10476,Sarah Hawkins,support,Customer Support Analyst,P029,Altrincham,2014-10-22,sarah.hawkins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2015-04-22,Passed,2015-04-18,Meets
+E10477,Hayley Booth,product,Senior Software Engineer,P022,Bristol,2013-09-19,hayley.booth@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,45500,Active,2014-03-20,Passed,2014-03-18,Meets
+E10478,Callum Brookes,support,Senior Support Analyst,P029,Home-based,2026-01-15,callum.brookes@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,54250,Active,2026-07-16,Extended,2026-07-12,Exceeds
+E10479,Alison Russell,managed,Senior Benefits Processor,P034,Leeds,2024-05-20,alison.russell@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28750,Active,2024-11-18,Passed,2024-11-17,Meets
+E10480,Anne Wood,managed,Quality Checker,P035,Leeds,2024-10-30,anne.wood@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2025-04-30,Passed,2025-04-21,Meets
+E10481,Kyle Foster,support,Product Support Specialist (Ratewise),P011,Home-based,2021-11-04,kyle.foster@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41500,Active,2022-05-05,Passed,2022-04-27,Partially meets
+E10482,Paige Hall,managed,Quality Checker,P035,Leeds,2020-05-14,paige.hall@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30250,Active,2020-11-12,Passed,2020-11-06,Meets
+E10483,Joanna Cooper,delivery,Implementation Consultant,P010,Altrincham,2024-05-25,joanna.cooper@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47500,Active,2024-11-23,Passed,2024-11-22,Exceeds
+E10484,Gillian Moss,hub,Content Designer,P009,London,2024-03-08,gillian.moss@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39250,Active,2024-09-06,Passed,2024-09-02,Meets
+E10485,Lynn Patel,support,Problem Manager,P030,Home-based,2026-08-17,lynn.patel@avica-publictech.co.uk,Permanent,0.8,L4 Manager,72000,Active,2027-02-15,In probation,,Too new to rate
+E10486,Ashleigh Griffiths,delivery,Data Migration Consultant,P027,Home-based,2013-07-27,ashleigh.griffiths@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42250,Active,2014-01-25,Passed,2014-01-23,Exceeds
+E10487,Phillip O'Connor,finance,Accounts Assistant,P014,Leeds,2019-11-13,phillip.oconnor@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2020-05-13,Passed,2020-05-04,Meets
+E10488,Bethany Harrison,managed,Workforce Planner,P033,Leeds,2011-12-04,bethany.harrison@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37250,Active,2012-06-03,Passed,2012-05-29,Meets
+E10489,Elaine Hart,support,Product Support Specialist (Ratewise),P011,Home-based,2024-03-20,elaine.hart@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40250,Active,2024-09-18,Passed,2024-09-12,Meets
+E10490,Peter Palmer,managed,Senior Benefits Processor,P034,Home-based,2025-03-11,peter.palmer@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25250,Active,2025-09-09,Passed,2025-09-03,Exceeds
+E10491,Tina Shaw,support,Product Support Specialist (Ratewise),P011,Home-based,2014-03-18,tina.shaw@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,37750,Active,2014-09-16,Passed,2014-09-14,Meets
+E10492,Allan Jones,bids,Bid Writer,P017,Home-based,2021-07-14,allan.jones@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38250,Active,2022-01-12,Passed,2022-01-06,Meets
+E10493,Hilary Shaw,people,HR Administrator,P039,Leeds,2017-05-28,hilary.shaw@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,34000,Active,2017-11-26,Passed,2017-11-23,Exceeds
+E10494,Hilary Butler,product,Site Reliability Engineer,P022,Belfast,2014-01-26,hilary.butler@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,58500,Active,2014-07-27,Passed,2014-07-23,Meets
+E10495,Angela Patterson,support,Customer Success Manager,P011,Home-based,2011-04-02,angela.patterson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,52500,Active,2011-10-01,Passed,2011-09-25,Meets
+E10496,Neil Humphries,product,Cloud Engineer,P022,Belfast,2016-11-13,neil.humphries@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,53250,Active,2017-05-14,Passed,2017-05-10,Meets
+E10497,Mohammad Walker,managed,Processing Team Leader,P033,Leeds,2020-03-18,mohammad.walker@avica-publictech.co.uk,Permanent,0.8,L4 Manager,72750,Active,2020-09-16,Passed,2020-09-14,Meets
+E10498,Mary Bibi,delivery,Trainer,P010,Altrincham,2013-01-18,mary.bibi@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,32000,Active,2013-07-19,Passed,2013-07-16,Meets
+E10499,Charlene Howard,support,Senior Support Analyst,P029,Altrincham,2025-06-20,charlene.howard@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,53500,Active,2025-12-19,Passed,2025-12-10,Meets
+E10500,Heather Elliott,managed,Contact Centre Adviser,P033,Home-based,2011-01-13,heather.elliott@avica-publictech.co.uk,Permanent,0.8,L7 Associate,24750,Active,2011-07-14,Passed,2011-07-11,Meets
+E10501,Nicola Brown,bids,Bid Coordinator,P017,Leeds,2018-12-11,nicola.brown@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,34500,Active,2019-06-11,Passed,2019-06-04,Meets
+E10502,Abdul Begum,support,Knowledge Manager,P011,Home-based,2012-08-30,abdul.begum@avica-publictech.co.uk,Permanent,1.0,L4 Manager,67500,Active,2013-02-28,Passed,2013-02-24,Meets
+E10503,Lindsey Jennings,managed,Processing Team Leader,P033,Leeds,2010-05-24,lindsey.jennings@avica-publictech.co.uk,Permanent,1.0,L4 Manager,76000,Active,2010-11-22,Passed,2010-11-13,Meets
+E10504,Marcus James,support,Product Support Specialist (Ratewise),P011,Altrincham,2011-02-27,marcus.james@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35750,Active,2011-08-28,Passed,2011-08-28,Meets
+E10505,Vincent Burns,managed,Senior Benefits Processor,P034,Leeds,2017-01-08,vincent.burns@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28000,Active,2017-07-09,Passed,2017-07-02,Meets
+E10506,Bryan Shaw,product,QA Engineer,P022,Bristol,2025-10-09,bryan.shaw@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,57250,Active,2026-04-09,Passed,2026-04-06,Meets
+E10507,Kerry McLean,support,Customer Support Analyst,P029,Altrincham,2010-06-04,kerry.mclean@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36750,Active,2010-12-03,Passed,2010-12-01,Meets
+E10508,Heather Phillips,delivery,Senior Implementation Consultant,P010,Home-based,2010-01-18,heather.phillips@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,52000,Active,2010-07-19,Passed,2010-07-17,Meets
+E10509,Danny Fletcher,product,Data Scientist,P024,Bristol,2019-11-17,danny.fletcher@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,58750,Active,2020-05-17,Passed,2020-05-08,Partially meets
+E10510,Christopher Baker,support,Customer Support Analyst,P029,Altrincham,2017-09-13,christopher.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32500,Active,2018-03-14,Passed,2018-03-05,Meets
+E10511,Irene Williamson,managed,Benefits Processor,P034,Leeds,2017-06-27,irene.williamson@avica-publictech.co.uk,Fixed term,0.8,L7 Associate,29500,Active,2017-12-26,Passed,2017-12-19,Meets
+E10512,Iain Hancock,support,Customer Support Analyst,P029,Altrincham,2024-09-03,iain.hancock@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31750,Active,2025-03-04,Passed,2025-02-28,Meets
+E10513,Georgia Francis,delivery,Implementation Consultant,P010,Home-based,2026-09-13,georgia.francis@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44750,Active,2027-03-14,In probation,,Too new to rate
+E10514,Irene Turner,bids,Pre-sales Consultant,P003,Leeds,2020-08-21,irene.turner@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,48250,Active,2021-02-19,Passed,2021-02-17,Exceeds
+E10515,Leanne Hughes,managed,Senior Benefits Processor,P034,Leeds,2022-10-20,leanne.hughes@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2023-04-20,Passed,2023-04-19,Meets
+E10516,Harriet Woodward,support,Customer Success Manager,P011,Altrincham,2025-05-09,harriet.woodward@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66000,Active,2025-11-07,Passed,2025-11-01,Meets
+E10517,Katy Allen,delivery,Senior Implementation Consultant,P010,Home-based,2025-12-19,katy.allen@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,50500,Active,2026-06-19,Passed,2026-06-10,Partially meets
+E10518,Graham Blackburn,managed,Quality Checker,P035,Leeds,2023-02-02,graham.blackburn@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30000,Active,2023-08-03,Passed,2023-07-31,Exceeds
+E10519,Edward Pearson,managed,Council Tax Processor,P033,Leeds,2021-06-24,edward.pearson@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,26250,Active,2021-12-23,Passed,2021-12-18,Meets
+E10520,Gemma Mason,support,Product Support Specialist (Keyhold),P011,Altrincham,2023-06-03,gemma.mason@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,40500,Active,2023-12-02,Passed,2023-11-26,Exceeds
+E10521,Maria Patel,bids,Pre-sales Consultant,P003,London,2020-06-05,maria.patel@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44500,Active,2020-12-04,Passed,2020-11-25,Exceeds
+E10522,Dale Welch,finance,Management Accountant,P014,Leeds,2021-02-23,dale.welch@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32250,Active,2021-08-24,Passed,2021-08-24,Meets
+E10523,Steven Sullivan,product,Software Engineer,P022,Belfast,2021-02-19,steven.sullivan@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,57000,Active,2021-08-20,Passed,2021-08-16,Partially meets
+E10524,Gordon Potter,product,Software Engineer,P022,Bristol,2015-09-29,gordon.potter@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,51000,Active,2016-03-29,Passed,2016-03-26,Exceeds
+E10525,Stacey Rhodes,bids,Bid Writer,P017,London,2022-09-13,stacey.rhodes@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39250,Active,2023-03-14,Passed,2023-03-13,Meets
+E10526,Callum Bryant,managed,Quality Checker,P035,Leeds,2015-05-25,callum.bryant@avica-publictech.co.uk,Fixed term,0.8,L6 Specialist,28500,Active,2015-11-23,Passed,2015-11-20,Meets
+E10527,Bernard Knight,product,QA Engineer,P022,Belfast,2022-09-20,bernard.knight@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,56000,Active,2023-03-21,Passed,2023-03-15,Exceeds
+E10528,Duncan Moore,managed,Quality Checker,P035,Home-based,2012-08-18,duncan.moore@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,29750,Active,2013-02-16,Passed,2013-02-07,Exceeds
+E10529,Ashleigh Mills,managed,Benefits Processor,P034,Leeds,2012-10-06,ashleigh.mills@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,27250,Active,2013-04-06,Passed,2013-04-05,Meets
+E10530,Sylvia Walsh,finance,Management Accountant,P014,London,2025-02-02,sylvia.walsh@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2025-08-03,Passed,2025-07-26,Meets
+E10531,Lucy Wright,delivery,Technical Consultant,P010,Altrincham,2013-05-31,lucy.wright@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2013-11-29,Passed,2013-11-24,Partially meets
+E10532,Antony Bradshaw,product,Senior Software Engineer,P022,Bristol,2018-08-04,antony.bradshaw@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,58250,Active,2019-02-02,Passed,2019-02-02,Exceeds
+E10533,Teresa Bond,people,L&D Specialist,P039,London,2020-03-31,teresa.bond@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2020-09-29,Passed,2020-09-24,Meets
+E10534,Louise Cooper,bids,Pre-sales Consultant,P003,Leeds,2021-09-23,louise.cooper@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,40500,Active,2022-03-24,Passed,2022-03-24,Exceeds
+E10535,Jeremy Lee,product,Software Engineer,P022,Home-based,2026-04-23,jeremy.lee@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,53750,Active,2026-10-22,Passed,2026-10-13,Too new to rate
+E10536,Brian Heath,managed,Benefits Processor,P034,Leeds,2026-04-10,brian.heath@avica-publictech.co.uk,Permanent,0.6,L7 Associate,28500,Active,2026-10-09,Review overdue,,Too new to rate
+E10537,Oliver Walker,support,Problem Manager,P030,Altrincham,2017-01-28,oliver.walker@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62750,Active,2017-07-29,Passed,2017-07-21,Meets
+E10538,Jay Watson,managed,Workforce Planner,P033,Leeds,2019-05-30,jay.watson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36250,Active,2019-11-28,Passed,2019-11-28,Partially meets
+E10539,Ian Payne,product,Software Engineer,P022,Belfast,2016-04-17,ian.payne@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,57250,Active,2016-10-16,Passed,2016-10-12,Meets
+E10540,Melanie Wade,managed,Benefits Processor,P034,Leeds,2026-06-01,melanie.wade@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28500,Active,2026-11-30,Passed,2026-11-29,Too new to rate
+E10541,William Shepherd,delivery,Technical Consultant,P010,Home-based,2011-08-17,william.shepherd@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42750,Active,2012-02-15,Passed,2012-02-12,Meets
+E10542,Abbie Taylor,managed,Quality Checker,P035,Leeds,2022-07-18,abbie.taylor@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2023-01-16,Passed,2023-01-16,Exceeds
+E10543,Frank Harris,delivery,Implementation Consultant,P010,Home-based,2025-12-21,frank.harris@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41000,Active,2026-06-21,Passed,2026-06-18,Exceeds
+E10544,Sandra Gibson,product,Product Owner,P045,Belfast,2018-07-31,sandra.gibson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,37500,Active,2019-01-29,Passed,2019-01-20,Meets
+E10545,Raymond Gardner,product,Cloud Engineer,P022,Home-based,2011-02-07,raymond.gardner@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2011-08-08,Passed,2011-07-30,Meets
+E10546,Samantha Roberts,managed,Benefits Processor,P034,Leeds,2021-02-26,samantha.roberts@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25250,Active,2021-08-27,Passed,2021-08-25,Meets
+E10547,Derek McDonald,delivery,Implementation Consultant,P010,Bristol,2015-02-05,derek.mcdonald@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44500,Active,2015-08-06,Passed,2015-08-04,Meets
+E10548,Brian Ward,support,Customer Support Analyst,P029,Altrincham,2021-04-21,brian.ward@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33250,Active,2021-10-20,Passed,2021-10-16,Partially meets
+E10549,Donna Cox,managed,Benefits Processor,P034,Leeds,2020-11-05,donna.cox@avica-publictech.co.uk,Permanent,1.0,L7 Associate,27000,Active,2021-05-06,Passed,2021-04-29,Exceeds
+E10550,Samantha Andrews,support,Knowledge Manager,P011,Home-based,2026-07-15,samantha.andrews@avica-publictech.co.uk,Permanent,1.0,L4 Manager,69500,Active,2027-01-13,In probation,,Too new to rate
+E10551,Hayley Webb,product,Data Engineer,P022,Bristol,2025-01-31,hayley.webb@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,53000,Active,2025-08-01,Passed,2025-07-29,Meets
+E10552,Sarah Taylor,managed,Processing Team Leader,P033,Home-based,2023-10-06,sarah.taylor@avica-publictech.co.uk,Fixed term,0.6,L4 Manager,70500,Active,2024-04-05,Passed,2024-03-31,Meets
+E10553,Gerald Jones,bids,Bid Writer,P017,Home-based,2013-08-14,gerald.jones@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,39750,Active,2014-02-12,Passed,2014-02-09,Exceeds
+E10554,Stuart Bevan,product,UX Designer,P045,Bristol,2026-11-05,stuart.bevan@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43750,Active,2027-05-06,In probation,,Too new to rate
+E10555,Kayleigh Carpenter,product,Data Scientist,P024,Belfast,2021-09-27,kayleigh.carpenter@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,66500,Active,2022-03-28,Passed,2022-03-22,Meets
+E10556,Andrea Lee,delivery,Implementation Consultant,P010,Altrincham,2026-03-06,andrea.lee@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,43000,Active,2026-09-04,Passed,2026-08-29,Meets
+E10557,Peter Brown,managed,Contact Centre Adviser,P033,Leeds,2023-05-21,peter.brown@avica-publictech.co.uk,Fixed term,0.6,L7 Associate,26500,Active,2023-11-19,Passed,2023-11-16,Exceeds
+E10558,Molly Gill,product,UX Designer,P045,Home-based,2025-04-29,molly.gill@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47250,Active,2025-10-28,Passed,2025-10-20,Meets
+E10559,Alexandra Kaur,product,Software Engineer,P022,Belfast,2015-10-28,alexandra.kaur@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2016-04-27,Passed,2016-04-27,Meets
+E10560,Aaron Stokes,delivery,Senior Implementation Consultant,P010,Home-based,2015-01-15,aaron.stokes@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,49250,Active,2015-07-16,Passed,2015-07-15,Exceeds
+E10561,Pamela Fitzgerald,support,Problem Manager,P030,Altrincham,2010-03-09,pamela.fitzgerald@avica-publictech.co.uk,Fixed term,1.0,L4 Manager,58750,Active,2010-09-07,Passed,2010-08-30,Meets
+E10562,Maurice Brown,support,Customer Support Analyst,P029,Altrincham,2025-06-02,maurice.brown@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2025-12-01,Passed,2025-11-25,Meets
+E10563,Kimberley Bennett,product,Software Engineer,P022,Bristol,2013-10-02,kimberley.bennett@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47250,Active,2014-04-02,Passed,2014-04-01,Meets
+E10564,Andrew Taylor,bids,"Account Manager, Local Government",P019,London,2013-12-05,andrew.taylor@avica-publictech.co.uk,Permanent,1.0,L4 Manager,52500,Active,2014-06-05,Passed,2014-06-04,Exceeds
+E10565,Trevor Thompson,product,QA Engineer,P022,Bristol,2012-12-10,trevor.thompson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50250,Active,2013-06-10,Passed,2013-06-08,Meets
+E10566,Kirsty Powell,product,Site Reliability Engineer,P022,Belfast,2022-01-10,kirsty.powell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2022-07-11,Passed,2022-07-08,Meets
+E10567,Sharon Evans,product,Software Engineer,P022,Bristol,2025-09-26,sharon.evans@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43250,Active,2026-03-27,Passed,2026-03-21,Partially meets
+E10568,Bryan Doherty,managed,Workforce Planner,P033,Leeds,2015-03-29,bryan.doherty@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2015-09-27,Passed,2015-09-23,Meets
+E10569,Maria Palmer,delivery,Implementation Consultant,P010,Bristol,2019-09-04,maria.palmer@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41750,Active,2020-03-04,Passed,2020-02-29,Exceeds
+E10570,Ann Mitchell,managed,Recovery Officer,P033,Leeds,2025-02-03,ann.mitchell@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30500,Active,2025-08-04,Passed,2025-07-28,Meets
+E10571,Melanie Wilson,managed,Benefits Processor,P034,Leeds,2022-11-21,melanie.wilson@avica-publictech.co.uk,Permanent,0.8,L7 Associate,26250,Active,2023-05-22,Passed,2023-05-14,Exceeds
+E10572,Craig Brown,product,Data Scientist,P024,Home-based,2025-02-14,craig.brown@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,71250,Active,2025-08-15,Passed,2025-08-15,Meets
+E10573,Dawn Fox,delivery,Implementation Consultant,P010,Home-based,2026-11-27,dawn.fox@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,51000,Active,2027-05-28,In probation,,Too new to rate
+E10574,Malcolm Bailey,product,Software Engineer,P022,Belfast,2024-05-01,malcolm.bailey@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42250,Active,2024-10-30,Passed,2024-10-22,Meets
+E10575,Dominic Begum,product,QA Engineer,P022,Belfast,2014-06-29,dominic.begum@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43500,Active,2014-12-28,Passed,2014-12-25,Meets
+E10576,Charles Clark,support,Product Support Specialist (Ratewise),P011,Altrincham,2012-08-28,charles.clark@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,39250,Active,2013-02-26,Passed,2013-02-19,Meets
+E10577,Victor Green,managed,Benefits Processor,P034,Leeds,2025-12-25,victor.green@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,26250,Active,2026-06-25,Passed,2026-06-22,Meets
+E10578,Rachel Smith,support,Product Support Specialist (Ratewise),P011,Altrincham,2012-07-20,rachel.smith@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42000,Active,2013-01-18,Passed,2013-01-18,Meets
+E10579,Adrian Williams,bids,Bid Writer,P017,Home-based,2017-01-14,adrian.williams@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,35500,Active,2017-07-15,Passed,2017-07-09,Exceeds
+E10580,Colin Cooper,managed,Contact Centre Adviser,P033,Leeds,2020-01-02,colin.cooper@avica-publictech.co.uk,Fixed term,1.0,L7 Associate,25750,Active,2020-07-02,Passed,2020-06-29,Meets
+E10581,Gail Clarke,hub,Brand Designer,P009,London,2010-05-01,gail.clarke@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,37250,Active,2010-10-30,Passed,2010-10-24,Meets
+E10582,Lawrence Collins,hub,Content Designer,P009,London,2020-06-23,lawrence.collins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,38000,Active,2020-12-22,Passed,2020-12-20,Exceeds
+E10583,Alexandra Gill,support,Product Support Specialist (Keyhold),P011,Altrincham,2012-07-08,alexandra.gill@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,40000,Active,2013-01-06,Passed,2013-01-01,Meets
+E10584,Dominic Gordon,managed,Contact Centre Adviser,P033,Leeds,2024-07-14,dominic.gordon@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25750,Active,2025-01-12,Passed,2025-01-09,Partially meets
+E10585,Matthew Williams,bids,Marketing Executive,P003,Bristol,2018-01-17,matthew.williams@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32000,Active,2018-07-18,Passed,2018-07-13,Meets
+E10586,Julian Sinclair,managed,Council Tax Processor,P033,Leeds,2026-11-27,julian.sinclair@avica-publictech.co.uk,Permanent,1.0,L7 Associate,28500,Active,2027-05-28,In probation,,Too new to rate
+E10587,Julian Price,product,Senior Software Engineer,P022,Home-based,2025-10-07,julian.price@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,50750,Active,2026-04-07,Passed,2026-04-01,Partially meets
+E10588,Katie Robinson,product,QA Engineer,P022,Home-based,2025-02-03,katie.robinson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,42000,Active,2025-08-04,Passed,2025-08-02,Meets
+E10589,Danielle Lewis,delivery,Senior Implementation Consultant,P010,Home-based,2015-04-03,danielle.lewis@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,57250,Active,2015-10-02,Passed,2015-09-27,Meets
+E10590,Rebecca Walsh,managed,Quality Checker,P035,Leeds,2024-03-31,rebecca.walsh@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,30750,Active,2024-09-29,Passed,2024-09-20,Meets
+E10591,Benjamin King,managed,Processing Team Leader,P033,Leeds,2016-12-31,benjamin.king@avica-publictech.co.uk,Permanent,0.8,L4 Manager,70250,Active,2017-07-01,Passed,2017-06-25,Meets
+E10592,Robert Carey,product,Software Engineer,P022,Belfast,2014-10-25,robert.carey@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2015-04-25,Passed,2015-04-20,Exceeds
+E10593,Antony Hill,product,Senior Software Engineer,P022,Belfast,2014-02-07,antony.hill@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,60500,Active,2014-08-08,Passed,2014-08-01,Meets
+E10594,Mohamed Ali,managed,Contact Centre Adviser,P033,Leeds,2026-02-28,mohamed.ali@avica-publictech.co.uk,Permanent,1.0,L7 Associate,23750,Active,2026-08-29,Passed,2026-08-26,Meets
+E10595,Lynn Atkins,support,Customer Support Analyst,P029,Altrincham,2025-10-20,lynn.atkins@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,33500,Active,2026-04-20,Passed,2026-04-15,Meets
+E10596,Janice Garner,managed,Quality Checker,P035,Leeds,2023-06-05,janice.garner@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31000,Active,2023-12-04,Passed,2023-11-27,Meets
+E10597,Holly Butcher,delivery,Data Migration Consultant,P027,Altrincham,2021-12-09,holly.butcher@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,47000,Active,2022-06-09,Passed,2022-06-03,Partially meets
+E10598,Deborah Davies,support,Customer Support Analyst,P029,Altrincham,2015-05-28,deborah.davies@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,36000,Active,2015-11-26,Passed,2015-11-21,Meets
+E10599,Ann Slater,product,Data Engineer,P022,Belfast,2026-01-22,ann.slater@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55000,Active,2026-07-23,Passed,2026-07-21,Exceeds
+E10600,Joe Howell,product,Release Manager,P022,Belfast,2011-02-23,joe.howell@avica-publictech.co.uk,Permanent,1.0,L4 Manager,62000,Active,2011-08-24,Passed,2011-08-23,Meets
+E10601,Ian Thompson,product,Cloud Engineer,P022,Home-based,2018-08-18,ian.thompson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46750,Active,2019-02-16,Passed,2019-02-13,Meets
+E10602,Molly Hall,managed,Workforce Planner,P033,Leeds,2018-07-23,molly.hall@avica-publictech.co.uk,Fixed term,0.8,L6 Specialist,31500,Active,2019-01-21,Passed,2019-01-20,Exceeds
+E10603,Valerie Carter,delivery,Senior Implementation Consultant,P010,Altrincham,2021-10-28,valerie.carter@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,61250,Active,2022-04-28,Passed,2022-04-27,Meets
+E10604,Andrea Patel,delivery,Implementation Consultant,P010,Home-based,2012-03-29,andrea.patel@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,50750,Active,2012-09-27,Passed,2012-09-25,Partially meets
+E10605,Charlotte Robinson,support,Problem Manager,P030,Altrincham,2017-01-26,charlotte.robinson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,59000,Active,2017-07-27,Passed,2017-07-25,Meets
+E10606,Caroline Foster,managed,Senior Benefits Processor,P034,Leeds,2011-01-08,caroline.foster@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26750,Active,2011-07-09,Passed,2011-07-01,Exceeds
+E10607,Maria Baker,managed,Benefits Processor,P034,Leeds,2017-06-22,maria.baker@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25000,Active,2017-12-21,Passed,2017-12-20,Meets
+E10608,Julia Bradley,managed,Quality Checker,P035,Leeds,2022-03-06,julia.bradley@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30250,Active,2022-09-04,Passed,2022-09-04,Meets
+E10609,Vanessa Green,product,Cloud Engineer,P022,Belfast,2021-10-18,vanessa.green@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43250,Active,2022-04-18,Passed,2022-04-10,Meets
+E10610,Mitchell Begum,managed,Recovery Officer,P033,Leeds,2023-10-11,mitchell.begum@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,27750,Active,2024-04-10,Passed,2024-04-06,Partially meets
+E10611,Reece Baker,managed,Quality Checker,P035,Home-based,2023-05-02,reece.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,30250,Active,2023-10-31,Passed,2023-10-23,Partially meets
+E10612,Sam North,managed,Benefits Processor,P034,Leeds,2026-09-28,sam.north@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2027-03-29,In probation,,Too new to rate
+E10613,Ashleigh Wilson,delivery,Implementation Consultant,P010,Leeds,2026-01-22,ashleigh.wilson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,41000,Active,2026-07-23,Passed,2026-07-14,Partially meets
+E10614,Stephen Fox,delivery,Implementation Consultant,P010,Bristol,2013-07-14,stephen.fox@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,43250,Active,2014-01-12,Passed,2014-01-08,Meets
+E10615,Adam Gibson,exec,Corporate Development Manager,P007,London,2026-03-25,adam.gibson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,58500,Active,2026-09-23,Passed,2026-09-23,Meets
+E10616,Sara McKenzie,product,Cloud Engineer,P022,Belfast,2023-01-04,sara.mckenzie@avica-publictech.co.uk,Permanent,0.8,L6 Specialist,54750,Active,2023-07-05,Passed,2023-07-02,Meets
+E10617,Adrian Scott,managed,Benefits Processor,P034,Leeds,2017-07-21,adrian.scott@avica-publictech.co.uk,Permanent,1.0,L7 Associate,24750,Active,2018-01-19,Passed,2018-01-19,Meets
+E10618,Charlotte Mason,managed,Senior Benefits Processor,P034,Leeds,2026-11-08,charlotte.mason@avica-publictech.co.uk,Permanent,1.0,L7 Associate,26250,Active,2027-05-09,In probation,,Too new to rate
+E10619,Heather Field,managed,Benefits Processor,P034,Leeds,2023-08-28,heather.field@avica-publictech.co.uk,Permanent,0.6,L7 Associate,28250,Active,2024-02-26,Passed,2024-02-23,Meets
+E10620,Trevor Pritchard,delivery,Implementation Consultant,P010,Home-based,2026-11-01,trevor.pritchard@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,44250,Active,2027-05-02,In probation,,Too new to rate
+E10621,Diana Baker,support,Problem Manager,P030,Altrincham,2015-09-29,diana.baker@avica-publictech.co.uk,Permanent,1.0,L4 Manager,53500,Active,2016-03-29,Passed,2016-03-20,Exceeds
+E10622,Dorothy Smith,managed,Workforce Planner,P033,Leeds,2020-06-20,dorothy.smith@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,31500,Active,2020-12-19,Passed,2020-12-13,Meets
+E10623,Leslie Ali,product,QA Engineer,P022,Bristol,2020-05-15,leslie.ali@avica-publictech.co.uk,Fixed term,1.0,L6 Specialist,49250,Active,2020-11-13,Passed,2020-11-08,Meets
+E10624,Abdul Parker,managed,Council Tax Processor,P033,Home-based,2026-10-28,abdul.parker@avica-publictech.co.uk,Permanent,1.0,L7 Associate,29000,Active,2027-04-28,In probation,,Too new to rate
+E10625,Hazel Edwards,managed,Recovery Officer,P033,Leeds,2025-11-25,hazel.edwards@avica-publictech.co.uk,Permanent,0.6,L6 Specialist,30500,Active,2026-05-26,Passed,2026-05-24,Meets
+E10626,Kenneth Richardson,delivery,Implementation Consultant,P010,Home-based,2021-03-06,kenneth.richardson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,46250,Active,2021-09-04,Passed,2021-08-29,Meets
+E10627,Mark Walsh,delivery,Project Manager,P025,Home-based,2019-07-22,mark.walsh@avica-publictech.co.uk,Permanent,1.0,L4 Manager,66750,Active,2020-01-20,Passed,2020-01-20,Exceeds
+E10628,Jayne Robinson,product,Senior Software Engineer,P022,Home-based,2023-08-24,jayne.robinson@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,55750,Active,2024-02-22,Passed,2024-02-17,Exceeds
+E10629,Anne Potts,product,Data Engineer,P022,Home-based,2024-06-25,anne.potts@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,49750,Active,2024-12-24,Passed,2024-12-16,Exceeds
+E10630,Linda Walker,finance,Payroll Officer,P014,London,2020-08-06,linda.walker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,32500,Active,2021-02-04,Passed,2021-01-31,Meets
+E10631,Louise Sullivan,product,Product Manager,P021,Home-based,2025-11-12,louise.sullivan@avica-publictech.co.uk,Permanent,1.0,L4 Manager,57500,Active,2026-05-13,Passed,2026-05-07,Meets
+E10632,Clifford Watson,delivery,Implementation Consultant,P010,Home-based,2026-08-09,clifford.watson@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,49750,Active,2027-02-07,In probation,,Too new to rate
+E10633,Matthew Wallis,product,Senior Software Engineer,P022,Home-based,2019-07-16,matthew.wallis@avica-publictech.co.uk,Permanent,1.0,L5 Senior specialist,57250,Active,2020-01-14,Passed,2020-01-06,Exceeds
+E10634,Lynda Hudson,support,Knowledge Manager,P011,Altrincham,2010-06-06,lynda.hudson@avica-publictech.co.uk,Permanent,1.0,L4 Manager,52500,Active,2010-12-05,Passed,2010-12-01,Exceeds
+E10635,Kieran Walsh,delivery,Senior Implementation Consultant,P010,Home-based,2010-03-23,kieran.walsh@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,52750,Active,2010-09-21,Passed,2010-09-18,Meets
+E10636,Conor Baker,product,Cloud Engineer,P022,Belfast,2015-05-04,conor.baker@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,55750,Active,2015-11-02,Passed,2015-10-25,Exceeds
+E10637,Russell Richards,support,Senior Support Analyst,P029,Altrincham,2025-05-15,russell.richards@avica-publictech.co.uk,Permanent,0.6,L5 Senior specialist,55500,Active,2025-11-13,Passed,2025-11-04,Meets
+E10638,Donald Harding,managed,Processing Team Leader,P033,Leeds,2011-03-15,donald.harding@avica-publictech.co.uk,Permanent,1.0,L4 Manager,74000,Active,2011-09-13,Passed,2011-09-13,Meets
+E10639,Jason Moore,delivery,Data Migration Consultant,P027,Bristol,2025-05-07,jason.moore@avica-publictech.co.uk,Permanent,1.0,L6 Specialist,49000,Active,2025-11-05,Passed,2025-10-30,Exceeds
+E10640,Annette Cameron,managed,Council Tax Processor,P033,Leeds,2021-09-30,annette.cameron@avica-publictech.co.uk,Permanent,1.0,L7 Associate,25500,Active,2022-03-31,Passed,2022-03-28,Meets

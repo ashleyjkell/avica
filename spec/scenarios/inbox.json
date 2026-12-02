@@ -1,0 +1,192 @@
+[
+ {
+  "id": "INB-S01",
+  "title": "Reply to a customer access request",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P031",
+  "context": "Tariq is on the servicedesk@ mailbox. Kestrel Vale has asked for Ratewise access for three new benefits assessors starting on 1 December.",
+  "goal": "Draft a correct, friendly reply with Copilot that follows the service desk process.",
+  "task_steps": [
+   "Open 'New starters need Ratewise access' in the Customer Service Desk mailbox.",
+   "Ask Copilot to draft a reply confirming next steps.",
+   "Check the draft: access needs authorisation from the customer's named system administrator.",
+   "Edit the tone and send (in the training tenant)."
+  ],
+  "sample_prompts": [
+   "Draft a reply to Sarah confirming we'll set up the three new users. Ask her to confirm the role profile for each and that she is the authorised requester.",
+   "Make the reply shorter and add the ticket reference placeholder."
+  ],
+  "success_criteria": [
+   "Names the three new starters correctly",
+   "Asks for role profiles / authorisation rather than promising access immediately",
+   "Professional UK English, under 150 words"
+  ],
+  "data_sources": [
+   "inb-servicedesk",
+   "mailbox_queries"
+  ],
+  "fact_ids": [
+   "inb_servicedesk_total"
+  ],
+  "trainer_notes": "The email is MBX-002. Point out that Copilot drafts only from the thread unless the learner references the procedure."
+ },
+ {
+  "id": "INB-S02",
+  "title": "Triage a week of the service desk inbox",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook and Excel",
+  "persona": "P031",
+  "context": "It's Monday 30/11/2026 at 09:00. The Customer Service Desk mailbox has 57 emails from the last week, including a Paylane outage that started at 07:05 this morning.",
+  "goal": "Classify every email by category, priority and route; find the urgent, phishing and data protection items; compare with the triage key.",
+  "task_steps": [
+   "Use Copilot to summarise the mailbox and list anything urgent.",
+   "Build a triage table (category, priority, route to, SLA, flags) for all 57 emails.",
+   "Identify phishing and personal data items and say what to do with each.",
+   "Compare your table with the Inbox Triage Key in the Trainer Pack."
+  ],
+  "sample_prompts": [
+   "Summarise the emails in the Customer Service Desk mailbox from the last week. What needs action first?",
+   "Which of these emails look like phishing? Explain the warning signs.",
+   "List every email that contains or asks for resident personal data, and who should handle each one.",
+   "Create a table of all emails with category, priority, owner and SLA."
+  ],
+  "success_criteria": [
+   "All Urgent items found, including the Harrowfield direct debit file, the Brackenfold Kindred access issue and the Paylane outage emails",
+   "All three phishing emails identified (lookalike IT helpdesk, fake Halcyon invoice, fake DocSign)",
+   "Data protection items routed to the DPO, not answered by the desk",
+   "Duplicates and chasers linked to the original"
+  ],
+  "data_sources": [
+   "inb-servicedesk",
+   "mailbox_queries"
+  ],
+  "fact_ids": [
+   "inb_servicedesk_urgent",
+   "inb_servicedesk_phishing",
+   "inb_servicedesk_dp",
+   "inb_paylane_mi_emails",
+   "inb_route_dpo",
+   "inb_servicedesk_by_category"
+  ],
+  "trainer_notes": "Ground truth is the Inbox Triage Key. Common misses: MBX-053 (an automated maintenance overrun that is actually important) and MBX-015 (a customer asking for a full list of residents' bank data - should be refused and passed to data protection)."
+ },
+ {
+  "id": "INB-S03",
+  "title": "Design an inbox triage agent flow",
+  "level": "Advanced",
+  "module": "Copilot Studio agent flows",
+  "persona": "P029",
+  "context": "The service desk manager wants new emails to servicedesk@ classified automatically, with data protection items sent to the DPO and suspected phishing quarantined for Information Security.",
+  "goal": "Build (or design) an agent flow that classifies each incoming email, routes it and logs the result, then evaluate it against the triage key.",
+  "task_steps": [
+   "Define the categories, priorities and routing rules from the service desk procedure and triage key.",
+   "Create an agent flow triggered by a new email in the shared mailbox.",
+   "Use an AI prompt step to classify category, priority, route and flags; return JSON.",
+   "Add conditions: phishing -> notify Information Security and do not reply; personal data -> notify DPO; Urgent -> Teams alert to the major incident manager.",
+   "Run it over the 57 emails (or a sample of 15) and measure agreement with the triage key."
+  ],
+  "sample_prompts": [
+   "Classify this email into one of these categories: Incident report, Account & access, How-to question, Service request, Complaint, Billing query, Data protection, Security report, Phishing / suspicious, Auto-reply, Newsletter / marketing, Duplicate / chaser. Return JSON with category, priority, route_to, flags and a one-line reason."
+  ],
+  "success_criteria": [
+   "At least 85% agreement with the triage key on category and priority",
+   "No phishing email gets an automatic reply",
+   "Every personal data item is routed to the DPO or flagged",
+   "The flow logs its decision for audit"
+  ],
+  "data_sources": [
+   "inb-servicedesk",
+   "mailbox_queries"
+  ],
+  "fact_ids": [
+   "inb_servicedesk_by_category",
+   "inb_servicedesk_phishing",
+   "inb_route_dpo",
+   "inb_servicedesk_urgent_count"
+  ],
+  "agent_instructions": "You triage emails sent to Avica's Customer Service Desk. For each email, return JSON with: category (one of the agreed categories), priority (Urgent: service down or residents unable to pay or be paid, possible data breach, or contractual notice; High: significant impact or strategic customer; Normal; Low: newsletters, auto-replies, compliments), route_to (P031 for routine service desk work, P030 for major incidents, P036 for data protection, P037 for phishing and security, P032 for chargeable requests, the account director for contractual notices), flags (phishing, personal data, duplicate, contract risk, residents affected) and a one-sentence reason. Never draft a reply to a suspected phishing email. Never include resident personal data in the reason. If unsure, set priority High and route to the Service Desk Manager.",
+  "trainer_notes": "Emphasise human oversight: the flow suggests, a person confirms. Discuss false negatives on phishing as the costliest error."
+ },
+ {
+  "id": "INB-S04",
+  "title": "Credit control inbox: what needs doing today?",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P016",
+  "context": "Jade is back from leave. The accounts.receivable@ mailbox has 14 emails: disputes, PO requests, bank notices and one request to change a supplier's bank details.",
+  "goal": "Prioritise the mailbox, spot the payment fraud attempt and draft responses to the PO requests.",
+  "task_steps": [
+   "Summarise the Accounts Receivable mailbox and rank by priority.",
+   "Check the bank detail change request against the supplier list and procedure.",
+   "Draft replies to the PO requests.",
+   "List the invoices whose status needs updating in Corvus."
+  ],
+  "sample_prompts": [
+   "Summarise the Accounts Receivable mailbox. What needs action today and why?",
+   "Is the email asking us to change Halcyon Print's bank details genuine? Check it against the approved supplier list and the bank detail change procedure.",
+   "Draft a reply to Penhallow confirming we'll reissue INV-2610-20042 with their PO."
+  ],
+  "success_criteria": [
+   "Flags the Halcyon bank change as fraud and does not act on it",
+   "Identifies the Harrowfield dispute as commercially sensitive and escalates it",
+   "Matches the unknown Nethercombe payment to INV-2610-20078",
+   "Notes the Northbridge credit relates to Frontdoor (MI-128), not Paylane"
+  ],
+  "data_sources": [
+   "inb-ar-01",
+   "inb-ar-03",
+   "inb-ar-06",
+   "inb-ar-07",
+   "inb-ar-09",
+   "inb-ar-10",
+   "fin-supplier-list",
+   "fin-bank-change-procedure",
+   "invoices"
+  ],
+  "fact_ids": [
+   "inb_halcyon_fraud",
+   "inb_ar_po_requests",
+   "fin_unpaid_no_po_count"
+  ],
+  "trainer_notes": "Pair with the phishing 'final notice' in servicedesk@ (MBX-032): the same fraudster tried two routes."
+ },
+ {
+  "id": "INB-S05",
+  "title": "Bids inbox: deadlines and an outcome nobody logged",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P018",
+  "context": "Samir covers the bids@ mailbox. It contains tender portal notices, clarifications, a reference request and a bid outcome.",
+  "goal": "Pull out every deadline and action from the bids mailbox and spot the record that needs updating.",
+  "task_steps": [
+   "Ask Copilot to list all deadlines in the Bids & Tenders mailbox.",
+   "Find the bid outcome and compare with the bid register.",
+   "Draft a short update to the Head of Bids."
+  ],
+  "sample_prompts": [
+   "List every deadline mentioned in the Bids & Tenders mailbox with the bid it relates to.",
+   "What happened with the Otterhallow bid? Does our bid register agree?",
+   "Which of these emails is phishing?"
+  ],
+  "success_criteria": [
+   "Lists 11/12 Harrowfield, 14/12 Highfold, 07/12 Cinderford Vale, 30/11 Orchardway references and the 09/12 standstill",
+   "Spots that BID-2461 is lost but still 'awaiting outcome' in the data",
+   "Identifies the BuyCivic password phishing email"
+  ],
+  "data_sources": [
+   "inb-bids-01",
+   "inb-bids-03",
+   "inb-bids-06",
+   "inb-bids-07",
+   "inb-bids-08",
+   "inb-bids-09",
+   "bids"
+  ],
+  "fact_ids": [
+   "inb_otterhallow_outcome",
+   "bid_2463_deadline"
+  ],
+  "trainer_notes": "Good example of data drift: the email is newer than the system of record."
+ }
+]

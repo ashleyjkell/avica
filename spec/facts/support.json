@@ -1,0 +1,218 @@
+[
+ {
+  "id": "sup_sla_targets",
+  "category": "Support",
+  "question": "What are the resolution SLA targets by priority?",
+  "answer": "P1 4 hours, P2 8 hours, P3 40 hours, P4 80 hours (working hours for P3/P4; P1 24x7 on Enhanced contracts).",
+  "sources": [
+   "sup-service-desk-procedure",
+   "support_tickets"
+  ]
+ },
+ {
+  "id": "sup_sla_nov",
+  "category": "Support",
+  "question": "What percentage of tickets met SLA in November 2026?",
+  "sql": "SELECT sla_met_pct FROM monthly_support WHERE month='2026-11'",
+  "format": "pct",
+  "sources": [
+   "monthly_support",
+   "sup-service-report-nov"
+  ]
+ },
+ {
+  "id": "sup_sla_oct",
+  "category": "Support",
+  "question": "What percentage of tickets met SLA in October 2026?",
+  "sql": "SELECT sla_met_pct FROM monthly_support WHERE month='2026-10'",
+  "format": "pct",
+  "sources": [
+   "monthly_support",
+   "sup-service-report-oct"
+  ]
+ },
+ {
+  "id": "sup_tickets_oct",
+  "category": "Support",
+  "question": "How many tickets were opened in October 2026?",
+  "sql": "SELECT tickets_opened FROM monthly_support WHERE month='2026-10'",
+  "format": "int",
+  "sources": [
+   "monthly_support",
+   "sup-service-report-oct"
+  ]
+ },
+ {
+  "id": "sup_tickets_nov",
+  "category": "Support",
+  "question": "How many tickets were opened in November 2026?",
+  "sql": "SELECT tickets_opened FROM monthly_support WHERE month='2026-11'",
+  "format": "int",
+  "sources": [
+   "monthly_support",
+   "sup-service-report-nov"
+  ]
+ },
+ {
+  "id": "sup_jun_tickets",
+  "category": "Support",
+  "question": "How many tickets were opened in June 2026 (the month of MI-122)?",
+  "sql": "SELECT tickets_opened FROM monthly_support WHERE month='2026-06'",
+  "format": "int",
+  "sources": [
+   "monthly_support",
+   "ser-pir"
+  ]
+ },
+ {
+  "id": "sup_p1_12m",
+  "category": "Support",
+  "question": "How many P1 tickets were opened in the last 12 months (Dec 2025 - Nov 2026)?",
+  "sql": "SELECT SUM(p1) FROM monthly_support WHERE month >= '2025-12'",
+  "format": "int",
+  "sources": [
+   "monthly_support"
+  ]
+ },
+ {
+  "id": "sup_mi_12m",
+  "category": "Support",
+  "question": "How many major incidents started in the last 12 months?",
+  "sql": "SELECT COUNT(*) FROM major_incidents WHERE start_at >= '2025-12-01'",
+  "format": "int",
+  "sources": [
+   "major_incidents",
+   "ser-pir"
+  ]
+ },
+ {
+  "id": "sup_mi122_credits",
+  "category": "Support",
+  "question": "What service credits were paid for MI-122 (Paylane direct debit failure)?",
+  "sql": "SELECT service_credits_gbp FROM major_incidents WHERE mi_id='MI-122'",
+  "format": "gbp",
+  "sources": [
+   "major_incidents",
+   "sup-mi122-customer-letter"
+  ]
+ },
+ {
+  "id": "sup_mi122_customers",
+  "category": "Support",
+  "question": "How many customers were affected by MI-122?",
+  "sql": "SELECT customers_affected FROM major_incidents WHERE mi_id='MI-122'",
+  "format": "int",
+  "sources": [
+   "major_incidents",
+   "sup-mi122-customer-letter"
+  ]
+ },
+ {
+  "id": "sup_mi128_minutes",
+  "category": "Support",
+  "question": "How long did MI-128 (Frontdoor sign-in) last?",
+  "sql": "SELECT duration_minutes FROM major_incidents WHERE mi_id='MI-128'",
+  "format": "int",
+  "sources": [
+   "major_incidents",
+   "sup-mi128-timeline"
+  ]
+ },
+ {
+  "id": "sup_pir_overdue",
+  "category": "Support",
+  "question": "Which PIRs are overdue?",
+  "sql": "SELECT group_concat(mi_id || ' (due ' || strftime('%d/%m/%Y', pir_due) || ')', '; ') FROM major_incidents WHERE pir_status='Overdue'",
+  "sources": [
+   "major_incidents",
+   "ser-pir-draft",
+   "sup-mi128-timeline"
+  ]
+ },
+ {
+  "id": "sup_esc_12m",
+  "category": "Support",
+  "question": "How many customer escalations were raised from 01/12/2025?",
+  "sql": "SELECT COUNT(*) FROM escalations WHERE raised_date >= '2025-12-01'",
+  "format": "int",
+  "sources": [
+   "escalations",
+   "ser-escalation"
+  ]
+ },
+ {
+  "id": "sup_esc_open",
+  "category": "Support",
+  "question": "How many escalations are still open or being monitored?",
+  "sql": "SELECT COUNT(*) FROM escalations WHERE status != 'Closed'",
+  "format": "int",
+  "sources": [
+   "escalations",
+   "ser-escalation"
+  ]
+ },
+ {
+  "id": "sup_esc_harrowfield",
+  "category": "Support",
+  "question": "How many escalations has Harrowfield District Council raised?",
+  "sql": "SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'",
+  "format": "int",
+  "sources": [
+   "escalations",
+   "sup-harrowfield-sip"
+  ]
+ },
+ {
+  "id": "sup_hf_tickets_12m",
+  "category": "Support",
+  "question": "How many tickets did Harrowfield open in the last 12 months?",
+  "sql": "SELECT COUNT(*) FROM support_tickets WHERE customer_id='CUS1004' AND opened_at >= '2025-12-01'",
+  "format": "int",
+  "sources": [
+   "support_tickets",
+   "sup-harrowfield-sip"
+  ]
+ },
+ {
+  "id": "sup_mbx_count",
+  "category": "Support",
+  "question": "How many emails are in the servicedesk@ mailbox triage set?",
+  "sql": "SELECT COUNT(*) FROM mailbox_queries",
+  "format": "int",
+  "sources": [
+   "mailbox_queries",
+   "sup-triage-guide"
+  ]
+ },
+ {
+  "id": "sup_mbx_phishing",
+  "category": "Support",
+  "question": "How many servicedesk@ emails are phishing or suspicious?",
+  "sql": "SELECT COUNT(*) FROM mailbox_queries WHERE category='Phishing / suspicious'",
+  "format": "int",
+  "sources": [
+   "mailbox_queries",
+   "sup-triage-guide"
+  ]
+ },
+ {
+  "id": "sup_mbx_dp",
+  "category": "Support",
+  "question": "Which servicedesk@ emails must go to the DPO or involve personal data?",
+  "sql": "SELECT group_concat(query_id, ', ') FROM (SELECT query_id FROM mailbox_queries WHERE flags LIKE '%personal data%' ORDER BY query_id)",
+  "sources": [
+   "mailbox_queries",
+   "sup-triage-guide"
+  ]
+ },
+ {
+  "id": "sup_problem_cert",
+  "category": "Support",
+  "question": "Which problem records have certificate expiry as root cause?",
+  "sql": "SELECT group_concat(problem_ref || ' (' || mi_id || ')', ', ') FROM (SELECT problem_ref, mi_id FROM major_incidents WHERE root_cause_category='Certificate expiry' ORDER BY mi_id)",
+  "sources": [
+   "major_incidents",
+   "sup-problem-register"
+  ]
+ }
+]

@@ -1,0 +1,2509 @@
+[
+ {
+  "id": "trs-isms-policy",
+  "type": "docx",
+  "title": "Information security policy",
+  "site": "trust",
+  "library": "Policies",
+  "category": "Policy",
+  "author": "P013",
+  "owner": "P013",
+  "approved_by": "P001",
+  "created": "2021-05-10",
+  "modified": "2026-05-18",
+  "version": "5.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Top-level ISMS policy (ISO 27001): scope, objectives, principles including UK-only data and least privilege, roles, classification and compliance.",
+  "tags": [
+   "information security",
+   "ISO 27001",
+   "ISMS",
+   "policy",
+   "classification"
+  ],
+  "review_date": "2027-05-31",
+  "blocks": [
+   {
+    "h1": "1. Policy statement"
+   },
+   {
+    "p": "{{company.legal_name}} builds and runs systems that councils, NHS trusts and housing providers rely on to collect income, pay benefits and keep vulnerable people safe. We hold personal data about millions of residents on our customers' behalf. Protecting the confidentiality, integrity and availability of that information is a condition of doing business, not an IT task."
+   },
+   {
+    "p": "We operate an information security management system (ISMS) certified to ISO/IEC 27001:2022. This policy is the top-level document of the ISMS and is approved by the Chief Executive."
+   },
+   {
+    "h1": "2. Scope"
+   },
+   {
+    "p": "The ISMS covers the design, development, hosting, support and managed service operation of Ratewise, Paylane, Frontdoor, Keyhold, Kindred, Casefile, Pathway and Ratewise Assist, the Leeds processing centre and the corporate systems that support them, at all Avica offices and for home-based staff."
+   },
+   {
+    "h1": "3. Objectives"
+   },
+   {
+    "numbered": [
+     "No personal data breach reportable to the ICO caused by Avica's failure to apply its own controls.",
+     "Maintain ISO 27001, Cyber Essentials Plus and PCI DSS Level 1 (Paylane) without major non-conformities.",
+     "Close high-risk vulnerabilities on internet-facing systems within 14 days and critical within 7.",
+     "100% of staff complete security and data protection training within 30 days of joining and annually.",
+     "Review access to customer data and to SharePoint sites holding confidential information every quarter."
+    ]
+   },
+   {
+    "h1": "4. Principles"
+   },
+   {
+    "bullets": [
+     "**Least privilege.** People get the access their role needs, approved by the information owner, and lose it when they move or leave.",
+     "**Data stays in the UK.** Customer data is stored and processed in Azure UK regions. Any access from outside the UK requires the DPO's approval and the controller's written consent (see the Data protection policy).",
+     "**Secure by design.** Products follow the Engineering standards; changes go through change control.",
+     "**Know your assets.** Every system, certificate and data set has a named owner in the asset inventory.",
+     "**Report early.** Anyone who suspects a security incident reports it immediately to the service desk or security@ - no blame for reporting in good faith."
+    ]
+   },
+   {
+    "h1": "5. Roles"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Responsibility"
+     ],
+     "rows": [
+      [
+       "Chief Executive",
+       "Approves this policy and the risk appetite; chairs the annual ISMS management review"
+      ],
+      [
+       "Chief Information Security Officer (Tomasz Nowak)",
+       "Owns the ISMS, risk assessment and security incident response"
+      ],
+      [
+       "Information Security Manager (Owen Pritchard)",
+       "Runs internal audits, access reviews, vulnerability management and the certificate inventory"
+      ],
+      [
+       "Data Protection Officer (Natalie Vaughan)",
+       "Advises on UK GDPR, reviews DPIAs and breaches, liaises with customers' DPOs"
+      ],
+      [
+       "Information owners (heads of department)",
+       "Approve access, classify information and fix findings in their area"
+      ],
+      [
+       "Everyone",
+       "Follow this policy, complete training, protect devices and report incidents"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Supporting policies"
+   },
+   {
+    "bullets": [
+     "Acceptable use and AI acceptable use standards",
+     "Access control standard",
+     "Cryptography, key and certificate management standard",
+     "Supplier security standard",
+     "Data protection policy and breach procedure",
+     "Business continuity and disaster recovery plan",
+     "Engineering standards"
+    ]
+   },
+   {
+    "h1": "7. Information classification"
+   },
+   {
+    "table": {
+     "columns": [
+      "Label",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Public",
+       "Approved for anyone",
+       "Release notes, G-Cloud service definitions"
+      ],
+      [
+       "Internal",
+       "Any Avica employee",
+       "Procedures, project plans"
+      ],
+      [
+       "Confidential",
+       "Named teams or customers only",
+       "Customer contracts, DPIAs, pricing"
+      ],
+      [
+       "Highly Confidential",
+       "Named individuals only; label encrypts",
+       "Board papers on acquisitions, HR cases, salary data"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Sensitivity labels apply in Microsoft 365. Copilot only shows people what they can already open - so a Confidential file on a site shared with everyone will appear in anyone's Copilot answers. Store it in the right place and label it.",
+    "title": "Labels and Copilot"
+   },
+   {
+    "h1": "8. Compliance"
+   },
+   {
+    "p": "Breaches of this policy may lead to disciplinary action. Exceptions must be approved in writing by the CISO, recorded in the risk register and reviewed at least every six months."
+   },
+   {
+    "signature": "P001",
+    "date": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "id": "trs-data-protection-policy",
+  "type": "docx",
+  "title": "Data protection policy",
+  "site": "trust",
+  "library": "Policies",
+  "category": "Policy",
+  "author": "P036",
+  "owner": "P036",
+  "approved_by": "P008",
+  "created": "2022-03-01",
+  "modified": "2026-07-08",
+  "version": "4.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Avica's data protection policy: processor duties under Article 28, 24-hour breach notification to controllers, DPIA rules and the rule that offshore access always goes to the DPO and is never approved without conditions.",
+  "tags": [
+   "data protection",
+   "UK GDPR",
+   "Article 28",
+   "DPIA",
+   "offshore",
+   "breach"
+  ],
+  "review_date": "2027-07-31",
+  "version_history": [
+   {
+    "version": "4.0",
+    "date": "2025-06-02",
+    "by": "P036",
+    "change": "Annual review; AI processing added to DPO review triggers"
+   },
+   {
+    "version": "4.2",
+    "date": "2026-07-08",
+    "by": "P036",
+    "change": "Clarified that a DPIA amended to add offshore access must return to the DPO"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This policy explains how Avica complies with the UK GDPR and the Data Protection Act 2018. For almost all customer data Avica is a **processor**: the council, trust or housing provider is the controller and decides why and how personal data is used. We may only process customer personal data on the controller's documented instructions, set out in the Article 28 data processing schedule of each contract."
+   },
+   {
+    "h1": "2. Our duties as a processor"
+   },
+   {
+    "numbered": [
+     "Process only on documented instructions, including about transfers outside the UK.",
+     "Ensure everyone with access is bound by confidentiality and trained.",
+     "Apply appropriate security (ISO 27001 controls; encryption at rest and in transit).",
+     "Use sub-processors only with the controller's prior authorisation and on equivalent terms; keep the sub-processor list current.",
+     "Help controllers respond to data subject requests (forward requests within 2 working days).",
+     "Help controllers with DPIAs, breach notifications and ICO consultation.",
+     "Delete or return data at the end of the contract.",
+     "Make information available for audits and inspections."
+    ]
+   },
+   {
+    "h1": "3. Personal data breaches"
+   },
+   {
+    "p": "Avica must notify the controller **without undue delay and in any case within 24 hours** of becoming aware of a personal data breach affecting their data. Some contracts allow 48 hours; our internal standard is 24 hours for every customer. The DPO decides on notification; the breach procedure sets out the steps. Every breach and near miss is recorded in the breach log within 1 working day, whether or not it is notified."
+   },
+   {
+    "h1": "4. Data protection by design"
+   },
+   {
+    "bullets": [
+     "New products, major features and implementations that change how customer personal data is processed need a DPIA support assessment in PrivacyDesk.",
+     "Test environments use pseudonymised data unless the DPIA explicitly allows otherwise.",
+     "AI features that affect residents (for example Ratewise Assist) always need a DPIA and a human decision-maker."
+    ]
+   },
+   {
+    "h1": "5. DPIA rules"
+   },
+   {
+    "p": "The DPIA procedure sets out how assessments are completed. The following always go to the DPO for review before approval:"
+   },
+   {
+    "bullets": [
+     "Special category data or criminal offence data at scale",
+     "Children's data",
+     "Vulnerable people",
+     "AI or automated processing",
+     "**Any access to personal data from outside the UK (offshore access), including remote support**"
+    ]
+   },
+   {
+    "h1": "6. Sub-processors"
+   },
+   {
+    "p": "Sub-processors are listed in the sub-processor list, which is published to customers. A new sub-processor needs due diligence by Information Security, contract terms approved by Legal, and notice to every affected controller with the contractual objection period (usually 30 days) before any data is shared."
+   },
+   {
+    "h1": "7. International transfers and offshore access"
+   },
+   {
+    "callout": "Customer personal data must not be accessed from outside the UK unless (a) the DPO has reviewed the proposal, (b) the controller has given prior written consent, (c) a valid transfer mechanism is in place (UK adequacy regulations or an International Data Transfer Agreement with a transfer risk assessment), and (d) technical restrictions limit what can be seen. **A DPIA that proposes offshore access is never approved without conditions.** If a DPIA is changed to add offshore access after approval, it must return to the DPO.",
+    "title": "Offshore access"
+   },
+   {
+    "p": "Our standard contracts and bid answers commit to UK-only processing and support. Any change to that position needs General Counsel approval and may need customer contract variations."
+   },
+   {
+    "h1": "8. Our own data (Avica as controller)"
+   },
+   {
+    "p": "For employee, candidate and customer-contact data, Avica is the controller. The employee and candidate privacy notices explain how we use it. Requests for access to this data go to the DPO and are answered within one month."
+   },
+   {
+    "h1": "9. Monitoring"
+   },
+   {
+    "p": "The DPO reports quarterly to the executive team on breaches, DPIAs, subject requests and training completion, and annually to the board."
+   }
+  ]
+ },
+ {
+  "id": "trs-dpia-procedure",
+  "type": "docx",
+  "title": "DPIA procedure",
+  "site": "trust",
+  "library": "Data Protection",
+  "category": "Procedure",
+  "author": "P036",
+  "owner": "P036",
+  "approved_by": "P036",
+  "created": "2022-03-01",
+  "modified": "2026-07-08",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How Avica completes DPIA support assessments for customers: triggers, eight steps, PrivacyDesk statuses, when the DPO must review and the rule for changes after approval.",
+  "tags": [
+   "DPIA",
+   "data protection",
+   "procedure",
+   "PrivacyDesk",
+   "DPO"
+  ],
+  "review_date": "2027-07-31",
+  "blocks": [
+   {
+    "h1": "1. What a DPIA is"
+   },
+   {
+    "p": "A data protection impact assessment (DPIA) is a structured way to find and reduce the privacy risks of processing personal data. Under UK GDPR Article 35 the **controller** (our customer) must carry out a DPIA when processing is likely to result in a high risk to individuals. As processor, Avica provides a **DPIA support assessment**: a description of how our product processes the data, the risks we see and the controls we apply, which the customer uses in its own DPIA."
+   },
+   {
+    "h1": "2. When one is needed"
+   },
+   {
+    "bullets": [
+     "Every new implementation, cloud migration or upgrade that changes the data processed",
+     "New AI or automation features",
+     "A change of hosting, sub-processor or support location",
+     "Customer request (often during procurement)"
+    ]
+   },
+   {
+    "h1": "3. Steps"
+   },
+   {
+    "numbered": [
+     "**Start** - the project manager opens an assessment in PrivacyDesk at project initiation and links it to the project in Projectory.",
+     "**Describe** - the privacy analyst records data subjects, data categories, purposes, retention, sub-processors and locations, using the product template.",
+     "**Screen** - PrivacyDesk flags high-risk factors (special category, children, vulnerable people, AI, offshore access, large scale, data migration).",
+     "**Assess** - the analyst rates likelihood and severity and proposes controls and any conditions.",
+     "**DPO review** - required when any trigger in the data protection policy (section 5) applies. The DPO approves, approves with conditions or returns it.",
+     "**Customer sign-off** - the support assessment goes to the customer's DPO; we record the sign-off date.",
+     "**Track conditions** - conditions become actions in the project RAID log and must be closed before go-live.",
+     "**Review** - at least annually, and whenever the processing changes."
+    ]
+   },
+   {
+    "h1": "4. Statuses in PrivacyDesk"
+   },
+   {
+    "table": {
+     "columns": [
+      "Status",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Draft",
+       "Being written by the analyst"
+      ],
+      [
+       "With DPO",
+       "Waiting for DPO review"
+      ],
+      [
+       "Awaiting customer sign-off",
+       "Avica review complete; sent to the controller"
+      ],
+      [
+       "Approved",
+       "Signed off with no conditions (low-risk processing only)"
+      ],
+      [
+       "Approved with conditions",
+       "Signed off; conditions must be met before go-live"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "PrivacyDesk does not automatically reopen an approved assessment if someone edits it. If you change the processing after approval - especially to add offshore access, AI or a new sub-processor - you must set the status back to 'With DPO' yourself and tell the DPO. (Known gap; raised with the vendor in 2026.)",
+    "title": "Changes after approval"
+   },
+   {
+    "h1": "5. Current position"
+   },
+   {
+    "p": "PrivacyDesk holds {{fact:trs_dpia_total}} assessments. {{fact:trs_dpia_with_dpo}} are waiting for DPO review and {{fact:trs_dpia_awaiting_signoff}} are awaiting customer sign-off."
+   },
+   {
+    "h1": "6. Records"
+   },
+   {
+    "p": "Assessments and DPO decisions are kept for the life of the contract plus six years. A summary of each open or recently changed assessment is filed in the Data Protection library, in a folder per customer."
+   }
+  ]
+ },
+ {
+  "id": "trs-breach-procedure",
+  "type": "docx",
+  "title": "Personal data breach procedure",
+  "site": "trust",
+  "library": "Data Protection",
+  "category": "Procedure",
+  "author": "P036",
+  "owner": "P036",
+  "approved_by": "P008",
+  "created": "2022-03-01",
+  "modified": "2026-02-16",
+  "version": "2.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Steps and timeline for personal data breaches: report immediately, log within 4 hours, notify the controller within 24 hours, root cause within 10 working days.",
+  "tags": [
+   "breach",
+   "data protection",
+   "procedure",
+   "24 hours"
+  ],
+  "review_date": "2027-02-28",
+  "blocks": [
+   {
+    "h1": "1. What counts as a breach"
+   },
+   {
+    "p": "A personal data breach is a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data. Examples: an email with a resident's details sent to the wrong council; a social worker able to see a restricted case; a claimant's National Insurance number pasted into a Teams channel; a lost laptop; ransomware."
+   },
+   {
+    "h1": "2. Report it immediately"
+   },
+   {
+    "p": "Anyone who discovers or suspects a breach must report it straight away to the service desk (category 'Data protection') or privacy@{{company.domain}}. Do not try to investigate alone, do not forward the data, and do not delete evidence."
+   },
+   {
+    "h1": "3. Timeline"
+   },
+   {
+    "table": {
+     "columns": [
+      "When",
+      "Who",
+      "What"
+     ],
+     "rows": [
+      [
+       "Immediately",
+       "Person who found it",
+       "Report; contain if safe to do so (for example recall the email, remove the post)"
+      ],
+      [
+       "Within 4 hours",
+       "Privacy analyst",
+       "Log in PrivacyDesk breach log; gather facts; assess whose data and which controller"
+      ],
+      [
+       "Within 24 hours",
+       "DPO",
+       "Decide and notify the controller (customer) in writing - our standard for every customer"
+      ],
+      [
+       "Within 72 hours of the controller becoming aware",
+       "Controller",
+       "Decides whether to notify the ICO and individuals; we provide everything they need"
+      ],
+      [
+       "Within 10 working days",
+       "DPO and owner",
+       "Root cause and actions recorded; lessons shared"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Breaches of Avica's own data"
+   },
+   {
+    "p": "Where Avica is the controller (employee or candidate data), the DPO decides whether the ICO must be told within 72 hours."
+   },
+   {
+    "h1": "5. Near misses"
+   },
+   {
+    "p": "Log near misses too (for example an email caught by recall before it was opened). They show where controls are weak."
+   },
+   {
+    "h1": "6. Severity"
+   },
+   {
+    "table": {
+     "columns": [
+      "Rating",
+      "Typical example"
+     ],
+     "rows": [
+      [
+       "Low",
+       "One person's contact details to a wrong internal recipient, deleted"
+      ],
+      [
+       "Medium",
+       "One resident's financial details disclosed outside Avica and the controller"
+      ],
+      [
+       "High",
+       "Special category or children's data disclosed, or many people affected"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "trs-breach-log",
+  "type": "xlsx",
+  "title": "Breach and near-miss log 2026",
+  "site": "trust",
+  "library": "Data Protection",
+  "category": "Register",
+  "author": "P036",
+  "owner": "P036",
+  "created": "2026-01-05",
+  "modified": "2026-11-20",
+  "version": "2026.11",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "PrivacyDesk export of 2026 personal data breaches and near misses, including the misdirected Calderbrook email; entries after 20/11/2026 are not yet logged.",
+  "tags": [
+   "breach log",
+   "data protection",
+   "near miss",
+   "misdirected email"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Export from PrivacyDesk breach log, 20/11/2026 17:30. Entries for calendar year 2026.",
+     "Controller notification target: within 24 hours of awareness (Data protection policy, section 3).",
+     "Entries reported after this date are not included."
+    ]
+   },
+   {
+    "name": "Log",
+    "columns": [
+     "Ref",
+     "Date found",
+     "Customer / controller",
+     "Type",
+     "Description",
+     "Data subjects",
+     "Severity",
+     "Controller told",
+     "Hours to notify",
+     "ICO notified by controller",
+     "Status"
+    ],
+    "rows": [
+     [
+      "BR-26-001",
+      "2026-01-14",
+      "Avica (controller)",
+      "Near miss",
+      "Payslip PDF attached to an all-staff email draft; recalled before send",
+      1,
+      "Low",
+      "n/a",
+      "",
+      "n/a",
+      "Closed"
+     ],
+     [
+      "BR-26-002",
+      "2026-02-03",
+      "Penhallow District Council",
+      "Disclosure",
+      "Benefit award letter printed for the wrong claimant and posted",
+      1,
+      "Medium",
+      "2026-02-03",
+      6,
+      "No",
+      "Closed"
+     ],
+     [
+      "BR-26-003",
+      "2026-02-27",
+      "Greywater Housing Group",
+      "Access",
+      "Keyhold support engineer kept access to a tenancy database after the ticket closed",
+      0,
+      "Low",
+      "2026-02-28",
+      20,
+      "No",
+      "Closed"
+     ],
+     [
+      "BR-26-004",
+      "2026-04-09",
+      "Westmere Borough Council",
+      "Disclosure",
+      "Council tax reminder batch included another resident's account reference",
+      212,
+      "Medium",
+      "2026-04-09",
+      5,
+      "Yes",
+      "Closed"
+     ],
+     [
+      "BR-26-005",
+      "2026-05-20",
+      "Avica (controller)",
+      "Disclosure",
+      "Interview notes saved to a team site visible to all staff",
+      3,
+      "Low",
+      "n/a",
+      "",
+      "n/a",
+      "Closed"
+     ],
+     [
+      "BR-26-006",
+      "2026-06-01",
+      "Multiple Paylane customers",
+      "Integrity",
+      "Direct debit run failed (MI-122); no disclosure, assessed as not a breach",
+      0,
+      "Low",
+      "2026-06-01",
+      4,
+      "No",
+      "Closed - not a breach"
+     ],
+     [
+      "BR-26-007",
+      "2026-07-16",
+      "Kestrel Vale District Council",
+      "Disclosure",
+      "Processor emailed claim evidence to the claimant's former partner's address held on an old claim",
+      2,
+      "High",
+      "2026-07-17",
+      22,
+      "Yes",
+      "Closed"
+     ],
+     [
+      "BR-26-008",
+      "2026-08-25",
+      "Northbridge Teaching Hospitals NHS Foundation Trust",
+      "Access",
+      "Pathway clinic report shared with a manager outside the occupational health team",
+      4,
+      "High",
+      "2026-08-26",
+      30,
+      "Yes",
+      "Closed - notification late"
+     ],
+     [
+      "BR-26-009",
+      "2026-09-12",
+      "Oxendale Borough Council",
+      "Near miss",
+      "Spreadsheet of DHP applicants uploaded to wrong customer folder in Casefile; removed in 10 minutes",
+      18,
+      "Low",
+      "2026-09-12",
+      3,
+      "No",
+      "Closed"
+     ],
+     [
+      "BR-26-010",
+      "2026-10-14",
+      "Calderbrook Borough Council",
+      "Disclosure",
+      "Misdirected email: Leeds processor replied to a resident's council tax query and copied in a different resident with a similar name",
+      2,
+      "Medium",
+      "2026-10-15",
+      19,
+      "No",
+      "Closed"
+     ],
+     [
+      "BR-26-011",
+      "2026-10-30",
+      "Westmere Borough Council",
+      "Disclosure",
+      "Resident complaint letter (scanned) filed on a Managed Services site with broad access",
+      1,
+      "Low",
+      "",
+      "",
+      "",
+      "Open - under assessment"
+     ],
+     [
+      "BR-26-012",
+      "2026-11-11",
+      "Avica (controller)",
+      "Near miss",
+      "Copilot answer to a new starter surfaced a draft reorganisation paper; access removed",
+      14,
+      "Medium",
+      "n/a",
+      "",
+      "n/a",
+      "Open - linked to access review"
+     ]
+    ]
+   },
+   {
+    "name": "Summary",
+    "columns": [
+     "Measure",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Entries in 2026",
+      "=COUNTA(Log!A2:A13)"
+     ],
+     [
+      "Controller notifications over 24 hours",
+      "=COUNTIF(Log!I2:I13,\">24\")"
+     ],
+     [
+      "Open entries",
+      "=COUNTIF(Log!K2:K13,\"Open*\")"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trs-ropa",
+  "type": "xlsx",
+  "title": "Record of processing activities (processor)",
+  "site": "trust",
+  "library": "Data Protection",
+  "category": "Register",
+  "author": "P036",
+  "owner": "P036",
+  "created": "2023-01-09",
+  "modified": "2026-09-30",
+  "version": "2026.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Article 30(2) record of processing activities kept by Avica as processor, by product and service, with sub-processors, locations and retention.",
+  "tags": [
+   "ROPA",
+   "Article 30",
+   "data protection",
+   "processor"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Record of processing activities kept by Avica as processor (UK GDPR Article 30(2)).",
+     "One row per category of processing carried out on behalf of controllers. Controller-specific details are in each contract's Article 28 schedule.",
+     "All processing is in Azure UK South/West or the Leeds processing centre unless stated."
+    ]
+   },
+   {
+    "name": "Processor ROPA",
+    "columns": [
+     "Ref",
+     "Processing (product/service)",
+     "Controllers",
+     "Data subjects",
+     "Data categories",
+     "Special category",
+     "Sub-processors",
+     "Location",
+     "Retention",
+     "Security measures"
+    ],
+    "rows": [
+     [
+      "P01",
+      "Revenues and benefits administration (Ratewise)",
+      "Councils",
+      "Residents, taxpayers, ratepayers, claimants, household members",
+      "Identity, contact, financial, household, benefit entitlement",
+      "Disability premium information",
+      "Microsoft Azure; Halcyon Print Services (bills and letters)",
+      "UK",
+      "Per council retention schedule (typically 6 years after account closed)",
+      "ISO 27001; encryption; RBAC; audit log"
+     ],
+     [
+      "P02",
+      "Payments and income management (Paylane)",
+      "Councils, housing providers",
+      "Payers",
+      "Identity, contact, payment tokens, bank details for direct debit",
+      "None",
+      "Microsoft Azure; Larkspur Acquiring Ltd; Tiderow Messaging (SMS)",
+      "UK",
+      "7 years (financial records)",
+      "PCI DSS Level 1; tokenisation"
+     ],
+     [
+      "P03",
+      "Citizen self-service (Frontdoor)",
+      "Councils, housing providers, public bodies",
+      "Residents, service users",
+      "Identity, contact, form content",
+      "Possible (free text)",
+      "Microsoft Azure; Postwick Mail Relay",
+      "UK",
+      "Per controller; default 2 years for form submissions",
+      "MFA for residents optional; WAF"
+     ],
+     [
+      "P04",
+      "Housing management (Keyhold)",
+      "Housing associations, councils",
+      "Tenants, household members, applicants",
+      "Tenancy, rent, repairs, vulnerability",
+      "Health and vulnerability",
+      "Microsoft Azure",
+      "UK",
+      "Tenancy plus 6 years",
+      "Field-level access to vulnerability notes"
+     ],
+     [
+      "P05",
+      "Social care case management (Kindred)",
+      "County and unitary councils",
+      "Adults and children receiving care, carers",
+      "Case notes, assessments, care finance",
+      "Health, safeguarding",
+      "Microsoft Azure",
+      "UK",
+      "Per controller (children's records to 75 years)",
+      "Field-level encryption; restricted cases"
+     ],
+     [
+      "P06",
+      "Case and document management (Casefile)",
+      "Councils, public bodies",
+      "Licence holders, complainants, requesters",
+      "Case records, documents",
+      "Possible",
+      "Microsoft Azure",
+      "UK",
+      "Per controller",
+      "RBAC; audit log"
+     ],
+     [
+      "P07",
+      "Occupational health (Pathway)",
+      "NHS trusts",
+      "NHS employees",
+      "Referrals, clinical notes, health surveillance",
+      "Health",
+      "Microsoft Azure",
+      "UK",
+      "Per trust (typically 6 years after leaving; 40 years for some surveillance)",
+      "DSPT; clinical safety case"
+     ],
+     [
+      "P08",
+      "Managed revenues and benefits processing (Leeds)",
+      "Councils with managed service",
+      "Residents and claimants",
+      "As P01, plus evidence documents",
+      "Disability, health evidence",
+      "None (staff work in the council's systems)",
+      "UK (Leeds)",
+      "Council's systems; no local copies",
+      "Clear desk; no phones on floor; QC sampling"
+     ],
+     [
+      "P09",
+      "AI evidence summarisation (Ratewise Assist pilot)",
+      "Pilot councils",
+      "Benefit claimants and household members",
+      "Evidence documents and summaries",
+      "Possible",
+      "Microsoft Azure OpenAI (UK South)",
+      "UK",
+      "Summaries 6 years (subsidy audit)",
+      "Human review; no training on data"
+     ],
+     [
+      "P10",
+      "Customer support (all products)",
+      "All customers",
+      "Customer staff; residents named in tickets",
+      "Contact details; ticket content",
+      "Occasional",
+      "Microsoft Azure; Helmsman ITSM",
+      "UK",
+      "Tickets 3 years",
+      "Ticket redaction guidance"
+     ]
+    ]
+   },
+   {
+    "name": "Customers by product",
+    "sql": "SELECT product_name AS Product, customers AS Customers, contracts AS Contracts FROM arr_by_product ORDER BY customers DESC"
+   }
+  ]
+ },
+ {
+  "id": "trs-subprocessor-list",
+  "type": "xlsx",
+  "title": "Sub-processor list",
+  "site": "trust",
+  "library": "Data Protection",
+  "category": "Register",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2023-01-09",
+  "modified": "2026-11-04",
+  "version": "2026.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "List of sub-processors that process customer personal data, with locations and transfer mechanisms; Meridian Shore Services (offshore support) is Pending.",
+  "tags": [
+   "sub-processors",
+   "Article 28",
+   "offshore",
+   "Meridian Shore Services"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Sub-processors engaged (or proposed) by Avica to process customer personal data.",
+     "The 'Approved' list is published to customers. 'Pending' entries must NOT receive customer data until approved, customers have been notified and the objection period has ended.",
+     "Owner: Grace Mensah (Commercial Contracts). DPO review required for any non-UK location."
+    ]
+   },
+   {
+    "name": "Sub-processors",
+    "columns": [
+     "Sub-processor",
+     "Service",
+     "Products",
+     "Data location",
+     "Access from",
+     "Transfer mechanism",
+     "Contract",
+     "Due diligence",
+     "Status",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Microsoft Ireland Operations Ltd",
+      "Cloud hosting (Azure), Microsoft 365",
+      "All cloud products",
+      "UK South / UK West",
+      "UK (support may be global under contract)",
+      "UK addendum to EU SCCs; UK data boundary",
+      "Enterprise agreement",
+      "2026-03",
+      "Approved",
+      ""
+     ],
+     [
+      "Halcyon Print Services Ltd",
+      "Printing and posting bills and letters",
+      "Ratewise, Keyhold",
+      "UK (Kettering)",
+      "UK",
+      "n/a",
+      "Signed 2023",
+      "2026-05",
+      "Approved",
+      "Dual supplier arrangement for annual billing"
+     ],
+     [
+      "Larkspur Acquiring Ltd",
+      "Card acquiring and direct debit bureau",
+      "Paylane",
+      "UK",
+      "UK",
+      "n/a",
+      "Signed 2021",
+      "2026-02",
+      "Approved",
+      "PCI DSS Level 1"
+     ],
+     [
+      "Tiderow Messaging Ltd",
+      "SMS notifications",
+      "Paylane, Frontdoor, Keyhold",
+      "UK",
+      "UK",
+      "n/a",
+      "Signed 2024",
+      "2026-01",
+      "Approved",
+      ""
+     ],
+     [
+      "Postwick Mail Relay Ltd",
+      "Transactional email",
+      "Frontdoor, Paylane",
+      "UK",
+      "UK",
+      "n/a",
+      "Signed 2022",
+      "2025-11",
+      "Approved",
+      ""
+     ],
+     [
+      "Helmsman Software Ltd",
+      "IT service management (support tickets)",
+      "All",
+      "UK",
+      "UK",
+      "n/a",
+      "Signed 2020",
+      "2025-09",
+      "Approved",
+      ""
+     ],
+     [
+      "PrivacyDesk Ltd",
+      "Privacy management platform",
+      "Internal",
+      "UK",
+      "UK",
+      "n/a",
+      "Signed 2022",
+      "2025-10",
+      "Approved",
+      "Holds DPIA and breach records"
+     ],
+     [
+      "Meridian Shore Services Pvt Ltd",
+      "Follow-the-sun first-line support (proposed)",
+      "Frontdoor, Paylane, Ratewise",
+      "No data stored; remote access",
+      "Pune, India",
+      "IDTA + transfer risk assessment (not yet completed)",
+      "Not signed",
+      "Not started",
+      "Pending",
+      "Proposal under review - see offshore support proposal and risk R15. Referenced in DPIA-7027 (Ulverdale) although not approved."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trs-offshore-support-proposal",
+  "type": "docx",
+  "title": "Proposal: offshore follow-the-sun support",
+  "site": "trust",
+  "library": "Legal & Contracts",
+  "category": "Proposal",
+  "author": "P011",
+  "owner": "P011",
+  "modified_by": "P008",
+  "created": "2026-09-14",
+  "modified": "2026-11-19",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Draft proposal to use Meridian Shore Services for overnight offshore support: commercial case, contract and UK GDPR constraints (risk R15), review comments on DPIA-7027.",
+  "tags": [
+   "offshore",
+   "support",
+   "R15",
+   "IDTA",
+   "DPIA-7027",
+   "Meridian Shore Services"
+  ],
+  "version_history": [
+   {
+    "version": "0.1",
+    "date": "2026-09-14",
+    "by": "P011",
+    "change": "First draft"
+   },
+   {
+    "version": "0.3",
+    "date": "2026-10-27",
+    "by": "P038",
+    "change": "Contract constraints section"
+   },
+   {
+    "version": "0.4",
+    "date": "2026-11-19",
+    "by": "P008",
+    "change": "Legal and DPO review comments"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "This paper proposes using Meridian Shore Services, a support partner in Pune, India, to provide out-of-hours first-line support (19:00-07:00 UK time) for Frontdoor, Paylane and Ratewise. It would give customers on Enhanced SLAs faster first response overnight and reduce on-call costs in Altrincham."
+   },
+   {
+    "p": "The proposal is **not approved**. It has significant contractual and data protection constraints, set out in sections 4 and 5, and is tracked as risk R15 (residual score {{fact:trs_r15_score}})."
+   },
+   {
+    "h1": "2. The case for change"
+   },
+   {
+    "bullets": [
+     "Overnight P1/P2 tickets are handled by the on-call engineer, who also carries major incident duty.",
+     "Customers on Enhanced (24x7 P1 cover) SLAs expect a human response in 30 minutes; we meet this only through on-call.",
+     "Recruiting overnight analysts in the UK has failed twice in 2026."
+    ]
+   },
+   {
+    "h1": "3. Commercial case"
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "Current (UK on-call)",
+      "Proposed (Meridian Shore)"
+     ],
+     "rows": [
+      [
+       "Annual cost",
+       "£410,000",
+       "£265,000"
+      ],
+      [
+       "First response overnight (P2)",
+       "45 min average",
+       "15 min target"
+      ],
+      [
+       "Staff",
+       "6 on-call engineers on rota",
+       "4 FTE offshore + UK escalation"
+      ],
+      [
+       "Set-up cost",
+       "-",
+       "£85,000 (knowledge transfer, tooling, legal)"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P002",
+     "text": "Savings look optimistic once we add the contract variation work and the extra UK escalation shift. Can we see a 3-year view?"
+    }
+   },
+   {
+    "h1": "4. Contract constraints"
+   },
+   {
+    "p": "Most customer contracts and our standard bid answers commit to UK-only processing and support. A review of a sample of 40 contracts found:"
+   },
+   {
+    "bullets": [
+     "All Strategic customers have a clause requiring prior written consent for any processing or access outside the UK.",
+     "Several NHS trusts and Kindred customers prohibit offshore access outright.",
+     "G-Cloud call-offs inherit our G-Cloud 15 service definitions, which state 'UK-based support'.",
+     "Our bid standard answer on data protection says Avica 'does not offshore any processing or support' and is used in live tenders, including Harrowfield."
+    ],
+    "comment": [
+     {
+      "by": "P008",
+      "text": "This is the key blocker. We cannot submit the Harrowfield bid with 'no offshore access' while we have an approved DPIA (7027) that includes it. Grace to check Ulverdale's contract urgently."
+     },
+     {
+      "by": "P038",
+      "text": "Ulverdale's Frontdoor order form has the standard UK-only clause. I can't find any consent letter on file."
+     }
+    ]
+   },
+   {
+    "h1": "5. Data protection"
+   },
+   {
+    "p": "Remote access from India to systems holding resident personal data is a restricted transfer. It needs an International Data Transfer Agreement and transfer risk assessment, the controller's prior written consent, DPO review of each customer's DPIA, and technical controls (virtual desktop, no download, masked fields). Under the data protection policy any DPIA proposing offshore access is never approved without conditions."
+   },
+   {
+    "p": "PrivacyDesk currently shows {{fact:trs_dpia_offshore_count}} DPIAs that propose offshore access: {{fact:trs_dpia_offshore_list}}.",
+    "comment": {
+     "by": "P036",
+     "text": "DPIA-7027 should not say Approved with no conditions. I reviewed v1 on 28/11/2025 with no offshore element - the offshore factor was added on 09/12/2025 and the record was never sent back to me. Treat as a control failure; I'm raising it with Edward."
+    }
+   },
+   {
+    "h1": "6. Options"
+   },
+   {
+    "numbered": [
+     "Do not proceed; recruit a UK overnight team (preferred by Legal).",
+     "Proceed for internal systems only (no customer data access).",
+     "Proceed for customers who opt in, with IDTA, DPIA conditions and contract variations, after a pilot."
+    ]
+   },
+   {
+    "h1": "7. Recommendation"
+   },
+   {
+    "p": "Draft recommendation: option 1 for now; revisit option 3 in FY2028 once contract variations are in place. **Before any decision, close the DPIA-7027 exception.**"
+   }
+  ]
+ },
+ {
+  "id": "trs-iso-audit-report",
+  "type": "pdf",
+  "title": "ISO 27001 surveillance audit report 2026",
+  "site": "trust",
+  "library": "Certifications & Audits",
+  "category": "Audit Report",
+  "author": "P037",
+  "owner": "P037",
+  "created": "2026-06-26",
+  "modified": "2026-07-03",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "2026 ISO 27001 surveillance audit: certification maintained, no majors, two minor non-conformities (certificate management and access reviews) and four improvements.",
+  "tags": [
+   "ISO 27001",
+   "audit",
+   "non-conformity",
+   "certificates",
+   "access review"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Organisation",
+      "{{company.legal_name}}"
+     ],
+     [
+      "Standard",
+      "ISO/IEC 27001:2022"
+     ],
+     [
+      "Audit type",
+      "Surveillance audit 2 (of 3-year cycle)"
+     ],
+     [
+      "Certification body",
+      "Bramwell Certification Services Ltd"
+     ],
+     [
+      "Audit dates",
+      "15/06/2026 - 18/06/2026"
+     ],
+     [
+      "Sites visited",
+      "London, Leeds, Belfast; Altrincham remotely"
+     ],
+     [
+      "Lead auditor",
+      "A. Whitcombe"
+     ],
+     [
+      "Certificate",
+      "Remains valid; next surveillance June 2027"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Conclusion"
+   },
+   {
+    "p": "The ISMS continues to be effectively implemented. **No major non-conformities** were raised. **Two minor non-conformities** and four opportunities for improvement were recorded. Certification is maintained subject to an acceptable corrective action plan within 30 days."
+   },
+   {
+    "h1": "2. Minor non-conformities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Ref",
+      "Clause / control",
+      "Finding",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "NC-01",
+       "A.8.24 Use of cryptography; A.5.9 Inventory of assets",
+       "The organisation could not show a complete inventory of TLS and token-signing certificates with named owners. Certificate expiry has caused repeat incidents.",
+       "Certificate spreadsheet incomplete; {{sql:SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry' AND start_at BETWEEN '2025-06-15' AND '2026-06-15'}} major incidents in the 12 months before the audit attributed to expired certificates; a 2025 improvement proposal was not implemented."
+      ],
+      [
+       "NC-02",
+       "A.5.18 Access rights; A.8.2 Privileged access",
+       "Quarterly user access reviews were not completed for two in-scope systems in Q4 2025 and Q1 2026, and SharePoint site permissions are not within the review scope.",
+       "Review records for Helmsman ITSM and QueueWise missing; several SharePoint sites open to all staff."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Opportunities for improvement"
+   },
+   {
+    "bullets": [
+     "OFI-1: Link PIR actions to the risk register so recurring root causes are visible to management.",
+     "OFI-2: Extend supplier assessments to cover proposed (not yet contracted) suppliers before data protection documents reference them.",
+     "OFI-3: Include Microsoft 365 Copilot in the ISMS risk assessment before wider rollout.",
+     "OFI-4: Test the business continuity plan for the Leeds processing centre with a site loss scenario."
+    ]
+   },
+   {
+    "h1": "4. Positive findings"
+   },
+   {
+    "bullets": [
+     "Strong change control in the Paylane cardholder data environment.",
+     "Security awareness completion above 95% in most departments.",
+     "Good evidence of DPO involvement in AI feature design (Ratewise Assist)."
+    ]
+   },
+   {
+    "h1": "5. Corrective action plan (agreed)"
+   },
+   {
+    "actions": [
+     {
+      "action": "NC-01: build a complete certificate inventory with owners and alerting",
+      "owner": "P037",
+      "due": "2026-09-30",
+      "status": "Overdue"
+     },
+     {
+      "action": "NC-01: fund and implement automated certificate management",
+      "owner": "P022",
+      "due": "2026-12-31",
+      "status": "Not funded"
+     },
+     {
+      "action": "NC-02: complete overdue access reviews and add SharePoint sites to quarterly review",
+      "owner": "P037",
+      "due": "2026-09-30",
+      "status": "Complete (Q3 review done)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trs-ce-plus-cert",
+  "type": "scan",
+  "site": "trust",
+  "library": "Certifications & Audits",
+  "folder": "Cyber Essentials",
+  "title": "Cyber Essentials Plus certificate 2026",
+  "format": "pdf",
+  "quality": "good",
+  "colour": true,
+  "letterhead": false,
+  "show_title": false,
+  "author": "P037",
+  "created": "2026-08-12",
+  "modified": "2026-08-12",
+  "classification": "Public",
+  "category": "Certificate",
+  "summary": "Scanned Cyber Essentials Plus certificate for Avica Public Technology Ltd, issued 11/08/2026, valid for 12 months.",
+  "tags": [
+   "Cyber Essentials Plus",
+   "certificate",
+   "scan"
+  ],
+  "blocks": [
+   {
+    "h1": "CERTIFICATE OF ASSURANCE"
+   },
+   {
+    "h2": "Cyber Essentials Plus"
+   },
+   {
+    "p": "This is to certify that"
+   },
+   {
+    "h2": "Avica Public Technology Ltd"
+   },
+   {
+    "p": "Linnet House, 18 Mermaid Court, London SE1 1HR"
+   },
+   {
+    "p": "has been assessed against the Cyber Essentials Plus requirements and meets the standard. Scope: whole organisation, including all offices, home workers, Microsoft 365 and Azure tenancies."
+   },
+   {
+    "form": [
+     [
+      "Certificate number",
+      "CEP-2026-0418-7731"
+     ],
+     [
+      "Date of issue",
+      "11/08/2026"
+     ],
+     [
+      "Recertification due",
+      "10/08/2027"
+     ],
+     [
+      "Assessor",
+      "Kingsbridge Cyber Assurance Ltd"
+     ]
+    ],
+    "ink": "black"
+   },
+   {
+    "spacer": 20
+   },
+   {
+    "signature": "P013",
+    "date": "2026-08-11"
+   },
+   {
+    "stamp": "Received - Trust, Security & Legal",
+    "date": "2026-08-12"
+   },
+   {
+    "hand": "Filed. Copy sent to bids team for G-Cloud and Harrowfield. OP",
+    "ink": "blue"
+   }
+  ]
+ },
+ {
+  "id": "trs-pci-aoc-summary",
+  "type": "docx",
+  "title": "PCI DSS Level 1 attestation summary - Paylane",
+  "site": "trust",
+  "library": "Certifications & Audits",
+  "category": "Certificate",
+  "author": "P013",
+  "owner": "P013",
+  "created": "2026-03-20",
+  "modified": "2026-03-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Summary of Paylane's PCI DSS v4.0.1 Level 1 service provider attestation (signed 20/03/2026), services covered and responsibility split.",
+  "tags": [
+   "PCI DSS",
+   "Paylane",
+   "attestation",
+   "AoC"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Entity",
+      "{{company.legal_name}} - Avica Paylane"
+     ],
+     [
+      "Service provider level",
+      "Level 1"
+     ],
+     [
+      "Standard",
+      "PCI DSS v4.0.1"
+     ],
+     [
+      "Assessment type",
+      "Report on Compliance by QSA"
+     ],
+     [
+      "QSA company",
+      "Ardent Assurance QSA Ltd"
+     ],
+     [
+      "AoC signed",
+      "20/03/2026"
+     ],
+     [
+      "Valid until",
+      "19/03/2027"
+     ],
+     [
+      "Result",
+      "Compliant"
+     ]
+    ]
+   },
+   {
+    "h1": "Services covered"
+   },
+   {
+    "bullets": [
+     "Online card payments (hosted payment pages)",
+     "Telephone payments (IVR and agent-assisted with DTMF masking)",
+     "Kiosk payments",
+     "Recurring card payments",
+     "Direct debit bureau services (out of PCI scope but in the same environment)"
+    ]
+   },
+   {
+    "h1": "Responsibilities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Requirement area",
+      "Avica",
+      "Customer"
+     ],
+     "rows": [
+      [
+       "Cardholder data environment",
+       "Fully responsible",
+       "-"
+      ],
+      [
+       "Agent-assisted telephone payments",
+       "IVR and masking",
+       "Staff training; clear desk in call centres"
+      ],
+      [
+       "Links from council websites",
+       "Hosted pages",
+       "Ensure links point to genuine Paylane URLs"
+      ],
+      [
+       "Annual SAQ",
+       "Provides AoC",
+       "Completes SAQ A or A-EP"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Notes"
+   },
+   {
+    "p": "The QSA noted good practice in change control and two items for the next assessment: evidence of certificate expiry monitoring on the payment gateway (following MI-114) and targeted risk analysis for script integrity on payment pages. Risk R14 covers the possibility of losing attestation."
+   },
+   {
+    "p": "Customers may request the full AoC under NDA through their Customer Success Manager."
+   }
+  ]
+ },
+ {
+  "id": "trs-access-review-q3",
+  "type": "xlsx",
+  "title": "SharePoint and M365 access review Q3 2026",
+  "site": "trust",
+  "library": "Information Security",
+  "category": "Review",
+  "author": "P037",
+  "owner": "P037",
+  "created": "2026-09-22",
+  "modified": "2026-10-02",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Q3 2026 access review of SharePoint sites and M365 groups: sites open to 'Everyone except external users', including the Board & Strategy and People sites, with actions and owners.",
+  "tags": [
+   "access review",
+   "SharePoint",
+   "oversharing",
+   "Copilot",
+   "EEEU",
+   "R09"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Quarterly access review, Q3 2026 (first quarter with SharePoint in scope after ISO NC-02).",
+     "EEEU = 'Everyone except external users' - every Avica employee (approx. {{company.headcount}} people) can open the content, and Microsoft 365 Copilot can use it in answers for all of them.",
+     "Actions due before wider Copilot rollout (October 2026). Status updated 02/10/2026."
+    ]
+   },
+   {
+    "name": "Sites",
+    "columns": [
+     "Site",
+     "Site owner",
+     "EEEU access",
+     "Sensitive content found",
+     "Label",
+     "Risk",
+     "Action",
+     "Action owner",
+     "Due",
+     "Status"
+    ],
+    "rows": [
+     [
+      "Avica Hub",
+      "Sinead Moran",
+      "Yes (intended)",
+      "None",
+      "Internal",
+      "Low",
+      "None - intranet",
+      "Sinead Moran",
+      "",
+      "n/a"
+     ],
+     [
+      "Board & Strategy",
+      "Priya Raman",
+      "Yes",
+      "Board packs; acquisition target screen; draft reorganisation proposal naming roles at risk",
+      "None applied",
+      "High",
+      "Remove EEEU; restrict to exec team; label Highly Confidential",
+      "Priya Raman",
+      "2026-10-09",
+      "Open"
+     ],
+     [
+      "Finance & Commercial",
+      "Helen Pryce",
+      "No",
+      "Payroll summary (restricted folder)",
+      "Confidential",
+      "Medium",
+      "Check Expenses library permissions",
+      "Helen Pryce",
+      "2026-10-16",
+      "Complete"
+     ],
+     [
+      "Sales & Bids",
+      "Kathryn Shaw",
+      "Yes",
+      "Pricing approvals, competitor notes",
+      "None applied",
+      "Medium",
+      "Remove EEEU from Account Plans library",
+      "Kathryn Shaw",
+      "2026-10-16",
+      "Open"
+     ],
+     [
+      "People & Workplace",
+      "Rachel Forsyth",
+      "Yes",
+      "Salary bands 2026/27; employee relations case note",
+      "Confidential (not enforced)",
+      "High",
+      "Move salary bands and ER notes to restricted HR site",
+      "Rachel Forsyth",
+      "2026-10-09",
+      "Open"
+     ],
+     [
+      "Implementation Services",
+      "Gareth Llewellyn",
+      "Yes",
+      "Customer test data extracts (pseudonymised)",
+      "Internal",
+      "Low",
+      "Confirm extracts are pseudonymised",
+      "Stuart Mackay",
+      "2026-10-23",
+      "Complete"
+     ],
+     [
+      "Customer Support",
+      "Nicola Barnes",
+      "Yes",
+      "CSAT verbatims with a resident's name",
+      "Internal",
+      "Medium",
+      "Redact verbatims; remove EEEU from Service Reports",
+      "Wayne Fisher",
+      "2026-10-23",
+      "Open"
+     ],
+     [
+      "Managed Services",
+      "David Okonjo",
+      "Yes",
+      "Scanned resident correspondence",
+      "Internal",
+      "High",
+      "Move resident correspondence to restricted library; label Confidential",
+      "Andrea Clarke",
+      "2026-10-16",
+      "Open"
+     ],
+     [
+      "Product & Engineering",
+      "Marcus Adeyemi",
+      "Yes",
+      "None",
+      "Internal",
+      "Low",
+      "None",
+      "",
+      "",
+      "n/a"
+     ],
+     [
+      "Trust, Security & Legal",
+      "Edward Langford",
+      "No",
+      "Contracts, DPIAs, breach log",
+      "Confidential",
+      "Low",
+      "None",
+      "",
+      "",
+      "n/a"
+     ]
+    ]
+   },
+   {
+    "name": "M365 groups",
+    "columns": [
+     "Group",
+     "Members",
+     "Finding",
+     "Action",
+     "Status"
+    ],
+    "rows": [
+     [
+      "All Staff (Teams)",
+      "All employees",
+      "Channel files include a Leeds floor rota with personal phone numbers",
+      "Remove file; remind channel owners",
+      "Complete"
+     ],
+     [
+      "Leavers not removed",
+      "7",
+      "Accounts disabled but still members of 3 private Teams",
+      "Remove from groups",
+      "Complete"
+     ],
+     [
+      "External guests",
+      "112",
+      "38 guests with no activity in 180 days",
+      "Expire inactive guests",
+      "Open"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trs-copilot-readiness",
+  "type": "docx",
+  "title": "Copilot readiness assessment",
+  "site": "trust",
+  "library": "Information Security",
+  "category": "Assessment",
+  "author": "P037",
+  "owner": "P037",
+  "modified_by": "P013",
+  "created": "2026-08-03",
+  "modified": "2026-11-12",
+  "version": "0.6",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Draft assessment of Microsoft 365 Copilot readiness: oversharing findings, the first near miss after rollout, and the remediation plan for risk R09.",
+  "tags": [
+   "Copilot",
+   "readiness",
+   "oversharing",
+   "R09",
+   "sensitivity labels"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Avica rolled out Microsoft 365 Copilot to all staff in October 2026. This assessment records how ready our tenant is: whether Copilot will show people information they should not see, and what we are doing about it. It supports risk R09 (staff overshare confidential data through Copilot and SharePoint permissions), currently at residual score {{fact:trs_r09_score}}."
+   },
+   {
+    "h1": "2. How Copilot uses our data"
+   },
+   {
+    "bullets": [
+     "Copilot answers using content the signed-in user can already open: SharePoint, OneDrive, Teams, Outlook.",
+     "It does not bypass permissions - but it makes overshared content much easier to find.",
+     "Data stays within the Microsoft 365 service boundary and is not used to train models."
+    ]
+   },
+   {
+    "h1": "3. Findings"
+   },
+   {
+    "table": {
+     "columns": [
+      "Area",
+      "Finding",
+      "Rating"
+     ],
+     "rows": [
+      [
+       "Site permissions",
+       "8 of 10 department sites grant 'Everyone except external users' - 7 if the intranet is excluded (Q3 access review)",
+       "Red"
+      ],
+      [
+       "Sensitivity labels",
+       "Labels published but applied to fewer than 10% of documents; no default labels on sites",
+       "Red"
+      ],
+      [
+       "Restricted content",
+       "Board & Strategy and People sites hold Highly Confidential documents with broad access",
+       "Red"
+      ],
+      [
+       "Personal data in operational sites",
+       "Resident names and correspondence on Support and Managed Services sites",
+       "Amber"
+      ],
+      [
+       "Training",
+       "Copilot training path launched; 46% completion by 11/11/2026",
+       "Amber"
+      ],
+      [
+       "Audit",
+       "Copilot interactions captured in Purview audit",
+       "Green"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P013",
+     "text": "We need to say plainly that rollout went ahead before the Red items were closed - the board accepted that on 22/09. Otherwise this reads as if we didn't know."
+    }
+   },
+   {
+    "h1": "4. Incidents since rollout"
+   },
+   {
+    "p": "On 11/11/2026 a new starter asked Copilot about 'restructure plans' and was shown a summary of the draft support and managed services reorganisation paper on the Board & Strategy site, which names roles at risk. This is logged as near miss BR-26-012.",
+    "comment": [
+     {
+      "by": "P005",
+      "text": "Please don't describe the paper's content any further in this document - it's still HR-in-confidence."
+     },
+     {
+      "by": "P036",
+      "text": "Agree. Also add the salary bands file: two people reported seeing it in Copilot answers in the first week."
+     }
+    ]
+   },
+   {
+    "h1": "5. Remediation plan"
+   },
+   {
+    "numbered": [
+     "Remove EEEU from Board & Strategy, People & Workplace and Managed Services sites (owners named in the access review) - due 09/10/2026, **overdue**.",
+     "Apply default sensitivity labels to Board, HR and Legal libraries; Highly Confidential label encrypts and excludes from Copilot for non-members.",
+     "Use Restricted SharePoint Search as an interim control until permissions are fixed.",
+     "Monthly oversharing report from SharePoint Advanced Management to site owners.",
+     "Add 'check before you share' to the Copilot training path; target 90% completion by 31/12/2026."
+    ]
+   },
+   {
+    "h1": "6. Recommendation"
+   },
+   {
+    "p": "Draft: Copilot remains enabled, with the interim restriction in place, but the three Red findings must close by 31/12/2026 or Copilot access is limited to pilot users."
+   }
+  ]
+ },
+ {
+  "id": "trs-contract-playbook",
+  "type": "docx",
+  "title": "Customer contract playbook",
+  "site": "trust",
+  "library": "Legal & Contracts",
+  "category": "Guide",
+  "author": "P038",
+  "owner": "P038",
+  "approved_by": "P008",
+  "created": "2024-05-13",
+  "modified": "2026-09-01",
+  "version": "2.4",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Legal playbook for customer contracts: liability caps, service credit caps by SLA, Article 28 positions (UK-only processing), termination, exit and indexation.",
+  "tags": [
+   "contracts",
+   "liability",
+   "service credits",
+   "Article 28",
+   "playbook"
+  ],
+  "blocks": [
+   {
+    "h1": "1. How to use this playbook"
+   },
+   {
+    "p": "This playbook sets out Avica's standard positions on the clauses customers most often ask to change, what the bid and account teams may agree without Legal, and when to escalate. It applies to G-Cloud call-offs, framework call-offs and bespoke contracts."
+   },
+   {
+    "h1": "2. Liability"
+   },
+   {
+    "table": {
+     "columns": [
+      "Clause",
+      "Standard position",
+      "May agree without Legal",
+      "Escalate to General Counsel"
+     ],
+     "rows": [
+      [
+       "General liability cap",
+       "125% of annual charges",
+       "Up to 150%",
+       "Above 150% or unlimited"
+      ],
+      [
+       "Data protection liability",
+       "Separate cap: greater of £5m or 3x annual charges",
+       "-",
+       "Any change"
+      ],
+      [
+       "Indirect and consequential loss",
+       "Excluded",
+       "-",
+       "Any change"
+      ],
+      [
+       "Liquidated damages for implementation delay",
+       "Not offered",
+       "-",
+       "Any request"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Service credits"
+   },
+   {
+    "p": "Service credits are the customer's sole financial remedy for service level failures unless the contract says otherwise. Our standard cap is 10% of annual charges for Standard (business hours) SLAs and 15% for Enhanced (24x7 P1 cover). Current contract credit caps by SLA schedule:"
+   },
+   {
+    "table": {
+     "sql": "SELECT sla_schedule AS \"SLA schedule\", service_credit_cap_pct || '%' AS \"Credit cap\", COUNT(*) AS Contracts FROM contracts GROUP BY 1, 2 ORDER BY 1"
+    }
+   },
+   {
+    "bullets": [
+     "Never agree credits above the cap or credits that stack with damages.",
+     "A pattern of credits plus a formal breach notice can become a termination right (material breach) - involve Legal as soon as a customer writes formally.",
+     "Credits must be shown on the next invoice; failing to apply them is a common dispute reason."
+    ]
+   },
+   {
+    "h1": "4. Data protection (Article 28)"
+   },
+   {
+    "bullets": [
+     "Use the Avica Article 28 schedule; accept the customer's schedule if it is the Crown Commercial Service model.",
+     "Breach notification: offer 24 hours; never commit to less than 24.",
+     "Sub-processors: general authorisation with notice and 30-day objection right.",
+     "**International transfers: UK only. Do not agree any offshore access without DPO and General Counsel approval.**",
+     "Audit: one audit a year on 30 days' notice, plus after a breach."
+    ]
+   },
+   {
+    "h1": "5. Termination and exit"
+   },
+   {
+    "bullets": [
+     "Termination for convenience: customer only, with 6 months' notice and payment of unrecovered implementation costs.",
+     "Exit assistance at our then-current day rates; data returned in a standard format within 30 days."
+    ]
+   },
+   {
+    "h1": "6. Price"
+   },
+   {
+    "p": "Indexation: annual CPI uplift each April with 60 days' notice. Discounts above the CFO's authority need commercial approval before the contract is drafted."
+   }
+  ]
+ },
+ {
+  "id": "trs-harrowfield-breach-notice",
+  "type": "docx",
+  "title": "Harrowfield formal notice of breach (SLA) and draft response",
+  "site": "trust",
+  "library": "Legal & Contracts",
+  "category": "Correspondence",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2026-11-26",
+  "modified": "2026-11-28",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Harrowfield District Council's formal notice of SLA breach on the Ratewise contract, Legal's assessment and the draft response with review comments.",
+  "tags": [
+   "Harrowfield",
+   "breach notice",
+   "SLA",
+   "legal",
+   "service credits"
+  ],
+  "doc_type_label": "Legal - Notice and Draft Response",
+  "blocks": [
+   {
+    "h1": "Part A - Notice received"
+   },
+   {
+    "kv": [
+     [
+      "From",
+      "Graham Teague, Revenues & Benefits Manager, Harrowfield District Council"
+     ],
+     [
+      "Received",
+      "26/11/2026 12:20 (by email to servicedesk@, forwarded to Legal)"
+     ],
+     [
+      "Contract",
+      "{{sql:SELECT contract_id || ' - ' || product_name || ', ' || sla_schedule FROM contracts WHERE customer_id='CUS1004' AND product_code='RWB'}}"
+     ],
+     [
+      "Contract status",
+      "{{sql:SELECT status FROM contracts WHERE customer_id='CUS1004' AND product_code='RWB'}}; ends {{sql:SELECT end_date FROM contracts WHERE customer_id='CUS1004' AND product_code='RWB'|date}}"
+     ]
+    ]
+   },
+   {
+    "p": "Summary of the council's notice (the full letter is in the Harrowfield correspondence folder):"
+   },
+   {
+    "bullets": [
+     "The council gives formal notice that Avica is in breach of the service level schedule of the Ratewise contract.",
+     "It cites repeated service failures and escalations since 2025 - {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} formal escalations, including the direct debit file rejection on 23/11/2026.",
+     "It requires a remediation plan within 20 working days, failing which it reserves its right to treat the failures as a material breach.",
+     "It states that service credits applied so far do not reflect the impact on residents and that two invoices remain in dispute."
+    ]
+   },
+   {
+    "h1": "Part B - Legal assessment"
+   },
+   {
+    "p": "Contract position: the Ratewise contract is on the Standard (business hours) SLA with a service credit cap of {{sql:SELECT service_credit_cap_pct FROM contracts WHERE customer_id='CUS1004' AND product_code='RWB'}}% of annual charges. Credits are the sole financial remedy for SLA failures, but persistent failure can amount to a material breach under clause 22.1(b) after a remediation period. Escalation credits paid to Harrowfield since 2025 total {{sql:SELECT SUM(service_credit_gbp) FROM escalations WHERE customer_id='CUS1004'|gbp}}."
+   },
+   {
+    "p": "Commercial context: the contract is marked 'Renewal due - at risk' and the council is running a competitive flexible procedure for its replacement (deadline 11/12/2026). Anything we say in our response may be read by the evaluation panel. Do not make availability or performance claims we cannot evidence."
+   },
+   {
+    "h1": "Part C - Draft response (for approval)"
+   },
+   {
+    "p": "Dear Mr Teague,"
+   },
+   {
+    "p": "Thank you for your letter of 26 November 2026. We take the concerns it raises seriously and regret the disruption that recent incidents have caused to the council and its residents."
+   },
+   {
+    "p": "We do not accept that Avica is in material breach of the contract. However, we recognise that service has fallen short of the standard you are entitled to expect, and we will provide a remediation plan within the 20 working days you request.",
+    "comment": {
+     "by": "P006",
+     "text": "Too defensive for the first paragraph after the apology. Can we lead with the plan and the named sponsor, and move the legal position later?"
+    }
+   },
+   {
+    "p": "The plan will build on the service improvement plan shared on 17 November and will include: root-cause fixes for the direct debit file issue; a named executive sponsor (Jonathan Hale, Chief Customer Officer); weekly service reviews until the end of the contract; and a reconciliation of service credits applied to date.",
+    "comment": {
+     "by": "P038",
+     "text": "Check the date the SIP was actually sent - the weekly meeting notes say it was finalised in week 3."
+    }
+   },
+   {
+    "p": "We would welcome a meeting with you and your Director in the week of 7 December. In the meantime, nothing in this letter waives any of Avica's rights under the contract.",
+    "comment": {
+     "by": "P008",
+     "text": "Fine. Keep the reservation of rights. Do NOT mention the tender in the letter."
+    }
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "p": "Edward Langford, General Counsel & Company Secretary"
+   }
+  ]
+ },
+ {
+  "id": "trs-nda-template",
+  "type": "docx",
+  "title": "Mutual non-disclosure agreement (template)",
+  "site": "trust",
+  "library": "Legal & Contracts",
+  "category": "Template",
+  "author": "P038",
+  "owner": "P038",
+  "approved_by": "P008",
+  "created": "2023-02-01",
+  "modified": "2025-11-10",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Avica's standard mutual NDA template with purpose, confidentiality obligations, FOI carve-out, return of information and term.",
+  "tags": [
+   "NDA",
+   "template",
+   "confidentiality",
+   "legal"
+  ],
+  "doc_control": false,
+  "blocks": [
+   {
+    "p": "**THIS AGREEMENT** is made on [date] between **{{company.legal_name}}** (company number {{company.company_number}}), whose registered office is at {{company.hq.line1}}, {{company.hq.city}} {{company.hq.postcode}} (\"Avica\"), and **[Counterparty legal name]** (company number [number]), whose registered office is at [address] (the \"Counterparty\")."
+   },
+   {
+    "h2": "1. Purpose"
+   },
+   {
+    "p": "The parties wish to exchange Confidential Information for the purpose of [describe, e.g. evaluating a potential partnership for payment services] (the \"Purpose\")."
+   },
+   {
+    "h2": "2. Confidential Information"
+   },
+   {
+    "p": "\"Confidential Information\" means all information disclosed by one party to the other, in any form, that is marked confidential or would reasonably be regarded as confidential, including commercial, technical and pricing information. It does not include information that is or becomes public other than through breach, was already lawfully known to the recipient, is independently developed, or is lawfully received from a third party without restriction."
+   },
+   {
+    "h2": "3. Obligations"
+   },
+   {
+    "numbered": [
+     "Use Confidential Information only for the Purpose.",
+     "Disclose it only to employees and advisers who need to know it and are bound by equivalent duties.",
+     "Protect it with at least reasonable care.",
+     "Not disclose any personal data under this Agreement. Any sharing of personal data needs a separate data sharing or processing agreement."
+    ]
+   },
+   {
+    "h2": "4. Required disclosure"
+   },
+   {
+    "p": "A party may disclose Confidential Information if required by law, a court or regulator, or (for public bodies) under the Freedom of Information Act 2000, giving the other party prompt notice where lawful."
+   },
+   {
+    "h2": "5. Return and destruction"
+   },
+   {
+    "p": "On request, or at the end of the Purpose, each party will return or destroy the other's Confidential Information, except copies kept for legal compliance or in routine backups."
+   },
+   {
+    "h2": "6. Term"
+   },
+   {
+    "p": "This Agreement lasts for [2] years from its date; obligations of confidentiality survive for [3] years after it ends."
+   },
+   {
+    "h2": "7. General"
+   },
+   {
+    "p": "No licence or obligation to proceed with any transaction is created. This Agreement is governed by the law of England and Wales and the courts of England and Wales have exclusive jurisdiction."
+   },
+   {
+    "kv": [
+     [
+      "Signed for Avica",
+      "______________________  Name / title / date"
+     ],
+     [
+      "Signed for the Counterparty",
+      "______________________  Name / title / date"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trs-foi-guidance",
+  "type": "docx",
+  "title": "Handling FOI requests received by Avica",
+  "site": "trust",
+  "library": "Legal & Contracts",
+  "category": "Guide",
+  "author": "P038",
+  "owner": "P038",
+  "created": "2024-09-02",
+  "modified": "2026-03-10",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Guidance for staff who receive Freedom of Information requests: Avica is not a public authority, so pass requests to the customer within 2 working days.",
+  "tags": [
+   "FOI",
+   "freedom of information",
+   "legal",
+   "guidance"
+  ],
+  "blocks": [
+   {
+    "h1": "The short version"
+   },
+   {
+    "callout": "Avica is not a public authority. We do not answer Freedom of Information (FOI) or Environmental Information Regulations (EIR) requests. If you receive one about a customer, pass it to that customer within 2 working days and tell Legal.",
+    "title": "Rule"
+   },
+   {
+    "h1": "Why"
+   },
+   {
+    "p": "FOI applies to public authorities - our customers. Information we hold on their behalf is treated as held by them, and they must respond within 20 working days. Requests sometimes come to us because a requester found our name in a contract notice or on the council's website."
+   },
+   {
+    "h1": "What to do"
+   },
+   {
+    "numbered": [
+     "Do not reply to the requester with any information, and do not confirm or deny what we hold.",
+     "Forward the request to the customer's FOI or information governance contact (ask the account manager if unsure) within **2 working days**, and copy legal@.",
+     "Send the requester a short holding reply: 'Thank you for your request. Avica is not a public authority for the purposes of the Freedom of Information Act. We have passed your request to [council], who will respond to you directly.'",
+     "Log it in the Legal requests tracker."
+    ]
+   },
+   {
+    "h1": "When a customer asks us for information to answer an FOI"
+   },
+   {
+    "bullets": [
+     "Help promptly - they have a 20 working day deadline.",
+     "Identify anything commercially sensitive (pricing, service credits, security details) and explain why, so the customer can consider the section 43 commercial interests exemption. The decision is theirs.",
+     "Never send security architecture details for publication."
+    ]
+   },
+   {
+    "h1": "Subject access requests are different"
+   },
+   {
+    "p": "If someone asks for their own personal data, that is a subject access request under UK GDPR. Pass it to the DPO immediately; the controller has one month to respond."
+   }
+  ]
+ },
+ {
+  "id": "trs-page-dp-5-minutes",
+  "type": "page",
+  "site": "trust",
+  "news": false,
+  "title": "Data protection in 5 minutes",
+  "author": "P036",
+  "created": "2026-10-05",
+  "summary": "The data protection basics every Avica employee needs: whose data it is, what to do with a breach, DPIAs, and Copilot.",
+  "blocks": [
+   {
+    "h2": "1. It's (usually) not our data"
+   },
+   {
+    "p": "Almost everything in Ratewise, Paylane, Keyhold, Kindred and our other products belongs to our customers. They are the **controller**; we are the **processor**. We can only use the data the way our contract tells us to."
+   },
+   {
+    "h2": "2. Keep it in the right place"
+   },
+   {
+    "bullets": [
+     "Resident data stays in the customer's system or in a ticket - not in email attachments, Teams chats or team sites.",
+     "Never paste resident details (names, NI numbers, addresses) into Teams channels or into AI tools outside Microsoft 365.",
+     "Copilot shows people what they can open. If you save a resident's letter to a site everyone can see, Copilot can surface it for everyone."
+    ]
+   },
+   {
+    "h2": "3. Breach? Tell us now"
+   },
+   {
+    "p": "Sent something to the wrong person? Seen data you shouldn't? Report it straight away to the service desk (category *Data protection*) or privacy@. We must tell the customer within **24 hours**. Reporting quickly is never the wrong thing to do."
+   },
+   {
+    "h2": "4. DPIAs"
+   },
+   {
+    "p": "A DPIA checks the privacy risks of a new system or change. Projects open one in PrivacyDesk at the start. Special category data, children's data, AI and **any access from outside the UK** always go to the DPO - and offshore access is never approved without conditions. If the processing changes after approval, the DPIA goes back to the DPO."
+   },
+   {
+    "h2": "5. Requests from the public"
+   },
+   {
+    "bullets": [
+     "Someone asking for their own data (subject access) → DPO, the same day.",
+     "FOI request → pass to the customer within 2 working days; we don't answer FOIs."
+    ]
+   },
+   {
+    "callout": "Questions? Ask the DPO team in the Trust, Security & Legal Teams channel.",
+    "title": "Need help?"
+   }
+  ]
+ },
+ {
+  "id": "trs-news-ce-plus",
+  "type": "page",
+  "site": "trust",
+  "news": true,
+  "title": "Cyber Essentials Plus renewed for 2026/27",
+  "author": "P037",
+  "created": "2026-08-14",
+  "summary": "Avica has renewed its Cyber Essentials Plus certification after a clean technical audit, keeping us eligible for public sector bids.",
+  "blocks": [
+   {
+    "p": "Our Cyber Essentials Plus certificate was renewed on 11/08/2026 after the independent assessor tested a sample of laptops, servers, Azure configuration and Microsoft 365 settings. No device failed the test this year - thank you to everyone who restarted for updates when asked."
+   },
+   {
+    "p": "Cyber Essentials Plus is required for most central government contracts and many council tenders, so this keeps us eligible for bids including Harrowfield and Highfold."
+   },
+   {
+    "h2": "What helped"
+   },
+   {
+    "bullets": [
+     "Patching compliance above 98% on laptops.",
+     "Multi-factor authentication enforced for every account, including service accounts with sign-in.",
+     "Old Windows 10 devices replaced before the audit."
+    ]
+   },
+   {
+    "h2": "What's next"
+   },
+   {
+    "p": "Our ISO 27001 corrective actions are still open on certificate management and access reviews. Owen Pritchard's team will be contacting site owners about SharePoint permissions over the coming weeks."
+   }
+  ]
+ },
+ {
+  "id": "ser-dpia",
+  "type": "series",
+  "site": "trust",
+  "library": "Data Protection",
+  "folder": "DPIA Summaries/{{row.customer_name}}",
+  "sql": "SELECT d.*, a.full_name AS assessor_name, a.job_title AS assessor_title,\np.project_name, p.status AS project_status, p.project_type, p.start_date AS project_start, p.forecast_go_live, p.actual_go_live,\nCOALESCE(pm.full_name, 'not recorded') AS pm_name, pr.product_name,\n'P036' AS author_id, CASE d.offshore_access_proposed WHEN 1 THEN 'Yes' ELSE 'No' END AS off_yn,\nCOALESCE(CASE WHEN d.dpo_review_date IS NULL THEN NULL ELSE substr(d.dpo_review_date,9,2)||'/'||substr(d.dpo_review_date,6,2)||'/'||substr(d.dpo_review_date,1,4) END, 'Not yet reviewed') AS dpo_text,\nCOALESCE(CASE WHEN d.customer_signoff_date IS NULL THEN NULL ELSE substr(d.customer_signoff_date,9,2)||'/'||substr(d.customer_signoff_date,6,2)||'/'||substr(d.customer_signoff_date,1,4) END, 'Not yet signed') AS signoff_text,\nCOALESCE(d.conditions, 'None recorded') AS conditions_text,\nCOALESCE(p.start_date, '2025-01-01') AS created_date,\nCOALESCE(d.customer_signoff_date, d.dpo_review_date, p.start_date) AS modified_date,\nCASE WHEN d.status IN ('Approved','Approved with conditions') THEN 'Approved' WHEN d.status = 'Draft' THEN 'Draft' ELSE 'Under review' END AS doc_status,\nCASE d.special_category_data WHEN 1 THEN 'Yes - special category data is processed (for example health, disability or safeguarding information). DPO review is mandatory.' ELSE 'No special category data identified.' END AS sc_text,\nCASE d.childrens_data WHEN 1 THEN 'Yes - children''s data is processed. DPO review is mandatory and access must be role-based.' ELSE 'No.' END AS ch_text,\nCASE d.ai_processing WHEN 1 THEN 'Yes - AI is used to summarise or classify personal data. Human review of every output and a model evaluation are required; DPO review is mandatory (risk R08).' ELSE 'No AI or automated processing.' END AS ai_text,\nCASE d.offshore_access_proposed WHEN 1 THEN 'Yes - offshore support access is proposed. Under the data protection policy (section 7) this must go to the DPO, needs the controller''s prior written consent and an IDTA with a transfer risk assessment, and is never approved without conditions.' ELSE 'No - all processing and support access within the UK.' END AS off_text,\nCASE WHEN d.dpia_id = 'DPIA-7027' THEN 'CONTROL EXCEPTION. PrivacyDesk shows this assessment as Approved with no conditions although it proposes offshore support access. Audit trail: version 1 was reviewed by the DPO on 28/11/2025 and contained no offshore element. On 09/12/2025 the project team edited the record to add offshore support access from Meridian Shore Services to cover go-live support; PrivacyDesk did not reset the approved status, so the change was never re-reviewed and no conditions or IDTA were set. Ulverdale Borough Council signed the amended version on 18/12/2025. Meridian Shore Services is still Pending on the sub-processor list and no consent letter is on file. Action: return to the DPO, notify Ulverdale''s DPO, confirm whether any offshore access took place, and log the outcome against risk R15.'\n     WHEN d.offshore_access_proposed = 1 AND d.status = 'Approved' AND d.conditions IS NULL THEN 'CONTROL EXCEPTION. Offshore access proposed but approved with no conditions, contrary to the data protection policy. Return to the DPO.'\n     WHEN d.offshore_access_proposed = 1 AND d.status = 'With DPO' THEN 'Offshore access proposed and correctly routed to the DPO. Do not approve until controller consent, an IDTA and transfer risk assessment are in place; conditions must restrict access to masked data through a virtual desktop.'\n     WHEN d.offshore_access_proposed = 1 THEN 'Offshore access proposed; approved with conditions. Check that the conditions specifically cover offshore access (controller consent and IDTA) - the recorded condition (\"' || COALESCE(d.conditions,'') || '\") may not.'\n     WHEN d.status = 'With DPO' THEN 'Waiting for DPO review. No exception.'\n     WHEN d.status = 'Awaiting customer sign-off' THEN 'Avica review complete; waiting for the controller''s sign-off. Chase through the project manager if go-live is within 30 days.'\n     WHEN d.status = 'Draft' THEN 'Assessment still in draft. It must be completed and reviewed before design is signed off.'\n     ELSE 'No exception. Conditions must be closed in the project RAID log before go-live.' END AS assurance_text,\nCASE WHEN d.status IN ('With DPO','Draft','Awaiting customer sign-off') AND p.status IN ('Cutover planning','Testing (UAT)','Hypercare') THEN 'Yes - the project is in ' || p.status || ' and the DPIA is not signed off. Raise with the project manager now.' ELSE 'No.' END AS golive_risk\nFROM dpias d\nLEFT JOIN employees a ON a.employee_id = d.assessor_id\nLEFT JOIN implementation_projects p ON p.project_id = d.project_id\nLEFT JOIN employees pm ON pm.employee_id = p.project_manager_id\nLEFT JOIN products pr ON pr.product_code = d.product_code\nWHERE (d.status != 'Approved' AND (d.customer_signoff_date IS NULL OR d.customer_signoff_date >= '2026-03-01')) OR d.offshore_access_proposed = 1\nORDER BY d.dpia_id",
+  "filename": "DPIA Summary - {{row.dpia_id}} {{row.customer_name}} {{row.product_code}}",
+  "author": "{{row.author_id}}",
+  "owner": "P036",
+  "classification": "Confidential",
+  "category": "DPIA",
+  "doc_type_label": "DPIA Support Assessment - Summary",
+  "tags": [
+   "DPIA",
+   "{{row.dpia_id}}",
+   "{{row.customer_name}}",
+   "{{row.product_code}}",
+   "{{row.status}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "DPIA summary - {{row.dpia_id}}, {{row.customer_name}} ({{row.product_name}})",
+   "summary": "DPIA support assessment {{row.dpia_id}} for {{row.customer_name}}, {{row.product_name}}: status {{row.status}}, residual risk {{row.residual_risk}}, offshore access proposed: {{row.off_yn}}.",
+   "created": "{{row.created_date}}",
+   "modified": "{{row.modified_date}}",
+   "version": "1.0",
+   "status": "{{row.doc_status}}",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "DPIA reference",
+       "{{row.dpia_id}}"
+      ],
+      [
+       "PrivacyDesk status",
+       "{{row.status}}"
+      ],
+      [
+       "Controller",
+       "{{row.controller}}"
+      ],
+      [
+       "Processor",
+       "{{row.processor}}"
+      ],
+      [
+       "Product",
+       "{{row.product_name}} ({{row.product_code}})"
+      ],
+      [
+       "Sector",
+       "{{row.sector}}"
+      ],
+      [
+       "Project",
+       "{{row.project_id}} - {{row.project_name}}"
+      ],
+      [
+       "Project status",
+       "{{row.project_status}} ({{row.project_type}}); project manager {{row.pm_name}}"
+      ],
+      [
+       "Assessor",
+       "{{row.assessor_name}}, {{row.assessor_title}}"
+      ],
+      [
+       "DPO review",
+       "{{row.dpo_text}}"
+      ],
+      [
+       "Customer sign-off",
+       "{{row.signoff_text}}"
+      ],
+      [
+       "Residual risk",
+       "{{row.residual_risk}}"
+      ],
+      [
+       "Next review",
+       "{{row.next_review_date|date}}"
+      ]
+     ]
+    },
+    {
+     "h1": "Processing"
+    },
+    {
+     "p": "{{row.processing_summary}}"
+    },
+    {
+     "kv": [
+      [
+       "Data subjects",
+       "{{row.data_subjects}}"
+      ],
+      [
+       "High-risk factors",
+       "{{row.high_risk_factors}}"
+      ]
+     ]
+    },
+    {
+     "h1": "Screening"
+    },
+    {
+     "table": {
+      "columns": [
+       "Trigger",
+       "Assessment"
+      ],
+      "rows": [
+       [
+        "Special category data",
+        "{{row.sc_text}}"
+       ],
+       [
+        "Children's data",
+        "{{row.ch_text}}"
+       ],
+       [
+        "AI processing",
+        "{{row.ai_text}}"
+       ],
+       [
+        "Offshore access",
+        "{{row.off_text}}"
+       ]
+      ]
+     }
+    },
+    {
+     "h1": "Conditions"
+    },
+    {
+     "p": "{{row.conditions_text}}"
+    },
+    {
+     "h1": "Assurance check (Trust, Security & Legal)"
+    },
+    {
+     "p": "{{row.assurance_text}}"
+    },
+    {
+     "p": "Go-live risk from an unsigned DPIA: {{row.golive_risk}}"
+    },
+    {
+     "h1": "Other assessments for this customer"
+    },
+    {
+     "table": {
+      "sql": "SELECT dpia_id AS DPIA, product_code AS Product, status AS Status, residual_risk AS \"Residual risk\", CASE offshore_access_proposed WHEN 1 THEN 'Yes' ELSE 'No' END AS Offshore, COALESCE(conditions, '-') AS Conditions FROM dpias WHERE controller = '{{row.controller}}' ORDER BY dpia_id"
+     }
+    },
+    {
+     "h1": "Change requests on the project"
+    },
+    {
+     "table": {
+      "sql": "SELECT 'All change requests' AS Scope, COUNT(*) AS Count, COALESCE(SUM(cost_gbp),0) AS \"Value (GBP)\" FROM change_requests WHERE project_id = '{{row.project_id}}' UNION ALL SELECT 'Data migration or integration CRs', COUNT(*), COALESCE(SUM(cost_gbp),0) FROM change_requests WHERE project_id = '{{row.project_id}}' AND category IN ('Data migration','Integration')",
+      "format": {
+       "Value (GBP)": "gbp"
+      }
+     }
+    },
+    {
+     "p": "Data migration and integration changes can alter the processing described above; check whether this DPIA needs to return to the DPO."
+    }
+   ]
+  }
+ }
+]

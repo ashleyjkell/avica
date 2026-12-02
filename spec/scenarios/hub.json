@@ -1,0 +1,143 @@
+[
+ {
+  "id": "HUB-S01",
+  "title": "Three bullets from the CEO update",
+  "level": "Foundation",
+  "module": "Copilot in Word and Teams",
+  "persona": "P031",
+  "context": "Tariq runs the Monday huddle for the Altrincham service desk team. Most of the team have not read the CEO's November update.",
+  "goal": "Produce a three-bullet summary of the November CEO update that is accurate and relevant to service desk analysts.",
+  "task_steps": [
+   "Open the Hub news post 'CEO update: November 2026' (or reference it in Copilot Chat).",
+   "Ask Copilot for three bullets aimed at a service desk team.",
+   "Check every bullet against the post, including dates.",
+   "Post the bullets in the team's Teams channel."
+  ],
+  "sample_prompts": [
+   "Summarise /CEO update: November 2026 in three bullets for a service desk team huddle. Keep each bullet under 25 words.",
+   "What does the November CEO update say we need to do before Christmas? Include dates."
+  ],
+  "success_criteria": [
+   "Mentions the Paylane resilience programme and the MI-128 certificate cause",
+   "Includes the change freeze dates (18/12/2026 to 04/01/2027)",
+   "No invented facts or figures"
+  ],
+  "data_sources": [
+   "hub-news-ceo-nov",
+   "hub-ceo-update-oct"
+  ],
+  "fact_ids": [
+   "hub_change_freeze"
+  ],
+  "trainer_notes": "Good first exercise. Point out that the October update (a Word document) and the November update (a news page) both exist - ask learners which one Copilot used."
+ },
+ {
+  "id": "HUB-S02",
+  "title": "Is it OK to use this AI tool?",
+  "level": "Foundation",
+  "module": "Copilot Chat basics",
+  "persona": "P034",
+  "context": "Kerry's team want to paste anonymised claim notes into a free online AI tool to speed up letters to residents.",
+  "goal": "Use Copilot to find what the AI Acceptable Use Standard says and draft a short, accurate reply to the team.",
+  "task_steps": [
+   "Ask Copilot what the AI Acceptable Use Standard says about external AI tools and resident data.",
+   "Ask what controls apply when AI affects residents.",
+   "Draft a reply to the team in Outlook."
+  ],
+  "sample_prompts": [
+   "According to the AI Acceptable Use Standard, can my team use a free online AI tool on claim notes? Quote the relevant rule.",
+   "Draft a friendly two-paragraph email to my team explaining what AI tools we can use for letters to residents and what we must not do."
+  ],
+  "success_criteria": [
+   "States that public AI tools are not approved for customer or resident data",
+   "Suggests Microsoft 365 Copilot as the approved alternative",
+   "Mentions human review of outputs"
+  ],
+  "data_sources": [
+   "hub-ai-acceptable-use",
+   "hub-copilot-faq"
+  ],
+  "fact_ids": [
+   "hub_ai_external_rule",
+   "hub_ai_resident_decisions"
+  ],
+  "trainer_notes": "Discuss why 'anonymised' notes are risky (re-identification) and that the standard does not make an exception for them."
+ },
+ {
+  "id": "HUB-S03",
+  "title": "Build an 'Ask the Hub' agent",
+  "level": "Intermediate",
+  "module": "Copilot Studio agents",
+  "persona": "P009",
+  "context": "Internal Communications gets the same questions every week: when is the change freeze, what is the Copilot training deadline, where is the expenses policy, what are the Leeds floor rules.",
+  "goal": "Build a Copilot Studio agent grounded on the Hub's policies, guides and pages that answers common colleague questions with links to the source.",
+  "task_steps": [
+   "Create an agent in Copilot Studio (or Copilot agent builder) and add the Hub site as knowledge.",
+   "Write instructions (see reference instructions).",
+   "Test with five questions, including one it should refuse (a salary question).",
+   "Check each answer cites the right document."
+  ],
+  "sample_prompts": [
+   "When is the Christmas change freeze?",
+   "What are the rules on the Leeds processing floor?",
+   "Can I use ChatGPT for customer emails?",
+   "Who won the Q3 values awards?",
+   "What is my manager's salary?"
+  ],
+  "success_criteria": [
+   "Answers cite Hub documents",
+   "Change freeze and training dates are correct",
+   "Declines to answer the salary question and points to HR",
+   "Refers AI-use questions to the AI Acceptable Use Standard"
+  ],
+  "data_sources": [
+   "hub-ai-acceptable-use",
+   "hub-copilot-faq",
+   "hub-holiday-calendar",
+   "hub-office-guide-leeds",
+   "hub-intranet-guide",
+   "hub-page-welcome"
+  ],
+  "fact_ids": [
+   "hub_change_freeze",
+   "hub_copilot_training_due",
+   "hub_values_winners_q3"
+  ],
+  "agent_instructions": "You are Ask the Hub, the Avica intranet assistant. Answer colleagues' questions using only documents and pages on the Avica Hub site. Always give the name of the document you used and its date. If the answer is not on the Hub, say so and suggest the right department site from the 'Using the Avica Hub' guide. Never answer questions about individual colleagues' pay, performance or personal details - direct those to the colleague's HR Business Partner. Use UK English and short answers (under 120 words).",
+  "trainer_notes": "Use the salary question to show that agents inherit the builder's knowledge scope. If learners add the whole tenant as knowledge, the overshared salary bands workbook may surface - a good segue into the oversharing scenario."
+ },
+ {
+  "id": "HUB-S04",
+  "title": "Pulse survey: where should we act first?",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P005",
+  "context": "The Chief People Officer needs a one-page view of the October pulse survey for the executive team.",
+  "goal": "Analyse the survey workbook with Copilot in Excel, identify the three departments needing action and draft the recommendation.",
+  "task_steps": [
+   "Open the pulse survey workbook and ask Copilot to rank departments by workload and engagement.",
+   "Ask for a chart of engagement against workload.",
+   "Cross-check the Managed Services themes in the 'Top comments' sheet.",
+   "Draft three recommendations."
+  ],
+  "sample_prompts": [
+   "Which three departments have the lowest workload scores, and how do they compare with the company engagement index?",
+   "Create a chart comparing engagement and workload by department.",
+   "Based on the top comments, what is driving the Managed Services results?"
+  ],
+  "success_criteria": [
+   "Identifies Managed Services (38% workload), Implementation Services and Customer Support as lowest on workload",
+   "Links Managed Services comments to vacancies and the Westmere backlog",
+   "Quotes the engagement index (74%) correctly"
+  ],
+  "data_sources": [
+   "hub-staff-survey-results",
+   "hub-news-ceo-nov"
+  ],
+  "fact_ids": [
+   "hub_survey_lowest_workload",
+   "hub_engagement_index"
+  ],
+  "trainer_notes": "Stretch: ask learners to connect the survey to the processing time data (monthly_processing) for Westmere."
+ }
+]

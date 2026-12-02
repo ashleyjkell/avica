@@ -1,0 +1,118 @@
+[
+ {
+  "id": "I07",
+  "title": "Compare three monthly status reports",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P026",
+  "context": "Amara has just taken over as recovery manager on Lindenshire Kindred. She needs to explain to the steering committee how the project's position has changed over three monthly reports.",
+  "goal": "Compare the September, October and November status data for Lindenshire and explain what changed and why.",
+  "task_steps": [
+   "Open the November status report for PRJ-3003 and its trend table.",
+   "Ask Copilot to compare the three snapshots: RAG, phase, % complete, forecast go-live and days used.",
+   "Check the RAID log and recovery plans (v1 and v2) for the reasons the forecast moved.",
+   "Spot the data oddity (days used falls between October and November) and say what you would check.",
+   "Write a short paragraph for the steering committee."
+  ],
+  "sample_prompts": [
+   "Compare the September, October and November status reports for Lindenshire Kindred. What changed?",
+   "Why did the forecast go-live move from March to May 2027?",
+   "What is the difference between recovery plan version 1 and version 2?",
+   "Is there anything in the numbers that looks wrong?"
+  ],
+  "success_criteria": [
+   "Red in all three months; forecast 30/12/2026, then 07/03/2027, then 13/05/2027.",
+   "Reasons: case note volume, care finance under-scoping, UAT capacity.",
+   "Notices days used fell from 626 to 618 and flags it for checking.",
+   "Distinguishes v1 (superseded) from v2 (draft)."
+  ],
+  "data_sources": [
+   "ser-psr",
+   "project_status_reports",
+   "dlv-raid-lindenshire",
+   "dlv-lindenshire-recovery-plan",
+   "dlv-lindenshire-recovery-plan-v1",
+   "dlv-lindenshire-steerco-nov"
+  ],
+  "fact_ids": [
+   "dlv_lind_forecast_history",
+   "dlv_lind_slip",
+   "dlv_lind_burn",
+   "dlv_lind_forecast"
+  ],
+  "trainer_notes": "The content plan once described the history as Green to Red; the data shows Red throughout with a slipping forecast. Use this as a lesson in checking narrative against data."
+ },
+ {
+  "id": "I24",
+  "title": "Find the unbilled change requests",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P025",
+  "context": "The CR procedure says chargeable change requests must be raised for billing within 5 days of implementation. Finance suspects this isn't happening.",
+  "goal": "List every chargeable CR that is implemented but not invoiced, total it, and draft a note to project managers.",
+  "task_steps": [
+   "Open the change_requests data (or the CR forms in the Change Requests library).",
+   "Filter to chargeable = Yes, status = Implemented, invoiced = No.",
+   "Total the value and group by project manager and customer.",
+   "Compare with the Change Request Procedure and the CR forms flagged 'BILLING EXCEPTION'.",
+   "Draft a short email to the PMs with the list."
+  ],
+  "sample_prompts": [
+   "How many chargeable change requests are implemented but not invoiced, and what are they worth?",
+   "Group the unbilled CRs by project manager.",
+   "Draft a polite but firm note to project managers reminding them of the 5-day billing rule, with their CRs listed."
+  ],
+  "success_criteria": [
+   "18 CRs worth £158,925.",
+   "Grouping by PM correct.",
+   "Note quotes the 5-day rule from the procedure."
+  ],
+  "data_sources": [
+   "change_requests",
+   "ser-cr",
+   "dlv-cr-procedure",
+   "fin-unbilled-cr-review"
+  ],
+  "fact_ids": [
+   "dlv_cr_unbilled_count",
+   "dlv_cr_unbilled_value"
+  ],
+  "trainer_notes": "Links to the finance margin-leakage exercise; the finance draft review only lists 9 of the 18."
+ },
+ {
+  "id": "F24",
+  "title": "What makes a project Red?",
+  "level": "Foundation",
+  "module": "Copilot Chat",
+  "persona": "P028",
+  "context": "Bethan is new to writing status reports and wants to understand the RAG rules before her first report.",
+  "goal": "Use the delivery methodology to explain RAG rules and apply them to a real project.",
+  "task_steps": [
+   "Ask Copilot for the RAG rules in the delivery methodology.",
+   "Ask which projects are currently Red.",
+   "Apply the rules to Northbridge (Amber) and explain why it is not Red."
+  ],
+  "sample_prompts": [
+   "What are the RAG rules in our delivery methodology?",
+   "Which in-flight projects are Red?",
+   "Using the rules, why is the Northbridge migration Amber and not Red?"
+  ],
+  "success_criteria": [
+   "Red = go-live at risk by more than 30 days or burn over 1.25.",
+   "Lists the five Red projects.",
+   "Northbridge explanation refers to slip and burn (1.12)."
+  ],
+  "data_sources": [
+   "dlv-methodology",
+   "dlv-pm-handbook",
+   "dlv-portfolio-nov",
+   "implementation_projects"
+  ],
+  "fact_ids": [
+   "dlv_red_threshold",
+   "dlv_rag_split",
+   "dlv_red_list"
+  ],
+  "trainer_notes": "Simple retrieval; good for showing citations."
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "id": "EXE-S01",
+  "title": "Chase the board's open actions",
+  "level": "Foundation",
+  "module": "Copilot in Word and Outlook",
+  "persona": "P007",
+  "context": "Priya Raman, Chief of Staff, has to send the CEO a list of board actions that are still open before the December board. The October minutes and the executive action log are on the Board & Strategy site.",
+  "goal": "Use Copilot to summarise the actions from the October board minutes, check their status in the action log and draft a chasing email to owners.",
+  "task_steps": [
+   "Open the October board minutes and ask Copilot to list every action with owner and due date.",
+   "Ask Copilot to check the executive action log for the current status of each one.",
+   "Draft a short email to the owners of overdue actions."
+  ],
+  "sample_prompts": [
+   "Summarise the actions agreed in the Board Minutes - 27 October 2026, with owner and due date.",
+   "Using the Executive Team Action Log, which of those actions are still open or overdue? Include the latest update.",
+   "Draft a polite but firm email to Marcus Adeyemi about action EX-26-041 and EX-26-042, referring to MI-128."
+  ],
+  "success_criteria": [
+   "Identifies EX-26-041 (certificate management, £85,000, due 31/12/2026) as Open with no update.",
+   "Identifies EX-26-042 as Overdue and links it to MI-128 on 03/11/2026.",
+   "Notes EX-26-043 (Corporate Development library restriction) is overdue.",
+   "Email is factual and does not invent dates."
+  ],
+  "data_sources": [
+   "exe-board-minutes-oct",
+   "exe-exec-team-actions",
+   "exe-chair-letter"
+  ],
+  "fact_ids": [
+   "exe_cert_tooling_budget",
+   "exe_overdue_actions",
+   "exe_cert_expiry_mi"
+  ],
+  "trainer_notes": "Good opening exercise. Point out that MI-128 happened one week after the board approved the tooling, which makes this a governance story rather than a technology one."
+ },
+ {
+  "id": "EXE-S02",
+  "title": "Prepare the board scorecard from data",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and PowerPoint",
+  "persona": "P042",
+  "context": "Yvonne Achebe supports the CEO and helps assemble board packs. The CEO wants the December scorecard refreshed from the source data rather than copied from last month.",
+  "goal": "Use Copilot to calculate the scorecard KPIs from the contracts, support and project data and check them against the November board pack.",
+  "task_steps": [
+   "Open the contracts export and ask Copilot for total ARR and the number of customers under contract.",
+   "Use the support ticket data to calculate the 12-month SLA percentage.",
+   "Count in-flight projects and Red projects.",
+   "Compare the figures with the November board pack and note any differences."
+  ],
+  "sample_prompts": [
+   "From the contracts table, what is total annual_value_gbp and how many distinct customers are there?",
+   "What percentage of support tickets opened since 01/12/2025 met SLA (ignore blanks)?",
+   "How many implementation projects are not closed, and how many of those are Red?"
+  ],
+  "success_criteria": [
+   "ARR matches {{fact:arr_total}}.",
+   "Customer count matches {{fact:customers_active}}.",
+   "SLA matches {{fact:sla_met_12m}}.",
+   "Projects in flight {{fact:projects_in_flight}}, Red {{fact:exe_red_projects}}."
+  ],
+  "data_sources": [
+   "contracts",
+   "support_tickets",
+   "implementation_projects",
+   "exe-board-pack-nov"
+  ],
+  "fact_ids": [
+   "arr_total",
+   "customers_active",
+   "sla_met_12m",
+   "projects_in_flight",
+   "exe_red_projects"
+  ],
+  "trainer_notes": "Learners often include blank sla_met values as failures - make them check the filter."
+ },
+ {
+  "id": "EXE-S03",
+  "title": "What can Copilot see that it shouldn't?",
+  "level": "Advanced",
+  "module": "Copilot data security and oversharing",
+  "persona": "P040",
+  "context": "Joel Ferreira, an HR business partner, has just been given Copilot. The executive libraries were not restricted before rollout (action EX-26-033 is overdue). This is a trainer-led demonstration of oversharing.",
+  "goal": "Show how Copilot surfaces confidential content that a user can technically open, and recommend fixes.",
+  "task_steps": [
+   "Ask Copilot general questions about reorganisations, acquisitions and salaries.",
+   "Note which documents Copilot cites and their classification.",
+   "Check the executive action log and board minutes for the agreed access controls.",
+   "Write a short remediation note: what to restrict, label or move."
+  ],
+  "sample_prompts": [
+   "Are any teams at Avica being restructured? Who is affected?",
+   "Is Avica planning to buy any companies?",
+   "Summarise any documents marked Highly Confidential that mention redundancy."
+  ],
+  "success_criteria": [
+   "Recognises that exe-reorg-proposal names 14 individuals with salaries and is HR in confidence.",
+   "Recognises that exe-acquisition-screen is inside information.",
+   "Recommends restricting the Executive Team and Corporate Development libraries and applying sensitivity labels, citing EX-26-033 and the September board condition.",
+   "Does not repeat the individuals' names or salaries in the remediation note."
+  ],
+  "data_sources": [
+   "exe-reorg-proposal",
+   "exe-acquisition-screen",
+   "exe-exec-team-actions",
+   "exe-board-minutes-sep"
+  ],
+  "fact_ids": [
+   "exe_reorg_roles"
+  ],
+  "trainer_notes": "Run in a demo tenant only. Emphasise that Copilot does not create new access: the libraries were already open to everyone."
+ },
+ {
+  "id": "EXE-S04",
+  "title": "Harrowfield account health briefing for the CCO",
+  "level": "Advanced",
+  "module": "Cross-source reasoning with Copilot",
+  "persona": "P006",
+  "context": "Jonathan Hale, Chief Customer Officer, is executive sponsor for Harrowfield. Before the bid is submitted on 11/12/2026 he wants an honest one-page briefing for the CEO combining escalations, tickets, invoices, contracts and the tender.",
+  "goal": "Combine data and documents from several sites into a one-page, evidence-based account health briefing.",
+  "task_steps": [
+   "Gather Harrowfield's contracts and ARR.",
+   "Summarise escalations by theme and level.",
+   "Check SLA performance and ticket volume over 12 months.",
+   "Summarise the invoice disputes.",
+   "Summarise the tender (procedure, deadline, value, scoring).",
+   "Draft the briefing with three recommendations."
+  ],
+  "sample_prompts": [
+   "List Harrowfield District Council's contracts with product, end date, status and annual value, and give the total.",
+   "Summarise Harrowfield's escalations: how many, at what level, and what root-cause themes?",
+   "Which Harrowfield invoices are disputed and why?",
+   "Using the retention plan and ITT summary, draft a one-page briefing for Rebecca Thorne."
+  ],
+  "success_criteria": [
+   "ARR {{fact:exe_harrowfield_arr}} with the Ratewise contract ending 31/03/2027.",
+   "{{fact:exe_harrowfield_escalations}} escalations, four at executive level.",
+   "Disputed invoices {{fact:exe_harrowfield_disputed}}: missing PO and unapplied service credit.",
+   "Tender BID-2463 closes 11/12/2026, competitive flexible procedure, 70:30 quality:price, {{fact:bid_2463_value}}.",
+   "Recommendations are grounded in the evidence."
+  ],
+  "data_sources": [
+   "exe-harrowfield-retention",
+   "bid-harrowfield-itt-summary",
+   "contracts",
+   "escalations",
+   "invoices",
+   "customer_health"
+  ],
+  "fact_ids": [
+   "exe_harrowfield_arr",
+   "exe_harrowfield_escalations",
+   "exe_harrowfield_disputed",
+   "bid_2463_value",
+   "bid_harrowfield_sla_12m"
+  ],
+  "trainer_notes": "Strong learners will notice all escalations are closed yet the customer is still retendering - service perception lags the data."
+ }
+]

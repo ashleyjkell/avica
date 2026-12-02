@@ -1,0 +1,153 @@
+[
+ {
+  "id": "BID-S01",
+  "title": "Find the facts in the Harrowfield tender",
+  "level": "Foundation",
+  "module": "Copilot Chat - finding information",
+  "persona": "P018",
+  "context": "Samir Haddad has just joined the Harrowfield bid team. He needs the key facts about the tender before the Red review on 04/12/2026.",
+  "goal": "Use Copilot to retrieve the tender's procedure, deadline, value, weighting and the questions with the most marks.",
+  "task_steps": [
+   "Ask Copilot for the Harrowfield tender's key facts.",
+   "Ask which questions carry the most marks and who is writing them.",
+   "Ask what Clarification Q&A 14 changed."
+  ],
+  "sample_prompts": [
+   "What is the deadline, procedure and value of the Harrowfield tender BID-2463?",
+   "Which quality questions carry the most marks, and what is their status?",
+   "What did clarification Q&A 14 confirm, and why does it matter for Q4?"
+  ],
+  "success_criteria": [
+   "Deadline {{fact:bid_2463_deadline}} at 12:00.",
+   "Competitive flexible procedure (Procurement Act 2023); 70:30 quality:price.",
+   "Value {{fact:bid_2463_value}}.",
+   "Identifies Q1 (20%) and Q4 (12%), and that Q7 is unassigned.",
+   "Explains that the panel will score performance on the current contract."
+  ],
+  "data_sources": [
+   "bid-harrowfield-itt-summary",
+   "bid-harrowfield-plan",
+   "bids"
+  ],
+  "fact_ids": [
+   "bid_2463_deadline",
+   "bid_2463_value",
+   "bid_2463_procedure"
+  ],
+  "trainer_notes": "Quick win. Ask learners to open the source Copilot cites and check the deadline themselves."
+ },
+ {
+  "id": "BID-S02",
+  "title": "Rewrite the Harrowfield Q4 answer with evidence",
+  "level": "Intermediate",
+  "module": "Copilot in Word - drafting and review",
+  "persona": "P018",
+  "context": "The Pink review found that the Q4 draft claims 99.95% availability with no source. Reviewers left comments in the document. Q&A 14 means the panel will check our real performance.",
+  "goal": "Use Copilot to summarise the review comments, remove unsupported claims and redraft Q4 from evidence.",
+  "task_steps": [
+   "Ask Copilot to summarise the comments in the draft and who made them.",
+   "Identify every claim that needs evidence.",
+   "Check Harrowfield's SLA performance and the major incident list.",
+   "Redraft the 'Our approach' section without the 99.95% claim, using the SIP commitments."
+  ],
+  "sample_prompts": [
+   "Summarise the review comments in DRAFT - Harrowfield Q4 Service Management Response and list the actions they imply.",
+   "Which statements in this draft are not supported by a source?",
+   "Rewrite the second paragraph so it is accurate and positive, using the service improvement plan and the SLA figure."
+  ],
+  "success_criteria": [
+   "Lists comments from Nicola Barnes, Kathryn Shaw, Fiona Gallagher and Samir Haddad.",
+   "Removes the 99.95% / 'no unplanned outages' claim.",
+   "Uses {{fact:bid_harrowfield_sla_12m}} honestly with context.",
+   "Does not introduce new unsupported numbers."
+  ],
+  "data_sources": [
+   "bid-harrowfield-draft-q4",
+   "bid-harrowfield-win-themes",
+   "bid-harrowfield-win-themes-v1",
+   "major_incidents",
+   "customer_health"
+  ],
+  "fact_ids": [
+   "bid_harrowfield_sla_12m",
+   "bid_unsupported_claim"
+  ],
+  "trainer_notes": "Show the v0.1 and v2 win themes side by side: the claim originated in the kick-off deck. Good discussion of Copilot repeating whatever is in the source."
+ },
+ {
+  "id": "BID-S03",
+  "title": "Bid library assistant agent",
+  "level": "Intermediate",
+  "module": "Copilot Studio - knowledge agents",
+  "persona": "P017",
+  "context": "Kathryn Shaw wants an agent that bid writers can ask for approved standard answers, with a warning when an answer is overdue for review.",
+  "goal": "Build a Copilot Studio agent grounded on the bid library documents and index that returns the right standard answer and flags review status.",
+  "task_steps": [
+   "Create an agent and add the Bid Library folder and the Bid Answer Library Index as knowledge.",
+   "Write instructions (see agent instructions).",
+   "Test with five questions, including data protection and availability.",
+   "Check that it warns about overdue answers."
+  ],
+  "sample_prompts": [
+   "What is our standard answer on data location and offshore access?",
+   "Do we have an approved figure for Ratewise availability?",
+   "Give me the social value answer and tell me who owns it."
+  ],
+  "success_criteria": [
+   "Returns LIB references and owners.",
+   "Warns that the data protection answer (reviewed 12/09/2024) is overdue and must be confirmed with the DPO.",
+   "Does not invent an availability figure.",
+   "Cites sources."
+  ],
+  "data_sources": [
+   "bid-library-index",
+   "bid-standard-dp",
+   "bid-standard-security",
+   "bid-standard-social-value",
+   "bid-governance",
+   "bid-page-bid-library"
+  ],
+  "fact_ids": [
+   "bid_dp_answer_conflict"
+  ],
+  "agent_instructions": "You are the Avica Bid Library Assistant. Answer only from the bid library documents and the Bid Answer Library Index. For every answer give the library reference, the owner and the last review date. If the review status is Overdue, start your reply with a warning that the answer must be confirmed by the owner before use. Never invent statistics, certifications or availability figures; if no approved evidence exists, say so and suggest the owner to ask. Use UK English. Remind writers that tender documents must not be pasted into tools outside Microsoft 365.",
+  "trainer_notes": "The offshore access statement conflicts with DPIA-7027 (author B's trust site). Strong learners will spot this through cross-checking."
+ },
+ {
+  "id": "BID-S04",
+  "title": "Clean the Pipewell CRM export",
+  "level": "Intermediate",
+  "module": "Copilot in Excel - data clean-up",
+  "persona": "P018",
+  "context": "The pipeline export from Pipewell CRM is messy: dates in different formats, numbers stored as text, typos in stages and duplicate rows. The CRO wants a clean win/loss summary.",
+  "goal": "Use Copilot in Excel to identify and fix data quality issues, then summarise outcomes since 01/12/2025.",
+  "task_steps": [
+   "Ask Copilot to list data quality problems in the export.",
+   "Fix dates, numbers, stage names and duplicates.",
+   "Build a summary of won, lost and no-bid since 01/12/2025 with TCV.",
+   "Compare with the clean Sales Pipeline workbook."
+  ],
+  "sample_prompts": [
+   "What data quality problems can you see in this sheet?",
+   "Standardise the Stage column and convert CloseDate to real dates.",
+   "Remove duplicate OppIDs and summarise bids won and lost since 01/12/2025 with total TCV."
+  ],
+  "success_criteria": [
+   "Finds duplicates, text numbers, date format issues and inconsistent stage labels.",
+   "Won {{fact:bid_won_since_dec25}}, lost {{fact:bid_lost_since_dec25}}, win rate {{fact:bid_win_rate}}.",
+   "Won TCV {{fact:bid_won_tcv}}."
+  ],
+  "data_sources": [
+   "bid-pipeline-export",
+   "bid-pipeline",
+   "bids"
+  ],
+  "fact_ids": [
+   "bid_won_since_dec25",
+   "bid_lost_since_dec25",
+   "bid_win_rate",
+   "bid_won_tcv"
+  ],
+  "trainer_notes": "The Messy Data Key in the Trainer Pack lists every planted issue."
+ }
+]

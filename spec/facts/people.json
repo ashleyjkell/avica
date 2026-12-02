@@ -1,0 +1,126 @@
+[
+ {
+  "id": "ppl_headcount",
+  "category": "People",
+  "question": "What is Avica's total headcount?",
+  "sql": "SELECT COUNT(*) FROM employees",
+  "format": "int",
+  "sources": [
+   "employees",
+   "ppl-headcount-report"
+  ],
+  "notes": "At 30/11/2026, including the non-executive Chair."
+ },
+ {
+  "id": "ppl_managed_headcount",
+  "category": "People",
+  "question": "How many people work in Managed Services, and how many of them are in Leeds?",
+  "sql": "SELECT COUNT(*) || ' in Managed Services, ' || SUM(CASE WHEN location = 'Leeds' THEN 1 ELSE 0 END) || ' of them in Leeds' FROM employees WHERE department = 'managed'",
+  "sources": [
+   "employees",
+   "ppl-headcount-report"
+  ]
+ },
+ {
+  "id": "ppl_in_probation",
+  "category": "People",
+  "question": "How many colleagues are currently in probation?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE probation_status = 'In probation'",
+  "format": "int",
+  "sources": [
+   "employees",
+   "ppl-headcount-report"
+  ]
+ },
+ {
+  "id": "ppl_probation_outcomes",
+  "category": "Probation",
+  "question": "What were the outcomes of probation reviews due between 01/07/2026 and 30/11/2026?",
+  "sql": "SELECT COUNT(*) || ' reviews: ' || SUM(e.probation_status = 'Passed') || ' passed, ' || SUM(e.probation_status = 'Extended') || ' extended, ' || SUM(e.probation_status = 'Not passed') || ' not passed, ' || SUM(e.probation_status = 'Review overdue') || ' review overdue' FROM employees e WHERE e.probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND e.probation_status != 'In probation'",
+  "sources": [
+   "employees",
+   "ppl-probation-reviews"
+  ]
+ },
+ {
+  "id": "ppl_probation_overdue",
+  "category": "Probation",
+  "question": "Whose probation reviews are overdue, and who are their managers?",
+  "sql": "SELECT group_concat(e.full_name || ' (' || e.employee_id || ', ' || e.job_title || ', end date ' || strftime('%d/%m/%Y', e.probation_end) || ', manager ' || m.full_name || ')', '; ') FROM employees e LEFT JOIN employees m ON m.employee_id = e.manager_id WHERE e.probation_status = 'Review overdue'",
+  "sources": [
+   "employees",
+   "ppl-probation-reviews"
+  ],
+  "notes": "Under the Probation Policy both are now treated as having passed, so the option to extend has been lost."
+ },
+ {
+  "id": "ppl_probation_extended",
+  "category": "Probation",
+  "question": "Which colleagues had their probation extended in the review window, and to when?",
+  "sql": "SELECT group_concat(e.full_name || ' (to ' || strftime('%d/%m/%Y', date(e.probation_end, '+3 months')) || ')', '; ') FROM employees e WHERE e.probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND e.probation_status != 'In probation' AND e.probation_status = 'Extended'",
+  "sources": [
+   "employees",
+   "ppl-probation-reviews"
+  ]
+ },
+ {
+  "id": "ppl_probation_rules",
+  "category": "HR policy",
+  "question": "How long is probation at Avica, and what happens if the final review is missed?",
+  "answer": "Six months, with reviews at 3 and 5 months and one extension of up to 3 months. If no final review is held by the end date, the employee is treated as having passed probation.",
+  "sources": [
+   "ppl-probation-policy",
+   "ppl-probation-guidance-mgr"
+  ]
+ },
+ {
+  "id": "ppl_hybrid_rule",
+  "category": "HR policy",
+  "question": "How many days a week are hybrid colleagues expected in the office?",
+  "answer": "At least two days a week on agreed team days (Employee Handbook). The draft hybrid policy v0.3 proposes anchor days and three days for managers and new starters but is not yet approved.",
+  "sources": [
+   "ppl-handbook",
+   "ppl-hybrid-policy"
+  ]
+ },
+ {
+  "id": "ppl_leave",
+  "category": "HR policy",
+  "question": "What is the annual leave entitlement?",
+  "answer": "25 days plus bank holidays, rising by one day for every two years' service to a maximum of 28 days; up to 5 days can be carried over to 31 March.",
+  "sources": [
+   "ppl-leave-policy",
+   "ppl-handbook"
+  ]
+ },
+ {
+  "id": "ppl_open_roles",
+  "category": "Recruitment",
+  "question": "How many open requisitions are there, and where are most of the vacancies?",
+  "answer": "22 open requisitions (27 vacancies), mostly Benefits Processors in Leeds (9 processing vacancies) and engineers in Belfast.",
+  "sources": [
+   "ppl-recruitment-tracker"
+  ]
+ },
+ {
+  "id": "ppl_dp_training_managed",
+  "category": "Learning",
+  "question": "What is Managed Services' completion rate for mandatory data protection training?",
+  "answer": "81%, against a 95% target - the lowest of any department.",
+  "sources": [
+   "ppl-mandatory-training"
+  ]
+ },
+ {
+  "id": "ppl_leadership_count",
+  "category": "People",
+  "question": "How many employees are on leadership grades (L1 to L3)?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE grade IN ('L1 Executive', 'L2 Director', 'L3 Head of')",
+  "format": "int",
+  "sources": [
+   "employees",
+   "ppl-salary-bands"
+  ],
+  "notes": "Their individual salaries are visible in the Salary Bands workbook, which is stored in a library all staff can read."
+ }
+]

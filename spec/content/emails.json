@@ -1,0 +1,674 @@
+[
+ {
+  "id": "em-harrowfield-dispute",
+  "type": "email",
+  "subject": "Harrowfield - disputed invoices (Ratewise Q3 and Frontdoor annual)",
+  "summary": "Harrowfield District Council disputes a Ratewise quarterly invoice (PO does not cover the April uplift) and then the Frontdoor annual invoice (MI-128 service credit not applied). Finance holds dunning during the tender.",
+  "sharepoint_copy": {
+   "site": "finance",
+   "library": "Credit Control",
+   "folder": "Harrowfield"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Graham Teague",
+     "email": "graham.teague@harrowfield-council.org.uk"
+    },
+    "to": [
+     "P016"
+    ],
+    "cc": [
+     "P019"
+    ],
+    "date": "2026-10-20T11:42",
+    "body": "Dear Jade,\n\nI am returning invoice INV-2609-20015 ({{sql:SELECT gross_gbp FROM invoices WHERE invoice_no='INV-2609-20015'|gbp2}} including VAT) unpaid. Our purchase order {{sql:SELECT po_number FROM invoices WHERE invoice_no='INV-2609-20015'}} was raised at last year's contract value. Your invoice includes the April price uplift, which our system will not match to the PO, so our Accounts Payable team cannot pay it.\n\nI would also point out that we are still waiting for the service credits we were promised after the incidents in the summer. Until both points are resolved, please treat this invoice as disputed.\n\nRegards,\nGraham Teague\nRevenues & Benefits Manager\nHarrowfield District Council"
+   },
+   {
+    "from": "P016",
+    "to": [
+     "P019",
+     "P002"
+    ],
+    "date": "2026-10-21T09:05",
+    "body": "Hi Laura, Anand,\n\nForwarding Graham's note below. I've logged INV-2609-20015 as disputed in Corvus (reason: no valid PO for the uplifted value) and stopped the dunning letters.\n\nFor context: the April CPI uplift was notified to Harrowfield in February using the standard template letter, so contractually we're on solid ground. The problem is practical: their PO is for the old value and their AP system won't pay over it. The service credit point is separate. As far as I can see from the credits log, the summer credits were applied to the July invoice, but I'll double-check.\n\nDo you want me to push for a PO amendment, or hold off while the tender's live? I don't want to be the person who sends a final reminder in the middle of their procurement.\n\nThanks,\nJade"
+   },
+   {
+    "from": "P002",
+    "to": [
+     "P016",
+     "P019"
+    ],
+    "date": "2026-10-22T08:17",
+    "body": "Jade,\n\nThanks. Hold the dunning: no reminders, no referral to collections while the tender is live. But don't concede the uplift either. It was notified properly and every other customer has paid it.\n\nLaura, please ask Graham's team for a PO amendment for the uplifted value, framed as an admin fix rather than a dispute. And Jade, please send Laura a one-line summary of the credits already applied so she has the facts if he raises them again.\n\nAnand"
+   },
+   {
+    "from": {
+     "name": "Graham Teague",
+     "email": "graham.teague@harrowfield-council.org.uk"
+    },
+    "to": [
+     "P019"
+    ],
+    "cc": [
+     "P016"
+    ],
+    "date": "2026-11-30T08:51",
+    "body": "Laura,\n\nFurther to my earlier email to Jade: we have now had the Frontdoor annual invoice INV-2611-20017 ({{sql:SELECT gross_gbp FROM invoices WHERE invoice_no='INV-2611-20017'|gbp2}}). It makes no allowance for the Frontdoor sign-in outage on 3 November, when our residents could not get into their accounts for most of the morning. We are also still waiting for the post-incident review.\n\nWe will not pay this invoice until the service credit is applied. With the Ratewise invoice still unresolved, we now have two invoices in dispute with you, totalling {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'|gbp2}}.\n\nI would be grateful for a single, joined-up response rather than separate replies from Finance and Support.\n\nGraham Teague"
+   }
+  ]
+ },
+ {
+  "id": "em-harrowfield-breach-notice",
+  "type": "email",
+  "subject": "Formal notice of breach - Ratewise call-off contract",
+  "summary": "Harrowfield's Head of Legal Services gives formal notice of material breach to the CEO; the CEO forwards it to the General Counsel and the CCO; Legal sets out the response plan and keeps it separate from the tender.",
+  "importance": "high",
+  "sharepoint_copy": {
+   "site": "trust",
+   "library": "Legal & Contracts",
+   "folder": "Harrowfield"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Philippa Rourke",
+     "email": "philippa.rourke@harrowfield-council.org.uk"
+    },
+    "to": [
+     "P001"
+    ],
+    "cc": [
+     "P019",
+     {
+      "name": "Graham Teague",
+      "email": "graham.teague@harrowfield-council.org.uk"
+     }
+    ],
+    "date": "2026-11-27T09:12",
+    "body": "Dear Ms Thorne,\n\nRevenues and Benefits System call-off contract: formal notice of breach\n\nFurther to the notice given by our Revenues & Benefits Manager on 26 November, I write on behalf of Harrowfield District Council to give formal notice under clause 14 of the contract.\n\nThe Council considers that the repeated service failures in 2026 together amount to a material breach. These include payment and recovery processing failures, delays in resolving priority incidents, and the loss of the resident sign-in service on 3 November 2026. The Council has raised {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} formal escalations with Avica since early 2025.\n\nThe Council intends to claim service credits for the third quarter of 2026/27 and reserves all its rights under the contract, including termination. We ask you to set out within 10 working days the steps Avica will take to remedy these failures, with dates.\n\nFor the avoidance of doubt, this notice concerns the existing contract only and has no bearing on the Council's current procurement, which is being run separately under the Procurement Act 2023.\n\nYours sincerely,\nPhilippa Rourke\nHead of Legal Services\nHarrowfield District Council"
+   },
+   {
+    "from": "P001",
+    "to": [
+     "P008",
+     "P006"
+    ],
+    "date": "2026-11-27T10:03",
+    "body": "Edward, Jonathan,\n\nPlease see below. Edward, I'd like you to lead the response with Grace. Jonathan, I need the facts behind it: every incident, every escalation, what we've paid in credits, and what's in the service improvement plan that Laura shared last week.\n\nOne principle: the response must be factual and must not mention or lean on the tender. Please keep the bid team away from this correspondence.\n\nCan we discuss at exec on Monday?\n\nRebecca"
+   },
+   {
+    "from": "P008",
+    "to": [
+     "P001",
+     "P006"
+    ],
+    "date": "2026-11-27T13:40",
+    "body": "Rebecca, Jonathan,\n\nThanks. My plan:\n\n1. Holding acknowledgement to Ms Rourke today: notice received, full response within the 10 working days she asks for (by 11 December).\n2. Grace pulls the SLA schedule, the credit cap ({{sql:SELECT service_credit_cap_pct FROM contracts WHERE contract_id='CON-20015'}}% of annual charges on the Ratewise contract) and the escalation and credits history. Jonathan's team checks every incident date against Helmsman.\n3. The response sets out the SIP actions with dates. We neither admit nor deny material breach at this stage.\n4. Information barrier: Laura is copied on the notice as account director, but she must not share it with Kathryn's bid team, and nothing from this goes into the tender response. I'll brief Fiona.\n\nThe draft response and the notice are saved in the Trust site, Legal & Contracts, marked Confidential.\n\nEdward",
+    "attachments": [
+     "trs-harrowfield-breach-notice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-board-pack-review",
+  "type": "email",
+  "subject": "November board pack - contributions due Thursday noon",
+  "summary": "The Chief of Staff chases contributions to the 24/11 board pack; the CPTO attaches the old 2025 certificate proposal instead of the costed plan.",
+  "sharepoint_copy": {
+   "site": "exec",
+   "library": "Board Packs",
+   "folder": "2026-11 Board"
+  },
+  "messages": [
+   {
+    "from": "P007",
+    "to": [
+     "P002",
+     "P003",
+     "P004",
+     "P006",
+     "P012"
+    ],
+    "date": "2026-11-16T08:30",
+    "body": "Hi all,\n\nA reminder that board papers for Tuesday 24 November are due with me by **Thursday 19 November at 12:00**. The pack goes to Margaret and the Calloway directors on Friday morning, so there's no slack.\n\n- Anand: finance paper (cash, debt, covenant headroom, Q1 reforecast)\n- Fiona: Harrowfield retention and tender update\n- Marcus: Paylane resilience, MI-128 and the **costed certificate-management plan** (action from the October board)\n- Jonathan: customer and service KPIs, Lindenshire\n- David: Westmere managed service performance\n\nPlease use the board paper template and keep each paper to four pages plus appendices.\n\nThanks,\nPriya"
+   },
+   {
+    "from": "P004",
+    "to": [
+     "P007"
+    ],
+    "date": "2026-11-19T11:48",
+    "body": "Priya,\n\nMy paper is attached, along with the certificate-management proposal as the appendix the board asked for.\n\nMarcus",
+    "attachments": [
+     "prd-cert-mgmt-proposal"
+    ]
+   },
+   {
+    "from": "P002",
+    "to": [
+     "P007"
+    ],
+    "date": "2026-11-19T11:55",
+    "body": "Priya,\n\nFinance paper attached. I've included the Harrowfield 12% discount as an item to note rather than a decision. I know the pack is closed for new decision papers, so I'll raise it under AOB.\n\nAnand",
+    "attachments": [
+     "fin-board-finance-paper"
+    ]
+   },
+   {
+    "from": "P007",
+    "to": [
+     "P004"
+    ],
+    "cc": [
+     "P001"
+    ],
+    "date": "2026-11-19T14:22",
+    "body": "Marcus,\n\nI think the appendix is the wrong document. It's the original proposal written after MI-114, dated December 2025, which was never funded. The board asked in October for a **costed plan with an owner and dates**. The version you've sent has no owner and the costs are last year's.\n\nI can't put the 2025 version in front of the board as if it were the response to their action. Particularly after MI-128 had the same root cause.\n\nCan you send the current version by 10:00 tomorrow? If there isn't one, I'll show the action as open in the action log and you can update the board verbally.\n\nPriya"
+   }
+  ]
+ },
+ {
+  "id": "em-highfold-bid-decision",
+  "type": "email",
+  "subject": "Highfold MBC - bid/no-bid (BID-2464)",
+  "summary": "The Head of Bids recommends bidding for Highfold's processing service; the CFO agrees subject to a price floor and a capacity plan; the CRO confirms the bid and its resourcing.",
+  "sharepoint_copy": {
+   "site": "bids",
+   "library": "Bids & Tenders",
+   "folder": "Highfold MBC"
+  },
+  "messages": [
+   {
+    "from": "P017",
+    "to": [
+     "P003",
+     "P002"
+    ],
+    "date": "2026-11-04T16:10",
+    "body": "Fiona, Anand,\n\nSummary of the bid/no-bid for Highfold Metropolitan Borough Council's revenues and benefits processing support service (BID-2464). The full paper is in the bid folder.\n\n- Value: {{sql:SELECT tcv_gbp FROM bids WHERE bid_id='BID-2464'|gbp}} over {{sql:SELECT term_years FROM bids WHERE bid_id='BID-2464'}} years. Competitive flexible procedure, deadline {{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2464'|date}}.\n- Fit: strong. This is our managed service, and Highfold already uses Ratewise.\n- Recommendation: **bid**.\n\nMy worries are about resource, not fit:\n\n1. The deadline is three days after Harrowfield ({{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2463'|date}}). The same two writers are on both bids.\n2. The solution depends on Leeds capacity. Leeds is carrying vacancies and the Westmere backlog. An evaluator who reads the Westmere numbers will ask how we'd staff Highfold.\n\nI'd want a second bid manager on Highfold full time and a credible staffing plan from David before we commit.\n\nKathryn"
+   },
+   {
+    "from": "P002",
+    "to": [
+     "P017",
+     "P003"
+    ],
+    "date": "2026-11-05T08:02",
+    "body": "Kathryn,\n\nAgree it's worth bidding. Commercially it's exactly the recurring revenue Calloway want. Two conditions from me:\n\n1. A price floor. I won't sign off a price below 18% contribution after the transition costs. A managed service that loses money in year one and needs recruiting in a hot labour market is how we get hurt.\n2. A staffing plan from David showing the Highfold team as **additional** recruitment, not borrowed from Westmere or Calderbrook.\n\nIf both are in place by the solution review, I'm happy.\n\nAnand"
+   },
+   {
+    "from": "P003",
+    "to": [
+     "P017",
+     "P002"
+    ],
+    "cc": [
+     "P012"
+    ],
+    "date": "2026-11-05T12:30",
+    "body": "Thanks both. Decision: **we bid**, on Anand's two conditions.\n\nKathryn, I've agreed with the bids team that {{sql:SELECT full_name FROM employees WHERE employee_id=(SELECT bid_manager_id FROM bids WHERE bid_id='BID-2464')}} takes Highfold as bid manager full time from Monday, so Samir stays on Harrowfield. I'll ask David for the staffing plan and a named transition lead by the solution review.\n\nOne more thing: Harrowfield comes first. If we have to choose, Highfold gets the second-best writer, not the best.\n\nFiona"
+   }
+  ]
+ },
+ {
+  "id": "em-expenses-query",
+  "type": "email",
+  "subject": "Expense claim EXP-26-633 - evening meal",
+  "summary": "Finance queries a {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id='EXP-26-633'|gbp2}} evening meal that is over the £30 cap and has no VAT number on the receipt; the claim is paid at the cap.",
+  "sharepoint_copy": {
+   "site": "finance",
+   "library": "Expenses",
+   "folder": "Queries"
+  },
+  "messages": [
+   {
+    "from": "P043",
+    "to": [
+     "P032"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-17T10:14",
+    "body": "Hi Charlotte,\n\nI'm checking claim EXP-26-633 for your evening meal on {{sql:SELECT expense_date FROM expense_claims WHERE claim_id='EXP-26-633'|date}} at {{sql:SELECT merchant FROM expense_claims WHERE claim_id='EXP-26-633'}} (Northbridge training delivery). I have two queries before it can be paid:\n\n1. The claim is {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id='EXP-26-633'|gbp2}}. The evening meal cap in the expenses policy is £30 (excluding alcohol), so {{sql:SELECT claimed_amount - 30 FROM expense_claims WHERE claim_id='EXP-26-633'|gbp2}} is over the limit.\n2. The receipt has no VAT number, so it isn't a valid VAT receipt and we can't reclaim the VAT.\n\nThe claim was approved in Claimly, but approval doesn't override the cap. Could you either get a full VAT receipt from the restaurant or confirm you're happy for me to pay £30?\n\nThanks,\nLiam\nFinance Assistant (Purchase Ledger & Expenses)"
+   },
+   {
+    "from": "P032",
+    "to": [
+     "P043"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-17T13:36",
+    "body": "Hi Liam,\n\nSorry about that, I didn't check the cap. It was the only place still serving near the hotel after the session overran. I've emailed the restaurant for a VAT receipt, but honestly I doubt they'll reply. Please just pay the £30.\n\nCharlotte"
+   },
+   {
+    "from": "P043",
+    "to": [
+     "P032"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-18T09:20",
+    "body": "Thanks Charlotte. I'll pay £30 in this week's run and add a note to the claim. No need to chase the restaurant.\n\nNicola, I've copied you as approver. A gentle reminder that Claimly doesn't block over-cap meals, so approvers need to check the amount against the caps (breakfast £10, lunch £15, evening meal £30, no alcohol).\n\nLiam"
+   }
+  ]
+ },
+ {
+  "id": "em-salary-bands-shared",
+  "type": "email",
+  "subject": "URGENT: salary bands workbook visible to everyone",
+  "summary": "The Head of People Operations finds that Copilot surfaced the salary bands to a processor in Leeds; the Information Security Manager removes 'Everyone' access and labels the file; the CPO asks for an access check and links it to R09.",
+  "importance": "high",
+  "sharepoint_copy": {
+   "site": "trust",
+   "library": "Information Security",
+   "folder": "Access reviews"
+  },
+  "messages": [
+   {
+    "from": "P039",
+    "to": [
+     "P037"
+    ],
+    "cc": [
+     "P005"
+    ],
+    "date": "2026-11-20T09:02",
+    "body": "Owen,\n\nCan you help urgently? One of the Leeds processing team leaders told me that a processor asked Copilot 'what does a team leader earn here?' and it answered with the actual salary band, quoting our Salary bands 2026/27 workbook.\n\nThat workbook should only be visible to HR and the exec. I've checked, and it's in a People & Workplace library that seems to be open to 'Everyone except external users'. I don't know how long it's been like that.\n\nPlease can you lock it down today and tell me who has opened it?\n\nRachel\nHead of People Operations"
+   },
+   {
+    "from": "P037",
+    "to": [
+     "P039"
+    ],
+    "cc": [
+     "P005",
+     "P013"
+    ],
+    "date": "2026-11-20T11:47",
+    "body": "Hi Rachel,\n\nDone:\n\n- Removed 'Everyone except external users' from the library. It had been inherited from the site, which was set up that way in 2024.\n- Applied the **Highly Confidential - HR** sensitivity label to the workbook, so Copilot will no longer use it for anyone outside the HR and exec groups.\n- Started an audit log search for file access since 1 October. It takes 24 hours or so; I'll send you the list.\n\nThis isn't a one-off. The Q3 access review found several sites with 'Everyone' access, including the exec site. That's risk R09 in the register. I've attached the review.\n\nOwen",
+    "attachments": [
+     "trs-access-review-q3"
+    ]
+   },
+   {
+    "from": "P005",
+    "to": [
+     "P037",
+     "P039"
+    ],
+    "cc": [
+     "P013",
+     "P036"
+    ],
+    "date": "2026-11-20T12:15",
+    "body": "Thanks Owen, very quick.\n\nRachel, when the access list arrives, please check it with me before we decide whether this needs to go to Natalie as a data protection matter. It's employee personal data, so I think it will.\n\nOwen, can you give me a list by Wednesday of the other sites in the access review that hold HR or exec material with 'Everyone' access? I'll raise it at exec. I'd rather we fix them before Copilot finds them for us.\n\nClaire"
+   }
+  ]
+ },
+ {
+  "id": "em-lindenshire-golive",
+  "type": "email",
+  "subject": "Kindred go-live date",
+  "summary": "Lindenshire's Assistant Director demands a firm Kindred go-live date; internally, Implementation, the recovery manager and the CCO agree to tell the truth (May 2027) at the steering committee; Gareth Llewellyn confirms the replan in writing after the steering committee.",
+  "sharepoint_copy": {
+   "site": "delivery",
+   "library": "Project Status Reports",
+   "folder": "Lindenshire County Council"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "to": [
+     "P010"
+    ],
+    "cc": [
+     "P026"
+    ],
+    "date": "2026-11-10T17:25",
+    "body": "Gareth,\n\nI'll be blunt. My social workers were told Kindred would go live in October. Then it was the end of December. Now people on the project are talking about February or March. Every month we stay on the old system costs us money on the licence extension, and my staff have lost confidence.\n\nI need one date that Avica will stand behind, a recovery plan, and an honest explanation of why this keeps moving. Before the steering committee, please, not at it.\n\nMartin Selby\nAssistant Director, Adult Social Care\nLindenshire County Council"
+   },
+   {
+    "from": "P010",
+    "to": [
+     "P026",
+     "P006"
+    ],
+    "date": "2026-11-11T08:12",
+    "body": "Amara, Jonathan,\n\nSee Martin's note. Amara, your bottom-up replan says May, doesn't it? Not February.\n\nI don't want to repeat the mistake of giving him a date we hope for. My instinct is to tell him now that the realistic date is mid-May, that February was an option we're rejecting, and why. But I'd like you both to agree before I do, because it will land badly and it'll reach his Chief Executive.\n\nGareth"
+   },
+   {
+    "from": "P006",
+    "to": [
+     "P010",
+     "P026"
+    ],
+    "date": "2026-11-11T09:40",
+    "body": "Gareth,\n\nAgree completely: tell him the truth. Two suggestions:\n\n1. Call him today rather than email. Tell him the steering committee will recommend a single go-live in May, with the reasons, and that the written plan follows the steerco.\n2. Be ready for the commercial question. We're at about {{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'}} times budget already, and he'll ask who pays for the extension of their old system. Don't commit on the call. I'll handle that separately.\n\nAnd we should say plainly that we under-scoped care finance. It's true and he knows it.\n\nJonathan"
+   },
+   {
+    "from": "P026",
+    "to": [
+     "P010",
+     "P006"
+    ],
+    "date": "2026-11-12T16:05",
+    "body": "Hi both,\n\nAgreed. The replan stands up at {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}, with a go/no-go gate in mid-April. The February adults-only option fails on care finance and on transitions cases. The safeguarding lead won't accept split records for 17- and 18-year-olds, and I agree with her.\n\nI've attached the draft recovery plan: extra testers from 1 December at our cost, a care finance specialist for eight weeks, and migration in three tranches. It's still a draft until the steering committee on the 19th.\n\nAmara",
+    "attachments": [
+     "dlv-lindenshire-recovery-plan"
+    ]
+   },
+   {
+    "from": "P010",
+    "to": [
+     {
+      "name": "Martin Selby",
+      "email": "martin.selby@lindenshire-council.org.uk"
+     }
+    ],
+    "cc": [
+     "P006",
+     "P026",
+     {
+      "name": "Leigh Carroll",
+      "email": "leigh.carroll@lindenshire-council.org.uk"
+     }
+    ],
+    "date": "2026-11-26T15:30",
+    "body": "Dear Martin,\n\nThank you for your patience, and for your email to our service desk on Monday. I'm sorry you had to chase.\n\nAs agreed at the steering committee on 19 November, and subject to your DMT's approval:\n\n- **Go-live: {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}**, a single go-live for adults' and children's services. The February date you heard was an option we looked at and rejected: care finance would not have been ready, and it would have split transitions cases across two systems.\n- **Recovery actions at Avica's cost**: two additional test analysts from 1 December and a care finance specialist for eight weeks.\n- **Go/no-go gate** in mid-April, with criteria set out in the attached recovery plan.\n- **No change requests** for slippage that is Avica's responsibility.\n\nWe got the scope of care finance wrong at design, and I apologise for that. Jonathan Hale will be in touch this week to arrange the commercial discussion before Christmas.\n\nYours sincerely,\nGareth Llewellyn\nDirector of Implementation Services",
+    "attachments": [
+     "dlv-lindenshire-recovery-plan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-westmere-processing",
+  "type": "email",
+  "subject": "New claims processing times",
+  "summary": "Westmere's Head of Revenues & Benefits asks why processing times have 'doubled'; the managing director gets the figures from operations and replies with the facts and the recovery plan ahead of the service review.",
+  "sharepoint_copy": {
+   "site": "managed",
+   "library": "Client Service Reviews",
+   "folder": "Westmere"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "to": [
+     "P012"
+    ],
+    "cc": [
+     "P019"
+    ],
+    "date": "2026-11-20T16:48",
+    "body": "David,\n\nMy Lead Member has asked me why new Housing Benefit and Council Tax Reduction claims are taking twice as long as they did in the summer. She has had complaints from two ward councillors. I could not give her a proper answer, which is not a position I want to be in.\n\nPlease can you send me the actual figures by month, an explanation, and what you are doing about it, before our service review on Wednesday?\n\nDiane Holroyd\nHead of Revenues & Benefits\nWestmere Borough Council"
+   },
+   {
+    "from": "P012",
+    "to": [
+     "P033"
+    ],
+    "date": "2026-11-20T17:20",
+    "body": "Andrea,\n\nSee Diane below. Can you get me the June to November figures for Westmere from QueueWise (average days for new claims, % within target, volumes), plus a straight explanation? I'd like to reply on Monday morning, not wait until Wednesday.\n\nAnd is 'doubled' right? I don't think it is, but I don't want to argue with her unless we're sure.\n\nDavid"
+   },
+   {
+    "from": "P033",
+    "to": [
+     "P012"
+    ],
+    "date": "2026-11-23T08:05",
+    "body": "David,\n\nIt hasn't doubled, but it's bad:\n\n- June {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-06'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-06'|pct}} within target\n- July {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}}\n- August {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'|pct}}\n- September {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'|pct}}\n- October {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}\n- November to date {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'|pct}}\n\nSo the average is up by about 40% at the peak, not 100%. But within-target has halved, and that's probably what her Lead Member is seeing.\n\nCauses: volumes jumped in September ({{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'}} items against {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'}} in August) with the UC migration letters, and we had nine vacancies across the floor. We should have told Diane in September. I'll say that on Wednesday.\n\nThe recovery plan (overtime, Calderbrook staff lent across, new starters) is attached as a draft.\n\nAndrea",
+    "attachments": [
+     "mgd-backlog-recovery-westmere"
+    ]
+   },
+   {
+    "from": "P012",
+    "to": [
+     {
+      "name": "Diane Holroyd",
+      "email": "diane.holroyd@westmere-council.org.uk"
+     }
+    ],
+    "cc": [
+     "P019",
+     "P033"
+    ],
+    "date": "2026-11-23T09:30",
+    "body": "Dear Diane,\n\nThank you for your email, and I'm sorry you were put in that position with your Lead Member.\n\nThe figures for new claims are below. The average number of days rose from {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} in July to a peak of {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} in October, and the share completed within target fell from {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}} to {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}. November is improving so far ({{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days), but the month isn't finished and we are not yet where we should be.\n\nThe main causes were a sharp rise in volumes from September and vacancies in our Leeds team. We should have raised this with you in September, and we didn't. I'm sorry.\n\nAndrea and I will take you through the recovery plan in detail on Wednesday. In short: Saturday overtime, experienced processors moved across from another team, and new starters in December and January. Our aim is to be back under the 14-day target by the end of January. I have attached our October performance report.\n\nKind regards,\nDavid Okonjo\nManaging Director, Managed Services",
+    "attachments": [
+     "mgd-perf-report-westmere-oct"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-mi128-pir-chase",
+  "type": "email",
+  "subject": "MI-128 PIR overdue - root cause input needed",
+  "summary": "The Major Incident Manager chases engineering for the overdue MI-128 PIR. It turns out nobody owns the Frontdoor identity certificate, it is missing from the inventory, and the 2025 certificate automation proposal was never funded.",
+  "importance": "high",
+  "sharepoint_copy": {
+   "site": "support",
+   "library": "Major Incidents & PIRs",
+   "folder": "MI-128"
+  },
+  "messages": [
+   {
+    "from": "P030",
+    "to": [
+     "P022"
+    ],
+    "cc": [
+     "P011"
+    ],
+    "date": "2026-11-18T09:15",
+    "body": "Hi Ravi,\n\nThe PIR for MI-128 (Frontdoor resident sign-in unavailable, {{sql:SELECT start_at FROM major_incidents WHERE mi_id='MI-128'|date}}, {{sql:SELECT duration_minutes FROM major_incidents WHERE mi_id='MI-128'}} minutes, {{sql:SELECT customers_affected FROM major_incidents WHERE mi_id='MI-128'}} customers) was due yesterday, {{sql:SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'|date}}. It's now showing as overdue in Helmsman, and Northbridge and Harrowfield have both asked for it.\n\nI've got the timeline from the bridge chat, but I'm missing the engineering input:\n\n1. Why did the identity certificate expire without any alert?\n2. Who was responsible for renewing it?\n3. Are any other certificates in the same position?\n\nCan I have something by Friday?\n\nThanks,\nLucy\nMajor Incident Manager"
+   },
+   {
+    "from": "P022",
+    "to": [
+     "P030"
+    ],
+    "cc": [
+     "P037"
+    ],
+    "date": "2026-11-19T17:02",
+    "body": "Lucy,\n\nSorry, this has gone round in circles. Honest answer:\n\n- The certificate that expired was the SAML signing certificate between Frontdoor and the identity provider. It was created during the 2024 identity migration.\n- The Frontdoor team thought the platform team owned it. Platform thought Frontdoor did, because Frontdoor set it up. Nobody had it in their runbook.\n- No alert, because monitoring only watches TLS certificates on the gateways, and this one isn't one of those.\n\nSo point 2 has no answer: nobody owned it. I'm not trying to dodge, it's just the truth. I've copied Owen because he holds the certificate inventory.\n\nRavi"
+   },
+   {
+    "from": "P037",
+    "to": [
+     "P030",
+     "P022"
+    ],
+    "cc": [
+     "P013"
+    ],
+    "date": "2026-11-20T10:31",
+    "body": "Lucy, Ravi,\n\nConfirmed: the Frontdoor IdP signing certificate was **not in the certificate inventory**. The inventory is a spreadsheet kept up by hand, and it only has what people have added.\n\nWorse, three certificates in the inventory expire between now and the end of January, and one has no owner listed. I'm taking that to CAB on the 26th.\n\nFor the PIR: this is the same root cause as MI-114 (Paylane, November 2025). After MI-114, Product wrote a proposal for automated certificate management, with discovery, alerting and auto-renewal in Key Vault. It was never funded, and the board action from October to fund tooling is still open. Certificate expiry has now caused {{sql:SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry'}} major incidents.\n\nOwen"
+   },
+   {
+    "from": "P030",
+    "to": [
+     "P022",
+     "P037",
+     "P011"
+    ],
+    "cc": [
+     "P006"
+    ],
+    "date": "2026-11-20T15:45",
+    "body": "Thanks both, that's what I need.\n\nI've booked the PIR meeting for **8 December**. That's later than I'd like, but I want the right people in the room rather than a PIR that blames the on-call engineer. I'll circulate a draft beforehand, built from the timeline notes (attached).\n\nNicola, could you let Northbridge and Harrowfield know the date and the reason it's late? I'd rather we told them before they chase again.\n\nJonathan, I've copied you because the actions will need an owner above engineering: who owns certificates, and funding for the tooling.\n\nLucy",
+    "attachments": [
+     "sup-mi128-timeline"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-offshore-dpia",
+  "type": "email",
+  "subject": "DPIA-7027 (Ulverdale, Frontdoor) - offshore access approved without conditions?",
+  "summary": "The DPO finds that DPIA-7027 shows offshore support access as approved with no conditions; the Information Security Manager checks access and sub-processor status; the General Counsel sets out the contractual and bid exposure (R15).",
+  "importance": "high",
+  "classification": "Confidential",
+  "sharepoint_copy": {
+   "site": "trust",
+   "library": "Data Protection",
+   "folder": "Ulverdale Borough Council"
+  },
+  "messages": [
+   {
+    "from": "P036",
+    "to": [
+     "P037",
+     "P008"
+    ],
+    "date": "2026-11-24T14:12",
+    "body": "Owen, Edward,\n\nWhile preparing for Friday's R15 review, I ran a PrivacyDesk report of every DPIA where offshore support access is proposed. There are {{sql:SELECT COUNT(*) FROM dpias WHERE offshore_access_proposed=1}}. Four are either still with me or approved with conditions. The fifth is not.\n\n**DPIA-7027**, Ulverdale Borough Council, Frontdoor ({{sql:SELECT project_id FROM dpias WHERE dpia_id='DPIA-7027'}}), shows status **{{sql:SELECT status FROM dpias WHERE dpia_id='DPIA-7027'}}** with **no conditions**, residual risk {{sql:SELECT residual_risk FROM dpias WHERE dpia_id='DPIA-7027'}}, DPO review {{sql:SELECT dpo_review_date FROM dpias WHERE dpia_id='DPIA-7027'|date}} and customer sign-off {{sql:SELECT customer_signoff_date FROM dpias WHERE dpia_id='DPIA-7027'|date}}. Its high-risk factors now include 'Offshore support access (IDTA needed)'.\n\nI reviewed version 1 on 28 November 2025, and it had no offshore element. Looking at the history, the project team added the offshore support line on 9 December 2025, after my review, for the proposed follow-the-sun support with Meridian Shore Services. PrivacyDesk doesn't reset an approved assessment when it's edited. So it kept my approval, went to Ulverdale for sign-off and was never re-reviewed. There is no IDTA, no transfer risk assessment and no condition.\n\nOur own policy says offshore access always comes to the DPO and is never approved without conditions. This one has my name on it and I never saw it.\n\nOwen: has anyone outside the UK actually been given access to Ulverdale's Frontdoor tenant?\nEdward: what's our contractual position with Ulverdale?\n\nNatalie\nData Protection Officer"
+   },
+   {
+    "from": "P037",
+    "to": [
+     "P036",
+     "P008"
+    ],
+    "cc": [
+     "P013"
+    ],
+    "date": "2026-11-25T11:20",
+    "body": "Natalie,\n\nFirst checks:\n\n- Meridian Shore Services is still **Pending** on the sub-processor list. No due diligence has been completed and no contract has been signed.\n- I've checked Entra ID for guest accounts and the Frontdoor admin role assignments for Ulverdale's tenant since December 2025. So far I've found no accounts from Meridian Shore and no sign-ins from outside the UK.\n- I still need to check the support tooling (Helmsman remote sessions) and the shared support mailbox rules. I'll have that by Friday.\n\nSo it looks like a paper failure rather than an actual transfer, but I won't say that for certain until the last checks are done.\n\nI've also raised a change request with the PrivacyDesk admin, so that editing the risk factors on an approved DPIA sends it back to 'With DPO'.\n\nOwen"
+   },
+   {
+    "from": "P008",
+    "to": [
+     "P036",
+     "P037"
+    ],
+    "cc": [
+     "P013",
+     "P017"
+    ],
+    "date": "2026-11-25T16:05",
+    "body": "Natalie, Owen,\n\nThank you both. My view:\n\n1. **Contract.** Ulverdale's call-off includes the standard Article 28 schedule: processing in the UK only, and no new sub-processor without prior written authorisation. A signed DPIA does not count as that authorisation. If any offshore access had happened, it would be a breach of contract and very probably a restricted transfer without safeguards.\n2. **Customer.** Ulverdale signed a DPIA that says offshore access is proposed. They may think they've agreed to it. Once Owen's checks are complete, we should write to them, correct the record and reissue the DPIA with the offshore element removed. Natalie, please draft that and I'll review it.\n3. **Bids.** Our bid standard answer on data protection says 'no offshore access'. That is still true in practice, as far as we know, but a buyer who has seen this DPIA could challenge it. Kathryn needs to know before Harrowfield and Highfold are submitted.\n4. **R15.** This is the control failure R15 was meant to prevent. I'll ask for the score and controls to be reviewed, and the offshore support proposal should not go any further until this is fixed.\n\nPlease treat this as legally privileged for now.\n\nEdward"
+   }
+  ]
+ },
+ {
+  "id": "em-kestrel-qc",
+  "type": "email",
+  "subject": "Accuracy of benefit assessments - September",
+  "summary": "Kestrel Vale's contract manager complains about the September quality-check failure rate; Avica's Quality & Compliance Manager replies with the fail themes and corrective actions; the council asks for overpayment recovery and November figures.",
+  "sharepoint_copy": {
+   "site": "managed",
+   "library": "Quality Assurance",
+   "folder": "Kestrel Vale"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Rosalind Kemp",
+     "email": "rosalind.kemp@kestrelvale-council.org.uk"
+    },
+    "to": [
+     "P035"
+    ],
+    "cc": [
+     "P033"
+    ],
+    "date": "2026-11-02T10:05",
+    "body": "Dear Imran,\n\nI have now read the September performance report. A quality-check fail rate of {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-09'|pct}} is not acceptable. It is several times your own 5% target, and well above anything we saw last year. Two of the failures led to overpayments that we now have to recover from residents, and one of those residents is vulnerable.\n\nPlease explain what went wrong, what you are doing about it, and how we will know it has worked.\n\nRegards,\nRosalind Kemp\nContract & Performance Manager\nKestrel Vale District Council"
+   },
+   {
+    "from": "P035",
+    "to": [
+     {
+      "name": "Rosalind Kemp",
+      "email": "rosalind.kemp@kestrelvale-council.org.uk"
+     }
+    ],
+    "cc": [
+     "P033"
+    ],
+    "date": "2026-11-04T15:40",
+    "body": "Dear Rosalind,\n\nThank you, and you're right: September was well outside our target. I'm sorry.\n\nWe checked {{sql:SELECT qc_checked FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-09'}} Kestrel Vale cases in September. The failures fall into two themes:\n\n1. **Income calculation errors** (the majority). Self-employed and variable earnings were averaged over the wrong period, and in two cases child benefit was counted as income. Both overpayments came from this.\n2. **Missing evidence.** Claims were assessed before the evidence had been indexed in the document system.\n\nWhat we've done:\n- Refresher training on earnings calculations for all processors on the Kestrel team (completed 23/10).\n- A 100% check on all self-employed claims until the end of December, on top of the normal 10% sample.\n- A system prompt so a claim can't be set to 'assessed' while evidence is still unindexed.\n\nOctober came down to {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-10'|pct}}. That's still above 5%, but moving the right way. I'll include the themes and the November figures in the monthly performance report.\n\nOn the two overpayments: we will prepare the recalculations and the letters for your sign-off. Neither resident will be asked to repay before you have approved the approach for the vulnerable resident.\n\nKind regards,\nImran Sheikh\nQuality & Compliance Manager, Managed Services",
+    "attachments": [
+     "mgd-perf-report-kestrel-oct"
+    ]
+   },
+   {
+    "from": {
+     "name": "Rosalind Kemp",
+     "email": "rosalind.kemp@kestrelvale-council.org.uk"
+    },
+    "to": [
+     "P035"
+    ],
+    "cc": [
+     "P033"
+    ],
+    "date": "2026-11-05T09:12",
+    "body": "Imran,\n\nThank you. This is a much clearer explanation than we have had before. I accept the actions.\n\nPlease send me the overpayment recalculations by 13 November, and include the themes table in every monthly report until the fail rate is back under 5% for three consecutive months.\n\nRosalind"
+   }
+  ]
+ },
+ {
+  "id": "em-northbridge-trial3",
+  "type": "email",
+  "subject": "Northbridge trial load 3 - arrears variance and exceptions",
+  "summary": "The Data Migration Lead explains the trial load 2 arrears variance at Northbridge and the exceptions to clear before trial load 3; the project manager asks for a customer-ready note for Northbridge's board on 09/12.",
+  "sharepoint_copy": {
+   "site": "delivery",
+   "library": "Data Migration",
+   "folder": "Northbridge City Council"
+  },
+  "messages": [
+   {
+    "from": "P027",
+    "to": [
+     "P026"
+    ],
+    "date": "2026-11-26T08:40",
+    "body": "Amara,\n\nUpdate on the Northbridge arrears variance from trial load 2 ({{fact:em_nb_trial2_variance}} on council tax arrears, Classic vs Cloud):\n\n- **Root cause found.** In Ratewise Classic, when a write-off is reversed, it's held as a negative write-off on the original year, not as a new debit. Our mapping treated those as zero-value adjustments, so the arrears balance in Cloud came out short on accounts with reversed write-offs.\n- **Fix.** The mapping is corrected to load reversals as recovery debits against the original liability year. I re-ran it against the trial 2 extract last night, and the council tax arrears variance is now within the reconciliation tolerance.\n- **Remaining exceptions.** A small number of accounts still don't balance. They're mostly former-debtor accounts with part-payments split across years, and some business rates accounts with backdated reliefs. These need Northbridge's revenues team to confirm the correct balance. I've listed them in the reconciliation workbook.\n\nTrial load 3 is planned for 4 December, reconciled by 11 December, which is the milestone in the plan.\n\nStuart",
+    "attachments": [
+     "dlv-northbridge-trial2-recon"
+    ]
+   },
+   {
+    "from": "P026",
+    "to": [
+     "P027"
+    ],
+    "cc": [
+     "P028"
+    ],
+    "date": "2026-11-26T10:15",
+    "body": "Stuart, that's great news, thank you.\n\nTwo things:\n\n1. Liam Foster has to explain the variance to Northbridge's programme board on 9 December. Can you write a one-page note in plain English: what the variance was, the cause, the fix, and the remaining exceptions with who needs to do what? He'll take it straight to the board, so no jargon and no blame.\n2. Do the business rates exceptions put the 11 December milestone at risk? The project is at {{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3005'}}% and Amber. I don't want to go Red just before Christmas.\n\nAmara"
+   },
+   {
+    "from": "P027",
+    "to": [
+     "P026"
+    ],
+    "cc": [
+     "P028"
+    ],
+    "date": "2026-11-27T16:50",
+    "body": "Amara,\n\n1. Note drafted and saved in the Northbridge data migration folder. Bethan has read it for plain English. Happy for you to send it to Liam.\n2. It doesn't put the milestone at risk if Northbridge confirm the business rates balances by 2 December. If they don't, we load those accounts as they are and reconcile them as known exceptions in trial 3. That's within our tolerances, so it shouldn't change the RAG. Worth asking Liam for those confirmations when you send the note.\n\nGo-live is still {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3005'|date}} on the current plan.\n\nStuart"
+   }
+  ]
+ }
+]

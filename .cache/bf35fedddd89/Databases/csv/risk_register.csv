@@ -1,0 +1,16 @@
+﻿risk_id,risk,category,owner_id,inherent_score,residual_score,trend,appetite,key_controls,last_reviewed
+R01,"Major outage of a payments or revenues service at a peak date (annual billing, direct debit runs)",Operational,P004,20,12,Rising,Low,Release freeze around peak dates; Resilient Payments programme; 24x7 major incident cover,2026-11-10
+R02,Loss of a strategic or key customer at renewal (Harrowfield tender December 2026),Commercial,P003,16,12,Rising,Medium,Account recovery plan; executive sponsor; service improvement plan,2026-11-10
+R03,Cyber attack or ransomware affecting hosted customer data,Security,P013,25,10,Stable,Low,ISO 27001 ISMS; 24x7 SOC; immutable backups; CE+; annual penetration tests,2026-10-20
+R04,Personal data breach by staff or a sub-processor (UK GDPR),Compliance,P008,20,8,Stable,Low,Mandatory training; DLP; sub-processor due diligence; breach procedure,2026-10-20
+R05,Implementation delays and cost overruns on large projects (Kindred at Lindenshire),Delivery,P010,16,12,Rising,Medium,Stage gates; PMO assurance; CR discipline; monthly portfolio review,2026-11-10
+R06,Managed Services misses processing SLAs because of vacancies and seasonal peaks,Operational,P012,16,12,Rising,Medium,Workforce plan; overtime; seasonal recruitment; cross-skilling,2026-11-10
+R07,Ratewise Classic customers not migrated before end of support (30/09/2028),Strategic,P021,12,9,Stable,Medium,Migration programme; commercial incentives; migration factory,2026-09-15
+R08,Use of AI produces inaccurate or unfair outputs affecting residents,Compliance,P024,16,8,New,Low,Human in the loop; evaluation framework; DPIA; AI governance board,2026-11-10
+R09,Staff overshare confidential data through Microsoft 365 Copilot and SharePoint permissions,Security,P013,15,9,New,Low,Permissions review; sensitivity labels; Copilot training; restricted sites,2026-11-10
+R10,Aged debt and disputed invoices reduce cash,Financial,P002,12,8,Rising,Medium,Credit control cadence; PO checks before invoicing; dispute log,2026-10-20
+R11,Loss of key engineering staff in Belfast to competitors,People,P005,12,8,Stable,Medium,Pay benchmarking; career framework; retention awards,2026-09-15
+R12,"Non-compliance with the Procurement Act 2023 bid requirements (e.g. conflicts, debarment declarations)",Compliance,P017,9,4,Stable,Low,Bid compliance checklist; training; legal review,2026-09-15
+R13,"Failure of a critical third-party supplier (payment acquirer, print and post partner)",Operational,P002,15,9,Stable,Low,Supplier assurance; exit plans; dual-supplier for print,2026-10-20
+R14,PCI DSS Level 1 certification lapses or a finding prevents attestation,Compliance,P013,15,6,Stable,Low,Quarterly control testing; QSA pre-assessment; change control,2026-10-20
+R15,Offshore support access proposal breaches customer contracts or UK GDPR transfer rules,Compliance,P036,12,9,New,Low,DPO review; IDTA; customer consent before any change,2026-11-10

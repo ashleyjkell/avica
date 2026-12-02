@@ -1,0 +1,160 @@
+[
+ {
+  "id": "prd_cert_expiry_incidents",
+  "category": "Product & Engineering",
+  "question": "How many major incidents have had certificate expiry as their root cause?",
+  "sql": "SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry'",
+  "format": "int",
+  "sources": [
+   "major_incidents",
+   "prd-cert-mgmt-proposal"
+  ],
+  "notes": "MI register since December 2024."
+ },
+ {
+  "id": "prd_cert_expiry_list",
+  "category": "Product & Engineering",
+  "question": "Which major incidents were caused by an expired certificate?",
+  "sql": "SELECT GROUP_CONCAT(mi_id, ', ') FROM (SELECT mi_id FROM major_incidents WHERE root_cause_category='Certificate expiry' ORDER BY mi_id)",
+  "sources": [
+   "major_incidents",
+   "prd-cert-mgmt-proposal"
+  ]
+ },
+ {
+  "id": "prd_cert_expiry_credits",
+  "category": "Product & Engineering",
+  "question": "How much in service credits have certificate-expiry incidents cost?",
+  "sql": "SELECT SUM(service_credits_gbp) FROM major_incidents WHERE root_cause_category='Certificate expiry'",
+  "format": "gbp",
+  "sources": [
+   "major_incidents",
+   "prd-cert-mgmt-proposal"
+  ]
+ },
+ {
+  "id": "prd_cert_expiry_minutes",
+  "category": "Product & Engineering",
+  "question": "How many minutes of major-incident outage have certificate expiries caused in total?",
+  "sql": "SELECT SUM(duration_minutes) FROM major_incidents WHERE root_cause_category='Certificate expiry'",
+  "format": "int",
+  "sources": [
+   "major_incidents"
+  ]
+ },
+ {
+  "id": "prd_mi114_credits",
+  "category": "Product & Engineering",
+  "question": "What service credits were paid for MI-114, the expired Paylane payment gateway certificate?",
+  "sql": "SELECT service_credits_gbp FROM major_incidents WHERE mi_id='MI-114'",
+  "format": "gbp",
+  "sources": [
+   "major_incidents",
+   "prd-cert-mgmt-proposal"
+  ]
+ },
+ {
+  "id": "prd_mi114_customers",
+  "category": "Product & Engineering",
+  "question": "How many customers were affected by MI-114?",
+  "sql": "SELECT customers_affected FROM major_incidents WHERE mi_id='MI-114'",
+  "format": "int",
+  "sources": [
+   "major_incidents"
+  ]
+ },
+ {
+  "id": "prd_cert_tooling_cost",
+  "category": "Product & Engineering",
+  "question": "What did the automated certificate management proposal cost, and was it funded?",
+  "answer": "£68,000 in year one (£22,000 tool subscription, £27,000 engineering time, £19,000 vendor services), then £22,000 a year. Deferred at the January 2026 investment review. The October 2026 board approved £85,000 for certificate tooling, but none had been released at 30/11/2026.",
+  "sources": [
+   "prd-cert-mgmt-proposal"
+  ]
+ },
+ {
+  "id": "prd_classic_contracts",
+  "category": "Product & Engineering",
+  "question": "How many Ratewise Classic (on-premise) contracts are still live?",
+  "sql": "SELECT COUNT(*) FROM contracts WHERE product_code='RWC'",
+  "format": "int",
+  "sources": [
+   "contracts",
+   "prd-classic-eos-notice",
+   "prd-roadmap-2027"
+  ]
+ },
+ {
+  "id": "prd_classic_arr",
+  "category": "Product & Engineering",
+  "question": "What annual recurring revenue sits on Ratewise Classic contracts?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts WHERE product_code='RWC'",
+  "format": "gbp",
+  "sources": [
+   "contracts",
+   "prd-roadmap-2027"
+  ]
+ },
+ {
+  "id": "prd_classic_eos",
+  "category": "Product & Engineering",
+  "question": "When does support for Ratewise Classic end?",
+  "answer": "30/09/2028 (security patches until then; no new features after release 19.8 LTS).",
+  "sources": [
+   "prd-classic-eos-notice"
+  ]
+ },
+ {
+  "id": "prd_assist_pilots",
+  "category": "Product & Engineering",
+  "question": "How many councils are piloting Ratewise Assist?",
+  "sql": "SELECT COUNT(*) FROM contracts WHERE product_code='AIA'",
+  "format": "int",
+  "sources": [
+   "contracts",
+   "prd-ratewise-prd-assist",
+   "prd-roadmap-2027"
+  ]
+ },
+ {
+  "id": "prd_paylane_customers",
+  "category": "Product & Engineering",
+  "question": "How many customers use Paylane?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE products_held LIKE '%PAY%'",
+  "format": "int",
+  "sources": [
+   "customers",
+   "prd-roadmap-2027"
+  ]
+ },
+ {
+  "id": "prd_welsh_councils",
+  "category": "Product & Engineering",
+  "question": "How many Welsh councils are Avica customers (and need bilingual Frontdoor forms)?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE org_type='Welsh council'",
+  "format": "int",
+  "sources": [
+   "customers",
+   "prd-welsh-language-backlog"
+  ]
+ },
+ {
+  "id": "prd_dr_paylane_rto",
+  "category": "Product & Engineering",
+  "question": "Did Paylane meet its recovery time objective in the 2026 disaster recovery test?",
+  "answer": "No. RTO target 2 hours; failover to UK West took 3 hours 25 minutes (database replica promotion and payment gateway DNS change were manual).",
+  "sources": [
+   "prd-dr-test-report"
+  ]
+ },
+ {
+  "id": "prd_ratewise_release",
+  "category": "Product & Engineering",
+  "question": "What is the current production release of Ratewise?",
+  "sql": "SELECT current_release FROM products WHERE product_code='RWB'",
+  "sources": [
+   "products",
+   "prd-release-notes-rw-2611"
+  ]
+ }
+]

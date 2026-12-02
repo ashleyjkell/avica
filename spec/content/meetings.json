@@ -1,0 +1,2633 @@
+[
+ {
+  "id": "mtg-harrowfield-weekly-1",
+  "type": "meeting",
+  "title": "Harrowfield retention weekly",
+  "organiser": "P003",
+  "attendees": [
+   "P006",
+   "P019",
+   "P017",
+   "P011",
+   "P002"
+  ],
+  "start": "2026-11-03T10:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "bids",
+  "library": "Meeting Records",
+  "summary": "First weekly Harrowfield retention meeting: account position, tender BID-2463 timetable, disputed invoices, and the three workstreams (service improvement plan, pricing, bid evidence).",
+  "series": "harrowfield-weekly",
+  "agenda": [
+   "Account position and the tender timetable",
+   "Service improvement plan (SIP)",
+   "Commercial: renewal pricing and the disputed invoices",
+   "Bid: Q4 service management answer and evidence",
+   "Actions and owners"
+  ],
+  "transcript": [
+   {
+    "from": "P003",
+    "t": "00:00:36",
+    "text": "Morning everyone. Right, let's make a start, I know Nicola's got half an eye on something else this morning."
+   },
+   {
+    "from": "P011",
+    "t": "00:01:33",
+    "text": "Sorry, yes - Frontdoor resident sign-in is down across a load of customers. Lucy's running the bridge. Harrowfield are on Frontdoor, so, you know, perfect timing. I'll stay as long as I can."
+   },
+   {
+    "from": "P003",
+    "t": "00:03:05",
+    "text": "Understood. OK, so the point of this weekly is simple. Harrowfield is our most at-risk account and the tender is live. I want one place where we track the retention plan, the bid and the commercial stuff together, because at the moment they're three separate conversations."
+   },
+   {
+    "from": "P019",
+    "t": "00:05:14",
+    "text": "Agreed. Can I just give the headline position?"
+   },
+   {
+    "from": "P003",
+    "t": "00:05:43",
+    "text": "Please."
+   },
+   {
+    "from": "P019",
+    "t": "00:06:11",
+    "text": "So, three contracts - Ratewise, Paylane and Frontdoor - {{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}} of ARR all in. The Ratewise contract ends on {{sql:SELECT end_date FROM contracts WHERE contract_id='CON-20015'|date}} and it's flagged renewal due at risk. Instead of extending, they've gone out to tender. That's BID-2463, competitive flexible procedure, {{sql:SELECT tcv_gbp FROM bids WHERE bid_id='BID-2463'|gbp}} over seven years, submission deadline {{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2463'|date}}."
+   },
+   {
+    "from": "P017",
+    "t": "00:10:29",
+    "text": "And it's seventy-thirty quality to price, so the service management answers really matter. Q4 is the big one."
+   },
+   {
+    "from": "P019",
+    "t": "00:11:26",
+    "text": "The relationship side - honestly it's poor. Graham Teague has raised {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations with us since early last year. Ticket volume runs at about {{sql:SELECT ticket_weight FROM contracts WHERE contract_id='CON-20015'}} times what we'd expect for a council their size."
+   },
+   {
+    "from": "P006",
+    "t": "00:14:00",
+    "text": "Twelve escalations. For a district council. That's... yeah. That's the story the evaluators will have in their heads whatever we write."
+   },
+   {
+    "from": "P003",
+    "t": "00:15:08",
+    "text": "Which is why the service improvement plan matters. Nicola, where are we?"
+   },
+   {
+    "from": "P011",
+    "t": "00:15:49",
+    "text": "We haven't got one written down, if I'm honest. We've got actions scattered across the escalation records. I can pull a proper SIP together - root causes, what we've already fixed, what's left, and dates."
+   },
+   {
+    "from": "P003",
+    "t": "00:17:27",
+    "text": "When can you have a draft?"
+   },
+   {
+    "from": "P011",
+    "t": "00:17:55",
+    "text": "Give me two weeks. Seventeenth?"
+   },
+   {
+    "from": "P003",
+    "t": "00:18:22",
+    "text": "Seventeenth. Good. Anand - commercial."
+   },
+   {
+    "from": "P002",
+    "t": "00:18:50",
+    "text": "Two things. First, the invoices. Harrowfield are disputing a Ratewise quarterly invoice from September - they say the PO they raised doesn't cover the April uplift. Jade's put it on hold. Second, Laura's asked for a twelve per cent discount on the renewal pricing in the bid."
+   },
+   {
+    "from": "P019",
+    "t": "00:20:59",
+    "text": "Twelve's what I think we need to be competitive. Corvid have been in there talking to them."
+   },
+   {
+    "from": "P002",
+    "t": "00:21:48",
+    "text": "My limit is ten. Anything above that needs Fiona and me and, frankly, at twelve on a seven-year deal I'd want to show it to Calloway before we commit."
+   },
+   {
+    "from": "P003",
+    "t": "00:23:03",
+    "text": "So can we get that decided this week?"
+   },
+   {
+    "from": "P002",
+    "t": "00:23:31",
+    "text": "I'll aim for the tenth. I need the margin model from Oliver first."
+   },
+   {
+    "from": "P003",
+    "t": "00:24:09",
+    "text": "OK. Kathryn, the bid."
+   },
+   {
+    "from": "P017",
+    "t": "00:24:37",
+    "text": "Writing's started. Samir's got the plan up. The Q4 draft - service management - currently says we deliver 99.95 per cent availability. I've asked where that number comes from and nobody can tell me."
+   },
+   {
+    "from": "P011",
+    "t": "00:26:12",
+    "text": "It's not from us. We report SLA on tickets, not platform availability by customer."
+   },
+   {
+    "from": "P006",
+    "t": "00:26:57",
+    "text": "Then it can't go in. If they've had {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations and we claim three nines and a five, they'll laugh at us. Or worse, they'll check."
+   },
+   {
+    "from": "P017",
+    "t": "00:28:34",
+    "text": "So I need real availability evidence for Ratewise, Paylane and Frontdoor. Nicola, can your team and Cloud Ops get me that?"
+   },
+   {
+    "from": "P011",
+    "t": "00:29:36",
+    "text": "Yes, I'll get Cloud Ops to pull it. Probably need a week or so."
+   },
+   {
+    "from": "P003",
+    "t": "00:30:13",
+    "text": "Let's say the tenth for that too. Sorry - Nicola, are you still with us?"
+   },
+   {
+    "from": "P011",
+    "t": "00:30:54",
+    "text": "Sorry, I was on mute. Lucy's just messaged - it's an expired identity certificate on Frontdoor. They're renewing it now. I'm going to have to drop."
+   },
+   {
+    "from": "P006",
+    "t": "00:32:07",
+    "text": "Go. And make sure Harrowfield get a proactive call, not just the status page."
+   },
+   {
+    "from": "P011",
+    "t": "00:32:50",
+    "text": "Will do."
+   },
+   {
+    "from": "P003",
+    "t": "00:33:18",
+    "text": "Right. Quick recap of actions. Nicola, SIP draft by the seventeenth. Anand, pricing approval decision by the tenth. Nicola and Kathryn, availability evidence for Q4 by the tenth. Laura, can you own the relationship plan - who talks to who at Harrowfield?"
+   },
+   {
+    "from": "P019",
+    "t": "00:35:18",
+    "text": "Yes. And I'll set up a call between Jonathan and their Chief Executive."
+   },
+   {
+    "from": "P006",
+    "t": "00:35:58",
+    "text": "Happy to do that. Sooner the better."
+   },
+   {
+    "from": "P003",
+    "t": "00:36:26",
+    "text": "Great. Same time next week. Thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "Kick-off of the weekly Harrowfield retention meeting. Laura Kendrick set out the account position ({{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}} ARR across three contracts; Ratewise contract ends {{sql:SELECT end_date FROM contracts WHERE contract_id='CON-20015'|date}}; tender BID-2463 worth {{sql:SELECT tcv_gbp FROM bids WHERE bid_id='BID-2463'|gbp}} closes {{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2463'|date}}). The team agreed three workstreams: a written service improvement plan, a pricing decision on the requested 12% discount, and real availability evidence to replace the unsupported 99.95% claim in the Q4 draft. Nicola Barnes left early for the MI-128 Frontdoor sign-in incident bridge.",
+   "topics": [
+    {
+     "title": "Account position and tender",
+     "t": "00:05:43",
+     "text": "Three contracts worth {{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}} ARR. {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations since 2025 and ticket volume about {{sql:SELECT ticket_weight FROM contracts WHERE contract_id='CON-20015'}} times normal. Tender is a competitive flexible procedure, 70:30 quality to price."
+    },
+    {
+     "title": "Service improvement plan",
+     "t": "00:15:08",
+     "text": "No written SIP exists; actions are spread across escalation records. Nicola to draft one by 17/11."
+    },
+    {
+     "title": "Commercial",
+     "t": "00:18:22",
+     "text": "A September Ratewise invoice is disputed over the PO not covering the April uplift and is on hold. A 12% discount has been requested; the CFO's limit is 10%, so approval needs the CRO and CFO and possibly Calloway Partners."
+    },
+    {
+     "title": "Bid evidence",
+     "t": "00:24:09",
+     "text": "The Q4 draft claims 99.95% availability with no source. Support reports ticket SLA, not platform availability. The claim must not go in without evidence."
+    },
+    {
+     "title": "Frontdoor incident",
+     "t": "00:30:13",
+     "text": "Nicola dropped off for the Frontdoor identity certificate outage (MI-128). Jonathan Hale asked for a proactive call to Harrowfield."
+    }
+   ],
+   "decisions": [
+    "Run a weekly Harrowfield retention meeting (Tuesdays 10:00) until the tender outcome.",
+    "The 99.95% availability claim must not appear in the bid unless backed by evidence."
+   ],
+   "actions": [
+    {
+     "action": "Draft the Harrowfield service improvement plan (SIP)",
+     "owner": "P011",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Decide on the 12% renewal discount request (margin model from Oliver Bratt first)",
+     "owner": "P002",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Provide availability evidence for Ratewise, Paylane and Frontdoor for the Q4 answer",
+     "owner": "P011",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Own the Harrowfield relationship plan and set up a CCO call with their Chief Executive",
+     "owner": "P019",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Proactive call to Harrowfield about the Frontdoor sign-in incident",
+     "owner": "P011",
+     "due": "2026-11-03"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harrowfield-weekly-2",
+  "type": "meeting",
+  "title": "Harrowfield retention weekly",
+  "organiser": "P003",
+  "attendees": [
+   "P006",
+   "P019",
+   "P017",
+   "P011",
+   "P002"
+  ],
+  "start": "2026-11-10T10:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "bids",
+  "library": "Meeting Records",
+  "summary": "Week 2: SIP in progress, pricing decision slipped, availability evidence not yet available, MI-128 fallout at Harrowfield.",
+  "series": "harrowfield-weekly",
+  "agenda": [
+   "Actions from last week",
+   "MI-128 impact at Harrowfield",
+   "SIP progress",
+   "Pricing approval",
+   "Bid evidence",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P003",
+    "t": "00:00:47",
+    "text": "OK, let's go. Actions from last week first. Nicola, SIP?"
+   },
+   {
+    "from": "P011",
+    "t": "00:01:30",
+    "text": "In progress. I've gone through all {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations and grouped the root causes. Capacity during peak, release defects, configuration, a couple of knowledge gaps on the desk. On track for the seventeenth."
+   },
+   {
+    "from": "P003",
+    "t": "00:04:13",
+    "text": "Good. Anand, pricing?"
+   },
+   {
+    "from": "P002",
+    "t": "00:04:48",
+    "text": "Not done, sorry. Oliver's margin model shows twelve per cent takes the Ratewise line down to... it's thin. I don't want to sign it without seeing the whole seven years with the hosting costs in."
+   },
+   {
+    "from": "P019",
+    "t": "00:06:49",
+    "text": "But we're running out of time. Pink review is on the twenty-seventh. The price has to be in the response by then, or near enough."
+   },
+   {
+    "from": "P002",
+    "t": "00:08:14",
+    "text": "I know. I'll have it for next week."
+   },
+   {
+    "from": "P003",
+    "t": "00:08:49",
+    "text": "Next week, then. Seventeenth. Kathryn - evidence?"
+   },
+   {
+    "from": "P017",
+    "t": "00:09:28",
+    "text": "Nothing yet."
+   },
+   {
+    "from": "P011",
+    "t": "00:10:04",
+    "text": "Yeah, so... Cloud Ops came back and said they don't measure availability per customer. They've got Azure uptime for the platform, but that's not the same as 'could Harrowfield's staff use Ratewise'. They'd have to build it from the major incident records."
+   },
+   {
+    "from": "P006",
+    "t": "00:12:39",
+    "text": "Then build it from the major incident records. That's what a customer would do."
+   },
+   {
+    "from": "P011",
+    "t": "00:13:35",
+    "text": "I did a rough version. Across Ratewise, Paylane and Frontdoor there were {{sql:SELECT COUNT(*) FROM major_incidents WHERE product_code IN ('RWB','PAY','FDR') AND start_at>='2025-12-01'}} major incidents in the last twelve months, about {{sql:SELECT SUM(duration_minutes) FROM major_incidents WHERE product_code IN ('RWB','PAY','FDR') AND start_at>='2025-12-01'|int}} minutes in total. Not all of them hit Harrowfield, but you can't get to 99.95 with that."
+   },
+   {
+    "from": "P017",
+    "t": "00:18:03",
+    "text": "OK, so the claim's definitely coming out. But I still need something positive and true. Ticket SLA maybe?"
+   },
+   {
+    "from": "P011",
+    "t": "00:19:14",
+    "text": "Harrowfield's ticket SLA over twelve months is {{sql:SELECT sla_met_pct_12m FROM customer_health WHERE customer_id='CUS1004'|pct}}. That's roughly in line with the company number."
+   },
+   {
+    "from": "P017",
+    "t": "00:21:07",
+    "text": "That I can use. Can I have it properly - by product, with the trend?"
+   },
+   {
+    "from": "P011",
+    "t": "00:21:57",
+    "text": "Next week."
+   },
+   {
+    "from": "P003",
+    "t": "00:22:32",
+    "text": "So availability evidence slips to the seventeenth. Jonathan, MI-128."
+   },
+   {
+    "from": "P006",
+    "t": "00:23:22",
+    "text": "So Frontdoor sign-in was down for nearly three hours last Tuesday. Graham Teague called me directly. He was - I'd say measured, but he made the point that it's another one."
+   },
+   {
+    "from": "P019",
+    "t": "00:25:11",
+    "text": "He also emailed me asking for the PIR. Their residents couldn't get into their council tax accounts on a Tuesday morning."
+   },
+   {
+    "from": "P011",
+    "t": "00:26:31",
+    "text": "PIR is due on the seventeenth. Lucy's on it."
+   },
+   {
+    "from": "P006",
+    "t": "00:27:07",
+    "text": "Make sure Harrowfield get it the same day as everyone else. Don't make them chase."
+   },
+   {
+    "from": "P003",
+    "t": "00:28:05",
+    "text": "Laura, the CEO call?"
+   },
+   {
+    "from": "P019",
+    "t": "00:28:41",
+    "text": "Booked. Jonathan and their Chief Executive on Thursday."
+   },
+   {
+    "from": "P006",
+    "t": "00:29:23",
+    "text": "Yep, in my diary."
+   },
+   {
+    "from": "P003",
+    "t": "00:29:59",
+    "text": "Anything else? Anand, the disputed invoice?"
+   },
+   {
+    "from": "P002",
+    "t": "00:30:35",
+    "text": "Still on hold. Jade's chased their AP team for the right PO. My view is we hold firm on the uplift, it was notified properly in February, but we don't send it to collections in the middle of a tender."
+   },
+   {
+    "from": "P003",
+    "t": "00:32:39",
+    "text": "Agreed. Sensible."
+   },
+   {
+    "from": "P017",
+    "t": "00:33:15",
+    "text": "Sorry, one more. Can we get Nicola's SIP into the bid as an annex? Evaluators like to see a credible improvement plan."
+   },
+   {
+    "from": "P011",
+    "t": "00:34:33",
+    "text": "If it's ready in time, yes, but it's written for the customer, not for marketing. I don't want it spun."
+   },
+   {
+    "from": "P017",
+    "t": "00:35:43",
+    "text": "Fair. We'll quote from it, not spin it."
+   },
+   {
+    "from": "P003",
+    "t": "00:36:18",
+    "text": "OK. Thanks all, same time next week."
+   }
+  ],
+  "recap": {
+   "summary": "Second weekly meeting. The SIP is on track for 17/11. The pricing decision on the 12% discount slipped a week because the CFO wants the full seven-year margin model. Cloud Ops cannot report availability per customer; a rough count from major incident records ({{sql:SELECT COUNT(*) FROM major_incidents WHERE product_code IN ('RWB','PAY','FDR') AND start_at>='2025-12-01'}} incidents, about {{sql:SELECT SUM(duration_minutes) FROM major_incidents WHERE product_code IN ('RWB','PAY','FDR') AND start_at>='2025-12-01'|int}} minutes across Ratewise, Paylane and Frontdoor) confirms the 99.95% claim cannot be supported, so the evidence action slipped to 17/11. Harrowfield raised MI-128 directly with the CCO.",
+   "topics": [
+    {
+     "title": "SIP progress",
+     "t": "00:01:30",
+     "text": "Root causes grouped from all {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations: capacity during peak, release defects, configuration errors and service desk knowledge gaps."
+    },
+    {
+     "title": "Pricing approval",
+     "t": "00:04:48",
+     "text": "Not decided. Oliver Bratt's model shows 12% leaves a thin Ratewise margin; Anand Mistry wants the full seven years including hosting before signing. Pink review is 27/11."
+    },
+    {
+     "title": "Availability evidence",
+     "t": "00:10:04",
+     "text": "No per-customer availability measure exists. Harrowfield's 12-month ticket SLA is {{sql:SELECT sla_met_pct_12m FROM customer_health WHERE customer_id='CUS1004'|pct}} and can be used instead, by product with trend."
+    },
+    {
+     "title": "MI-128 at Harrowfield",
+     "t": "00:23:22",
+     "text": "Graham Teague called Jonathan Hale about the Frontdoor sign-in outage and asked for the PIR, due 17/11."
+    },
+    {
+     "title": "Disputed invoice",
+     "t": "00:30:35",
+     "text": "Hold firm on the April uplift but do not send the disputed invoice to collections during the tender."
+    }
+   ],
+   "decisions": [
+    "Remove the 99.95% availability claim from the Q4 draft; use evidenced ticket SLA figures instead.",
+    "Do not refer the disputed Harrowfield invoice to collections while the tender is live."
+   ],
+   "actions": [
+    {
+     "action": "Draft the Harrowfield SIP",
+     "owner": "P011",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Decide on the 12% renewal discount request",
+     "owner": "P002",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Provide availability and SLA evidence by product, with trend, for Q4",
+     "owner": "P011",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Send Harrowfield the MI-128 PIR on the day it is issued",
+     "owner": "P011",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "CCO call with Harrowfield's Chief Executive",
+     "owner": "P006",
+     "due": "2026-11-12"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harrowfield-weekly-3",
+  "type": "meeting",
+  "title": "Harrowfield retention weekly",
+  "organiser": "P003",
+  "attendees": [
+   "P006",
+   "P019",
+   "P017",
+   "P011",
+   "P002"
+  ],
+  "start": "2026-11-17T10:00",
+  "duration": 50,
+  "location": "Microsoft Teams Meeting",
+  "site": "bids",
+  "library": "Meeting Records",
+  "summary": "Week 3: SIP draft delivered; pricing approval slipped again; availability evidence still incomplete; MI-128 PIR now overdue.",
+  "series": "harrowfield-weekly",
+  "agenda": [
+   "Actions from last week",
+   "SIP draft review",
+   "CEO call feedback",
+   "Pricing approval",
+   "Bid evidence and Pink review",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P003",
+    "t": "00:00:55",
+    "text": "Morning. Let's start with the good news. Nicola, I believe there is some?"
+   },
+   {
+    "from": "P011",
+    "t": "00:01:57",
+    "text": "There is. The SIP draft went round last night, version 0.9. Twelve actions, each tied to a root cause and an escalation, with owners and dates. Five are already done - the Paylane peak capacity work, the release regression testing, the desk knowledge articles."
+   },
+   {
+    "from": "P006",
+    "t": "00:05:02",
+    "text": "I read it on the train. It's good. It's honest. I want it in front of Graham before the bid goes in, not after."
+   },
+   {
+    "from": "P019",
+    "t": "00:06:30",
+    "text": "I can take it to him on Thursday."
+   },
+   {
+    "from": "P003",
+    "t": "00:07:11",
+    "text": "Great. So that action's closed. Jonathan, how did the call with their Chief Exec go?"
+   },
+   {
+    "from": "P006",
+    "t": "00:08:20",
+    "text": "Better than I expected. She's clear that the tender is going ahead regardless - it's a procurement decision, members want to test the market. But she said, and I'm quoting, 'we're not looking to leave, we're looking to be convinced'."
+   },
+   {
+    "from": "P019",
+    "t": "00:11:08",
+    "text": "That matches what I'm hearing from Graham's team."
+   },
+   {
+    "from": "P003",
+    "t": "00:11:54",
+    "text": "That's useful. Anand?"
+   },
+   {
+    "from": "P002",
+    "t": "00:12:36",
+    "text": "I know, I know. Not signed. I've got the model. Twelve per cent is doable over seven years only if we move them to the newer hosting tier in year two. I want to take it to the board next week rather than sign it myself."
+   },
+   {
+    "from": "P003",
+    "t": "00:15:14",
+    "text": "The board's on the twenty-fourth. Pink review is the twenty-seventh. That's tight but it works."
+   },
+   {
+    "from": "P017",
+    "t": "00:16:31",
+    "text": "It works if the price is final by the Red review on the fourth of December. Not much later."
+   },
+   {
+    "from": "P002",
+    "t": "00:17:45",
+    "text": "Understood. Board on the twenty-fourth, then I'll confirm."
+   },
+   {
+    "from": "P003",
+    "t": "00:18:37",
+    "text": "So, slipped again. I'll note it. Kathryn, evidence."
+   },
+   {
+    "from": "P017",
+    "t": "00:19:24",
+    "text": "Half there. Nicola sent ticket SLA by product, which is great. Still no availability number."
+   },
+   {
+    "from": "P011",
+    "t": "00:20:39",
+    "text": "Cloud Ops are building it from incident records properly now - minutes of customer-facing impact per product. They said end of next week. I'm sorry, it's been the MI-128 PIR that's eaten everyone's time."
+   },
+   {
+    "from": "P019",
+    "t": "00:23:07",
+    "text": "Speaking of which. The PIR was due today. Has it gone?"
+   },
+   {
+    "from": "P011",
+    "t": "00:23:56",
+    "text": "No. It's overdue. Engineering haven't given Lucy the root cause write-up. There's a, um, there's a question about who actually owns the identity certificate."
+   },
+   {
+    "from": "P006",
+    "t": "00:25:54",
+    "text": "We had the same root cause on Paylane last November. MI-114. I thought we fixed this."
+   },
+   {
+    "from": "P011",
+    "t": "00:27:04",
+    "text": "We fixed that certificate. We didn't fix the process."
+   },
+   {
+    "from": "P003",
+    "t": "00:27:53",
+    "text": "Can we park that, it's for the PIR, but Jonathan, I'd like you to push it with Marcus."
+   },
+   {
+    "from": "P006",
+    "t": "00:29:03",
+    "text": "I will."
+   },
+   {
+    "from": "P017",
+    "t": "00:29:45",
+    "text": "Can I raise the Pink review? The draft still says 99.95 in Q4. Samir hasn't taken it out because there's nothing to replace it with."
+   },
+   {
+    "from": "P003",
+    "t": "00:31:26",
+    "text": "Take it out now. Put a placeholder. I'd rather an evaluator saw nothing than saw something we can't back up."
+   },
+   {
+    "from": "P017",
+    "t": "00:32:51",
+    "text": "OK. Will do today."
+   },
+   {
+    "from": "P002",
+    "t": "00:33:33",
+    "text": "Sorry - you're on mute, Laura."
+   },
+   {
+    "from": "P019",
+    "t": "00:34:14",
+    "text": "Sorry. I was saying, on the invoice, Harrowfield sent the PO amendment for the uplift on Friday. Jade's reissuing against it. So that one might go away."
+   },
+   {
+    "from": "P002",
+    "t": "00:36:08",
+    "text": "Good. Don't count on it till it's paid."
+   },
+   {
+    "from": "P003",
+    "t": "00:36:50",
+    "text": "Right. Actions. SIP is done - Laura takes it to Graham on Thursday. Pricing to the board on the twenty-fourth. Availability evidence end of next week. Kathryn removes 99.95 today. Jonathan chases Marcus on certificates and the PIR."
+   },
+   {
+    "from": "P006",
+    "t": "00:39:36",
+    "text": "Got it."
+   },
+   {
+    "from": "P003",
+    "t": "00:40:18",
+    "text": "Thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "Third weekly meeting. The SIP draft (v0.9, twelve actions, five already complete) was delivered and the SIP action is closed. The CCO reported a constructive call with Harrowfield's Chief Executive. The pricing decision slipped again: the CFO will take the 12% discount to the board on 24/11. Availability evidence slipped again to the end of next week; the 99.95% claim is to be removed from the Q4 draft now. The MI-128 PIR, due today, is overdue because nobody can confirm who owns the identity certificate.",
+   "topics": [
+    {
+     "title": "SIP delivered",
+     "t": "00:01:57",
+     "text": "SIP v0.9 shared: twelve actions tied to root causes and escalations, five done. Laura Kendrick to share it with Graham Teague on Thursday."
+    },
+    {
+     "title": "CEO call",
+     "t": "00:08:20",
+     "text": "Harrowfield's Chief Executive: the tender goes ahead regardless; 'not looking to leave, looking to be convinced'."
+    },
+    {
+     "title": "Pricing",
+     "t": "00:12:36",
+     "text": "12% is viable over seven years only with a hosting tier move in year two. Anand Mistry will take it to the board on 24/11 rather than sign it himself. Must be final before the Red review on 04/12."
+    },
+    {
+     "title": "Evidence and MI-128",
+     "t": "00:19:24",
+     "text": "Ticket SLA by product received. Availability still being built from incident records. MI-128 PIR overdue; certificate ownership unclear; same root cause as MI-114."
+    },
+    {
+     "title": "Pink review",
+     "t": "00:29:45",
+     "text": "Q4 draft still contains 99.95%. Fiona Gallagher instructed it be removed today and replaced with a placeholder."
+    }
+   ],
+   "decisions": [
+    "SIP action closed; share SIP v0.9 with Harrowfield before submission.",
+    "Remove the 99.95% availability claim from the Q4 draft immediately.",
+    "Take the 12% discount request to the board on 24/11."
+   ],
+   "actions": [
+    {
+     "action": "Share SIP v0.9 with Graham Teague",
+     "owner": "P019",
+     "due": "2026-11-19"
+    },
+    {
+     "action": "Take the 12% discount to the board and confirm the pricing decision",
+     "owner": "P002",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Availability evidence built from major incident records",
+     "owner": "P011",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Remove the 99.95% claim from the Q4 draft",
+     "owner": "P017",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Chase the CPTO on certificate ownership and the overdue MI-128 PIR",
+     "owner": "P006",
+     "due": "2026-11-20"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harrowfield-weekly-4",
+  "type": "meeting",
+  "title": "Harrowfield retention weekly",
+  "organiser": "P003",
+  "attendees": [
+   "P006",
+   "P019",
+   "P017",
+   "P011",
+   "P002"
+  ],
+  "start": "2026-11-24T10:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "bids",
+  "library": "Meeting Records",
+  "summary": "Week 4 (board day): pricing decision still not made, availability evidence still outstanding, SIP shared with Harrowfield, Pink review prep.",
+  "series": "harrowfield-weekly",
+  "recurrence": "weekly",
+  "agenda": [
+   "Actions from last week",
+   "Feedback on the SIP from Harrowfield",
+   "Pricing and the board",
+   "Pink review on 27/11",
+   "Disputed invoices",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P003",
+    "t": "00:00:52",
+    "text": "Hi all. Short one today, Anand and I are both in the board from one o'clock. Laura, how did Graham take the SIP?"
+   },
+   {
+    "from": "P019",
+    "t": "00:02:16",
+    "text": "Better than anything else we've sent him this year. He read it in front of me. He pushed back on two dates - the desk training and the release notes - but he said it was the first time he'd seen us admit the root causes in writing."
+   },
+   {
+    "from": "P011",
+    "t": "00:04:54",
+    "text": "Which two dates? I can probably pull the training forward."
+   },
+   {
+    "from": "P019",
+    "t": "00:05:43",
+    "text": "I'll send you his notes."
+   },
+   {
+    "from": "P003",
+    "t": "00:06:23",
+    "text": "Great. Anand. The board's this afternoon. Is the discount on the agenda?"
+   },
+   {
+    "from": "P002",
+    "t": "00:07:21",
+    "text": "Um. It's in the finance paper as an item to note. It's not a decision paper. Priya said the pack was closed when I asked to add it."
+   },
+   {
+    "from": "P003",
+    "t": "00:08:56",
+    "text": "So we won't get a decision today."
+   },
+   {
+    "from": "P002",
+    "t": "00:09:36",
+    "text": "Not formally. I'll raise it under any other business and if Rebecca's comfortable, I'll take it to the exec on the thirtieth and confirm then."
+   },
+   {
+    "from": "P017",
+    "t": "00:11:18",
+    "text": "Thirtieth is three days after Pink. Red's on the fourth. I can live with it, but it's the last week. After the fourth I can't change the price schedule."
+   },
+   {
+    "from": "P003",
+    "t": "00:13:06",
+    "text": "OK. Slipped again - exec on the thirtieth, hard stop the fourth. Nicola, availability?"
+   },
+   {
+    "from": "P011",
+    "t": "00:14:13",
+    "text": "Cloud Ops have the method but not the numbers. They want to sign it off properly because it'll be in a tender. I'm told Friday."
+   },
+   {
+    "from": "P017",
+    "t": "00:15:46",
+    "text": "Friday is Pink day."
+   },
+   {
+    "from": "P011",
+    "t": "00:16:26",
+    "text": "I know. I'm sorry."
+   },
+   {
+    "from": "P006",
+    "t": "00:17:05",
+    "text": "Can I just say - we've had this action for four weeks. If we can't measure our own availability, that's an answer in itself, and frankly it's one Harrowfield will see through. Let's be honest in the answer: here's what we measure, here's what went wrong, here's the SIP."
+   },
+   {
+    "from": "P017",
+    "t": "00:20:08",
+    "text": "I can write it that way. The placeholder's in, the 99.95 is gone."
+   },
+   {
+    "from": "P003",
+    "t": "00:21:02",
+    "text": "Is it definitely gone? I saw a version in the bid library yesterday that still had it."
+   },
+   {
+    "from": "P017",
+    "t": "00:22:09",
+    "text": "Ah. That'll be the library copy, not the working draft. I'll get Samir to fix the library one too, otherwise someone'll reuse it."
+   },
+   {
+    "from": "P003",
+    "t": "00:23:43",
+    "text": "Please. Invoices?"
+   },
+   {
+    "from": "P002",
+    "t": "00:24:22",
+    "text": "The September Ratewise one is being reissued against the new PO. But Jade says there's a new Frontdoor invoice going out at the end of the month and Harrowfield have already said they'll dispute it unless the MI-128 service credit is applied."
+   },
+   {
+    "from": "P011",
+    "t": "00:27:07",
+    "text": "Credit's agreed in principle, it's just not processed. PIR first."
+   },
+   {
+    "from": "P006",
+    "t": "00:28:01",
+    "text": "Which is still overdue. I spoke to Marcus. He accepts there's no owner for identity certificates. He's asked Ravi to pick it up."
+   },
+   {
+    "from": "P019",
+    "t": "00:29:35",
+    "text": "Graham will ask me about the PIR again. What do I say?"
+   },
+   {
+    "from": "P006",
+    "t": "00:30:22",
+    "text": "Say it's late, say why, and give him a date. Lucy's got a PIR meeting in for the eighth of December."
+   },
+   {
+    "from": "P003",
+    "t": "00:31:37",
+    "text": "OK. So, recap. SIP: done, Nicola to take Graham's comments. Pricing: exec on the thirtieth, final by the fourth. Availability: Friday, or we write the honest version. Kathryn and Samir fix the library copy. Anand and Nicola sort the Frontdoor credit before that invoice goes."
+   },
+   {
+    "from": "P002",
+    "t": "00:34:43",
+    "text": "Yes."
+   },
+   {
+    "from": "P011",
+    "t": "00:35:23",
+    "text": "Yes."
+   },
+   {
+    "from": "P003",
+    "t": "00:36:02",
+    "text": "Thanks. Next week's on the first. Good luck at Pink, Kathryn."
+   }
+  ],
+  "recap": {
+   "summary": "Fourth weekly meeting, held on board day. Harrowfield responded well to the SIP, with comments on two dates. The 12% pricing decision slipped for the fourth week: it is only an item to note in the board finance paper, so it moves to the executive meeting on 30/11, with 04/12 (Red review) as the hard stop. Availability evidence slipped again to Friday 27/11; the CCO asked for an honest answer if it is not ready. The 99.95% claim has gone from the working draft but is still in the bid library copy.",
+   "topics": [
+    {
+     "title": "SIP feedback",
+     "t": "00:02:16",
+     "text": "Graham Teague welcomed the SIP and challenged two dates (desk training and release notes)."
+    },
+    {
+     "title": "Pricing",
+     "t": "00:06:23",
+     "text": "Not a board decision paper. Moves to the executive meeting on 30/11; price schedule frozen after the Red review on 04/12."
+    },
+    {
+     "title": "Availability evidence",
+     "t": "00:13:06",
+     "text": "Cloud Ops have a method but no signed-off numbers; promised for 27/11. If not, write the Q4 answer around what is measured, what went wrong and the SIP."
+    },
+    {
+     "title": "Bid library",
+     "t": "00:21:02",
+     "text": "The bid library copy of the Q4 answer still contains the 99.95% claim and must be corrected so it is not reused."
+    },
+    {
+     "title": "Invoices and MI-128",
+     "t": "00:24:22",
+     "text": "September Ratewise invoice being reissued against a new PO. Harrowfield will dispute the end-of-month Frontdoor invoice unless the MI-128 service credit is applied. PIR meeting set for 08/12."
+    }
+   ],
+   "decisions": [
+    "Pricing decision moves to the executive meeting on 30/11; 04/12 is the final date.",
+    "If availability figures are not signed off by 27/11, the Q4 answer will state what Avica measures rather than a headline availability figure."
+   ],
+   "actions": [
+    {
+     "action": "Confirm the 12% discount decision at the executive meeting",
+     "owner": "P002",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Signed-off availability figures from Cloud Ops for Q4",
+     "owner": "P011",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Remove the 99.95% claim from the bid library copy of the Q4 answer",
+     "owner": "P017",
+     "due": "2026-11-25"
+    },
+    {
+     "action": "Apply the MI-128 service credit before the Frontdoor invoice is issued",
+     "owner": "P002",
+     "due": "2026-11-28"
+    },
+    {
+     "action": "Update SIP dates following Graham Teague's comments",
+     "owner": "P011",
+     "due": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-harrowfield-weekly-5",
+  "type": "meeting",
+  "title": "Harrowfield retention weekly",
+  "organiser": "P003",
+  "attendees": [
+   "P006",
+   "P019",
+   "P017",
+   "P011",
+   "P002"
+  ],
+  "start": "2026-12-01T10:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "bids",
+  "library": "Meeting Records",
+  "summary": "Week 5 (upcoming): formal breach notice, pricing outcome from the executive meeting, availability evidence, Red review on 04/12.",
+  "series": "harrowfield-weekly",
+  "agenda": [
+   "Harrowfield formal notice of breach (received 26-27/11) and Legal's response",
+   "Pricing decision from the executive meeting on 30/11",
+   "Availability evidence and the final Q4 answer",
+   "Red review on 04/12: readiness",
+   "Frontdoor invoice and MI-128 service credit",
+   "MI-128 PIR date (08/12)"
+  ]
+ },
+ {
+  "id": "mtg-board-nov",
+  "type": "meeting",
+  "title": "Board meeting - November 2026",
+  "organiser": "P008",
+  "attendees": [
+   "P044",
+   "P001",
+   "P002",
+   "P003",
+   "P004",
+   "P006",
+   "P005",
+   {
+    "name": "Julian Ashby",
+    "email": "julian.ashby@calloway-partners.co.uk"
+   }
+  ],
+  "start": "2026-11-24T13:00",
+  "duration": 180,
+  "location": "London - Linnet House, Boardroom",
+  "site": "exec",
+  "library": "Meeting Records",
+  "summary": "November board: trading and KPIs, Harrowfield, Lindenshire Kindred, Paylane resilience, MI-128 and certificate management, Copilot adoption.",
+  "optional": [
+   "P007"
+  ],
+  "agenda": [
+   "Minutes and actions of 27/10",
+   "CEO report and KPIs",
+   "Finance paper",
+   "Harrowfield retention and tender",
+   "Lindenshire Kindred recovery",
+   "Paylane resilience and MI-128",
+   "Copilot adoption and data risk (R09)",
+   "AOB"
+  ],
+  "recap": {
+   "summary": "The board reviewed trading and KPIs: ARR {{fact:arr_total}} across {{fact:customers_active}} customers, {{fact:projects_in_flight}} projects in flight and {{fact:sla_met_12m}} of tickets within SLA over 12 months. It discussed the Harrowfield tender and retention plan, the Lindenshire Kindred replan, Paylane resilience, and MI-128. The Chair noted that the October action to fund certificate-management tooling has not been closed and that MI-128 had the same root cause. The 12% Harrowfield discount was raised under AOB, but no decision was taken.",
+   "topics": [
+    {
+     "title": "KPIs",
+     "t": "00:05:00",
+     "text": "ARR {{fact:arr_total}}; {{fact:customers_active}} customers; {{fact:projects_in_flight}} projects in flight; ticket SLA {{fact:sla_met_12m}} over 12 months."
+    },
+    {
+     "title": "Harrowfield",
+     "t": "00:40:00",
+     "text": "Tender BID-2463 ({{sql:SELECT tcv_gbp FROM bids WHERE bid_id='BID-2463'|gbp}}, deadline {{sql:SELECT submission_deadline FROM bids WHERE bid_id='BID-2463'|date}}). {{sql:SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'}} escalations and {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'|gbp}} of disputed invoices. The board supports the retention plan and the SIP."
+    },
+    {
+     "title": "Lindenshire Kindred",
+     "t": "01:05:00",
+     "text": "Red. Forecast go-live {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}, {{sql:SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3003'}} days late, burn factor {{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'}}. The commercial exposure is to be quantified."
+    },
+    {
+     "title": "Paylane resilience and MI-128",
+     "t": "01:35:00",
+     "text": "MI-128 (Frontdoor identity certificate expired, 03/11) brings the number of major incidents caused by certificate expiry to {{sql:SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry'}}, with {{sql:SELECT SUM(service_credits_gbp) FROM major_incidents WHERE root_cause_category='Certificate expiry'|gbp}} of service credits across them. Its PIR is overdue."
+    },
+    {
+     "title": "Copilot and R09",
+     "t": "02:20:00",
+     "text": "Copilot is rolled out. The access review found sites shared with everyone, including salary bands. Remediation is in progress."
+    }
+   ],
+   "decisions": [
+    "The board noted the Q1 reforecast and the Harrowfield revenue at risk.",
+    "The October action on certificate-management tooling remains open. The CPTO is to bring a costed, owned plan to the December board.",
+    "The Lindenshire replan is to come to the board with the commercial exposure quantified."
+   ],
+   "actions": [
+    {
+     "action": "Costed certificate-management plan with a named owner",
+     "owner": "P004",
+     "due": "2026-12-15"
+    },
+    {
+     "action": "Quantify Lindenshire commercial exposure (overrun and any delay costs)",
+     "owner": "P002",
+     "due": "2026-12-15"
+    },
+    {
+     "action": "Board paper on Copilot oversharing remediation (R09)",
+     "owner": "P004",
+     "due": "2026-12-15"
+    },
+    {
+     "action": "Circulate the minutes of the 24/11 board",
+     "owner": "P008",
+     "due": "2026-12-01"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-exec-weekly",
+  "type": "meeting",
+  "title": "Executive team weekly",
+  "organiser": "P001",
+  "attendees": [
+   "P002",
+   "P003",
+   "P004",
+   "P005",
+   "P006",
+   "P007",
+   "P008",
+   "P012"
+  ],
+  "start": "2026-11-30T09:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "exec",
+  "library": "Meeting Records",
+  "summary": "Executive weekly on 30/11: Paylane payments error this morning, Harrowfield breach notice and the 12% pricing decision, MI-128 PIR, Lindenshire replan, salary bands oversharing.",
+  "agenda": [
+   "Live issues",
+   "Harrowfield: formal notice and pricing decision",
+   "MI-128 PIR and certificate ownership",
+   "Lindenshire replan",
+   "Copilot and the salary bands exposure",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P001",
+    "t": "00:00:51",
+    "text": "Morning all. Before we start - Jonathan, I've had two messages already about Paylane. What's going on?"
+   },
+   {
+    "from": "P006",
+    "t": "00:02:06",
+    "text": "So, the Paylane maintenance on Saturday night overran, and this morning from about seven Westmere and Penhallow are reporting an error on the payments page. Lucy's opened a bridge. It's not declared as a major incident yet but I expect it will be."
+   },
+   {
+    "from": "P004",
+    "t": "00:04:49",
+    "text": "Ravi's on it. Early view is the maintenance change didn't fully roll back on one of the gateway nodes. I'll know more in half an hour."
+   },
+   {
+    "from": "P001",
+    "t": "00:06:23",
+    "text": "Month-end Monday. Residents paying council tax. Please keep me updated every hour, and get the status page right this time."
+   },
+   {
+    "from": "P006",
+    "t": "00:07:51",
+    "text": "Will do."
+   },
+   {
+    "from": "P001",
+    "t": "00:08:29",
+    "text": "OK. Harrowfield. Edward, you've got the letter."
+   },
+   {
+    "from": "P008",
+    "t": "00:09:11",
+    "text": "Yes. Formal notice under clause 14 came in on Thursday, followed by the letter from their Head of Legal on Friday. They're alleging material breach, claiming Q3 service credits and reserving rights including termination. Grace and I are drafting the response. It's mainly about evidence - every incident, every credit we've paid."
+   },
+   {
+    "from": "P003",
+    "t": "00:12:44",
+    "text": "And we're in the middle of their tender."
+   },
+   {
+    "from": "P008",
+    "t": "00:13:22",
+    "text": "Which is exactly why the response has to be factual and say nothing about the tender. The two must not touch. The bid team shouldn't see the legal correspondence and Legal shouldn't edit the bid."
+   },
+   {
+    "from": "P001",
+    "t": "00:15:34",
+    "text": "Agreed. Anand - the discount."
+   },
+   {
+    "from": "P002",
+    "t": "00:16:12",
+    "text": "OK, so twelve per cent, seven years. The margin works only if we move them to the newer hosting tier in year two. Without that it's below our floor. I'd recommend we approve twelve conditional on the hosting move being in the bid, and I'd like Calloway sighted, because it's a precedent."
+   },
+   {
+    "from": "P003",
+    "t": "00:19:20",
+    "text": "That's been four weeks in the Harrowfield meeting. I need a yes or no for the Red review on Friday."
+   },
+   {
+    "from": "P001",
+    "t": "00:20:33",
+    "text": "Then it's a yes, on Anand's condition. Anand, you'll let Julian at Calloway know today, as a courtesy, not for approval."
+   },
+   {
+    "from": "P002",
+    "t": "00:21:59",
+    "text": "Will do."
+   },
+   {
+    "from": "P001",
+    "t": "00:22:37",
+    "text": "Good. MI-128. Why is the PIR still not done?"
+   },
+   {
+    "from": "P004",
+    "t": "00:23:17",
+    "text": "Honestly? Because nobody owned the certificate. The Frontdoor team thought the platform team had it, the platform team thought it was Frontdoor's because it was set up during the identity migration. Owen's inventory didn't even list it."
+   },
+   {
+    "from": "P001",
+    "t": "00:25:53",
+    "text": "And we decided in October to fund certificate tooling."
+   },
+   {
+    "from": "P004",
+    "t": "00:26:39",
+    "text": "We did. And the action's still open. I'm bringing a costed plan with an owner to the December board. Ravi owns certificates from today, as an interim."
+   },
+   {
+    "from": "P006",
+    "t": "00:28:23",
+    "text": "The PIR meeting's on the eighth. Northbridge and Harrowfield have both chased."
+   },
+   {
+    "from": "P001",
+    "t": "00:29:23",
+    "text": "Make sure they get it that week. Gareth's not here - Jonathan, Lindenshire?"
+   },
+   {
+    "from": "P006",
+    "t": "00:30:22",
+    "text": "Steering committee agreed the replan to the thirteenth of May. Gareth wrote to Martin Selby formally on Thursday. Martin had heard 'February' from somewhere, which was an option we rejected, so there was some confusion."
+   },
+   {
+    "from": "P002",
+    "t": "00:32:48",
+    "text": "And the cost. We're at about 1.4 times budget on that project. I need the exposure number for the December board."
+   },
+   {
+    "from": "P006",
+    "t": "00:34:10",
+    "text": "Simon's PMO is pulling it together."
+   },
+   {
+    "from": "P001",
+    "t": "00:34:48",
+    "text": "Claire - salary bands."
+   },
+   {
+    "from": "P005",
+    "t": "00:35:26",
+    "text": "Yes. So Rachel found that the salary bands workbook was readable by everyone in the company. Someone in Leeds asked Copilot what a team leader earns and it told them. Owen's team removed the 'everyone' access and labelled it Highly Confidential the same day."
+   },
+   {
+    "from": "P004",
+    "t": "00:38:16",
+    "text": "It's the R09 risk. The access review found the exec site's got the same problem. The reorg draft is sitting there."
+   },
+   {
+    "from": "P001",
+    "t": "00:39:38",
+    "text": "The reorganisation draft is on a site everyone can read?"
+   },
+   {
+    "from": "P004",
+    "t": "00:40:25",
+    "text": "Was. Owen's locking it down today."
+   },
+   {
+    "from": "P001",
+    "t": "00:41:04",
+    "text": "Today. Not this week. Priya, can you check what else is on our site that shouldn't be?"
+   },
+   {
+    "from": "P007",
+    "t": "00:42:09",
+    "text": "Yes, I'll go through it with Owen."
+   },
+   {
+    "from": "P001",
+    "t": "00:42:47",
+    "text": "Right. Anything else? David?"
+   },
+   {
+    "from": "P012",
+    "t": "00:43:26",
+    "text": "Just that Westmere processing is improving - November average's down to {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days from {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} in October - but Diane Holroyd was very unhappy at the service review last week and her Lead Member wants a recovery plan."
+   },
+   {
+    "from": "P001",
+    "t": "00:48:16",
+    "text": "Send me the plan. Thanks everyone. Jonathan, hourly on Paylane please."
+   }
+  ],
+  "recap": {
+   "summary": "Weekly executive meeting. A Paylane payments page error affecting Westmere and Penhallow followed Saturday's overrunning maintenance and was being worked on a bridge. The team agreed Harrowfield's formal breach notice will be answered factually by Legal and kept separate from the tender. The 12% discount was approved on condition of a year-two hosting tier move, with Calloway Partners informed as a courtesy. Ravi Chandran is interim owner of certificates. Restricted documents found on broadly shared sites (salary bands, reorganisation draft) are being locked down.",
+   "topics": [
+    {
+     "title": "Paylane payments error",
+     "t": "00:00:51",
+     "text": "Error on the payments page from about 07:00 after the 28/11 maintenance overran; likely incomplete rollback on a gateway node. Hourly updates to the CEO."
+    },
+    {
+     "title": "Harrowfield notice",
+     "t": "00:08:29",
+     "text": "Formal notice under clause 14 alleging material breach and claiming Q3 credits. The legal response is evidence-based, and the bid and legal correspondence are kept apart."
+    },
+    {
+     "title": "12% discount",
+     "t": "00:15:34",
+     "text": "Approved on condition of the hosting tier move in year two. Calloway Partners informed as a courtesy, not asked for approval."
+    },
+    {
+     "title": "MI-128 and certificates",
+     "t": "00:22:37",
+     "text": "No owner for the identity certificate; the October tooling action is still open. Ravi Chandran is interim owner. A costed plan goes to the December board. PIR meeting 08/12."
+    },
+    {
+     "title": "Lindenshire",
+     "t": "00:29:23",
+     "text": "Replan to 13/05/2027 agreed at the steering committee and confirmed to the customer in writing. The commercial exposure is still to be quantified."
+    },
+    {
+     "title": "Oversharing",
+     "t": "00:34:48",
+     "text": "Salary bands were readable company-wide and surfaced by Copilot. The reorganisation draft is on the exec site with broad access. Both are being locked down."
+    }
+   ],
+   "decisions": [
+    "Approve the 12% Harrowfield discount, conditional on moving to the newer hosting tier in year two.",
+    "Ravi Chandran is interim owner of all TLS and identity certificates with immediate effect.",
+    "The Harrowfield legal response and the bid are to be handled by separate teams."
+   ],
+   "actions": [
+    {
+     "action": "Hourly Paylane incident updates to the CEO",
+     "owner": "P006",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Inform Calloway Partners of the Harrowfield discount decision",
+     "owner": "P002",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Confirm the pricing decision to the bid team before the Red review",
+     "owner": "P003",
+     "due": "2026-12-01"
+    },
+    {
+     "action": "Lock down the exec site and review its contents with the CISO's team",
+     "owner": "P007",
+     "due": "2026-12-02"
+    },
+    {
+     "action": "Draft response to the Harrowfield breach notice",
+     "owner": "P008",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Send the Westmere recovery plan to the CEO",
+     "owner": "P012",
+     "due": "2026-12-02"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-fin-month-end",
+  "type": "meeting",
+  "title": "November month-end review",
+  "organiser": "P014",
+  "attendees": [
+   "P002",
+   "P015",
+   "P016",
+   "P043"
+  ],
+  "start": "2026-11-26T14:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "finance",
+  "library": "Meeting Records",
+  "summary": "Finance month-end review for November: close timetable, disputed and overdue invoices, invoices without POs, unbilled change requests and expense queries.",
+  "agenda": [
+   "Close timetable",
+   "Debtors: disputed and overdue",
+   "Invoices without a PO",
+   "Unbilled change requests",
+   "Expenses queries",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P014",
+    "t": "00:00:50",
+    "text": "OK, shall we start? Liam, can you hear us? You keep freezing."
+   },
+   {
+    "from": "P043",
+    "t": "00:01:39",
+    "text": "I can now, sorry, Wi-Fi in the London office is terrible this afternoon."
+   },
+   {
+    "from": "P014",
+    "t": "00:02:34",
+    "text": "Close timetable first. Day three is the third of December for the trial balance, management accounts to Anand on day six. Any problems?"
+   },
+   {
+    "from": "P015",
+    "t": "00:04:08",
+    "text": "Only revenue recognition on Lindenshire. With the replan I need to look at percentage complete again before day three."
+   },
+   {
+    "from": "P002",
+    "t": "00:05:31",
+    "text": "Do that. I don't want to recognise revenue on a project that's at 1.4 times budget without a proper look."
+   },
+   {
+    "from": "P014",
+    "t": "00:06:46",
+    "text": "Jade, debtors."
+   },
+   {
+    "from": "P016",
+    "t": "00:07:24",
+    "text": "So, disputed invoices: {{sql:SELECT COUNT(*) FROM invoices WHERE status='Disputed'}} invoices, {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status='Disputed'|gbp}} gross. Overdue: {{sql:SELECT COUNT(*) FROM invoices WHERE status='Overdue'}}, {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status='Overdue'|gbp}}."
+   },
+   {
+    "from": "P002",
+    "t": "00:10:46",
+    "text": "Harrowfield?"
+   },
+   {
+    "from": "P016",
+    "t": "00:11:23",
+    "text": "Two disputed, {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'|gbp}} together. The Ratewise one should clear once it's reissued against their new PO. The Frontdoor one isn't even out yet, it goes on the twenty-ninth, and they've told Laura they'll dispute it unless the MI-128 credit's on it."
+   },
+   {
+    "from": "P002",
+    "t": "00:14:56",
+    "text": "Then hold it until Support confirm the credit. I'd rather issue it late and right."
+   },
+   {
+    "from": "P016",
+    "t": "00:15:58",
+    "text": "OK. The bigger theme is POs. We've got {{sql:SELECT COUNT(*) FROM invoices WHERE status IN ('Disputed','Overdue','Not yet due') AND (po_number IS NULL OR po_number='')}} unpaid invoices with no PO at all, {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status IN ('Disputed','Overdue','Not yet due') AND (po_number IS NULL OR po_number='')|gbp}} gross. Councils just won't pay them."
+   },
+   {
+    "from": "P014",
+    "t": "00:19:59",
+    "text": "That's a process failure on our side. We shouldn't be raising invoices without a PO."
+   },
+   {
+    "from": "P016",
+    "t": "00:21:02",
+    "text": "The procedure says we check, but the billing run doesn't stop if the field's blank."
+   },
+   {
+    "from": "P002",
+    "t": "00:22:04",
+    "text": "Can we make it stop?"
+   },
+   {
+    "from": "P016",
+    "t": "00:22:42",
+    "text": "I'll ask the Corvus admin. It's a mandatory field setting, I think."
+   },
+   {
+    "from": "P014",
+    "t": "00:23:34",
+    "text": "Oliver, change requests."
+   },
+   {
+    "from": "P015",
+    "t": "00:24:12",
+    "text": "Yeah. This one's not great. I've been through Projectory. There are {{sql:SELECT COUNT(*) FROM change_requests WHERE status='Implemented' AND chargeable=1 AND invoiced=0}} chargeable CRs that are implemented but never invoiced, {{sql:SELECT SUM(cost_gbp) FROM change_requests WHERE status='Implemented' AND chargeable=1 AND invoiced=0|gbp}} in total. The procedure says PMs raise them for billing within five days. It's not happening."
+   },
+   {
+    "from": "P002",
+    "t": "00:28:44",
+    "text": "That's real money. How many have you got on your review sheet?"
+   },
+   {
+    "from": "P015",
+    "t": "00:29:34",
+    "text": "Nine so far. I'm working through the rest."
+   },
+   {
+    "from": "P002",
+    "t": "00:30:11",
+    "text": "I want all of them by day six, and I'll raise it with Gareth."
+   },
+   {
+    "from": "P014",
+    "t": "00:31:01",
+    "text": "Liam, expenses."
+   },
+   {
+    "from": "P043",
+    "t": "00:31:38",
+    "text": "A handful of queries. One I'm chasing is Charlotte Webb's evening meal - {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id='EXP-26-633'|gbp2}}, no VAT number on the receipt, and it's over the thirty-pound cap. It was approved anyway. There are a couple of others with alcohol on them."
+   },
+   {
+    "from": "P014",
+    "t": "00:34:48",
+    "text": "Pay the capped amount and remind the approvers. Anything else?"
+   },
+   {
+    "from": "P043",
+    "t": "00:35:38",
+    "text": "No, that's it."
+   },
+   {
+    "from": "P014",
+    "t": "00:36:16",
+    "text": "Great, thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "November month-end review. The close timetable is unchanged (trial balance on day 3, accounts to the CFO on day 6), subject to a revenue recognition review on Lindenshire. Debtors: {{sql:SELECT COUNT(*) FROM invoices WHERE status='Disputed'}} disputed invoices and {{sql:SELECT COUNT(*) FROM invoices WHERE status='Overdue'}} overdue. Harrowfield's Frontdoor invoice is held until the MI-128 credit is confirmed. Two process failures were found: invoices raised without a PO, and implemented chargeable CRs that were never billed.",
+   "topics": [
+    {
+     "title": "Close timetable",
+     "t": "00:02:34",
+     "text": "Trial balance 03/12, management accounts on day 6. Lindenshire percentage-complete to be re-checked."
+    },
+    {
+     "title": "Debtors",
+     "t": "00:07:24",
+     "text": "Disputed {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status='Disputed'|gbp}}; overdue {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status='Overdue'|gbp}}; Harrowfield {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'|gbp}} across two invoices."
+    },
+    {
+     "title": "No-PO invoices",
+     "t": "00:19:59",
+     "text": "{{sql:SELECT COUNT(*) FROM invoices WHERE status IN ('Disputed','Overdue','Not yet due') AND (po_number IS NULL OR po_number='')}} unpaid invoices have no PO. The billing run should block a blank PO field."
+    },
+    {
+     "title": "Unbilled CRs",
+     "t": "00:24:12",
+     "text": "{{sql:SELECT COUNT(*) FROM change_requests WHERE status='Implemented' AND chargeable=1 AND invoiced=0}} implemented chargeable CRs not invoiced, worth {{sql:SELECT SUM(cost_gbp) FROM change_requests WHERE status='Implemented' AND chargeable=1 AND invoiced=0|gbp}}; 9 on the review sheet so far."
+    },
+    {
+     "title": "Expenses",
+     "t": "00:31:38",
+     "text": "EXP-26-633 evening meal over the cap with no VAT number; pay the capped amount and remind approvers."
+    }
+   ],
+   "decisions": [
+    "Hold Harrowfield's Frontdoor invoice until the MI-128 service credit is confirmed.",
+    "Pay EXP-26-633 at the £30 evening meal cap."
+   ],
+   "actions": [
+    {
+     "action": "Complete the unbilled CR review (all items) and raise invoices",
+     "owner": "P015",
+     "due": "2026-12-08"
+    },
+    {
+     "action": "Ask the Corvus admin to make PO number mandatory on billing runs",
+     "owner": "P016",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Re-check Lindenshire percentage-complete for revenue recognition",
+     "owner": "P015",
+     "due": "2026-12-03"
+    },
+    {
+     "action": "Raise unbilled CRs with the Director of Implementation Services",
+     "owner": "P002",
+     "due": "2026-12-01"
+    },
+    {
+     "action": "Remind expense approvers of the meal caps and the alcohol rule",
+     "owner": "P043",
+     "due": "2026-12-04"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-ppl-probation-panel",
+  "type": "meeting",
+  "title": "Probation panel - July to November 2026",
+  "organiser": "P039",
+  "attendees": [
+   "P040",
+   "P041",
+   "P005"
+  ],
+  "start": "2026-11-19T11:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "people",
+  "library": "Meeting Records",
+  "summary": "Quarterly probation panel reviewing outcomes for probations ending 01/07-30/11/2026. Confidential.",
+  "private": true,
+  "agenda": [
+   "Outcomes summary",
+   "Extensions",
+   "Not passed",
+   "Overdue reviews",
+   "Manager guidance"
+  ],
+  "recap": {
+   "summary": "The panel reviewed {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status != 'In probation'}} probations that ended between 01/07/2026 and 30/11/2026: {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Passed'}} passed, {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Extended'}} extended, {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Not passed'}} not passed and {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Review overdue'}} with the review overdue. Two of the four extensions and both 'not passed' outcomes are in Customer Support. The two overdue reviews are {{sql:SELECT full_name FROM employees WHERE employee_id='E10266'}} ({{sql:SELECT job_title FROM employees WHERE employee_id='E10266'}}, manager {{sql:SELECT m.full_name FROM employees e JOIN employees m ON m.employee_id=e.manager_id WHERE e.employee_id='E10266'}}) and {{sql:SELECT full_name FROM employees WHERE employee_id='E10536'}} ({{sql:SELECT job_title FROM employees WHERE employee_id='E10536'}}, manager {{sql:SELECT m.full_name FROM employees e JOIN employees m ON m.employee_id=e.manager_id WHERE e.employee_id='E10536'}}).",
+   "topics": [
+    {
+     "title": "Outcomes",
+     "t": "00:03:00",
+     "text": "{{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Passed'}} passed, {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Extended'}} extended, {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Not passed'}} not passed, {{sql:SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Review overdue'}} overdue."
+    },
+    {
+     "title": "Extensions",
+     "t": "00:15:00",
+     "text": "All extensions are within the 3-month maximum in the probation policy. Each needs a written improvement plan and a mid-point check."
+    },
+    {
+     "title": "Not passed",
+     "t": "00:30:00",
+     "text": "Both 'not passed' outcomes are in Support. HR has confirmed that each manager held the 3-month and 5-month reviews and kept records."
+    },
+    {
+     "title": "Overdue reviews",
+     "t": "00:42:00",
+     "text": "Two reviews are past the probation end date with no outcome recorded. Under the policy the employee is treated as passed if no action is taken, so the managers must act this week."
+    }
+   ],
+   "decisions": [
+    "Managers with overdue reviews must hold them by 26/11 or the probation is confirmed by default.",
+    "Customer Support is to get targeted probation guidance for team leaders."
+   ],
+   "actions": [
+    {
+     "action": "Send reminders to the managers of the two overdue reviews",
+     "owner": "P040",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Brief Customer Support managers on the probation guidance",
+     "owner": "P040",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Check that improvement plans exist for all four extensions",
+     "owner": "P041",
+     "due": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-lindenshire-steerco",
+  "type": "meeting",
+  "title": "Lindenshire Kindred steering committee",
+  "organiser": "P010",
+  "attendees": [
+   "P026",
+   "P006",
+   {
+    "name": "Christian Peacock",
+    "email": "christian.peacock@avica-publictech.co.uk"
+   },
+   {
+    "name": "Martin Selby",
+    "email": "martin.selby@lindenshire-council.org.uk"
+   },
+   {
+    "name": "Leigh Carroll",
+    "email": "leigh.carroll@lindenshire-council.org.uk"
+   }
+  ],
+  "start": "2026-11-19T14:00",
+  "duration": 90,
+  "location": "Microsoft Teams Meeting",
+  "site": "delivery",
+  "library": "Meeting Records",
+  "summary": "November steering committee for the Lindenshire County Council Kindred implementation: Red status, the recovery replan to May 2027, extra testers and the commercial position.",
+  "agenda": [
+   "Status: RAG, progress and budget",
+   "Root causes of the slippage",
+   "Recovery plan and the new go-live date",
+   "Testing resources",
+   "Commercial position",
+   "Decisions and next steps"
+  ],
+  "transcript": [
+   {
+    "from": "P010",
+    "t": "00:01:00",
+    "text": "Good afternoon everyone, thanks for making the time. Martin, Leigh - thanks for joining. Can everyone hear me OK?"
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:02:36",
+    "text": "Yes, fine."
+   },
+   {
+    "from": "P010",
+    "t": "00:03:21",
+    "text": "Great. So I'll be straight with you, because I think that's what you've been asking for. The project is Red and has been for three months. Christian, can you give the numbers?"
+   },
+   {
+    "from": {
+     "name": "Christian Peacock",
+     "email": "christian.peacock@avica-publictech.co.uk"
+    },
+    "t": "00:05:42",
+    "text": "Sure. We're in UAT, {{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3003'}} per cent complete. Original go-live was {{sql:SELECT planned_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}. We've used {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3003'}} of {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3003'}} budgeted days, so a burn factor of about {{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'}}. The September forecast was the thirtieth of December, October's was March, and that also isn't achievable."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:13:45",
+    "text": "So what is achievable? Because my team have been told September, then November, and now I'm hearing February from people on the project."
+   },
+   {
+    "from": "P026",
+    "t": "00:15:38",
+    "text": "Can I take that? I joined as recovery manager a fortnight ago and I've rebuilt the plan from the bottom up. February was one option we looked at - a partial go-live for adults only - and we've rejected it, for reasons I'll explain. The date we're recommending is the thirteenth of May 2027."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:19:21",
+    "text": "May. That's... that's eight months after the original date."
+   },
+   {
+    "from": "P026",
+    "t": "00:20:19",
+    "text": "It is. {{sql:SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3003'}} days. I'd rather give you a date we will hit than another one we won't."
+   },
+   {
+    "from": {
+     "name": "Leigh Carroll",
+     "email": "leigh.carroll@lindenshire-council.org.uk"
+    },
+    "t": "00:22:29",
+    "text": "Why was February rejected? From our side, getting adults live sooner would help with the old system's licence."
+   },
+   {
+    "from": "P026",
+    "t": "00:24:03",
+    "text": "Two reasons. Care finance configuration isn't finished, and a split go-live means running two systems for children's and adults' shared cases - transitions at eighteen. Your safeguarding lead was clear she didn't want that."
+   },
+   {
+    "from": {
+     "name": "Leigh Carroll",
+     "email": "leigh.carroll@lindenshire-council.org.uk"
+    },
+    "t": "00:26:58",
+    "text": "Yeah. That's fair. She did say that."
+   },
+   {
+    "from": "P010",
+    "t": "00:27:44",
+    "text": "Let me go through the root causes, because I think you deserve an honest account. Christian?"
+   },
+   {
+    "from": {
+     "name": "Christian Peacock",
+     "email": "christian.peacock@avica-publictech.co.uk"
+    },
+    "t": "00:29:05",
+    "text": "Three main ones. Case note migration volume - we estimated about four million case notes, it's nearer seven, and the legacy export is slow. Care finance configuration - the charging rules are more complex than in the design, and we under-scoped it. And test capacity - UAT is running at half the planned rate."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:33:02",
+    "text": "The test capacity bit - is that us or you?"
+   },
+   {
+    "from": {
+     "name": "Christian Peacock",
+     "email": "christian.peacock@avica-publictech.co.uk"
+    },
+    "t": "00:33:47",
+    "text": "Honestly, both. Your social workers can't be released as much as planned, and our test team was too thin."
+   },
+   {
+    "from": "P006",
+    "t": "00:35:18",
+    "text": "And that's on us. We should have spotted the under-scoping at design. I want to say that clearly."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:36:42",
+    "text": "Thank you. That's the first time anyone's said it."
+   },
+   {
+    "from": "P026",
+    "t": "00:37:33",
+    "text": "So the recovery plan. Four things. One, two extra Avica test analysts from the first of December, at our cost. Two, a dedicated care finance specialist from Product for eight weeks. Three, migration in three tranches with reconciliation sign-off at each. Four, a go/no-go gate in mid-April with your criteria agreed now, not then."
+   },
+   {
+    "from": {
+     "name": "Leigh Carroll",
+     "email": "leigh.carroll@lindenshire-council.org.uk"
+    },
+    "t": "00:41:46",
+    "text": "Can we have the criteria in writing?"
+   },
+   {
+    "from": "P026",
+    "t": "00:42:31",
+    "text": "Yes. In the recovery plan, which I'll send by the twenty-sixth."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:43:31",
+    "text": "And the commercial side. Every month of delay costs us money on the old system's extension. Who's paying for that?"
+   },
+   {
+    "from": "P010",
+    "t": "00:45:08",
+    "text": "Jonathan?"
+   },
+   {
+    "from": "P006",
+    "t": "00:45:53",
+    "text": "I'll be honest, I can't give you a number today. We've already absorbed a lot of overrun - the project is well over budget on our side. What I can say is the extra testers and the specialist are at our cost, and we won't raise change requests for the slippage that's ours. The extension cost of your legacy system is something I want to discuss properly with you, separately, with the contract in front of us."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:51:02",
+    "text": "I'll need that conversation before Christmas."
+   },
+   {
+    "from": "P006",
+    "t": "00:51:50",
+    "text": "You'll have it. I'll get a date in this week."
+   },
+   {
+    "from": "P010",
+    "t": "00:52:37",
+    "text": "So, to summarise what I think we're agreeing. Go-live recommended for the thirteenth of May 2027, subject to your DMT. Extra testers from the first of December at Avica's cost. Go/no-go criteria in the recovery plan. Commercial meeting before Christmas. Is that fair?"
+   },
+   {
+    "from": {
+     "name": "Leigh Carroll",
+     "email": "leigh.carroll@lindenshire-council.org.uk"
+    },
+    "t": "00:56:04",
+    "text": "From me, yes. I'll take May to DMT on the twenty-fourth."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "00:57:00",
+    "text": "Yes. Reluctantly, but yes. I want it in writing - not via the project team."
+   },
+   {
+    "from": "P010",
+    "t": "00:58:09",
+    "text": "I'll write to you personally. Sorry - Christian, you're on mute, did you want to add something?"
+   },
+   {
+    "from": {
+     "name": "Christian Peacock",
+     "email": "christian.peacock@avica-publictech.co.uk"
+    },
+    "t": "00:59:32",
+    "text": "Sorry, yes - just that the next status report is the twenty-seventh and it'll still be Red. I don't want anyone surprised by that."
+   },
+   {
+    "from": {
+     "name": "Martin Selby",
+     "email": "martin.selby@lindenshire-council.org.uk"
+    },
+    "t": "01:01:20",
+    "text": "Fine. Better than another surprise."
+   },
+   {
+    "from": "P010",
+    "t": "01:02:06",
+    "text": "Thanks everyone. Next steering committee mid-December."
+   }
+  ],
+  "recap": {
+   "summary": "November steering committee for the Lindenshire Kindred implementation, which remains Red. Avica gave an honest account of the root causes (case note migration volume, under-scoped care finance configuration and low UAT capacity) and accepted responsibility for the under-scoping. Amara Nwosu, newly appointed recovery manager, recommended a single go-live on 13/05/2027 ({{sql:SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3003'}} days late). A February partial go-live was considered and rejected. Avica will add two test analysts and a care finance specialist at its own cost. The commercial impact of the delay will be discussed separately before Christmas.",
+   "topics": [
+    {
+     "title": "Status",
+     "t": "00:05:42",
+     "text": "UAT, {{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3003'}}% complete; {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3003'}} of {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3003'}} days used (burn {{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'}}). The September and October forecasts were not achievable."
+    },
+    {
+     "title": "New go-live date",
+     "t": "00:15:38",
+     "text": "Recommended 13/05/2027. The February adults-only option was rejected because care finance is incomplete and the safeguarding lead objected to transitions cases split across two systems."
+    },
+    {
+     "title": "Root causes",
+     "t": "00:27:44",
+     "text": "About 7 million case notes against an estimated 4 million; care finance charging rules under-scoped; UAT running at half the planned rate on both sides."
+    },
+    {
+     "title": "Recovery plan",
+     "t": "00:37:33",
+     "text": "Two extra Avica test analysts from 01/12 at Avica's cost; a care finance specialist for 8 weeks; migration in three tranches with reconciliation sign-off; a go/no-go gate in mid-April with criteria agreed now."
+    },
+    {
+     "title": "Commercial",
+     "t": "00:43:31",
+     "text": "Avica will not raise CRs for slippage it caused. The council's legacy system extension costs are to be discussed separately before Christmas."
+    }
+   ],
+   "decisions": [
+    "Recommend go-live on 13/05/2027, subject to Lindenshire DMT approval on 24/11.",
+    "Reject the February adults-only partial go-live.",
+    "Two additional Avica test analysts from 01/12/2026 and a care finance specialist for 8 weeks, at Avica's cost.",
+    "No change requests for slippage attributable to Avica."
+   ],
+   "actions": [
+    {
+     "action": "Send the recovery plan with go/no-go criteria",
+     "owner": "P026",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Write to Martin Selby confirming the replan",
+     "owner": "P010",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Arrange a commercial meeting with Lindenshire before Christmas",
+     "owner": "P006",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Take the May 2027 date to Lindenshire DMT",
+     "owner": "Leigh Carroll",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Onboard two additional test analysts",
+     "owner": "P026",
+     "due": "2026-12-01"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-westmere-ssr",
+  "type": "meeting",
+  "title": "Westmere managed service review - November 2026",
+  "organiser": "P012",
+  "attendees": [
+   "P033",
+   "P019",
+   "P034",
+   {
+    "name": "Diane Holroyd",
+    "email": "diane.holroyd@westmere-council.org.uk"
+   },
+   {
+    "name": "Kirsty Hallam",
+    "email": "kirsty.hallam@westmere-council.org.uk"
+   },
+   "P035"
+  ],
+  "start": "2026-11-25T10:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "summary": "Monthly service review for the Westmere managed revenues and benefits service: processing times have risen sharply since August and the customer is unhappy.",
+  "agenda": [
+   "Performance: new claims and changes",
+   "Causes of the deterioration",
+   "Recovery plan",
+   "Service credits",
+   "Lead Member briefing",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P012",
+    "t": "00:00:37",
+    "text": "Morning Diane, morning Kirsty. Thanks for coming on. Shall I run through the numbers first and then -"
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:01:32",
+    "text": "Sorry, David, can I just say something first? Because I've read the pack."
+   },
+   {
+    "from": "P012",
+    "t": "00:02:14",
+    "text": "Of course."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:02:42",
+    "text": "In July, new claims were taking {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} days on average. In October it was {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}}. The percentage done within target went from {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}} to {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}. That's less than half. We outsourced this to you so that this wouldn't happen. And I found out from my own Lead Member, not from you."
+   },
+   {
+    "from": "P012",
+    "t": "00:08:31",
+    "text": "That's fair, and I'm sorry. We should have raised it with you in September when we saw it, not waited for the monthly report."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:09:37",
+    "text": "So why didn't you?"
+   },
+   {
+    "from": "P033",
+    "t": "00:10:05",
+    "text": "Can I answer that, Diane? It's on me. In September we thought it was a spike that would clear in a couple of weeks. Volumes jumped - we received {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'}} items in September against {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'}} in August - and we had vacancies on the floor. By the time we saw it wasn't clearing, we were in October."
+   },
+   {
+    "from": {
+     "name": "Kirsty Hallam",
+     "email": "kirsty.hallam@westmere-council.org.uk"
+    },
+    "t": "00:14:02",
+    "text": "The volume increase was predictable though. We told you about the Universal Credit migration letters in the summer."
+   },
+   {
+    "from": "P033",
+    "t": "00:15:03",
+    "text": "You did. And we didn't recruit early enough. That's a fair challenge."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:15:43",
+    "text": "And then the recovery notices didn't go out in October either. That wasn't the processing team, I know, but it all lands on my desk."
+   },
+   {
+    "from": "P019",
+    "t": "00:16:52",
+    "text": "That was MI-127, the overnight batch on the twelfth. I know Lucy's team sent the PIR. I'm sorry it happened in the same month."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:17:58",
+    "text": "Right. So. What's November looking like?"
+   },
+   {
+    "from": "P033",
+    "t": "00:18:26",
+    "text": "Better but not good enough. Month to date the average is {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days and {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'|pct}} within target. But November's not finished and there's still a backlog of items in progress."
+   },
+   {
+    "from": {
+     "name": "Kirsty Hallam",
+     "email": "kirsty.hallam@westmere-council.org.uk"
+    },
+    "t": "00:21:40",
+    "text": "How many?"
+   },
+   {
+    "from": "P034",
+    "t": "00:22:08",
+    "text": "Of the {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} received this month, {{sql:SELECT completed FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} are completed. The rest are in progress or waiting for evidence from claimants."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:24:49",
+    "text": "So half."
+   },
+   {
+    "from": "P034",
+    "t": "00:25:17",
+    "text": "Some of that's normal, the month's not over and evidence takes time. But yes, there's a backlog."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:26:10",
+    "text": "What are you doing about it? Specifically."
+   },
+   {
+    "from": "P033",
+    "t": "00:26:38",
+    "text": "Three things. Overtime on Saturdays through to the end of January. Four experienced processors from the Calderbrook team are working on Westmere for six weeks - Calderbrook's volumes are lower. And we've got six new processors starting in December and January, although they won't be fully productive until February."
+   },
+   {
+    "from": {
+     "name": "Kirsty Hallam",
+     "email": "kirsty.hallam@westmere-council.org.uk"
+    },
+    "t": "00:29:09",
+    "text": "Does that mean Calderbrook gets worse?"
+   },
+   {
+    "from": "P033",
+    "t": "00:29:38",
+    "text": "We've checked. Calderbrook's running at {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Calderbrook Borough Council' AND month='2026-11'|pct}} within target this month with lower volumes. We'll watch it weekly."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:31:34",
+    "text": "When will you be back under fourteen days?"
+   },
+   {
+    "from": "P033",
+    "t": "00:32:02",
+    "text": "End of January, on our plan. I'd rather commit to that and beat it."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:32:41",
+    "text": "And service credits? Under the contract, if we're below target for two consecutive months, there's a credit."
+   },
+   {
+    "from": "P012",
+    "t": "00:33:39",
+    "text": "There is, and you're entitled to it for September and October. We'll calculate it and show it on the December invoice. I don't want you to have to ask."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:34:56",
+    "text": "Good. Thank you. That helps, honestly."
+   },
+   {
+    "from": "P019",
+    "t": "00:35:25",
+    "text": "Diane, your Lead Member briefing - is that Friday?"
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:35:56",
+    "text": "Friday. I need a written recovery plan before then, with dates, and the figures by month. Plain English. She's not a revenues person."
+   },
+   {
+    "from": "P012",
+    "t": "00:37:06",
+    "text": "You'll have it by Thursday midday. Andrea will write it, I'll sign it."
+   },
+   {
+    "from": {
+     "name": "Kirsty Hallam",
+     "email": "kirsty.hallam@westmere-council.org.uk"
+    },
+    "t": "00:37:46",
+    "text": "Can we also get the quality figures? I don't want speed bought at the cost of accuracy."
+   },
+   {
+    "from": "P035",
+    "t": "00:38:35",
+    "text": "Sorry, I've only just joined - Imran, quality. QC fail rate for Westmere was {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}} in October. We're keeping the 10% sample during the recovery, not cutting it."
+   },
+   {
+    "from": {
+     "name": "Kirsty Hallam",
+     "email": "kirsty.hallam@westmere-council.org.uk"
+    },
+    "t": "00:40:48",
+    "text": "Good."
+   },
+   {
+    "from": "P012",
+    "t": "00:41:16",
+    "text": "Kerry, anything from the floor?"
+   },
+   {
+    "from": "P034",
+    "t": "00:41:44",
+    "text": "Just that the team know how much this matters. Morale's been hit by the overtime, so the extra people will help."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:42:44",
+    "text": "Look, I appreciate the honesty today. I'll be clearer with you: if January doesn't happen, this goes to our contract board."
+   },
+   {
+    "from": "P012",
+    "t": "00:43:49",
+    "text": "Understood. Weekly figures to you every Monday until we're back on target."
+   },
+   {
+    "from": {
+     "name": "Diane Holroyd",
+     "email": "diane.holroyd@westmere-council.org.uk"
+    },
+    "t": "00:44:31",
+    "text": "OK. Thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "Westmere's Head of Revenues & Benefits, Diane Holroyd, challenged the sharp fall in processing performance: average days for new claims rose from {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} in July to {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} in October, and within-target fell from {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}} to {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}. Avica accepted it should have raised the problem in September. Causes: higher volumes (Universal Credit migration) and vacancies. The recovery plan (Saturday overtime, four Calderbrook processors for six weeks, six new starters) targets a return to under 14 days by the end of January. Service credits for September and October will be applied without the customer asking.",
+   "topics": [
+    {
+     "title": "Performance challenge",
+     "t": "00:02:42",
+     "text": "New claims: {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} days (July) to {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} (October); within target {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}} to {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}. The customer heard about it from her Lead Member first."
+    },
+    {
+     "title": "Causes",
+     "t": "00:10:05",
+     "text": "September volume of {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'}} against {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'}} in August, the UC migration, vacancies and late recruitment. MI-127 delayed recovery notices in October."
+    },
+    {
+     "title": "November",
+     "t": "00:18:26",
+     "text": "Month to date: {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'|pct}} within target; {{sql:SELECT completed FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} of {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} items completed."
+    },
+    {
+     "title": "Recovery plan",
+     "t": "00:26:38",
+     "text": "Saturday overtime to the end of January; four Calderbrook processors for six weeks; six new starters in December and January. Target: under 14 days by the end of January."
+    },
+    {
+     "title": "Service credits",
+     "t": "00:33:39",
+     "text": "Credits for September and October to be calculated and shown on the December invoice."
+    },
+    {
+     "title": "Quality",
+     "t": "00:40:48",
+     "text": "October QC fail rate {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}; the 10% QC sample is kept during the recovery."
+    }
+   ],
+   "decisions": [
+    "Apply service credits for September and October on the December invoice without a claim from Westmere.",
+    "Send weekly performance figures to Westmere every Monday until back on target.",
+    "Keep the 10% QC sample throughout the recovery."
+   ],
+   "actions": [
+    {
+     "action": "Written recovery plan, in plain English with monthly figures, for the Lead Member briefing",
+     "owner": "P033",
+     "due": "2026-11-26"
+    },
+    {
+     "action": "Calculate the September and October service credits for the December invoice",
+     "owner": "P012",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Weekly Westmere performance figures every Monday",
+     "owner": "P034",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Monitor Calderbrook performance weekly while staff are lent to Westmere",
+     "owner": "P033",
+     "due": "2026-12-07"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-mi128-pir",
+  "type": "meeting",
+  "title": "MI-128 post-incident review",
+  "organiser": "P030",
+  "attendees": [
+   "P022",
+   "P037",
+   "P011",
+   "P029",
+   "P021",
+   {
+    "name": "Dean Parkin",
+    "email": "dean.parkin@avica-publictech.co.uk"
+   }
+  ],
+  "start": "2026-12-08T14:00",
+  "duration": 90,
+  "location": "Microsoft Teams Meeting",
+  "site": "support",
+  "library": "Meeting Records",
+  "summary": "Post-incident review for MI-128, the Frontdoor resident sign-in outage on 03/11/2026 caused by an expired identity certificate. The PIR was due {{sql:SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'|date}} and is overdue.",
+  "optional": [
+   "P006",
+   "P004"
+  ],
+  "description": "The PIR is overdue (due {{sql:SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'|date}}). Please read the draft timeline (sup-mi128-timeline) and the Teams bridge chat before the meeting. Northbridge City Council and Harrowfield District Council have both asked for the PIR.",
+  "agenda": [
+   "Timeline review: detection at 07:45, customer reports, the renewal and recovery ({{sql:SELECT duration_minutes FROM major_incidents WHERE mi_id='MI-128'}} minutes, {{sql:SELECT customers_affected FROM major_incidents WHERE mi_id='MI-128'}} customers affected)",
+   "Root cause: why the Frontdoor identity (SAML signing) certificate expired without warning",
+   "Why the certificate was not in the certificate inventory and had no owner",
+   "Pattern: certificate expiry also caused MI-112, MI-113, MI-114 and MI-120",
+   "Status of the 2025 automated certificate management proposal and the October board action",
+   "Customer communications and the service credit",
+   "Actions, owners and dates; agree the PIR publication date"
+  ]
+ },
+ {
+  "id": "mtg-cab-weekly",
+  "type": "meeting",
+  "title": "Change advisory board (CAB)",
+  "organiser": "P029",
+  "attendees": [
+   "P022",
+   "P037",
+   "P030",
+   "P023",
+   "P021"
+  ],
+  "start": "2026-11-26T15:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "support",
+  "library": "Release & Maintenance Notices",
+  "summary": "Weekly CAB: Paylane maintenance on 28/11, Ratewise 26.4 release, the Christmas change freeze and certificate renewals with no owner.",
+  "agenda": [
+   "Paylane gateway maintenance 28/11 22:00-02:00",
+   "Ratewise 26.4 release",
+   "Change freeze 18/12/2026 to 04/01/2027",
+   "Certificate renewals due December and January",
+   "Emergency changes since last CAB"
+  ],
+  "transcript": [
+   {
+    "from": "P029",
+    "t": "00:00:54",
+    "text": "OK, it's three o'clock, let's go. First up, the Paylane gateway maintenance on Saturday night. Ravi?"
+   },
+   {
+    "from": "P022",
+    "t": "00:02:13",
+    "text": "Yes. Patching the gateway nodes and rotating the load balancer config. Window's ten till two. Rollback's documented, we've tested it in pre-prod."
+   },
+   {
+    "from": "P030",
+    "t": "00:04:02",
+    "text": "Customers notified?"
+   },
+   {
+    "from": "P029",
+    "t": "00:04:43",
+    "text": "StatusBeacon notice went out on Tuesday. The twenty-fourth."
+   },
+   {
+    "from": "P037",
+    "t": "00:05:35",
+    "text": "Any change to the PCI scope?"
+   },
+   {
+    "from": "P022",
+    "t": "00:06:17",
+    "text": "No, same components, same segmentation. Just patches."
+   },
+   {
+    "from": "P029",
+    "t": "00:07:05",
+    "text": "Any objections? No? Approved. Ravi, please make sure the rollback check is done node by node, not just on the first one."
+   },
+   {
+    "from": "P022",
+    "t": "00:08:37",
+    "text": "Will do."
+   },
+   {
+    "from": "P029",
+    "t": "00:09:18",
+    "text": "Ratewise 26.4. Ellis."
+   },
+   {
+    "from": "P023",
+    "t": "00:09:59",
+    "text": "Release goes out on the second of December. Mostly annual billing prep - the 2027 bill text templates, the small business rate relief changes, and the fix for the recovery batch after MI-127."
+   },
+   {
+    "from": "P030",
+    "t": "00:12:18",
+    "text": "Is the batch fix tested properly this time? Westmere will be watching."
+   },
+   {
+    "from": "P023",
+    "t": "00:13:17",
+    "text": "Regression suite's been extended, and we're running the batch in pre-prod three nights in a row before release."
+   },
+   {
+    "from": "P029",
+    "t": "00:14:44",
+    "text": "Approved, subject to the three clean runs. Next. Change freeze. From the eighteenth of December to the fourth of January, standard changes only. Emergency changes need me or Nicola plus the on-call engineering lead."
+   },
+   {
+    "from": "P021",
+    "t": "00:17:18",
+    "text": "Any chance of an exception for the Paylane direct debit file change for Kestrel Vale? They've asked for January."
+   },
+   {
+    "from": "P029",
+    "t": "00:18:45",
+    "text": "Raise it as a normal change for the fifth of January. Not in the freeze."
+   },
+   {
+    "from": "P021",
+    "t": "00:19:46",
+    "text": "OK."
+   },
+   {
+    "from": "P029",
+    "t": "00:20:27",
+    "text": "Right. Certificates. Owen, this is the one I wanted to get to."
+   },
+   {
+    "from": "P037",
+    "t": "00:21:21",
+    "text": "Yeah. So after MI-128 we went through the inventory. Three certificates expire between now and the end of January. Two have owners. One - the Keyhold mobile API certificate - has no owner in the inventory at all. And as we know, the Frontdoor identity certificate wasn't in the inventory in the first place."
+   },
+   {
+    "from": "P030",
+    "t": "00:24:55",
+    "text": "So there could be others that aren't listed."
+   },
+   {
+    "from": "P037",
+    "t": "00:25:38",
+    "text": "Almost certainly. The inventory only covers what someone added by hand."
+   },
+   {
+    "from": "P022",
+    "t": "00:26:38",
+    "text": "We could scan Key Vault and the app gateways and reconcile against it. I'd need someone for a couple of days."
+   },
+   {
+    "from": "P029",
+    "t": "00:28:03",
+    "text": "Who owns the Keyhold one, then?"
+   },
+   {
+    "from": "P022",
+    "t": "00:28:44",
+    "text": "Um... I'd assume Zoe's team, but the mobile API was built by platform. Honestly I don't know."
+   },
+   {
+    "from": "P030",
+    "t": "00:29:59",
+    "text": "That's literally how MI-128 happened."
+   },
+   {
+    "from": "P029",
+    "t": "00:30:40",
+    "text": "OK, I'm not leaving this meeting without a name against it. Ravi, can you own it as an interim until it's sorted properly?"
+   },
+   {
+    "from": "P022",
+    "t": "00:32:13",
+    "text": "Yes, fine. I'll own the Keyhold one and do the scan. But this needs funding properly, not me picking them up one at a time. There was a proposal last year."
+   },
+   {
+    "from": "P030",
+    "t": "00:34:08",
+    "text": "After MI-114. It was never funded."
+   },
+   {
+    "from": "P029",
+    "t": "00:34:49",
+    "text": "I'll put that in the CAB minutes for the exec. Anything else? Emergency changes - just the MI-128 certificate renewal on the third, retrospectively approved. Thanks all."
+   }
+  ],
+  "recap": {
+   "summary": "CAB approved the Paylane gateway maintenance on 28/11 (22:00-02:00), with a node-by-node rollback check, and the Ratewise 26.4 release on 02/12, subject to three clean pre-production batch runs. It confirmed the change freeze from 18/12/2026 to 04/01/2027. Three certificates expire before the end of January and the Keyhold mobile API certificate has no owner. Ravi Chandran took it on as interim owner and will scan for certificates missing from the inventory. The CAB noted that the 2025 certificate automation proposal was never funded.",
+   "topics": [
+    {
+     "title": "Paylane maintenance 28/11",
+     "t": "00:00:54",
+     "text": "Gateway patching 22:00-02:00; rollback tested in pre-prod; no PCI scope change. Approved."
+    },
+    {
+     "title": "Ratewise 26.4",
+     "t": "00:09:18",
+     "text": "Annual billing preparation, small business rate relief changes and the MI-127 recovery batch fix. Approved subject to three clean pre-production runs."
+    },
+    {
+     "title": "Change freeze",
+     "t": "00:14:44",
+     "text": "18/12/2026 to 04/01/2027: standard changes only. The Kestrel Vale direct debit change moves to 05/01."
+    },
+    {
+     "title": "Certificates",
+     "t": "00:20:27",
+     "text": "Three certificates expire before the end of January; the Keyhold mobile API certificate has no owner; the inventory is maintained by hand and incomplete."
+    }
+   ],
+   "decisions": [
+    "Approve the Paylane gateway maintenance for 28/11.",
+    "Approve Ratewise 26.4 for 02/12, subject to three clean batch runs.",
+    "Ravi Chandran is interim owner of the Keyhold mobile API certificate.",
+    "Retrospectively approve the MI-128 emergency certificate renewal of 03/11."
+   ],
+   "actions": [
+    {
+     "action": "Scan Key Vault and application gateways and reconcile against the certificate inventory",
+     "owner": "P022",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Assign permanent owners to all certificates expiring before 31/01/2027",
+     "owner": "P037",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Note the unfunded certificate automation proposal in the CAB minutes for the exec",
+     "owner": "P029",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Node-by-node rollback check during the Paylane maintenance",
+     "owner": "P022",
+     "due": "2026-11-28"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-dpo-review",
+  "type": "meeting",
+  "title": "DPO DPIA review - November",
+  "organiser": "P036",
+  "attendees": [
+   "P037",
+   "P038",
+   {
+    "name": "Janice Gibson",
+    "email": "janice.gibson@avica-publictech.co.uk"
+   },
+   {
+    "name": "Cameron Fitzgerald",
+    "email": "cameron.fitzgerald@avica-publictech.co.uk"
+   }
+  ],
+  "start": "2026-11-20T10:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "trust",
+  "library": "Data Protection",
+  "summary": "Monthly DPO review of DPIAs waiting for a DPO decision, including DPIA-7068 (Northlight Homes, Keyhold) which proposes offshore support access.",
+  "agenda": [
+   "DPIAs with the DPO",
+   "DPIA-7068 Northlight Homes: offshore support access",
+   "DPIAs awaiting customer sign-off",
+   "Review dates due in December"
+  ],
+  "recap": {
+   "summary": "The DPO reviewed the DPIAs waiting for a decision ({{sql:SELECT COUNT(*) FROM dpias WHERE status='With DPO'}} With DPO, {{sql:SELECT COUNT(*) FROM dpias WHERE status='Awaiting customer sign-off'}} awaiting customer sign-off). Most time went on DPIA-7068 for Northlight Homes' Keyhold implementation. It is high residual risk, covers special category and children's data and vulnerable tenants, and proposes offshore support access by the prospective partner Meridian Shore Services. The DPO will not approve the offshore element, and the DPIA goes forward with that element removed and conditions attached.",
+   "topics": [
+    {
+     "title": "Queue",
+     "t": "00:04:00",
+     "text": "{{sql:SELECT COUNT(*) FROM dpias WHERE status='With DPO'}} DPIAs With DPO and {{sql:SELECT COUNT(*) FROM dpias WHERE status='Awaiting customer sign-off'}} awaiting customer sign-off; one Draft."
+    },
+    {
+     "title": "DPIA-7068 Northlight Homes",
+     "t": "00:10:00",
+     "text": "Keyhold go-live forecast {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3083'|date}}. Offshore support access needs an IDTA, a transfer risk assessment, the customer's written consent and a contract variation. None of these exists, and Meridian Shore Services is still Pending on the sub-processor list."
+    },
+    {
+     "title": "Risk R15",
+     "t": "00:35:00",
+     "text": "Offshore support access proposals are covered by R15. The policy says the DPO must review any offshore element and it is never approved without conditions."
+    },
+    {
+     "title": "Reviews due",
+     "t": "00:50:00",
+     "text": "DPIAs with review dates in December to be scheduled with assessors."
+    }
+   ],
+   "decisions": [
+    "DPIA-7068: the offshore support access element is not approved. It is to be removed from scope, and the DPIA progresses on UK-only support.",
+    "DPIA-7068 to be approved with conditions: role-based access review before go-live and pseudonymised test data.",
+    "No offshore access for any customer until the sub-processor due diligence and IDTA are complete."
+   ],
+   "actions": [
+    {
+     "action": "Update DPIA-7068 to remove offshore access and add conditions; send to Northlight for sign-off",
+     "owner": "P036",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Confirm with the delivery team that no offshore access has been set up for Northlight",
+     "owner": "P037",
+     "due": "2026-11-25"
+    },
+    {
+     "action": "Check that the Northlight contract has no offshore processing permission",
+     "owner": "P038",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Schedule December DPIA review dates with the assessors",
+     "owner": "P036",
+     "due": "2026-11-30"
+    }
+   ]
+  }
+ }
+]

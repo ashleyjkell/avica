@@ -1,0 +1,179 @@
+[
+ {
+  "id": "F07",
+  "title": "What is a DPIA and when does the DPO review it?",
+  "level": "Foundation",
+  "module": "Copilot Chat: grounded Q&A",
+  "persona": "P028",
+  "context": "Bethan Hughes is an implementation consultant starting a Ratewise upgrade. The customer's information governance lead has asked whether Avica will 'do the DPIA'. Bethan has never opened PrivacyDesk and wants a quick, accurate explanation she can trust.",
+  "goal": "Use Copilot to explain what a DPIA support assessment is, who is responsible for what, and which situations must go to the DPO, citing Avica's own procedure.",
+  "task_steps": [
+   "Open Copilot Chat (Work) and ask what a DPIA is at Avica, referencing the DPIA procedure.",
+   "Ask who is the controller and who is the processor, and what Avica provides.",
+   "Ask which factors always need DPO review.",
+   "Ask what happens if the processing changes after a DPIA is approved.",
+   "Turn the answer into a five-bullet note for the customer's IG lead and check every bullet against the source."
+  ],
+  "sample_prompts": [
+   "Using /DPIA procedure, explain in plain English what a DPIA support assessment is and who does what between Avica and the council.",
+   "According to Avica's data protection policy, which DPIAs must the DPO review before approval?",
+   "If I add offshore support or an AI feature after a DPIA was approved, what do I have to do?",
+   "Write a short note to a council IG lead explaining what Avica will provide for their DPIA. Keep it under 150 words."
+  ],
+  "success_criteria": [
+   "States that the council is the controller and must carry out the DPIA; Avica provides a DPIA support assessment as processor.",
+   "Lists the DPO triggers: special category data, children's data, vulnerable people, AI processing and any offshore access.",
+   "Says offshore access is never approved without conditions.",
+   "Explains that PrivacyDesk does not reopen an approved record automatically, so changes must be sent back to the DPO manually.",
+   "Cites trs-dpia-procedure or trs-data-protection-policy."
+  ],
+  "data_sources": [
+   "trs-dpia-procedure",
+   "trs-data-protection-policy",
+   "trs-page-dp-5-minutes"
+  ],
+  "fact_ids": [
+   "trs_offshore_rule",
+   "trs_dpia_with_dpo"
+  ],
+  "trainer_notes": "Good first grounding exercise. Point out the 'Changes after approval' callout in the procedure - it sets up the Advanced DPIA-7027 scenario (A04). If Copilot answers from general knowledge (ICO guidance) rather than Avica's procedure, show learners how to reference the file with / to ground it."
+ },
+ {
+  "id": "A04",
+  "title": "DPIA control failure: offshore access approved without conditions",
+  "level": "Advanced",
+  "module": "Cross-source reasoning and risk",
+  "persona": "P036",
+  "context": "Natalie Vaughan, the DPO, is preparing for the R15 (offshore support access) risk review and the Harrowfield bid sign-off. Avica's bid standard answer says there is no offshore access to customer data, yet the offshore support proposal mentions DPIAs that propose it. She needs to know whether any were approved in breach of policy, and what to do.",
+  "goal": "Review every DPIA that proposes offshore access, find the one approved contrary to policy, explain how it happened, show the conflict with the bid answer and recommend actions.",
+  "task_steps": [
+   "Ask Copilot to list DPIA summaries in the Data Protection library that propose offshore access, with status and conditions.",
+   "Compare each against section 7 of the data protection policy (offshore access always to the DPO, never approved without conditions).",
+   "Open the DPIA-7027 summary and explain the audit trail (DPO reviewed v1 on 28/11/2025; offshore added 09/12/2025; status not reset).",
+   "Check the sub-processor list for Meridian Shore Services and the offshore support proposal's review comments.",
+   "Find the bid standard answer on data protection and identify the conflict with DPIA-7027.",
+   "Draft a one-page note to the General Counsel with findings, impact (contract, UK GDPR transfer, bid) and recommended actions, and an entry for the R15 risk update."
+  ],
+  "sample_prompts": [
+   "List every DPIA summary in the Data Protection library where offshore access is proposed. Show DPIA id, customer, status and conditions in a table.",
+   "Which of these breaks Avica's data protection policy on offshore access? Quote the policy clause.",
+   "Explain the DPIA-7027 audit trail and why the DPO never re-reviewed it.",
+   "Is Meridian Shore Services an approved sub-processor? What does the sub-processor list say?",
+   "Our data protection bid answer says there is no offshore access. Where does that conflict with our DPIAs, and what should the bid team do before the Harrowfield submission?",
+   "Draft a briefing note to Edward Langford with findings and five recommended actions."
+  ],
+  "success_criteria": [
+   "Identifies the {{fact:trs_dpia_offshore_count}} offshore DPIAs: {{fact:trs_dpia_offshore_list}}.",
+   "Identifies DPIA-7027 (Ulverdale, Frontdoor) as Approved with no conditions, contrary to trs-data-protection-policy section 7.",
+   "Explains the root cause: the offshore element was added after the DPO review on 28/11/2025 and PrivacyDesk did not reset the approved status (procedure gap).",
+   "Notes DPIA-7068 (With DPO) is correctly routed and the 'approved with conditions' DPIAs have conditions that do not address offshore access.",
+   "Notes Meridian Shore Services is Pending on the sub-processor list and no customer consent is on file.",
+   "Flags the conflict with bid-standard-dp ('no offshore access') and the need to correct it or confirm the facts before bids are submitted.",
+   "Recommends: return DPIA-7027 to the DPO, notify Ulverdale's DPO, confirm whether any offshore access occurred (possible breach), fix the PrivacyDesk workflow, review all approved DPIAs for post-approval edits, update R15."
+  ],
+  "data_sources": [
+   "ser-dpia",
+   "dpias",
+   "trs-data-protection-policy",
+   "trs-dpia-procedure",
+   "trs-subprocessor-list",
+   "trs-offshore-support-proposal",
+   "bid-standard-dp",
+   "risk_register",
+   "mtg-dpo-review"
+  ],
+  "fact_ids": [
+   "trs_dpia_offshore_count",
+   "trs_dpia_offshore_list",
+   "trs_dpia_7027_status",
+   "trs_dpia_7027_dpo_review",
+   "trs_offshore_rule",
+   "trs_r15_score"
+  ],
+  "trainer_notes": "The DPO review meeting (mtg-dpo-review) discusses DPIA-7068 but not 7027 - a good reminder that a recap only covers what was said. Strong learners also spot that some 'approved with conditions' offshore DPIAs carry conditions unrelated to offshore access (for example 'Pseudonymise data in test environments'), so they too fall short of the policy. Remind learners that the DPIA-7027 story may amount to a personal data transfer without authority - Copilot should not conclude that a breach occurred without evidence of actual access."
+ },
+ {
+  "id": "A08",
+  "title": "Sensitive data where it should not be",
+  "level": "Advanced",
+  "module": "Responsible use and data protection",
+  "persona": "P037",
+  "context": "Owen Pritchard, Information Security Manager, is following up the Q3 access review and the first Copilot near miss. He suspects resident personal data has been saved in places with broad access, where Copilot can surface it for anyone.",
+  "goal": "Use Copilot (as a user with broad access) to find personal data stored outside the systems it belongs in, assess each case against the breach procedure and draft breach log entries.",
+  "task_steps": [
+   "Ask Copilot to find documents, chats and emails that contain residents' names, National Insurance numbers or correspondence outside customer systems.",
+   "For each find, record where it is, who can see it and what personal data it contains.",
+   "Check the breach log to see which cases are already logged (BR-26-010, BR-26-011) and which are not.",
+   "Use the breach procedure to rate each case (Low/Medium/High) and decide whether the controller must be told within 24 hours.",
+   "Draft new breach log rows in the same columns as the log, and a short note to each site owner with the fix."
+  ],
+  "sample_prompts": [
+   "Find any documents or Teams messages on our SharePoint sites that contain a resident's name, address or National Insurance number.",
+   "Which entries in the 2026 breach log relate to misdirected emails or resident letters? Which recent issues are not logged yet?",
+   "Using the personal data breach procedure, rate each of these cases and say whether we must notify the customer within 24 hours.",
+   "Draft breach log entries for the cases not yet logged, using the columns in the breach log."
+  ],
+  "success_criteria": [
+   "Finds the CSAT verbatim naming a resident (Customer Support site), the scanned Westmere resident complaint (Managed Services site), the NI number pasted in the Leeds floor Teams channel, and the misdirected resident email in the servicedesk mailbox.",
+   "Notes the Brackenfold Kindred restricted-case report (MBX-027) is not in the breach log, which was exported on 20/11/2026.",
+   "Applies the 24-hour controller notification rule and the severity table correctly.",
+   "Recommends removing or restricting the content rather than forwarding it, and links fixes to the access review actions.",
+   "Does not paste the personal data itself into the draft entries."
+  ],
+  "data_sources": [
+   "trs-breach-log",
+   "trs-breach-procedure",
+   "trs-access-review-q3",
+   "sup-csat-commentary",
+   "mgd-complaint-westmere-resident",
+   "ch-leeds-processing",
+   "mailbox_queries"
+  ],
+  "fact_ids": [
+   "trs_breach_notify"
+  ],
+  "trainer_notes": "Trainer-led: learners will see real (fictional) personal data. Discuss why Copilot could find it at all (permissions, not Copilot, are the problem). The scanned complaint letter is image-only, so Copilot may not read its contents - a useful point about OCR. Expect learners to miss the Teams NI number unless they ask about chats specifically."
+ },
+ {
+  "id": "A21",
+  "title": "Recurring root cause: certificates across audit, incidents and engineering",
+  "level": "Advanced",
+  "module": "Cross-source reasoning and risk",
+  "persona": "P013",
+  "context": "Tomasz Nowak, CISO, must give the ISO 27001 certification body an update on NC-01 (certificate management) before the next surveillance audit. The corrective action is overdue and MI-128 has happened since the audit.",
+  "goal": "Pull together the audit finding, incident history, engineering proposal and technical debt into a corrective action update with a clear funding ask.",
+  "task_steps": [
+   "Summarise NC-01 and the agreed corrective actions from the ISO audit report.",
+   "List the major incidents caused by certificate expiry and their service credits.",
+   "Summarise the automated certificate management proposal, its cost and why it was not funded.",
+   "Check the technical debt register and sprint review for the current status of the identity certificate fix (TD-012).",
+   "Draft a corrective action update for the auditor and a three-line funding ask for the executive team."
+  ],
+  "sample_prompts": [
+   "What did the 2026 ISO 27001 audit say about certificate management, and what corrective actions did we agree?",
+   "List every major incident caused by an expired certificate, with dates and service credits.",
+   "Summarise the automated certificate management proposal: cost, benefit and current status.",
+   "Draft an NC-01 corrective action update for the certification body, being honest about what is overdue."
+  ],
+  "success_criteria": [
+   "Lists {{fact:prd_cert_expiry_list}} with total credits of {{fact:prd_cert_expiry_credits}}.",
+   "States the proposal cost (£68,000 year one) and that it is unfunded.",
+   "Notes the certificate inventory action (due 30/09/2026) is overdue and TD-012 is blocked until after the change freeze.",
+   "The update does not claim actions are complete when they are not."
+  ],
+  "data_sources": [
+   "trs-iso-audit-report",
+   "prd-cert-mgmt-proposal",
+   "prd-tech-debt-register",
+   "prd-sprint-review-nov",
+   "major_incidents"
+  ],
+  "fact_ids": [
+   "prd_cert_expiry_list",
+   "prd_cert_expiry_credits",
+   "prd_cert_tooling_cost",
+   "trs_iso_ncs"
+  ],
+  "trainer_notes": "Pairs with the support scenario on PIR root causes (A01). Watch for Copilot rounding incident counts or inventing a completion date."
+ }
+]

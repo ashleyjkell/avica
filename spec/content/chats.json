@@ -1,0 +1,627 @@
+[
+ {
+  "id": "ch-harrowfield-bid",
+  "type": "chat",
+  "title": "Sales & Bids - Harrowfield tender",
+  "team": "Sales & Bids",
+  "channel": "Harrowfield tender",
+  "summary": "Bid team channel for the Harrowfield Ratewise tender (BID-2463): writing progress, the unsupported 99.95% availability claim, questions for Support and pricing approval.",
+  "sharepoint_copy": {
+   "site": "bids",
+   "library": "Communications Archive",
+   "folder": "Teams/Harrowfield tender"
+  },
+  "messages": [
+   {
+    "time": "2026-11-16T09:20",
+    "from": "P017",
+    "text": "Morning all. Clarification 14 is out on BuyCivic - the council will only credit service level claims in Q4 that we can evidence for the last 24 months. Samir, can you make sure whoever's on Q4 reads it before the pink review?"
+   },
+   {
+    "time": "2026-11-16T09:34",
+    "from": "P018",
+    "text": "On it. I've drafted Q4 myself. Current wording says we achieved 99.95% availability for Ratewise Cloud across all customers. Where did that number come from originally? It's been in the library for ages."
+   },
+   {
+    "time": "2026-11-16T09:41",
+    "from": "P019",
+    "text": "That's the contractual target in the SLA schedule, not what we actually achieved. Please don't use it as an achieved figure for Harrowfield of all customers - Graham will have our ticket history in front of him."
+   },
+   {
+    "time": "2026-11-16T09:43",
+    "from": "P017",
+    "text": "Agreed. Samir, swap it for real numbers. Nicola's team can give us the SLA performance for Harrowfield and for the whole Ratewise base."
+   },
+   {
+    "time": "2026-11-16T10:02",
+    "from": "P011",
+    "text": "Happy to help. For Harrowfield specifically, tickets met SLA {{fact:bid_harrowfield_sla_12m}} of the time over the last 12 months (company-wide {{fact:sla_met_12m}}), across {{fact:bid_harrowfield_tickets_12m}} tickets. But they've had {{fact:exe_harrowfield_escalations}} escalations - far more than any other customer - and the misses were on the things they care about most. I'd rather we said that honestly and explained the improvement plan."
+   },
+   {
+    "time": "2026-11-16T10:05",
+    "from": "P018",
+    "text": "Thanks Nicola. Can I quote the service improvement plan actions? And is there an availability figure we can evidence?"
+   },
+   {
+    "time": "2026-11-16T10:19",
+    "from": "P029",
+    "text": "Availability comes from StatusBeacon - I can export monthly uptime for Ratewise Cloud. The big dips were MI-119 in March (annual billing capacity) and MI-127 in October (overnight batch). Batch isn't strictly 'availability' but Harrowfield will count it."
+   },
+   {
+    "time": "2026-11-16T10:21",
+    "from": "P017",
+    "text": "Perfect, please send the export to Samir by Wednesday."
+   },
+   {
+    "time": "2026-11-18T14:12",
+    "from": "P029",
+    "text": "Export is in the bid folder (Ratewise Cloud uptime Nov 25 - Oct 26). Lowest month was March."
+   },
+   {
+    "time": "2026-11-18T14:30",
+    "from": "P018",
+    "text": "Got it, thanks Wayne. Rewriting Q4 tonight."
+   },
+   {
+    "time": "2026-11-20T11:05",
+    "from": "P003",
+    "text": "Where are we on price? Laura tells me Graham expects us to absorb the April CPI uplift as a goodwill gesture."
+   },
+   {
+    "time": "2026-11-20T11:16",
+    "from": "P015",
+    "text": "Pricing model is done at a 12% discount on list, which is above the CFO's approval limit. The approval form is with Anand. Without the discount we're probably third on price."
+   },
+   {
+    "time": "2026-11-20T11:18",
+    "from": "P003",
+    "text": "OK. I'll talk to Anand at exec on Monday."
+   },
+   {
+    "time": "2026-11-23T09:12",
+    "from": "P019",
+    "text": "Heads up - Graham emailed the service desk this morning about a rejected direct debit file. Marked urgent. Of all the weeks."
+   },
+   {
+    "time": "2026-11-23T09:15",
+    "from": "P011",
+    "text": "We've got it. Lucy and Wayne are on it now. I'll update this channel when it's fixed."
+   },
+   {
+    "time": "2026-11-23T12:48",
+    "from": "P011",
+    "text": "DD file issue fixed - a sort code validation table hadn't been updated after the bank's change. Rerun submitted. Customer updated."
+   },
+   {
+    "time": "2026-11-24T16:02",
+    "from": "P038",
+    "text": "Reminder that we must re-confirm our core supplier information on the central digital platform before submission. I'll do it this week. Also - any subcontractors need to be in the schedule (Quillgate for print)."
+   },
+   {
+    "time": "2026-11-26T17:45",
+    "from": "P018",
+    "text": "Q7 social value still has no owner. Sent a note to the bids mailbox but Kathryn, can you confirm?"
+   },
+   {
+    "time": "2026-11-26T18:03",
+    "from": "P017",
+    "text": "Sorry Samir - I'll take Q7. Will use the approved figures from the social value standard answer only."
+   },
+   {
+    "time": "2026-11-26T18:20",
+    "from": "P019",
+    "text": "Also FYI Harrowfield sent a formal notice about service failures under the contract today. Legal have it. That will definitely colour the evaluation."
+   },
+   {
+    "time": "2026-11-27T10:00",
+    "from": "P017",
+    "text": "Pink review done. Main themes: Q4 is now honest and evidenced (good), Q3 implementation is too generic, Q7 not written. Red review 04/12, upload rehearsal 09/12, deadline 11/12 at 12:00."
+   },
+   {
+    "time": "2026-11-27T10:04",
+    "from": "P018",
+    "text": "I'll circulate the red review pack by 02/12."
+   },
+   {
+    "time": "2026-11-27T10:15",
+    "from": "P003",
+    "text": "Thanks team. Whatever happens, the honesty in Q4 is the right call."
+   },
+   {
+    "time": "2026-11-30T08:55",
+    "from": "P019",
+    "text": "Paylane is down this morning (major incident). Not Harrowfield-affecting as far as I can see, but expect it to come up."
+   },
+   {
+    "time": "2026-11-30T09:02",
+    "from": "P017",
+    "text": "Noted. Let's keep focused - red review pack Wednesday please."
+   }
+  ]
+ },
+ {
+  "id": "ch-exec-leadership",
+  "type": "chat",
+  "title": "Executive team - General",
+  "team": "Executive Team",
+  "channel": "General",
+  "summary": "Executive team channel: November board preparation, Copilot adoption figures, Harrowfield pricing and the open certificate-management action.",
+  "sharepoint_copy": {
+   "site": "exec",
+   "library": "Communications Archive",
+   "folder": "Teams/General"
+  },
+  "messages": [
+   {
+    "time": "2026-11-16T08:10",
+    "from": "P007",
+    "text": "Board pack contributions due Wednesday 18/11, 17:00. Template is in Board Packs > 2026-11. Please keep sections to two pages."
+   },
+   {
+    "time": "2026-11-16T08:22",
+    "from": "P002",
+    "text": "Finance section will be late Thursday - October management accounts close was delayed by the Corvus upgrade."
+   },
+   {
+    "time": "2026-11-16T08:25",
+    "from": "P007",
+    "text": "Thursday noon at the latest please, Anand. Yvonne needs Friday to compile."
+   },
+   {
+    "time": "2026-11-17T12:40",
+    "from": "P024",
+    "text": "Copilot adoption update for the board: 640 licences, 71% of colleagues used Copilot at least once in the last 28 days, 44% used it on 3+ days a week. Essentials module completion is 63% with two weeks to go."
+   },
+   {
+    "time": "2026-11-17T12:52",
+    "from": "P005",
+    "text": "Managed Services completion is lowest (41%). They don't have the time - see the pulse survey. Can we give them protected 30 minutes on the floor?"
+   },
+   {
+    "time": "2026-11-17T13:05",
+    "from": "P012",
+    "text": "Yes, we'll do it in the Tuesday huddles."
+   },
+   {
+    "time": "2026-11-18T09:30",
+    "from": "P044",
+    "text": "Margaret here - for the board I'd like a clear answer on the certificate-management action from October. MI-128 looks like the same cause again."
+   },
+   {
+    "time": "2026-11-18T09:48",
+    "from": "P004",
+    "text": "Fair challenge. The action was agreed but we didn't fund it in Q1 - it fell between engineering and cloud ops. I'll bring a costed plan to the board and an owner."
+   },
+   {
+    "time": "2026-11-18T09:50",
+    "from": "P001",
+    "text": "Thanks Marcus. Please make sure the PIR for MI-128 is done before the board - it was due on 17/11."
+   },
+   {
+    "time": "2026-11-18T10:05",
+    "from": "P006",
+    "text": "Lucy's chasing it. Part of the problem is nobody owns the Frontdoor identity certificate. That's the actual finding."
+   },
+   {
+    "time": "2026-11-23T08:30",
+    "from": "P003",
+    "text": "Harrowfield pricing: we need a decision on the 12% discount by Wednesday to hit red review. Oliver's form is with Anand."
+   },
+   {
+    "time": "2026-11-23T08:45",
+    "from": "P002",
+    "text": "I'll approve 8% plus a service credit settlement, not 12%. 12% sets a precedent for every renewal next year. Let's discuss at exec."
+   },
+   {
+    "time": "2026-11-24T18:10",
+    "from": "P001",
+    "text": "Thank you all for today's board. Actions: Marcus - certificate plan and owner by 08/12; Fiona - Harrowfield submission 11/12; Anand - Q1 reforecast with and without Harrowfield; Claire - Managed Services workload plan."
+   },
+   {
+    "time": "2026-11-26T14:20",
+    "from": "P008",
+    "text": "FYI Harrowfield have served formal notice of service failures under the Ratewise contract. Draft response with me. Please don't reply to the council directly on this."
+   },
+   {
+    "time": "2026-11-30T07:58",
+    "from": "P006",
+    "text": "Paylane major incident in progress - payments page erroring since about 07:00. Lucy is running the bridge. Updates on StatusBeacon every 30 minutes."
+   }
+  ]
+ },
+ {
+  "id": "ch-mi128-bridge",
+  "type": "chat",
+  "title": "Customer Support - Major Incident MI-128",
+  "team": "Customer Support",
+  "channel": "Major Incident Bridge",
+  "summary": "Incident bridge channel for MI-128 on 03/11/2026: Frontdoor resident sign-in unavailable because the identity provider certificate expired. Covers detection, diagnosis, fix, customer comms and the overdue PIR.",
+  "sharepoint_copy": {
+   "site": "support",
+   "library": "Communications Archive",
+   "folder": "Teams/Major Incident Bridge"
+  },
+  "messages": [
+   {
+    "time": "2026-11-03T07:52",
+    "from": "P031",
+    "text": "Three calls in ten minutes from councils - residents can't sign in to Frontdoor. Error says 'Sign-in failed, please try again later'. Westmere, Northbridge and Brackenfold so far."
+   },
+   {
+    "time": "2026-11-03T07:58",
+    "from": "P029",
+    "text": "Dean is incident manager on shift and has raised a Sev 1 - MI-128. Bridge is this channel plus the Teams call. Tariq, keep logging calls against the MI."
+   },
+   {
+    "time": "2026-11-03T08:04",
+    "from": "P031",
+    "text": "Six more customers. Looks like every Frontdoor tenant on the shared identity service. Staff sign-in to Ratewise is fine."
+   },
+   {
+    "time": "2026-11-03T08:10",
+    "from": "P030",
+    "text": "Lucy joining. Dean, I'll take comms so you can stay on diagnosis. First StatusBeacon update going out now: 'We're investigating sign-in failures on Frontdoor resident accounts.'"
+   },
+   {
+    "time": "2026-11-03T08:15",
+    "from": "P022",
+    "text": "Engineering on the call. Identity service logs show token validation failures from 07:31. No deployments since Friday."
+   },
+   {
+    "time": "2026-11-03T08:27",
+    "from": "P022",
+    "text": "Signing certificate on the Frontdoor identity provider expired at 00:00 last night. Cached sessions kept working until they timed out around 07:30, which is why it looked fine overnight."
+   },
+   {
+    "time": "2026-11-03T08:29",
+    "from": "P030",
+    "text": "So, certificate expiry. Again. Who owns that certificate?"
+   },
+   {
+    "time": "2026-11-03T08:33",
+    "from": "P037",
+    "text": "It's not on the certificate inventory. It was created by the Frontdoor team in 2024 outside the normal process. No expiry alert configured."
+   },
+   {
+    "time": "2026-11-03T08:35",
+    "from": "P011",
+    "text": "Let's fix first, discuss later. Ravi, what's the ETA?"
+   },
+   {
+    "time": "2026-11-03T08:41",
+    "from": "P022",
+    "text": "New certificate needs generating in Key Vault and the IdP config updated. Change needs emergency CAB approval. 45-60 minutes if nothing else is broken."
+   },
+   {
+    "time": "2026-11-03T08:44",
+    "from": "P011",
+    "text": "Emergency change approved by me as CAB chair delegate. Go."
+   },
+   {
+    "time": "2026-11-03T09:00",
+    "from": "P030",
+    "text": "StatusBeacon update 2: cause identified (expired certificate), fix in progress, next update 09:30. 37 customers affected per Frontdoor tenant list."
+   },
+   {
+    "time": "2026-11-03T09:12",
+    "from": "P031",
+    "text": "Westmere asking if online council tax payments are affected - they're not, Paylane is separate. Told them residents can pay without signing in."
+   },
+   {
+    "time": "2026-11-03T09:14",
+    "from": "P030",
+    "text": "Good shout Tariq - adding that to the next update."
+   },
+   {
+    "time": "2026-11-03T09:31",
+    "from": "P030",
+    "text": "Update 3 published. Northbridge's CDO has asked for a call with Jonathan this afternoon."
+   },
+   {
+    "time": "2026-11-03T09:48",
+    "from": "P022",
+    "text": "New certificate deployed. Testing sign-in on our test tenant - working."
+   },
+   {
+    "time": "2026-11-03T10:05",
+    "from": "P022",
+    "text": "Two customers with their own SAML federation for staff need to reimport our metadata. Residents unaffected by that. Emailing their IT teams with instructions."
+   },
+   {
+    "time": "2026-11-03T10:22",
+    "from": "P031",
+    "text": "Calls dropping off. Westmere and Brackenfold confirm residents can sign in."
+   },
+   {
+    "time": "2026-11-03T10:30",
+    "from": "P030",
+    "text": "Service restored at 10:30. Total impact 2 hours 45 minutes from 07:45 first report. Final StatusBeacon update sent. Dean is closing the MI; PIR due 17/11."
+   },
+   {
+    "time": "2026-11-03T10:34",
+    "from": "P021",
+    "text": "From product - we'll add expiry monitoring for the IdP certificate today as a quick fix. Long term this needs the certificate-management tooling that was agreed in October."
+   },
+   {
+    "time": "2026-11-03T10:36",
+    "from": "P011",
+    "text": "Thanks everyone. Lucy, please make sure the PIR has an owner for every certificate we can't account for."
+   },
+   {
+    "time": "2026-11-03T14:05",
+    "from": "P030",
+    "text": "Service credit estimate for MI-128 is about £8,200 across the affected customers under the Frontdoor SLA schedule. Finance copied."
+   },
+   {
+    "time": "2026-11-10T09:15",
+    "from": "P030",
+    "text": "PIR prep: I need the engineering timeline and root cause by Thursday. Ravi, who on your team is writing it?"
+   },
+   {
+    "time": "2026-11-10T11:40",
+    "from": "P022",
+    "text": "Sorry Lucy, everyone's on the Paylane resilience work. I'll find someone this week."
+   },
+   {
+    "time": "2026-11-17T16:50",
+    "from": "P030",
+    "text": "PIR for MI-128 was due today and isn't written. Marking it Overdue in Helmsman. Northbridge have asked twice."
+   },
+   {
+    "time": "2026-11-18T08:20",
+    "from": "P037",
+    "text": "For the PIR: we found three more certificates that aren't on the inventory, two expiring in January. Adding them now."
+   },
+   {
+    "time": "2026-11-18T08:31",
+    "from": "P030",
+    "text": "That's exactly the finding - MI-112, MI-113, MI-114, MI-120 and now MI-128 were all certificate expiry. This is a problem record, not bad luck."
+   },
+   {
+    "time": "2026-11-23T09:35",
+    "from": "P030",
+    "text": "Northbridge (Priya Lal) emailed servicedesk@ asking for the PIR again. Booking the PIR review meeting for 08/12."
+   },
+   {
+    "time": "2026-11-23T09:41",
+    "from": "P022",
+    "text": "I'll have the engineering section to you by 04/12. Promise."
+   },
+   {
+    "time": "2026-11-23T09:44",
+    "from": "P011",
+    "text": "Thanks both. Let's not let this one slip again."
+   }
+  ]
+ },
+ {
+  "id": "ch-lindenshire-project",
+  "type": "chat",
+  "title": "Implementation - Lindenshire Kindred",
+  "team": "Implementation Services",
+  "channel": "Lindenshire Kindred",
+  "summary": "Project channel for the Lindenshire County Council Kindred implementation (PRJ-3003): UAT defects, case note migration, the replan and the customer's complaint.",
+  "sharepoint_copy": {
+   "site": "delivery",
+   "library": "Communications Archive",
+   "folder": "Teams/Lindenshire Kindred"
+  },
+  "messages": [
+   {
+    "time": "2026-11-02T09:05",
+    "from": "P026",
+    "text": "Morning. UAT cycle 2 results: 214 defects open, 31 of them severity 2. Most are care finance (charging rules) and case note migration mapping. Christian's running the defect triage at 11."
+   },
+   {
+    "time": "2026-11-02T09:20",
+    "from": "P027",
+    "text": "Case note migration: trial load 4 brought across 1.86m notes but 4.2% failed validation, mostly attachments over the size limit and notes linked to closed cases with no worker. Need a decision from the council on what to do with those."
+   },
+   {
+    "time": "2026-11-02T09:24",
+    "from": "P045",
+    "text": "Product view on care finance: the charging rules Lindenshire need for deferred payments aren't in the standard release. We can configure most of it, but two rules need development - that's a change request, not a defect."
+   },
+   {
+    "time": "2026-11-02T09:31",
+    "from": "P026",
+    "text": "Agreed. Christian will raise the CR. Gareth - this is the third scope item that's really a CR."
+   },
+   {
+    "time": "2026-11-03T16:00",
+    "from": "P010",
+    "text": "I've looked at the numbers. {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3003'}} days used of a {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3003'}}-day budget at {{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3003'}}% complete. We're not going to make March. I want a realistic replan, not another optimistic one."
+   },
+   {
+    "time": "2026-11-06T12:15",
+    "from": "P026",
+    "text": "Replan draft is in the project folder. Realistic go-live is mid-May 2027: UAT cycle 3 in January, migration dress rehearsal in March, cutover avoiding year-end."
+   },
+   {
+    "time": "2026-11-06T12:40",
+    "from": "P006",
+    "text": "May is a hard message. The council's go-live was meant to be October 2026. They will escalate."
+   },
+   {
+    "time": "2026-11-06T12:44",
+    "from": "P010",
+    "text": "Better one hard message than a third slip. Steerco on 19/11 - we take the replan and the commercial position."
+   },
+   {
+    "time": "2026-11-12T10:10",
+    "from": "P027",
+    "text": "Council agreed in principle to archive notes on closed cases older than 7 years rather than migrate them. That removes most of the failures. Need it in writing."
+   },
+   {
+    "time": "2026-11-12T10:14",
+    "from": "P026",
+    "text": "Will get it into the steerco minutes."
+   },
+   {
+    "time": "2026-11-19T15:30",
+    "from": "P010",
+    "text": "Steerco done. Council accepted the 13/05/2027 forecast reluctantly. They want weekly progress reports and a named exec sponsor from us - Jonathan."
+   },
+   {
+    "time": "2026-11-19T15:35",
+    "from": "P006",
+    "text": "Fine by me. I'll call Martin Selby next week."
+   },
+   {
+    "time": "2026-11-19T15:41",
+    "from": "P026",
+    "text": "Updated forecast in Projectory: {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'}}. RAG stays Red."
+   },
+   {
+    "time": "2026-11-23T11:35",
+    "from": "P006",
+    "text": "Martin has emailed the service desk asking for 'a straight answer' on the go-live date. The desk routed it to Gareth. I'll reply personally today."
+   },
+   {
+    "time": "2026-11-23T11:52",
+    "from": "P010",
+    "text": "Please make sure the reply matches the steerco minutes exactly - 13/05/2027, conditions on UAT exit and the archive decision."
+   },
+   {
+    "time": "2026-11-24T09:00",
+    "from": "P045",
+    "text": "Development estimate for the two deferred payment rules: 18 days. Release 7.7 in February if approved."
+   },
+   {
+    "time": "2026-11-24T09:08",
+    "from": "P026",
+    "text": "That fits the plan if the CR is signed by 11/12."
+   },
+   {
+    "time": "2026-11-25T14:20",
+    "from": "P027",
+    "text": "Martin's out of office reply came back on our project update - he's out until Thursday."
+   },
+   {
+    "time": "2026-11-27T16:45",
+    "from": "P026",
+    "text": "November status report submitted: Red, 67%, forecast 13/05/2027. Key risk unchanged: case note migration volume and care finance configuration."
+   },
+   {
+    "time": "2026-11-27T16:50",
+    "from": "P010",
+    "text": "Thanks Amara. Let's get UAT cycle 3 entry criteria agreed with the council before Christmas."
+   }
+  ]
+ },
+ {
+  "id": "ch-leeds-processing",
+  "type": "chat",
+  "title": "Managed Services - Leeds processing floor",
+  "team": "Managed Services",
+  "channel": "Leeds floor",
+  "summary": "Leeds processing floor channel: the Westmere backlog, Saturday overtime, Kestrel Vale QC failures, vacancies - and one message that should never have been posted.",
+  "sharepoint_copy": {
+   "site": "managed",
+   "library": "Communications Archive",
+   "folder": "Teams/Leeds floor"
+  },
+  "messages": [
+   {
+    "time": "2026-11-02T08:05",
+    "from": "P034",
+    "text": "Morning team. Westmere new claims queue is the longest it's been all year. Average days to process for October came out at {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE month='2026-10' AND customer_name='Westmere Borough Council'}} against a target of 14 for new claims... we're in breach for the third month."
+   },
+   {
+    "time": "2026-11-02T08:14",
+    "from": "P033",
+    "text": "Thanks Kerry. Saturday overtime continues this week - 14 volunteers so far. Calderbrook can lend us two assessors from Wednesday now their backlog's clear."
+   },
+   {
+    "time": "2026-11-02T08:20",
+    "from": "P034",
+    "text": "Brilliant. I'll pair them with the Westmere team."
+   },
+   {
+    "time": "2026-11-04T10:42",
+    "from": "P035",
+    "text": "QC update: Kestrel Vale fail rate in October was {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE month='2026-10' AND customer_name='Kestrel Vale District Council'}}%, after {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE month='2026-09' AND customer_name='Kestrel Vale District Council'}}% in September. Target is under 5%. Main themes: income calculations for self-employed claimants and missing evidence on file."
+   },
+   {
+    "time": "2026-11-04T10:50",
+    "from": "P033",
+    "text": "That's not good enough. Imran, can you run a refresher on self-employed income for the Kestrel team this week?"
+   },
+   {
+    "time": "2026-11-04T10:52",
+    "from": "P035",
+    "text": "Booked for Thursday 2pm."
+   },
+   {
+    "time": "2026-11-09T13:17",
+    "from": "P034",
+    "text": "Can someone check this one for me? Claimant Mrs Joanne Okafor, NI QQ 12 34 56 C, 14 Larch Close - her HB claim shows two different rent amounts and I don't know which evidence to use."
+   },
+   {
+    "time": "2026-11-09T13:21",
+    "from": "P035",
+    "text": "Kerry - please delete that message now. No claimant names, NI numbers or addresses in Teams, ever. Use the work item reference only and I'll pick it up in the case system."
+   },
+   {
+    "time": "2026-11-09T13:23",
+    "from": "P034",
+    "text": "Sorry! Deleting. It's WI-602939."
+   },
+   {
+    "time": "2026-11-09T13:30",
+    "from": "P035",
+    "text": "Thanks. I'll log it as a near miss so we can show the DPO we caught it. Reminder for everyone: work item refs only."
+   },
+   {
+    "time": "2026-11-12T09:10",
+    "from": "P012",
+    "text": "Recruitment update from Hollie: 9 processing vacancies advertised, 41 applications so far, first interviews 24/11. Start dates realistically January after training."
+   },
+   {
+    "time": "2026-11-12T09:15",
+    "from": "P034",
+    "text": "Can we ask for experienced assessors? New starters take 12 weeks before they're signing off claims on their own."
+   },
+   {
+    "time": "2026-11-12T09:18",
+    "from": "P012",
+    "text": "Yes - we're paying a premium for experience this time."
+   },
+   {
+    "time": "2026-11-18T16:40",
+    "from": "P033",
+    "text": "Westmere have asked for an explanation of processing times before the service review on 25/11. I'll prepare the pack from the monthly figures. Kerry, can you give me the backlog by work type?"
+   },
+   {
+    "time": "2026-11-18T16:58",
+    "from": "P034",
+    "text": "Done - in the service review folder. New CTR claims are the biggest pile."
+   },
+   {
+    "time": "2026-11-20T15:00",
+    "from": "P012",
+    "text": "Thank you all for another hard week. Listening sessions with me and Andrea on 2 and 3 December - please come and tell us straight."
+   },
+   {
+    "time": "2026-11-25T17:30",
+    "from": "P033",
+    "text": "Westmere service review was tough but fair. They want a recovery plan in writing by 04/12 and weekly figures until we're back within target."
+   },
+   {
+    "time": "2026-11-26T08:02",
+    "from": "P034",
+    "text": "Westmere open items (in progress or awaiting evidence) down to {{sql:SELECT COUNT(*) FROM mbs_work_items WHERE customer_name='Westmere Borough Council' AND status!='Completed'}} this morning. Moving in the right direction."
+   },
+   {
+    "time": "2026-11-27T12:10",
+    "from": "P035",
+    "text": "Kestrel QC for November so far is better after the refresher. Keep going."
+   },
+   {
+    "time": "2026-11-30T08:15",
+    "from": "P034",
+    "text": "Paylane outage this morning won't affect our processing, but expect residents calling Westmere about payments - don't take payments over the phone on their behalf."
+   }
+  ]
+ }
+]

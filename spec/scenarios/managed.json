@@ -1,0 +1,83 @@
+[
+ {
+  "id": "I04",
+  "title": "Explain Westmere's processing times",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and Outlook",
+  "persona": "P033",
+  "context": "Westmere's Head of Revenues & Benefits says processing times have 'doubled'. Andrea needs the facts and a clear explanation.",
+  "goal": "Chart days to process and within-target rate for June to November and draft an honest explanation for the customer.",
+  "task_steps": [
+   "Open monthly_processing (or the operations pack) and filter to Westmere.",
+   "Chart average days for new claims and % within target by month.",
+   "Check whether 'doubled' is accurate.",
+   "Use the backlog recovery plan and workforce plan to explain causes and actions.",
+   "Draft a reply to Diane Holroyd."
+  ],
+  "sample_prompts": [
+   "Chart Westmere's average days to process new claims and % within target from June to November 2026.",
+   "Is it true that processing times have doubled?",
+   "Draft a reply to Diane explaining the figures, the causes and what we are doing, in plain English."
+  ],
+  "success_criteria": [
+   "Days rose from 10.8 (June/July) to 15.1 (Sept) and 15.5 (Oct), easing to 13.3 (Nov).",
+   "Within target fell from about 80% to about 41%.",
+   "States it has not doubled.",
+   "Reply acknowledges the problem and lists recovery actions without over-promising."
+  ],
+  "data_sources": [
+   "monthly_processing",
+   "mgd-perf-report-westmere-oct",
+   "mgd-backlog-recovery-westmere",
+   "mgd-workforce-plan",
+   "em-westmere-processing",
+   "mtg-westmere-ssr"
+  ],
+  "fact_ids": [
+   "mgd_wm_trend",
+   "mgd_wm_days_oct",
+   "mgd_wm_target_oct",
+   "mgd_wm_received_sep"
+  ],
+  "trainer_notes": "November is month to date. Learners who say 'improving' should qualify it."
+ },
+ {
+  "id": "I11",
+  "title": "Draft the Kestrel Vale November performance report",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P035",
+  "context": "Imran must send Kestrel Vale's November report, including the QC themes table the council asked for.",
+  "goal": "Draft the November report from the data and the QC themes workbook, using October's report as the model.",
+  "task_steps": [
+   "Open the October Kestrel Vale report as a model.",
+   "Pull November figures from monthly_processing (note: month to date).",
+   "Use the QC themes workbook for the themes table.",
+   "Draft the report and check every figure against the data.",
+   "Note the council's requirement: themes table until the fail rate is under 5% for three months."
+  ],
+  "sample_prompts": [
+   "Using the October Kestrel Vale report as a template, draft the November report with the latest figures.",
+   "Summarise the QC failures by theme from the Kestrel QC themes workbook.",
+   "Is the November fail rate under the 5% target?"
+  ],
+  "success_criteria": [
+   "November figures correct (10.5 days, 83.1% within target, QC fail 6.3%).",
+   "Themes: income calculation errors and missing evidence.",
+   "States the target is still not met (6.3% vs under 5%) and the 15% sample continues."
+  ],
+  "data_sources": [
+   "mgd-perf-report-kestrel-oct",
+   "mgd-qc-themes-kestrel",
+   "monthly_processing",
+   "mbs_work_items",
+   "em-kestrel-qc"
+  ],
+  "fact_ids": [
+   "mgd_kv_qc_sep",
+   "mgd_kv_qc_oct",
+   "mgd_kv_fails"
+  ],
+  "trainer_notes": "Check that learners use work item references only, not claimant details."
+ }
+]

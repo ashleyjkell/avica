@@ -1,0 +1,1687 @@
+[
+ {
+  "id": "mgd-service-review-westmere-q3",
+  "type": "pptx",
+  "title": "Westmere quarterly service review - Q3 2026",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "folder": "Westmere Borough Council",
+  "category": "Presentation",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-10-12",
+  "modified": "2026-10-15",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Q3 2026 service review for Westmere's managed revenues and benefits service: volumes, days to process new claims and within-target share (June-September), causes of the September dip and Q4 actions.",
+  "tags": [
+   "Westmere",
+   "service review",
+   "processing times",
+   "Q3 2026"
+  ],
+  "doc_type_label": "Service Review",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Managed revenues and benefits service",
+    "subtitle": "Westmere Borough Council - quarterly service review, Q3 2026 (July to September)",
+    "meta": "Leeds processing centre - 15/10/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Q3 headlines",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT SUM(received) FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month BETWEEN '2026-07' AND '2026-09'|int}}",
+      "label": "Items received",
+      "note": "July to September"
+     },
+     {
+      "value": "{{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'}}",
+      "label": "Avg days, new claims (Sept)",
+      "note": "July: {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}}"
+     },
+     {
+      "value": "{{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'|pct}}",
+      "label": "Within target (Sept)",
+      "note": "July: {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}}"
+     },
+     {
+      "value": "{{sql:SELECT SUM(qc_checked) FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month BETWEEN '2026-07' AND '2026-09'|int}}",
+      "label": "Items quality checked"
+     }
+    ],
+    "notes": "Be upfront: September was a bad month. Do not present August's dip as a one-off; it was the start of the trend."
+   },
+   {
+    "layout": "chart",
+    "title": "Average days to process new claims",
+    "chart": {
+     "type": "line",
+     "title": "Avg days, new claims",
+     "sql": "SELECT month AS Month, avg_days_new_claims AS 'Avg days' FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month <= '2026-09' ORDER BY month"
+    }
+   },
+   {
+    "layout": "chart",
+    "title": "Share of work completed within target",
+    "chart": {
+     "type": "column",
+     "title": "Within target %",
+     "sql": "SELECT month AS Month, pct_within_target AS 'Within target %' FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month <= '2026-09' ORDER BY month"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Volumes and quality by month",
+    "table": {
+     "sql": "SELECT CASE substr(month,6,2) WHEN '06' THEN 'June' WHEN '07' THEN 'July' WHEN '08' THEN 'August' WHEN '09' THEN 'September' WHEN '10' THEN 'October' WHEN '11' THEN 'November (to 29/11)' END AS Month, received AS Received, completed AS Completed, avg_days_new_claims AS 'Avg days (new claims)', pct_within_target || '%' AS 'Within target', qc_checked AS 'QC checked', qc_fail_pct || '%' AS 'QC fail rate' FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month <= '2026-09' ORDER BY month"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "What happened in September",
+    "bullets": [
+     "Volumes up sharply as Universal Credit migration letters produced new CTR claims",
+     "Three processor vacancies unfilled since July; two long-term absences",
+     "Evidence chasing added days: claims waiting for payslips and tenancy agreements",
+     "Quality held: QC fail rate stayed within the normal range"
+    ],
+    "notes": "Andrea to own the explanation. Diane will ask why we didn't flag it in August."
+   },
+   {
+    "layout": "bullets",
+    "title": "Actions for Q4",
+    "bullets": [
+     "Saturday overtime from October",
+     "Recruit to all vacancies (Leeds campaign live)",
+     "Weekly evidence-chasing sweep",
+     "Report monthly against the SLA schedule, including service credits due"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mgd-perf-report-westmere-oct",
+  "type": "docx",
+  "title": "Westmere monthly performance report - October 2026",
+  "site": "managed",
+  "library": "Performance Reports",
+  "folder": "Westmere Borough Council",
+  "category": "Report",
+  "author": "P033",
+  "owner": "P033",
+  "approved_by": "P012",
+  "created": "2026-11-05",
+  "modified": "2026-11-09",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "October 2026 performance report for Westmere's managed service: new claims taking {{fact:mgd_wm_days_oct}} days on average, {{fact:mgd_wm_target_oct}} within target, trend since June, work-type breakdown, recovery actions and service credits.",
+  "tags": [
+   "Westmere",
+   "performance report",
+   "October 2026",
+   "service credits"
+  ],
+  "doc_type_label": "Performance Report",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Client",
+      "Westmere Borough Council"
+     ],
+     [
+      "Service",
+      "Managed revenues and benefits processing (contract CON-20004)"
+     ],
+     [
+      "Period",
+      "October 2026"
+     ],
+     [
+      "Prepared by",
+      "Andrea Clarke, Operations Director"
+     ],
+     [
+      "Issued",
+      "09/11/2026"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "October performance remained well below the contract targets. The average time to process new claims was {{fact:mgd_wm_days_oct}} days, against {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} days in July, and {{fact:mgd_wm_target_oct}} of work was completed within its target time. We received {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|int}} items and completed {{sql:SELECT completed FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|int}}. Quality remained acceptable: {{sql:SELECT qc_checked FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} items were checked with a fail rate of {{sql:SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'|pct}}."
+   },
+   {
+    "callout": "We are sorry. This is not the service Westmere contracted for, and residents waiting for Council Tax Reduction and Housing Benefit decisions are the ones affected. Section 4 sets out what we are doing.",
+    "title": "Our assessment"
+   },
+   {
+    "h1": "2. Six-month trend"
+   },
+   {
+    "table": {
+     "sql": "SELECT CASE substr(month,6,2) WHEN '06' THEN 'June' WHEN '07' THEN 'July' WHEN '08' THEN 'August' WHEN '09' THEN 'September' WHEN '10' THEN 'October' WHEN '11' THEN 'November (to 29/11)' END AS Month, received AS Received, completed AS Completed, avg_days_new_claims AS 'Avg days (new claims)', pct_within_target || '%' AS 'Within target', qc_checked AS 'QC checked', qc_fail_pct || '%' AS 'QC fail rate' FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month <= '2026-10' ORDER BY month",
+     "caption": "Table 1 - Westmere monthly performance, June to October 2026"
+    }
+   },
+   {
+    "h1": "3. October by work type"
+   },
+   {
+    "table": {
+     "sql": "SELECT work_type AS 'Work type', target_days AS 'Target (days)', COUNT(*) AS Completed, ROUND(AVG(days_to_process),1) AS 'Avg days', ROUND(100.0*AVG(within_target),1) || '%' AS 'Within target' FROM mbs_work_items WHERE customer_id='CUS1001' AND status='Completed' AND substr(received_date,1,7)='2026-10' GROUP BY work_type ORDER BY 3 DESC",
+     "caption": "Table 2 - Items received in October, by work type"
+    }
+   },
+   {
+    "p": "New Council Tax Reduction claims are the largest queue and the furthest from target. Many arrive through the DWP Universal Credit data share, and volumes have stayed high since the UC migration letters went out in the summer."
+   },
+   {
+    "h1": "4. Recovery actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Saturday overtime (14 volunteers a week)",
+      "owner": "P034",
+      "due": "2026-10-03",
+      "status": "In place"
+     },
+     {
+      "action": "Calderbrook processors lent to the Westmere queue",
+      "owner": "P033",
+      "due": "2026-11-11",
+      "status": "Planned"
+     },
+     {
+      "action": "Recruit to 9 FTE processor vacancies; experienced assessors preferred",
+      "owner": "P012",
+      "due": "2027-01-11",
+      "status": "In progress"
+     },
+     {
+      "action": "Weekly evidence-chasing sweep of items awaiting evidence",
+      "owner": "P034",
+      "due": "2026-10-12",
+      "status": "In place"
+     },
+     {
+      "action": "Daily queue review by work type",
+      "owner": "P034",
+      "due": "2026-10-05",
+      "status": "In place"
+     }
+    ]
+   },
+   {
+    "h1": "5. Service credits"
+   },
+   {
+    "p": "Under the SLA schedule, a service credit of 4% of the monthly charge applies for each KPI missed. The new claims KPI and the within-target KPI were both missed in September and October. Credits will be calculated and applied to the December invoice without Westmere needing to claim."
+   },
+   {
+    "h1": "6. Next report"
+   },
+   {
+    "p": "The November report will be issued by 09/12/2026. Westmere has also asked for weekly figures until performance is back within target."
+   }
+  ]
+ },
+ {
+  "id": "mgd-perf-report-kestrel-oct",
+  "type": "docx",
+  "title": "Kestrel Vale monthly performance report - October 2026",
+  "site": "managed",
+  "library": "Performance Reports",
+  "folder": "Kestrel Vale District Council",
+  "category": "Report",
+  "author": "P035",
+  "owner": "P035",
+  "approved_by": "P033",
+  "created": "2026-11-04",
+  "modified": "2026-11-06",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "October 2026 performance report for Kestrel Vale's managed service: processing times near target but QC fail rate of {{fact:mgd_kv_qc_sep}} in September and {{fact:mgd_kv_qc_oct}} in October; themes are income calculation errors and missing evidence.",
+  "tags": [
+   "Kestrel Vale",
+   "performance report",
+   "quality",
+   "QC"
+  ],
+  "doc_type_label": "Performance Report",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Client",
+      "Kestrel Vale District Council"
+     ],
+     [
+      "Service",
+      "Managed revenues and benefits processing (contract {{sql:SELECT contract_id FROM contracts WHERE customer_id='CUS1005' AND product_code='MRB'}})"
+     ],
+     [
+      "Period",
+      "October 2026 (with September quality review)"
+     ],
+     [
+      "Prepared by",
+      "Imran Sheikh, Quality & Compliance Manager"
+     ],
+     [
+      "Issued",
+      "06/11/2026"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Processing times at Kestrel Vale stayed close to target in October: {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-10'}} days on average for new claims, with {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-10'|pct}} of work within target. **Quality is the problem.** The quality check fail rate was {{fact:mgd_kv_qc_sep}} in September and {{fact:mgd_kv_qc_oct}} in October, against our target of under 5%. In September the highest rate for any other client was {{fact:mgd_qc_other_max_sep}}."
+   },
+   {
+    "h1": "2. Trend"
+   },
+   {
+    "table": {
+     "sql": "SELECT CASE substr(month,6,2) WHEN '06' THEN 'June' WHEN '07' THEN 'July' WHEN '08' THEN 'August' WHEN '09' THEN 'September' WHEN '10' THEN 'October' WHEN '11' THEN 'November (to 29/11)' END AS Month, received AS Received, completed AS Completed, avg_days_new_claims AS 'Avg days (new claims)', pct_within_target || '%' AS 'Within target', qc_checked AS 'QC checked', qc_fail_pct || '%' AS 'QC fail rate' FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month <= '2026-10' ORDER BY month",
+     "caption": "Table 1 - Kestrel Vale monthly performance, June to October 2026"
+    }
+   },
+   {
+    "h1": "3. Quality failures"
+   },
+   {
+    "p": "Every failed item is reviewed by the Quality & Compliance Manager and the processor's team leader. The failures fall into two themes:"
+   },
+   {
+    "numbered": [
+     "**Income calculation errors** (most failures). Self-employed and variable earnings were averaged over the wrong period, and in two cases child benefit was counted as income. Two of the September failures led to overpayments the council will need to recover, one from a vulnerable resident.",
+     "**Missing evidence.** Claims were assessed before the evidence had been indexed in the council's document system, so the award was based on incomplete information."
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT item_id AS 'Work item', strftime('%d/%m/%Y', received_date) AS Received, work_type AS 'Work type', channel AS Channel, qc_result AS 'QC result' FROM mbs_work_items WHERE customer_id='CUS1005' AND qc_result LIKE 'Fail%' AND received_date BETWEEN '2026-09-01' AND '2026-10-31' ORDER BY received_date",
+     "caption": "Table 2 - Failed quality checks, September and October 2026 (work item references only)"
+    }
+   },
+   {
+    "h1": "4. What we have done"
+   },
+   {
+    "bullets": [
+     "Refresher training on self-employed and variable earnings for all processors on the Kestrel Vale team (completed 22/10/2026 and repeated 12/11/2026).",
+     "Child benefit disregard added to the assessment checklist in QueueWise.",
+     "Claims cannot be moved to 'assess' until evidence is marked as indexed.",
+     "QC sample for Kestrel Vale raised from 10% to 15% until the fail rate is under 5% for three consecutive months.",
+     "Overpayment recalculations for the two affected claims sent to the council's benefits manager."
+    ]
+   },
+   {
+    "h1": "5. Next steps"
+   },
+   {
+    "p": "The themes table will be included in every monthly report until the fail rate has been under 5% for three months in a row. Early November results are better."
+   }
+  ]
+ },
+ {
+  "id": "mgd-qa-framework",
+  "type": "docx",
+  "title": "Managed Services Quality Assurance Framework",
+  "site": "managed",
+  "library": "Quality Assurance",
+  "category": "Policy",
+  "author": "P035",
+  "owner": "P035",
+  "approved_by": "P012",
+  "created": "2023-01-16",
+  "modified": "2026-06-29",
+  "version": "2.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Quality assurance framework for managed services: 10% random QC sample, fail categories, target fail rate under 5%, escalation rules and current results by client.",
+  "tags": [
+   "quality assurance",
+   "QC",
+   "managed services",
+   "fail rate"
+  ],
+  "review_date": "2027-06-30",
+  "doc_type_label": "Framework",
+  "blocks": [
+   {
+    "h1": "1. Why we check"
+   },
+   {
+    "p": "Every decision our processors make affects a resident's council tax bill or benefit award. A wrong decision can mean an overpayment the council must recover, often from someone who cannot afford it, or an underpayment that leaves a household short. Councils also face Housing Benefit subsidy audit: errors cost them subsidy. Quality checking is how we find errors before residents or auditors do."
+   },
+   {
+    "h1": "2. The sample"
+   },
+   {
+    "bullets": [
+     "A random **10% sample** of completed work items per client per month, selected by QueueWise.",
+     "100% checking for processors in their first 12 weeks, and for any processor with two failures in a month.",
+     "Targeted checks on high-risk work: backdated awards, overpayments over £1,000, self-employed income.",
+     "The sample may be raised for a client (for example to 15%) while a recovery plan is in place."
+    ]
+   },
+   {
+    "h1": "3. Fail categories"
+   },
+   {
+    "table": {
+     "columns": [
+      "Result",
+      "Meaning",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Pass",
+       "Correct decision, correct evidence, correct notification",
+       "-"
+      ],
+      [
+       "Fail - financial error",
+       "The decision has the wrong amount or effective date",
+       "Income averaged over the wrong period; child benefit counted as income; wrong rent figure; wrong discount applied"
+      ],
+      [
+       "Fail - procedural",
+       "The amount is right but the process was not followed",
+       "Evidence not verified or not indexed; notification letter not sent; wrong reason code"
+      ]
+     ],
+     "caption": "Table 1 - Quality check results"
+    }
+   },
+   {
+    "h1": "4. Targets and escalation"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Target",
+      "Escalation if missed"
+     ],
+     "rows": [
+      [
+       "Fail rate per client per month",
+       "Under 5%",
+       "Quality & Compliance Manager reviews every failure and reports themes to the client"
+      ],
+      [
+       "Fail rate over 10% in a month",
+       "-",
+       "Operations Director informed; client told in writing within 5 working days with an action plan"
+      ],
+      [
+       "Financial error causing an overpayment",
+       "None",
+       "Recalculation sent to the client within 10 working days; root cause recorded"
+      ],
+      [
+       "Processor with 2+ failures in a month",
+       "-",
+       "100% checking and coaching until 20 consecutive passes"
+      ]
+     ],
+     "caption": "Table 2 - Targets"
+    }
+   },
+   {
+    "h1": "5. Current position"
+   },
+   {
+    "table": {
+     "sql": "SELECT customer_name AS Client, SUM(qc_checked) AS 'Checked (Jun-Nov)', ROUND(SUM(qc_checked*qc_fail_pct)/SUM(qc_checked),1) || '%' AS 'Fail rate (weighted)', MAX(qc_fail_pct) || '%' AS 'Worst month' FROM monthly_processing GROUP BY customer_name ORDER BY 3 DESC",
+     "caption": "Table 3 - Quality checks by client, June to November 2026"
+    }
+   },
+   {
+    "h1": "6. Data protection"
+   },
+   {
+    "p": "Quality checkers work in the council's systems under the same access rules as processors. Notes on failures use the work item reference only: never a claimant's name, address or NI number in email, Teams or spreadsheets."
+   }
+  ]
+ },
+ {
+  "id": "mgd-qc-themes-kestrel",
+  "type": "xlsx",
+  "title": "Kestrel Vale QC fail themes",
+  "site": "managed",
+  "library": "Quality Assurance",
+  "folder": "Kestrel Vale District Council",
+  "category": "Analysis",
+  "author": "P035",
+  "owner": "P035",
+  "modified_by": "P035",
+  "created": "2026-10-02",
+  "modified": "2026-11-12",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Kestrel Vale QC failures June-November 2026 by work item, with themes (income calculation errors and missing evidence), monthly fail rate and actions.",
+  "tags": [
+   "Kestrel Vale",
+   "QC",
+   "quality",
+   "themes"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Every failed quality check for Kestrel Vale District Council, June to November 2026, with the theme assigned at review.",
+     "Work item references only. Look up claimant details in the council's system if you need them.",
+     "Themes: Income calculation error, Discount or relief calculation error, Missing or unverified evidence, Notification or process error."
+    ]
+   },
+   {
+    "name": "Failures",
+    "sql": "SELECT item_id AS 'Work item', received_date AS Received, work_type AS 'Work type', channel AS Channel, qc_result AS 'QC result', CASE WHEN qc_result='Fail - financial error' AND work_type IN ('New Council Tax Reduction claim','New Housing Benefit claim') THEN 'Income calculation error' WHEN qc_result='Fail - financial error' THEN 'Discount or relief calculation error' WHEN channel IN ('Paper form','Online form (Frontdoor)') THEN 'Missing or unverified evidence' ELSE 'Notification or process error' END AS Theme, days_to_process AS 'Days to process', weekly_award_gbp AS 'Weekly award' FROM mbs_work_items WHERE customer_id='CUS1005' AND qc_result LIKE 'Fail%' ORDER BY received_date"
+   },
+   {
+    "name": "Themes",
+    "sql": "SELECT CASE WHEN qc_result='Fail - financial error' AND work_type IN ('New Council Tax Reduction claim','New Housing Benefit claim') THEN 'Income calculation error' WHEN qc_result='Fail - financial error' THEN 'Discount or relief calculation error' WHEN channel IN ('Paper form','Online form (Frontdoor)') THEN 'Missing or unverified evidence' ELSE 'Notification or process error' END AS Theme, COUNT(*) AS Failures FROM mbs_work_items WHERE customer_id='CUS1005' AND qc_result LIKE 'Fail%' GROUP BY 1 ORDER BY 2 DESC",
+    "chart": {
+     "type": "bar",
+     "cat_col": "Theme",
+     "val_cols": [
+      "Failures"
+     ],
+     "title": "Kestrel Vale QC failures by theme"
+    }
+   },
+   {
+    "name": "Monthly",
+    "sql": "SELECT month AS Month, qc_checked AS Checked, qc_fail_pct AS 'Fail rate %' FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' ORDER BY month",
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Fail rate %"
+     ],
+     "title": "Kestrel Vale QC fail rate"
+    }
+   },
+   {
+    "name": "Actions",
+    "columns": [
+     "Action",
+     "Owner",
+     "Due",
+     "Status"
+    ],
+    "rows": [
+     [
+      "Refresher: self-employed and variable earnings",
+      "Imran Sheikh",
+      "2026-10-22",
+      "Done"
+     ],
+     [
+      "Repeat refresher for new team members",
+      "Imran Sheikh",
+      "2026-11-12",
+      "Done"
+     ],
+     [
+      "Child benefit disregard added to QueueWise checklist",
+      "Kerry Dawson",
+      "2026-10-16",
+      "Done"
+     ],
+     [
+      "Block 'assess' until evidence indexed",
+      "Andrea Clarke",
+      "2026-10-30",
+      "Done"
+     ],
+     [
+      "QC sample 15% until under 5% for 3 months",
+      "Imran Sheikh",
+      "2027-01-31",
+      "In place"
+     ],
+     [
+      "Overpayment recalculations to council",
+      "Imran Sheikh",
+      "2026-11-13",
+      "Done"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mgd-procedure-new-claim",
+  "type": "docx",
+  "title": "Procedure: assessing a new Housing Benefit or Council Tax Reduction claim",
+  "site": "managed",
+  "library": "Processing Procedures",
+  "category": "Procedure",
+  "author": "P034",
+  "owner": "P034",
+  "approved_by": "P033",
+  "created": "2022-04-11",
+  "modified": "2026-10-30",
+  "version": "4.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Step-by-step procedure for assessing new Housing Benefit and Council Tax Reduction claims in the client's system: targets, evidence, income calculation, Ratewise Assist and data handling.",
+  "tags": [
+   "procedure",
+   "Housing Benefit",
+   "Council Tax Reduction",
+   "new claim"
+  ],
+  "blocks": [
+   {
+    "callout": "Work in the client council's own revenues and benefits system using your council-issued account. Follow the council's local CTR scheme rules; this procedure covers the common steps.",
+    "title": "Before you start"
+   },
+   {
+    "h1": "1. Targets"
+   },
+   {
+    "table": {
+     "columns": [
+      "Work type",
+      "Target (calendar days from receipt)"
+     ],
+     "rows": [
+      [
+       "New Housing Benefit claim",
+       "14"
+      ],
+      [
+       "New Council Tax Reduction claim",
+       "14"
+      ],
+      [
+       "Discretionary Housing Payment application",
+       "10"
+      ],
+      [
+       "Council tax discount or exemption",
+       "10"
+      ],
+      [
+       "Business rates relief application",
+       "20"
+      ]
+     ],
+     "caption": "Table 1 - Processing targets"
+    }
+   },
+   {
+    "p": "The clock starts when the claim is received, not when it reaches your queue. Days spent waiting for evidence that the claimant has been asked for are recorded but still count towards the client's DWP speed-of-processing measure."
+   },
+   {
+    "h1": "2. Steps"
+   },
+   {
+    "numbered": [
+     "Pick the oldest item in your QueueWise queue unless your team leader has prioritised another.",
+     "Check for an existing claim or account for the household. Never create a duplicate.",
+     "Check identity and NI number verification is recorded.",
+     "Check evidence: income (all sources, for all adults), capital, rent (HB), household members, and any disability benefits that give premiums. **Do not assess until all evidence is marked as indexed.**",
+     "If evidence is missing, request it the same day using the council's template and set the item to Awaiting evidence. Chase after 7 days.",
+     "Calculate income: for employed earners use the council's averaging rules (normally the last 5 weekly or 2 monthly payslips); for self-employed use the last full year's accounts or the self-employed form. **Child benefit is disregarded.**",
+     "Ratewise Assist (pilot councils only) may summarise the evidence. Read every source document yourself: the summary is an aid, not evidence.",
+     "Make the decision, set the correct effective date and check the award screen.",
+     "Send the decision notice through the system. Record the outcome in QueueWise.",
+     "Your work may be selected for quality checking. Do not close the item outside QueueWise."
+    ]
+   },
+   {
+    "h1": "3. Things that go wrong"
+   },
+   {
+    "bullets": [
+     "Averaging variable earnings over the wrong period (Kestrel Vale QC theme, September 2026).",
+     "Counting child benefit as income.",
+     "Assessing before evidence is indexed.",
+     "Backdating without a backdating request."
+    ]
+   },
+   {
+    "h1": "4. Personal data"
+   },
+   {
+    "p": "Never copy claimant names, NI numbers or addresses into Teams, email or spreadsheets. Use the work item reference (WI-xxxxxx). If you need help with a case, give your team leader the reference."
+   }
+  ]
+ },
+ {
+  "id": "mgd-procedure-coc",
+  "type": "docx",
+  "title": "Procedure: change of circumstances",
+  "site": "managed",
+  "library": "Processing Procedures",
+  "category": "Procedure",
+  "author": "P034",
+  "owner": "P034",
+  "approved_by": "P033",
+  "created": "2022-04-11",
+  "modified": "2026-08-03",
+  "version": "3.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Procedure for processing changes of circumstances on HB and CTR claims, including priorities, effective dates, overpayment classification and UC data share changes.",
+  "tags": [
+   "procedure",
+   "change of circumstances",
+   "CoC",
+   "overpayment"
+  ],
+  "blocks": [
+   {
+    "h1": "1. What counts as a change"
+   },
+   {
+    "p": "A change of circumstances (CoC) is anything that may change a claimant's entitlement: income, household members, address, rent, capital, or a change in another benefit. Changes arrive by online form, phone, letter, or automatically through the DWP Universal Credit data share (UCDS) and VEP alerts."
+   },
+   {
+    "h1": "2. Priorities"
+   },
+   {
+    "table": {
+     "columns": [
+      "Change",
+      "Priority",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Moved out of the area / claim should end",
+       "Same day",
+       "Prevents overpayment"
+      ],
+      [
+       "Income increase",
+       "High",
+       "Overpayment risk"
+      ],
+      [
+       "Income decrease / new household member",
+       "Normal",
+       "Underpayment"
+      ],
+      [
+       "UCDS automatic changes",
+       "Normal (batch)",
+       "High volume; most are straightforward"
+      ]
+     ],
+     "caption": "Table 1 - CoC priorities"
+    }
+   },
+   {
+    "h1": "3. Steps"
+   },
+   {
+    "numbered": [
+     "Identify the effective date of the change from the evidence (not the date reported).",
+     "Check whether the change was reported within one month; late-reported increases may create an overpayment.",
+     "Recalculate entitlement and check the new award.",
+     "If an overpayment arises, classify it (claimant error, official error, technical) using the council's rules; official error overpayments may not be recoverable.",
+     "Send the revised decision notice.",
+     "Record the outcome in QueueWise."
+    ]
+   },
+   {
+    "h1": "4. UCDS changes"
+   },
+   {
+    "p": "Most UC changes can be processed in bulk using the council's automation rules in Ratewise. Check the exceptions report every morning. If the UCDS import has failed, tell your team leader: see the knowledge article on Universal Credit data share import failures."
+   },
+   {
+    "h1": "5. Quality"
+   },
+   {
+    "p": "CoC work is included in the 10% quality check sample. The most common errors are wrong effective dates and missed overpayment classification."
+   }
+  ]
+ },
+ {
+  "id": "mgd-workforce-plan",
+  "type": "xlsx",
+  "title": "Managed Services workforce plan 2026/27",
+  "site": "managed",
+  "library": "Workforce Planning",
+  "category": "Plan",
+  "author": "P033",
+  "owner": "P033",
+  "modified_by": "P033",
+  "created": "2026-09-07",
+  "modified": "2026-11-23",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Leeds processing centre workforce plan: establishment vs in post by client team (9 FTE vacancies), demand by month, new starters and seasonal peaks including the Westmere peak.",
+  "tags": [
+   "workforce plan",
+   "vacancies",
+   "Leeds",
+   "Westmere"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Leeds processing centre workforce plan. FTE = full-time equivalent processors.",
+     "Vacancies: 9 FTE benefits processors, all in Leeds. Recruitment campaign live (Hollie Marsh); 6 starters booked for December and January.",
+     "New starters need about 12 weeks before they sign off claims on their own.",
+     "Demand index = this team's peak monthly workload relative to establishment (1.00 = fully staffed for normal demand)."
+    ]
+   },
+   {
+    "name": "Establishment",
+    "columns": [
+     "Team (client)",
+     "Establishment FTE",
+     "In post FTE",
+     "Vacancy FTE",
+     "Peak monthly items (Jun-Nov)",
+     "Demand index",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Westmere",
+      42,
+      37,
+      "=B2-C2",
+      207,
+      1.15,
+      "Peak from September (UC migration); 4 Calderbrook processors lent for 6 weeks"
+     ],
+     [
+      "Kestrel Vale",
+      24,
+      22,
+      "=B3-C3",
+      156,
+      0.95,
+      "Quality focus; QC sample raised to 15%"
+     ],
+     [
+      "Oxendale",
+      22,
+      21,
+      "=B4-C4",
+      129,
+      0.98,
+      ""
+     ],
+     [
+      "Calderbrook",
+      20,
+      20,
+      "=B5-C5",
+      97,
+      0.8,
+      "Lower volumes; can lend staff to Westmere"
+     ],
+     [
+      "Penhallow",
+      18,
+      17,
+      "=B6-C6",
+      135,
+      0.97,
+      ""
+     ],
+     [
+      "Team leaders and QC",
+      12,
+      12,
+      "=B7-C7",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "totals": [
+     "Establishment FTE",
+     "In post FTE"
+    ]
+   },
+   {
+    "name": "Demand",
+    "sql": "SELECT month AS Month, customer_name AS Client, received AS Received, completed AS Completed FROM monthly_processing ORDER BY month, customer_name"
+   },
+   {
+    "name": "Starters",
+    "columns": [
+     "Start date",
+     "Role",
+     "Team",
+     "Experienced?",
+     "Fully productive from"
+    ],
+    "rows": [
+     [
+      "2026-12-07",
+      "Benefits Processing Officer",
+      "Westmere",
+      "Yes",
+      "2027-01-18"
+     ],
+     [
+      "2026-12-07",
+      "Benefits Processing Officer",
+      "Westmere",
+      "Yes",
+      "2027-01-18"
+     ],
+     [
+      "2027-01-04",
+      "Benefits Processing Officer",
+      "Westmere",
+      "No",
+      "2027-03-29"
+     ],
+     [
+      "2027-01-04",
+      "Benefits Processing Officer",
+      "Kestrel Vale",
+      "No",
+      "2027-03-29"
+     ],
+     [
+      "2027-01-11",
+      "Benefits Processing Officer",
+      "Penhallow",
+      "Yes",
+      "2027-02-22"
+     ],
+     [
+      "2027-01-11",
+      "Benefits Processing Officer",
+      "Oxendale",
+      "No",
+      "2027-04-05"
+     ]
+    ]
+   },
+   {
+    "name": "Seasonal peaks",
+    "columns": [
+     "Period",
+     "Driver",
+     "Plan"
+    ],
+    "rows": [
+     [
+      "September - January",
+      "Universal Credit migration letters (CTR claims)",
+      "Overtime; borrow from Calderbrook"
+     ],
+     [
+      "March - April",
+      "Annual billing; HB uprating; discount reviews",
+      "No leave in first two weeks of April; temporary staff"
+     ],
+     [
+      "Summer",
+      "Student exemptions; school holiday leave",
+      "Leave planning"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mgd-backlog-recovery-westmere",
+  "type": "docx",
+  "title": "Westmere backlog recovery plan",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "folder": "Westmere Borough Council",
+  "category": "Plan",
+  "author": "P033",
+  "owner": "P033",
+  "modified_by": "P033",
+  "created": "2026-11-19",
+  "modified": "2026-11-27",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Draft plan to recover Westmere processing times: causes (volume, vacancies, evidence delays), overtime, Calderbrook support, new starters, trajectory to under 14 days by end of January, reporting and service credits.",
+  "tags": [
+   "Westmere",
+   "recovery plan",
+   "backlog",
+   "draft"
+  ],
+  "blocks": [
+   {
+    "h1": "1. The problem"
+   },
+   {
+    "p": "Since August, Westmere's processing times have deteriorated. Average days to process new claims rose from {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'}} in July to {{fact:mgd_wm_days_oct}} in October, and work completed within target fell from {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-07'|pct}} to {{fact:mgd_wm_target_oct}}. November to date is slightly better ({{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'}} days, {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-11'|pct}} within target), but the backlog is not yet cleared: {{fact:mgd_wm_open}} items are in progress or awaiting evidence.",
+    "comment": {
+     "by": "P012",
+     "text": "Diane will want the September volume figure in the first paragraph - that's our main reason. Put it up front, and the vacancies."
+    }
+   },
+   {
+    "h1": "2. Causes"
+   },
+   {
+    "bullets": [
+     "**Volume.** {{fact:mgd_wm_received_sep}} items were received in September against {{sql:SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-08'}} in August, driven by new Council Tax Reduction claims after the Universal Credit migration letters.",
+     "**Vacancies.** The Westmere team has been below establishment since July (see the workforce plan).",
+     "**Evidence delays.** Claims waiting for evidence added days to the average."
+    ],
+    "comment": {
+     "by": "P019",
+     "text": "Careful - Diane said at the review that we were told about the UC letters in the summer. Don't lead with volume as if it was a surprise."
+    }
+   },
+   {
+    "h1": "3. What we are doing"
+   },
+   {
+    "table": {
+     "columns": [
+      "Action",
+      "Detail",
+      "From",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Saturday overtime",
+       "Up to 14 volunteers each Saturday until the end of January",
+       "03/10/2026",
+       "Kerry Dawson"
+      ],
+      [
+       "Calderbrook support",
+       "Two Calderbrook assessors from 11/11, rising to four from 23/11, for six weeks",
+       "11/11/2026",
+       "Andrea Clarke"
+      ],
+      [
+       "New starters",
+       "Six processors starting in December and January; fully productive from February",
+       "07/12/2026",
+       "David Okonjo"
+      ],
+      [
+       "Evidence sweep",
+       "Weekly chase of all items awaiting evidence for more than 7 days",
+       "12/10/2026",
+       "Kerry Dawson"
+      ],
+      [
+       "Quality",
+       "Keep the 10% QC sample throughout the recovery",
+       "Ongoing",
+       "Imran Sheikh"
+      ]
+     ],
+     "caption": "Table 1 - Recovery actions"
+    }
+   },
+   {
+    "h1": "4. Trajectory"
+   },
+   {
+    "table": {
+     "columns": [
+      "Month",
+      "Target avg days (new claims)",
+      "Target within target %"
+     ],
+     "rows": [
+      [
+       "December 2026",
+       "13.0",
+       "55%"
+      ],
+      [
+       "January 2027",
+       "Under 14 (back within the contract measure)",
+       "70%"
+      ],
+      [
+       "February 2027",
+       "11.0",
+       "80%"
+      ]
+     ],
+     "caption": "Table 2 - Recovery trajectory"
+    }
+   },
+   {
+    "p": "We expect to be back under 14 days by the end of January 2027.",
+    "comment": {
+     "by": "P012",
+     "text": "Only if the starters arrive on time and Calderbrook holds. Say so - we don't want another promise we miss."
+    }
+   },
+   {
+    "h1": "5. Reporting and credits"
+   },
+   {
+    "bullets": [
+     "Weekly figures to Westmere every Monday until back within target.",
+     "Service credits for September and October applied to the December invoice without a claim."
+    ]
+   },
+   {
+    "h1": "6. Calderbrook"
+   },
+   {
+    "p": "Calderbrook's volumes are lower this autumn and it is running at {{sql:SELECT pct_within_target FROM monthly_processing WHERE customer_name='Calderbrook Borough Council' AND month='2026-11'|pct}} within target in November. Its performance will be monitored weekly while staff are working on Westmere."
+   }
+  ]
+ },
+ {
+  "id": "mgd-sla-schedule-summary",
+  "type": "docx",
+  "title": "Managed service SLA schedule - summary",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "category": "Contract",
+  "author": "P012",
+  "owner": "P012",
+  "approved_by": "P008",
+  "created": "2024-03-18",
+  "modified": "2026-04-01",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Plain-English summary of managed service KPIs (14-day new claims, 80% within target, QC under 5%), service credits of 4% per missed KPI capped at 15%, and exclusions.",
+  "tags": [
+   "SLA",
+   "service credits",
+   "managed services",
+   "KPI"
+  ],
+  "doc_type_label": "Summary",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "A plain-English summary of the service levels in our managed revenues and benefits contracts. The contract schedule always takes precedence; check the client's own contract for local variations."
+   },
+   {
+    "h1": "2. Contracts"
+   },
+   {
+    "table": {
+     "sql": "SELECT customer_name AS Client, strftime('%d/%m/%Y', start_date) AS Start, strftime('%d/%m/%Y', end_date) AS End, annual_value_gbp AS 'Annual value', service_credit_cap_pct || '%' AS 'Credit cap', notice_period_months || ' months' AS Notice FROM contracts WHERE product_code='MRB' ORDER BY annual_value_gbp DESC",
+     "format": {
+      "Annual value": "gbp"
+     },
+     "caption": "Table 1 - Managed service contracts"
+    }
+   },
+   {
+    "h1": "3. Key performance indicators"
+   },
+   {
+    "table": {
+     "columns": [
+      "KPI",
+      "Target",
+      "Measured"
+     ],
+     "rows": [
+      [
+       "KPI 1: Average days to process new HB and CTR claims",
+       "14 days or fewer",
+       "Monthly"
+      ],
+      [
+       "KPI 2: Work completed within its target time (all work types)",
+       "80% or more",
+       "Monthly"
+      ],
+      [
+       "KPI 3: Quality check fail rate",
+       "Under 5%",
+       "Monthly, on a 10% sample"
+      ],
+      [
+       "KPI 4: Complaints responded to within 10 working days",
+       "95%",
+       "Monthly"
+      ],
+      [
+       "KPI 5: Monthly report issued within 7 working days of month end",
+       "100%",
+       "Monthly"
+      ]
+     ],
+     "caption": "Table 2 - KPIs"
+    }
+   },
+   {
+    "h1": "4. Service credits"
+   },
+   {
+    "p": "For each KPI missed in a month, a service credit of **4% of that month's charge** applies, up to the contract's service credit cap (15% for all current clients). Credits are calculated by Managed Services and applied to the next invoice; clients do not need to claim. Two consecutive months below KPI 1 or KPI 2 also trigger a written recovery plan within 10 working days."
+   },
+   {
+    "h1": "5. Exclusions"
+   },
+   {
+    "bullets": [
+     "Delays caused by the client's own systems being unavailable for more than 4 working hours.",
+     "Work received outside the agreed channels.",
+     "Volumes more than 25% above the contract's forecast for the month, if the client was told in writing within 5 working days of the surge. This exclusion does not apply if we did not tell them."
+    ]
+   },
+   {
+    "callout": "Westmere, September and October 2026: KPI 1 and KPI 2 were missed in both months and the volume exclusion was not claimed in time, so credits apply.",
+    "title": "Note"
+   }
+  ]
+ },
+ {
+  "id": "mgd-processor-training",
+  "type": "pptx",
+  "title": "Processor induction training",
+  "site": "managed",
+  "library": "Processing Procedures",
+  "category": "Training",
+  "author": "P034",
+  "owner": "P034",
+  "created": "2025-01-13",
+  "modified": "2026-11-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Induction deck for new Benefits Processing Officers: clients, first 12 weeks, accuracy rules, floor security and how the service is measured.",
+  "tags": [
+   "induction",
+   "training",
+   "processing",
+   "Leeds"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Welcome to the Leeds processing centre",
+    "subtitle": "Benefits Processing Officer induction - week 1",
+    "meta": "Kerry Dawson, Processing Team Leader"
+   },
+   {
+    "layout": "bullets",
+    "title": "What we do",
+    "bullets": [
+     "We process revenues and benefits work for {{fact:mgd_clients}} councils, in their own systems",
+     "New HB and CTR claims, changes, discounts, DHPs and business rates reliefs",
+     "Every decision affects a resident's money",
+     "Councils are measured on our speed and accuracy"
+    ],
+    "notes": "Ask the group who has worked in a council benefits team before."
+   },
+   {
+    "layout": "table",
+    "title": "Our clients",
+    "table": {
+     "sql": "SELECT customer_name AS Client, strftime('%Y', start_date) AS 'Client since', CASE WHEN annual_value_gbp > 1600000 THEN 'Large' ELSE 'Medium' END AS Size FROM contracts WHERE product_code='MRB' ORDER BY start_date"
+    }
+   },
+   {
+    "layout": "steps",
+    "title": "Your first 12 weeks",
+    "steps": [
+     {
+      "label": "Weeks 1-2",
+      "text": "Induction, security, council system access, shadowing"
+     },
+     {
+      "label": "Weeks 3-6",
+      "text": "Discounts and exemptions; 100% checked"
+     },
+     {
+      "label": "Weeks 7-10",
+      "text": "CTR claims; 100% checked"
+     },
+     {
+      "label": "Weeks 11-12",
+      "text": "HB claims; sign-off review"
+     },
+     {
+      "label": "Week 13+",
+      "text": "Independent; 10% QC sample"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Getting it right",
+    "bullets": [
+     "Don't assess until all evidence is indexed",
+     "Child benefit is disregarded",
+     "Use the council's averaging rules for variable earnings",
+     "If unsure, ask - with the work item reference only"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Security on the floor",
+    "bullets": [
+     "Clear desk: nothing left out at breaks or end of day",
+     "No personal phones at desks - lockers by the door",
+     "Never put claimant names, NI numbers or addresses in Teams or email",
+     "Paper evidence goes in the locked tray, never in a bag"
+    ],
+    "notes": "Mention the near miss in October when a claimant's details were posted in Teams. It was caught quickly, but it shouldn't have happened."
+   },
+   {
+    "layout": "kpis",
+    "title": "How we're measured",
+    "kpis": [
+     {
+      "value": "14 days",
+      "label": "New claims target"
+     },
+     {
+      "value": "80%",
+      "label": "Within target"
+     },
+     {
+      "value": "Under 5%",
+      "label": "QC fail rate"
+     },
+     {
+      "value": "10%",
+      "label": "QC sample"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mgd-calderbrook-transition",
+  "type": "docx",
+  "title": "Calderbrook transition closure report",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "folder": "Calderbrook Borough Council",
+  "category": "Report",
+  "author": "P033",
+  "owner": "P033",
+  "modified_by": "P033",
+  "created": "2026-03-30",
+  "modified": "2026-04-10",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Closure report for the Calderbrook managed service transition (October 2025 to March 2026): exit criteria met, lessons, and performance since.",
+  "tags": [
+   "Calderbrook",
+   "transition",
+   "closure report",
+   "TUPE"
+  ],
+  "doc_type_label": "Closure Report",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Client",
+      "Calderbrook Borough Council"
+     ],
+     [
+      "Contract",
+      "{{sql:SELECT contract_id FROM contracts WHERE customer_id='CUS1011' AND product_code='MRB'}}, started {{sql:SELECT start_date FROM contracts WHERE customer_id='CUS1011' AND product_code='MRB'|date}}"
+     ],
+     [
+      "Annual value",
+      "{{sql:SELECT annual_value_gbp FROM contracts WHERE customer_id='CUS1011' AND product_code='MRB'|gbp}}"
+     ],
+     [
+      "Transition period",
+      "01/10/2025 to 31/03/2026"
+     ],
+     [
+      "Report date",
+      "10/04/2026"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Calderbrook Borough Council's revenues and benefits processing transferred to the Leeds centre on 01/10/2025. Twelve council staff transferred to Avica under TUPE and four were recruited. Transition closed on 31/03/2026 with all exit criteria met except one (scanning backlog), which was cleared by 08/04/2026."
+   },
+   {
+    "h1": "2. Exit criteria"
+   },
+   {
+    "table": {
+     "columns": [
+      "Criterion",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Inherited backlog cleared",
+       "Met: 1,140 items cleared by 13/02/2026"
+      ],
+      [
+       "KPI 1 and KPI 2 met for two consecutive months",
+       "Met: February and March 2026"
+      ],
+      [
+       "QC fail rate under 5% for two months",
+       "Met"
+      ],
+      [
+       "Council staff trained on reporting from QueueWise",
+       "Met"
+      ],
+      [
+       "Scanning backlog cleared",
+       "Met late, 08/04/2026"
+      ]
+     ],
+     "caption": "Table 1 - Exit criteria"
+    }
+   },
+   {
+    "h1": "3. Lessons"
+   },
+   {
+    "bullets": [
+     "TUPE staff knew the council's local CTR scheme well; pairing them with Leeds processors spread that knowledge quickly.",
+     "The inherited backlog was 30% larger than the council's estimate. Count it ourselves in due diligence next time.",
+     "Access to the council's systems took five weeks. Start the access requests before the contract starts."
+    ]
+   },
+   {
+    "h1": "4. Since transition"
+   },
+   {
+    "table": {
+     "sql": "SELECT month AS Month, received AS Received, avg_days_new_claims AS 'Avg days', pct_within_target || '%' AS 'Within target', qc_fail_pct || '%' AS 'QC fail' FROM monthly_processing WHERE customer_name='Calderbrook Borough Council' ORDER BY month",
+     "caption": "Table 2 - Calderbrook performance, June to November 2026 (added 27/11/2026)"
+    }
+   },
+   {
+    "p": "Calderbrook's lower autumn volumes mean the team can support Westmere's recovery for six weeks."
+   }
+  ]
+ },
+ {
+  "id": "mgd-quarterly-ops-pack",
+  "type": "xlsx",
+  "title": "Managed Services operations pack - Q3 2026",
+  "site": "managed",
+  "library": "Performance Reports",
+  "category": "Report",
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-10-08",
+  "modified": "2026-10-09",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Q3 2026 operations pack for all five managed service clients: volumes, processing times, within-target rates, QC results, work types, channels and exceptions.",
+  "tags": [
+   "operations pack",
+   "Q3 2026",
+   "managed services",
+   "KPIs"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Operations pack for July to September 2026 (Q3) for all five managed service clients, prepared for the Managed Services leadership meeting.",
+     "Source: QueueWise via monthly_processing and work item extracts.",
+     "QC fail rates are on small samples; read them with the 'QC checked' column."
+    ]
+   },
+   {
+    "name": "Summary",
+    "sql": "SELECT customer_name AS Client, SUM(received) AS Received, SUM(completed) AS Completed, ROUND(AVG(avg_days_new_claims),1) AS 'Avg days (new claims)', ROUND(AVG(pct_within_target),1) AS 'Within target %', SUM(qc_checked) AS 'QC checked', ROUND(SUM(qc_checked*qc_fail_pct)/SUM(qc_checked),1) AS 'QC fail %' FROM monthly_processing WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY customer_name ORDER BY Received DESC",
+    "chart": {
+     "type": "column",
+     "cat_col": "Client",
+     "val_cols": [
+      "Within target %"
+     ],
+     "title": "Within target %, Q3 2026"
+    }
+   },
+   {
+    "name": "Monthly",
+    "sql": "SELECT month AS Month, customer_name AS Client, received AS Received, completed AS Completed, avg_days_new_claims AS 'Avg days', pct_within_target AS 'Within target %', qc_checked AS 'QC checked', qc_fail_pct AS 'QC fail %' FROM monthly_processing WHERE month BETWEEN '2026-07' AND '2026-09' ORDER BY customer_name, month"
+   },
+   {
+    "name": "Work types",
+    "sql": "SELECT customer_name AS Client, work_type AS 'Work type', COUNT(*) AS Items, ROUND(AVG(days_to_process),1) AS 'Avg days', ROUND(100.0*AVG(within_target),1) AS 'Within target %' FROM mbs_work_items WHERE received_date BETWEEN '2026-07-01' AND '2026-09-30' AND status='Completed' GROUP BY 1,2 ORDER BY 1,3 DESC"
+   },
+   {
+    "name": "Channels",
+    "sql": "SELECT channel AS Channel, COUNT(*) AS Items, ROUND(AVG(days_to_process),1) AS 'Avg days' FROM mbs_work_items WHERE received_date BETWEEN '2026-07-01' AND '2026-09-30' GROUP BY 1 ORDER BY 2 DESC"
+   },
+   {
+    "name": "Exceptions",
+    "columns": [
+     "Client",
+     "Issue",
+     "Owner",
+     "Action"
+    ],
+    "rows": [
+     [
+      "Westmere",
+      "September: avg days and within target well below KPI",
+      "Andrea Clarke",
+      "Overtime from October; recruitment"
+     ],
+     [
+      "Kestrel Vale",
+      "September QC fail rate far above target",
+      "Imran Sheikh",
+      "Themes review; refresher training"
+     ],
+     [
+      "Penhallow",
+      "September within target dipped",
+      "Kerry Dawson",
+      "Monitor"
+     ],
+     [
+      "Oxendale",
+      "September within target dipped",
+      "Kerry Dawson",
+      "Monitor"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mgd-security-clear-desk",
+  "type": "docx",
+  "title": "Processing floor security rules",
+  "site": "managed",
+  "library": "Processing Procedures",
+  "category": "Policy",
+  "author": "P035",
+  "owner": "P035",
+  "approved_by": "P013",
+  "created": "2022-09-05",
+  "modified": "2026-05-18",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Security rules for the Leeds processing floor: clear desk, no phones at desks, paper evidence handling, no personal data in Teams or email, visitors and breach reporting.",
+  "tags": [
+   "security",
+   "clear desk",
+   "processing floor",
+   "personal data"
+  ],
+  "doc_type_label": "Rules",
+  "blocks": [
+   {
+    "h1": "1. Why the rules are strict"
+   },
+   {
+    "p": "The processing floor at Aire Point handles some of the most sensitive personal data Avica touches: income, health conditions, disability, household members and rent. Our clients' contracts, the council's own security policies and our ISO 27001 certification all require us to control it. Breaking these rules is a disciplinary matter."
+   },
+   {
+    "h1": "2. The rules"
+   },
+   {
+    "numbered": [
+     "**Clear desk.** Nothing on your desk at breaks or at the end of the day except your monitor, keyboard and headset. Lock your screen (Windows + L) every time you leave your desk.",
+     "**No personal phones or cameras at desks.** Phones go in your locker. Use the break-out area for calls. No photos on the floor.",
+     "**Paper evidence.** Post is opened in the post room. Paper evidence stays in the locked tray on your bank of desks and is scanned the same day. Never take paper off the floor.",
+     "**Printing.** Print only when the council's process requires it. Collect immediately using follow-me printing.",
+     "**No personal data in Teams, email or spreadsheets.** Use work item references (WI-xxxxxx). If you see personal data posted, ask the person to delete it and tell your team leader. It is a near miss that must be logged.",
+     "**Visitors.** Visitors are escorted at all times and sign the confidentiality register.",
+     "**Remote working.** Processing work is done in the office unless the Operations Director has approved home working for you; then the home working agreement applies."
+    ]
+   },
+   {
+    "h1": "3. Reporting"
+   },
+   {
+    "p": "Report lost passes, misdirected post, or anything that looks like a data breach to your team leader straight away. The team leader tells the DPO's team within the hour. Avica must tell the client council within 24 hours of becoming aware of a breach."
+   }
+  ]
+ },
+ {
+  "id": "mgd-complaint-westmere-resident",
+  "type": "scan",
+  "site": "managed",
+  "library": "Client Service Reviews",
+  "folder": "Westmere Borough Council",
+  "title": "Scanned resident complaint letter forwarded by Westmere",
+  "format": "pdf",
+  "quality": "poor",
+  "colour": false,
+  "letterhead": false,
+  "show_title": false,
+  "author": "P033",
+  "owner": "P033",
+  "created": "2026-11-17",
+  "modified": "2026-11-17",
+  "classification": "Highly Confidential",
+  "category": "Correspondence",
+  "summary": "Handwritten complaint from a Westmere resident about a delayed Council Tax Reduction claim, forwarded by the council. Contains personal data.",
+  "tags": [
+   "Westmere",
+   "complaint",
+   "resident",
+   "personal data",
+   "scan"
+  ],
+  "blocks": [
+   {
+    "stamp": "Received",
+    "date": "2026-11-16"
+   },
+   {
+    "p": "Flat 3, 27 Brook Terrace, Westmere WM4 6RT"
+   },
+   {
+    "p": "10th November 2026"
+   },
+   {
+    "p": "Dear Sir or Madam,"
+   },
+   {
+    "hand": "Re: Council Tax Reduction - claim made 2nd September",
+    "ink": "blue"
+   },
+   {
+    "p": "I am writing to complain about how long my claim for Council Tax Reduction is taking. I applied online on 2nd September after my hours were cut and I started getting Universal Credit. I sent my payslips and my tenancy agreement the same week. I have phoned three times and each time I am told it is 'in the queue'."
+   },
+   {
+    "p": "In the meantime I have had a reminder for the full council tax and now a final notice saying I could be summonsed. I have two children and I am on a reduced income. I cannot pay the full amount and I am frightened of getting a court summons. My NI number is QQ 98 76 54 A and my council tax account is 5104 3378 if that helps."
+   },
+   {
+    "p": "Please can someone deal with my claim and stop the recovery letters until it is sorted out."
+   },
+   {
+    "p": "Yours faithfully,"
+   },
+   {
+    "hand": "M. Adebayo (Ms)",
+    "ink": "blue"
+   },
+   {
+    "spacer": 30
+   },
+   {
+    "hand": "Andrea - this is one of yours (Avica processing). Please prioritise + confirm recovery hold. DH 16/11",
+    "ink": "red"
+   }
+  ]
+ },
+ {
+  "id": "mgd-page-leeds-team",
+  "type": "page",
+  "site": "managed",
+  "news": true,
+  "title": "Leeds processing centre: meet the team",
+  "author": "P012",
+  "created": "2026-11-13",
+  "summary": "Over a hundred processors, team leaders and quality checkers in Leeds look after revenues and benefits work for {{fact:mgd_clients}} councils. Here is what they do, and how this autumn has gone.",
+  "blocks": [
+   {
+    "p": "If you have never been to Aire Point, the processing centre is the part of Avica that most directly affects residents' lives. Every new Council Tax Reduction claim, every Housing Benefit change and every business rates relief application for five councils passes through the team, in the councils' own systems."
+   },
+   {
+    "h2": "Who's who"
+   },
+   {
+    "bullets": [
+     "**Andrea Clarke**, Operations Director, runs the centre day to day.",
+     "**Kerry Dawson** leads the benefits processing team and the Saturday overtime rota.",
+     "**Imran Sheikh** runs quality and compliance: the 10% check, training and the near-miss log.",
+     "Team leaders for each client, plus a post room that opens and scans paper evidence every morning."
+    ]
+   },
+   {
+    "h2": "A hard autumn"
+   },
+   {
+    "p": "Since September the Westmere team has had record volumes, as Universal Credit migration brought a wave of new Council Tax Reduction claims. Processing times have risen and the team has worked Saturdays for two months. Calderbrook colleagues are lending a hand, and new processors start in December and January. David Okonjo and Andrea are holding listening sessions on 2 and 3 December."
+   },
+   {
+    "h2": "Visiting"
+   },
+   {
+    "p": "Visitors are welcome by arrangement, but please read the processing floor security rules first: no phones on the floor, clear desks, and escorted at all times."
+   },
+   {
+    "callout": "Thank you, Leeds. Values award nominations for the Saturday volunteers are open on the Hub until 11/12."
+   }
+  ]
+ }
+]

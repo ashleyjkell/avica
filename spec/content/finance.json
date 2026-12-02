@@ -1,0 +1,2628 @@
+[
+ {
+  "id": "fin-expenses-policy",
+  "type": "docx",
+  "title": "Expenses Policy",
+  "site": "finance",
+  "library": "Expenses",
+  "category": "Policy",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2026-03-02",
+  "modified": "2026-04-01",
+  "version": "4.0",
+  "status": "Approved",
+  "review_date": "2027-04-01",
+  "classification": "Internal",
+  "tags": [
+   "expenses",
+   "policy",
+   "subsistence",
+   "Claimly"
+  ],
+  "summary": "Current expenses policy (v4.0, effective 01/04/2026): subsistence caps, no alcohol, 60-day submission window, VAT receipts and weekend rules.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2024-04-01",
+    "by": "P014",
+    "change": "Annual review; evening meal £25, hotels £110/£160."
+   },
+   {
+    "version": "4.0",
+    "date": "2026-04-01",
+    "by": "P014",
+    "change": "Evening meal cap raised to £30 but alcohol no longer reimbursed; hotel caps £120/£170; submission window cut from 90 to 60 days; weekend justification and duplicate claim clauses added."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "This policy sets out what Avica Public Technology Ltd (\"Avica\") will reimburse when colleagues incur costs while working away from their normal place of work. It applies to all employees, fixed-term staff and contractors engaged through Avica, and to non-executive directors for board travel."
+   },
+   {
+    "p": "We are funded largely by public money through our customers' contracts. Every claim should be one we would be comfortable explaining to a council finance director or an auditor. If in doubt, ask Finance before you spend."
+   },
+   {
+    "h1": "2. Principles"
+   },
+   {
+    "bullets": [
+     "Claim only costs that are wholly, exclusively and necessarily incurred for Avica business.",
+     "Choose the most economical option that is practical: standard-class rail booked in advance, pool cars before hire cars, and video meetings before travel where the purpose allows.",
+     "Re-chargeable customer expenses must be tagged with the customer name and project code so they can be invoiced.",
+     "Claims are personal: you must not claim for colleagues' meals unless you are the most senior person present and the claim lists every attendee."
+    ]
+   },
+   {
+    "h1": "3. Subsistence limits"
+   },
+   {
+    "p": "Subsistence is reimbursed at actual cost up to the limits below, per person, per day. The limits are maximums, not allowances."
+   },
+   {
+    "table": {
+     "columns": [
+      "Meal / cost",
+      "Limit",
+      "When it can be claimed"
+     ],
+     "rows": [
+      [
+       "Breakfast",
+       "£10",
+       "Leaving home before 06:30, or staying overnight where breakfast is not included"
+      ],
+      [
+       "Lunch",
+       "£15",
+       "Working more than 5 miles from your normal base for over 5 hours"
+      ],
+      [
+       "Evening meal",
+       "£30 (excluding alcohol)",
+       "Staying overnight, or returning home after 20:00"
+      ],
+      [
+       "Hotel (outside London)",
+       "£120 per night, bed and breakfast",
+       "Booked through the travel portal wherever possible"
+      ],
+      [
+       "Hotel (London)",
+       "£170 per night, bed and breakfast",
+       "Inside the M25"
+      ]
+     ],
+     "caption": "Table 1 - Subsistence and accommodation limits"
+    }
+   },
+   {
+    "p": "Where a receipt exceeds a limit, the excess is not reimbursed. Approvers must reduce the claim to the limit or reject it; they must not approve the full amount \"just this once\"."
+   },
+   {
+    "h2": "3.1 Alcohol"
+   },
+   {
+    "p": "**Avica does not reimburse alcohol in any circumstances.** This includes drinks with an evening meal while staying away, drinks at lunch and drinks bought for customers. Where a receipt includes alcohol, claim only the non-alcoholic items and write the adjusted total on the claim. Customer hospitality that includes alcohol must be pre-approved by a director and recorded in the hospitality register (see the Anti-Bribery Policy)."
+   },
+   {
+    "h1": "4. Receipts and VAT"
+   },
+   {
+    "bullets": [
+     "Every claim must be supported by an **itemised** receipt. Card-terminal slips that show only a total are not acceptable.",
+     "Receipts for any amount over £5 must show the supplier's VAT registration number so Avica can recover the VAT.",
+     "Photograph the receipt in Claimly at the time of purchase. Keep the paper copy until the claim is paid.",
+     "If a receipt is lost, complete a missing-receipt declaration; more than two in a quarter will be referred to your director."
+    ]
+   },
+   {
+    "h1": "5. Submitting and approving claims"
+   },
+   {
+    "numbered": [
+     "Submit claims in Claimly within **60 days** of the date the cost was incurred. Claims older than 60 days will be rejected unless the CFO agrees an exception in writing.",
+     "Select the correct category, customer and project code, and state the business purpose in plain words (for example \"UAT support, Northbridge City Council\").",
+     "Your line manager approves the claim. Approvers confirm that the cost was necessary, is within limits and matches the receipt.",
+     "Finance (Purchase Ledger & Expenses) checks a sample of approved claims every week and all claims over £250.",
+     "Approved claims are paid in the next monthly payroll run if approved by the 20th of the month."
+    ]
+   },
+   {
+    "h2": "5.1 Weekend and bank holiday claims"
+   },
+   {
+    "p": "Costs incurred on a Saturday, Sunday or bank holiday are only reimbursed where the approver records a business justification on the claim (for example, a weekend go-live agreed with the customer). Claims without a justification will be returned."
+   },
+   {
+    "h2": "5.2 Duplicate and inaccurate claims"
+   },
+   {
+    "p": "Claiming the same cost twice, or claiming more than the amount on the receipt, is treated as a disciplinary matter under the Disciplinary Policy, whether or not it was deliberate. Claimly flags exact duplicates but cannot catch every case; approvers remain responsible for checking."
+   },
+   {
+    "h1": "6. Travel"
+   },
+   {
+    "bullets": [
+     "Mileage in a private car: 45p per mile for the first 10,000 business miles in the tax year, 25p thereafter. Normal commuting miles must be deducted.",
+     "Rail: standard class, booked through the travel portal. First class only with director approval for journeys over three hours where working on the train is essential.",
+     "Taxis: only where public transport is impractical, after 21:00, or when carrying equipment. Keep the receipt.",
+     "Parking and tolls: actual cost with receipt. Parking and speeding fines are never reimbursed."
+    ]
+   },
+   {
+    "h1": "7. Corporate cards"
+   },
+   {
+    "p": "Corporate card holders follow the same limits. Card transactions must be reconciled in Claimly with receipts by the 5th working day of the following month."
+   },
+   {
+    "h1": "8. Breaches"
+   },
+   {
+    "p": "Finance will recover any amount paid in breach of this policy through payroll. Repeated or deliberate breaches will be referred to People & Workplace."
+   }
+  ]
+ },
+ {
+  "id": "fin-expenses-policy-v3",
+  "type": "docx",
+  "title": "Expenses Policy (v3.0 - superseded)",
+  "site": "finance",
+  "library": "Expenses",
+  "folder": "Archive",
+  "category": "Policy",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2024-03-04",
+  "modified": "2024-04-01",
+  "version": "3.0",
+  "status": "Superseded",
+  "review_date": "2026-04-01",
+  "classification": "Internal",
+  "tags": [
+   "expenses",
+   "policy",
+   "superseded"
+  ],
+  "summary": "SUPERSEDED on 01/04/2026 by v4.0. Old limits: evening meal £25 with one drink allowed, hotels £110/£160, 90-day submission window.",
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "This policy sets out what Avica Public Technology Ltd (\"Avica\") will reimburse when colleagues incur costs while working away from their normal place of work. It applies to all employees, fixed-term staff and contractors engaged through Avica, and to non-executive directors for board travel."
+   },
+   {
+    "p": "We are funded largely by public money through our customers' contracts. Every claim should be one we would be comfortable explaining to a council finance director or an auditor. If in doubt, ask Finance before you spend."
+   },
+   {
+    "h1": "2. Principles"
+   },
+   {
+    "bullets": [
+     "Claim only costs that are wholly, exclusively and necessarily incurred for Avica business.",
+     "Choose the most economical option that is practical: standard-class rail booked in advance, pool cars before hire cars, and video meetings before travel where the purpose allows.",
+     "Re-chargeable customer expenses must be tagged with the customer name and project code so they can be invoiced.",
+     "Claims are personal: you must not claim for colleagues' meals unless you are the most senior person present and the claim lists every attendee."
+    ]
+   },
+   {
+    "h1": "3. Subsistence limits"
+   },
+   {
+    "p": "Subsistence is reimbursed at actual cost up to the limits below, per person, per day. The limits are maximums, not allowances."
+   },
+   {
+    "table": {
+     "columns": [
+      "Meal / cost",
+      "Limit",
+      "When it can be claimed"
+     ],
+     "rows": [
+      [
+       "Breakfast",
+       "£10",
+       "Leaving home before 06:30, or staying overnight where breakfast is not included"
+      ],
+      [
+       "Lunch",
+       "£15",
+       "Working more than 5 miles from your normal base for over 5 hours"
+      ],
+      [
+       "Evening meal",
+       "£25",
+       "Staying overnight, or returning home after 20:00"
+      ],
+      [
+       "Hotel (outside London)",
+       "£110 per night, bed and breakfast",
+       "Booked through the travel portal wherever possible"
+      ],
+      [
+       "Hotel (London)",
+       "£160 per night, bed and breakfast",
+       "Inside the M25"
+      ]
+     ],
+     "caption": "Table 1 - Subsistence and accommodation limits"
+    }
+   },
+   {
+    "p": "Where a receipt exceeds a limit, the excess is not reimbursed. Approvers must reduce the claim to the limit or reject it; they must not approve the full amount \"just this once\"."
+   },
+   {
+    "h2": "3.1 Alcohol"
+   },
+   {
+    "p": "Alcohol may be claimed with an evening meal when staying away overnight, up to one drink, within the evening meal limit. Alcohol at lunchtime is not reimbursed."
+   },
+   {
+    "h1": "4. Receipts and VAT"
+   },
+   {
+    "bullets": [
+     "Every claim must be supported by an **itemised** receipt. Card-terminal slips that show only a total are not acceptable.",
+     "Receipts for any amount over £5 must show the supplier's VAT registration number so Avica can recover the VAT.",
+     "Photograph the receipt in Claimly at the time of purchase. Keep the paper copy until the claim is paid.",
+     "If a receipt is lost, complete a missing-receipt declaration; more than two in a quarter will be referred to your director."
+    ]
+   },
+   {
+    "h1": "5. Submitting and approving claims"
+   },
+   {
+    "numbered": [
+     "Submit claims in Claimly within **90 days** of the date the cost was incurred. Claims older than 90 days will be rejected unless the CFO agrees an exception in writing.",
+     "Select the correct category, customer and project code, and state the business purpose in plain words (for example \"UAT support, Northbridge City Council\").",
+     "Your line manager approves the claim. Approvers confirm that the cost was necessary, is within limits and matches the receipt.",
+     "Finance (Purchase Ledger & Expenses) checks a sample of approved claims every week and all claims over £250.",
+     "Approved claims are paid in the next monthly payroll run if approved by the 20th of the month."
+    ]
+   },
+   {
+    "h1": "6. Travel"
+   },
+   {
+    "bullets": [
+     "Mileage in a private car: 45p per mile for the first 10,000 business miles in the tax year, 25p thereafter. Normal commuting miles must be deducted.",
+     "Rail: standard class, booked through the travel portal. First class only with director approval for journeys over three hours where working on the train is essential.",
+     "Taxis: only where public transport is impractical, after 21:00, or when carrying equipment. Keep the receipt.",
+     "Parking and tolls: actual cost with receipt. Parking and speeding fines are never reimbursed."
+    ]
+   },
+   {
+    "h1": "7. Corporate cards"
+   },
+   {
+    "p": "Corporate card holders follow the same limits. Card transactions must be reconciled in Claimly with receipts by the 5th working day of the following month."
+   },
+   {
+    "h1": "8. Breaches"
+   },
+   {
+    "p": "Finance will recover any amount paid in breach of this policy through payroll. Repeated or deliberate breaches will be referred to People & Workplace."
+   }
+  ]
+ },
+ {
+  "id": "fin-claimly-guide",
+  "type": "docx",
+  "title": "How to Submit an Expense Claim in Claimly",
+  "site": "finance",
+  "library": "Expenses",
+  "category": "Guide",
+  "author": "P043",
+  "owner": "P014",
+  "created": "2026-04-08",
+  "modified": "2026-09-14",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "Claimly",
+   "expenses",
+   "how to"
+  ],
+  "summary": "Step-by-step guide to submitting and approving expense claims in Claimly.",
+  "blocks": [
+   {
+    "p": "Claimly is Avica's expenses app (web and mobile). This guide covers the steps colleagues and approvers use most. The rules themselves are in the Expenses Policy v4.0."
+   },
+   {
+    "h1": "Submitting a claim"
+   },
+   {
+    "numbered": [
+     "Open Claimly on your phone and tap **New expense**. Photograph the itemised receipt; Claimly reads the merchant, date and total.",
+     "Check the date and amount Claimly has read. If the receipt includes anything that cannot be claimed (for example alcohol), change the amount to the claimable total and add a note.",
+     "Choose a category: Breakfast, Lunch, Evening meal, Hotel, Rail, Mileage, Taxi, Parking or Other.",
+     "Pick the customer and the Projectory project code. Re-chargeable costs must have a project code.",
+     "Write the business purpose, for example \"Data migration reconciliation, Lindenshire\".",
+     "Add expenses to a claim and press **Submit**. Your line manager receives the approval request."
+    ]
+   },
+   {
+    "h1": "Approving a claim"
+   },
+   {
+    "bullets": [
+     "Open the approval from the Claimly email or Teams notification.",
+     "Compare the receipt image with the claimed amount line by line. Claimly shows a warning icon where the amount is above a policy limit, but it does not check for alcohol or weekend dates.",
+     "Use **Query** to send a claim back with a comment, **Reject** for claims that cannot be paid, and **Approve** only when everything matches.",
+     "Approve by the 20th for payment in that month's payroll."
+    ]
+   },
+   {
+    "h1": "Common reasons claims are queried"
+   },
+   {
+    "table": {
+     "columns": [
+      "Reason",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Card slip instead of itemised receipt",
+       "Ask the venue for an itemised receipt or complete a missing-receipt declaration."
+      ],
+      [
+       "Amount claimed is higher than the receipt",
+       "Correct the amount; tips are claimable only up to 10% for meals."
+      ],
+      [
+       "Over the subsistence limit",
+       "Reduce the claim to the limit."
+      ],
+      [
+       "Older than 60 days",
+       "The claim will be rejected unless the CFO has agreed an exception."
+      ],
+      [
+       "No VAT number on receipt",
+       "Ask the supplier for a VAT receipt; otherwise Finance cannot recover the VAT."
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Finance contact: Liam O'Connor, Finance Assistant (Purchase Ledger & Expenses), or the Finance Teams channel.",
+    "title": "Help"
+   }
+  ]
+ },
+ {
+  "id": "fin-page-claimly",
+  "type": "page",
+  "site": "finance",
+  "title": "How to claim expenses in Claimly",
+  "author": "P043",
+  "created": "2026-09-14",
+  "summary": "Everything you need to get an expense claim paid first time: limits, receipts, deadlines and the five most common reasons Finance sends claims back.",
+  "blocks": [
+   {
+    "p": "Claimly is how every Avica colleague claims back travel and subsistence. Most claims are paid in the next payroll run, as long as they are right first time. This page is the short version; the full rules are in the **Expenses Policy v4.0**, effective from 01/04/2026."
+   },
+   {
+    "h2": "The limits"
+   },
+   {
+    "table": {
+     "columns": [
+      "Cost",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Breakfast",
+       "£10"
+      ],
+      [
+       "Lunch",
+       "£15"
+      ],
+      [
+       "Evening meal (excluding alcohol)",
+       "£30"
+      ],
+      [
+       "Hotel outside London",
+       "£120 a night"
+      ],
+      [
+       "Hotel in London",
+       "£170 a night"
+      ]
+     ]
+    }
+   },
+   {
+    "callout": "Alcohol is never reimbursed under v4.0. If you had a drink with your meal, claim only the food and soft drinks and note the adjusted total.",
+    "title": "Changed in April 2026"
+   },
+   {
+    "h2": "Five rules that catch people out"
+   },
+   {
+    "numbered": [
+     "Submit within **60 days** of the expense (it used to be 90).",
+     "Upload an **itemised VAT receipt**, not a card slip.",
+     "Claim exactly what the receipt says, never more.",
+     "Weekend expenses need your approver to record why the work happened at the weekend.",
+     "Never submit the same receipt twice. Duplicates are treated as a disciplinary matter, even if they are accidental."
+    ]
+   },
+   {
+    "h2": "Getting paid"
+   },
+   {
+    "p": "Approved claims reach Finance by the 20th of the month are paid with that month's salary. Approvers: please check the receipt image, not just the total. Questions go to Liam O'Connor in Finance."
+   }
+  ]
+ },
+ {
+  "id": "fin-receipts",
+  "type": "series",
+  "site": "finance",
+  "library": "Expenses",
+  "folder": "Claim Receipts/{{row.claimant_name}}",
+  "sql": "SELECT * FROM expense_claims ORDER BY claim_id",
+  "filename": "Receipt - {{row.claim_id}} - {{row.merchant}}",
+  "classification": "Internal",
+  "category": "Receipt",
+  "tags": [
+   "expenses",
+   "receipt",
+   "Claimly"
+  ],
+  "template": {
+   "type": "image",
+   "kind": "receipt",
+   "title": "Receipt for claim {{row.claim_id}} - {{row.claimant_name}}",
+   "summary": "Receipt image attached to Claimly claim {{row.claim_id}} ({{row.category}}, {{row.purpose}}, {{row.customer_visited}}, {{row.city}}); claimed {{row.claimed_amount|gbp2}}.",
+   "created": "{{row.submitted_date}}",
+   "modified": "{{row.submitted_date}}",
+   "receipt": {
+    "merchant": "{{row.merchant}}",
+    "address": [
+     "{{row.merchant_address}}"
+    ],
+    "vat_no": "{{row.merchant_vat_no}}",
+    "date": "{{row.expense_date}}",
+    "time": "{{row.receipt_time}}",
+    "items": "{{row.lines}}",
+    "payment": "{{row.payment}}",
+    "footer": [
+     "Thank you for your custom"
+    ]
+   }
+  }
+ },
+ {
+  "id": "fin-expense-claims-nov",
+  "type": "xlsx",
+  "title": "Expense Claims Register - October and November 2026",
+  "site": "finance",
+  "library": "Expenses",
+  "category": "Register",
+  "author": "P043",
+  "owner": "P014",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "classification": "Internal",
+  "tags": [
+   "expenses",
+   "claims",
+   "export"
+  ],
+  "summary": "Claimly export of all 36 expense claims submitted in October and November 2026, with receipt totals and claimed amounts.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Export of expense claims from Claimly for claims submitted 11/10/2026 to 30/11/2026.",
+     "Receipt images are in the Claim Receipts folder, one sub-folder per claimant.",
+     "Status: Submitted = awaiting approver; Approved = approved, awaiting payment; Queried = returned to claimant; Paid = paid through payroll.",
+     "Finance sample check for November has not been completed yet."
+    ]
+   },
+   {
+    "name": "Claims",
+    "sql": "SELECT claim_id AS \"Claim\", claimant_name AS \"Claimant\", cost_centre AS \"Cost centre\", expense_date AS \"Expense date\", category AS \"Category\", merchant AS \"Merchant\", city AS \"City\", customer_visited AS \"Customer\", purpose AS \"Purpose\", receipt_total AS \"Receipt total\", claimed_amount AS \"Claimed\", submitted_date AS \"Submitted\", approver_id AS \"Approver\", status AS \"Status\" FROM expense_claims ORDER BY claim_id",
+    "format": {
+     "Receipt total": "gbp2",
+     "Claimed": "gbp2",
+     "Expense date": "date",
+     "Submitted": "date"
+    },
+    "totals": [
+     "Receipt total",
+     "Claimed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-mgmt-accounts-oct",
+  "type": "xlsx",
+  "title": "Management Accounts - October 2026 (P1 FY2027)",
+  "site": "finance",
+  "library": "Management Accounts",
+  "category": "Report",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2026-11-06",
+  "modified": "2026-11-09",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "management accounts",
+   "P&L",
+   "ARR",
+   "FY2027"
+  ],
+  "summary": "October 2026 (P1 FY2027) management accounts: P&L against budget and prior year, revenue by product family, ARR by product and invoicing trend.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Management accounts for October 2026, period 1 of FY2027 (year ending 30/09/2027).",
+     "Prepared by Helen Pryce (Financial Controller); reviewed by Anand Mistry (CFO).",
+     "Commentary is in 'Management Accounts Commentary - October 2026'. Figures are unaudited.",
+     "Service credits for MI-128 (Frontdoor, 03/11/2026) fall into November and are not in these numbers."
+    ]
+   },
+   {
+    "name": "P&L",
+    "columns": [
+     "Line",
+     "Actual",
+     "Budget",
+     "Variance",
+     "Oct 2025"
+    ],
+    "rows": [
+     [
+      "REVENUE",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Recurring: subscriptions and support",
+      3910000,
+      3980000,
+      "=B4-C4",
+      3462000
+     ],
+     [
+      "Recurring: managed services",
+      790000,
+      812000,
+      "=B5-C5",
+      701000
+     ],
+     [
+      "Implementation services",
+      1655000,
+      1840000,
+      "=B6-C6",
+      1702000
+     ],
+     [
+      "Change requests and consultancy",
+      236000,
+      310000,
+      "=B7-C7",
+      251000
+     ],
+     [
+      "Training and other",
+      118000,
+      120000,
+      "=B8-C8",
+      104000
+     ],
+     [
+      "Total revenue",
+      "=SUM(B4:B8)",
+      "=SUM(C4:C8)",
+      "=B9-C9",
+      "=SUM(E4:E8)"
+     ],
+     [
+      "Staff costs",
+      -2905000,
+      -2930000,
+      "=B10-C10",
+      -2702000
+     ],
+     [
+      "Contractors and associates",
+      -412000,
+      -365000,
+      "=B11-C11",
+      -398000
+     ],
+     [
+      "Azure hosting and third-party licences",
+      -688000,
+      -671000,
+      "=B12-C12",
+      -604000
+     ],
+     [
+      "Service credits",
+      -8200,
+      -15000,
+      "=B13-C13",
+      -23950
+     ],
+     [
+      "Property and facilities",
+      -214000,
+      -218000,
+      "=B14-C14",
+      -209000
+     ],
+     [
+      "Other overheads",
+      -401000,
+      -420000,
+      "=B15-C15",
+      -377000
+     ],
+     [
+      "EBITDA",
+      "=SUM(B9:B15)",
+      "=SUM(C9:C15)",
+      "=B16-C16",
+      "=SUM(E9:E15)"
+     ]
+    ],
+    "format": {
+     "Actual": "gbp",
+     "Budget": "gbp",
+     "Variance": "gbp",
+     "Oct 2025": "gbp"
+    }
+   },
+   {
+    "name": "Revenue by family",
+    "columns": [
+     "Product family",
+     "Actual",
+     "Budget"
+    ],
+    "rows": [
+     [
+      "Revenues & Payments (Ratewise, Paylane, Frontdoor)",
+      3615000,
+      3780000
+     ],
+     [
+      "Housing & Care (Keyhold, Kindred)",
+      1520000,
+      1668000
+     ],
+     [
+      "Regulation & Health (Casefile, Pathway)",
+      784000,
+      802000
+     ],
+     [
+      "Managed Services",
+      790000,
+      812000
+     ]
+    ],
+    "format": {
+     "Actual": "gbp",
+     "Budget": "gbp"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Product family",
+     "val_cols": [
+      "Actual",
+      "Budget"
+     ],
+     "title": "October revenue by product family"
+    }
+   },
+   {
+    "name": "ARR by product",
+    "sql": "SELECT product_name AS Product, contracts AS Contracts, customers AS Customers, arr_gbp AS ARR, renewals_due_180d AS \"Renewals due in 180 days\" FROM arr_by_product ORDER BY arr_gbp DESC",
+    "format": {
+     "ARR": "gbp"
+    },
+    "totals": [
+     "ARR",
+     "Contracts"
+    ]
+   },
+   {
+    "name": "Invoicing trend",
+    "sql": "SELECT month AS Month, invoices AS Invoices, net_invoiced_gbp AS \"Net invoiced\", paid AS Paid, overdue AS Overdue, disputed AS Disputed, avg_days_to_pay AS \"Avg days to pay\" FROM monthly_invoicing WHERE month >= '2025-11' ORDER BY month",
+    "format": {
+     "Net invoiced": "gbp"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Net invoiced"
+     ],
+     "title": "Net invoiced by month"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fin-mgmt-accounts-commentary-oct",
+  "type": "docx",
+  "title": "Management Accounts Commentary - October 2026 (P1 FY2027)",
+  "site": "finance",
+  "library": "Management Accounts",
+  "category": "Report",
+  "author": "P014",
+  "owner": "P002",
+  "modified_by": "P015",
+  "created": "2026-11-07",
+  "modified": "2026-11-10",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "management accounts",
+   "commentary",
+   "variance"
+  ],
+  "summary": "DRAFT commentary on October 2026 management accounts with CFO and commercial finance review comments still open.",
+  "blocks": [
+   {
+    "h1": "1. Headlines"
+   },
+   {
+    "bullets": [
+     "Revenue of £6.71m against budget of £7.06m (£353k adverse), but 7.9% up on October 2025.",
+     "Recurring revenue was £4.70m, in line with annual recurring revenue of {{fact:arr_total}} across {{fact:customers_active}} customers.",
+     "Implementation services were £185k behind budget. Three projects slipped milestones, led by the Lindenshire Kindred implementation.",
+     "Change request revenue was £74k behind budget, and we believe part of this is unbilled work, not lost work (see section 4).",
+     "EBITDA was £2.08m against budget £2.44m. The main drivers are lower services revenue and £47k of extra contractor cost in Implementation."
+    ],
+    "comment": {
+     "by": "P002",
+     "text": "Helen - can we lead with the year-on-year growth before the budget miss? The board will read the first bullet and stop."
+    }
+   },
+   {
+    "h1": "2. Revenue"
+   },
+   {
+    "p": "Subscription and support revenue was £3.91m (budget £3.98m). The shortfall is timing: the Saltmarsh Ratewise Cloud contract (G-Cloud bid submitted, awaiting outcome) was budgeted to start in October, and Saltmarsh remains on Ratewise Classic holding over at the old price."
+   },
+   {
+    "p": "Managed services revenue was £790k (budget £812k). Volume-band income at Westmere was lower than budgeted because fewer items were completed in month while processing times rose. Andrea Clarke expects the backlog recovery plan to restore completions by January."
+   },
+   {
+    "p": "Implementation revenue is recognised on days delivered. 1,655 chargeable days were billed against a plan of 1,840. The Lindenshire Kindred project is Red and its UAT phase was extended; the Northbridge Ratewise migration is Amber with trial load 3 moved to December.",
+    "comment": [
+     {
+      "by": "P015",
+      "text": "1,655 days is from Projectory on 03/11. Simon re-ran it on 05/11 and got 1,671 - which do we use?"
+     },
+     {
+      "by": "P014",
+      "text": "Use 1,671 if PMO confirms the timesheets are locked. Will update the P&L tab too."
+     }
+    ]
+   },
+   {
+    "h1": "3. Costs"
+   },
+   {
+    "bullets": [
+     "Staff costs of £2.91m were £25k under budget because of vacancies in Leeds processing (9 FTE) and Belfast engineering.",
+     "Contractors were £47k over budget: two interim testers on Lindenshire and a migration specialist on Northbridge.",
+     "Azure hosting was £17k over budget, reflecting the extra Paylane resilience capacity agreed after the June direct debit incident (MI-122).",
+     "Service credits in month were £8,200, all in respect of MI-128 accrued early on the Frontdoor contracts."
+    ],
+    "comment": {
+     "by": "P014",
+     "text": "MI-128 was 03/11 - this is a November event. Should the credit be accrued in October at all? Check with Grace on the contract wording before we finalise."
+    }
+   },
+   {
+    "h1": "4. Change requests and unbilled work"
+   },
+   {
+    "p": "Change request revenue continues to run below budget. A first review of Projectory against Corvus Finance Cloud found chargeable change requests that were implemented but never raised for billing. Oliver Bratt is completing the review (see 'Unbilled Change Requests Review'). Early indications are that the value is material and goes back to 2024."
+   },
+   {
+    "h1": "5. Cash and debtors"
+   },
+   {
+    "p": "Cash at 31/10/2026 was £11.4m. Overdue and disputed invoices total {{fact:fin_overdue_disputed_value}} across {{fact:fin_overdue_disputed_count}} invoices. Disputes are mostly purchase order problems and service credit claims; see the November aged debt report."
+   },
+   {
+    "h1": "6. Forecast"
+   },
+   {
+    "p": "The full-year forecast is unchanged at budget for now. The two main risks are the outcome of the Harrowfield tender (deadline 11/12/2026, current ARR {{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}}) and the timing of the Lindenshire go-live, now forecast for 13/05/2027."
+   }
+  ]
+ },
+ {
+  "id": "fin-budget-fy27",
+  "type": "xlsx",
+  "title": "Budget FY2027 (1 October 2026 - 30 September 2027)",
+  "site": "finance",
+  "library": "Budgets & Forecasts",
+  "category": "Budget",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P001",
+  "created": "2026-09-01",
+  "modified": "2026-09-23",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "budget",
+   "FY2027"
+  ],
+  "summary": "Approved FY2027 budget: revenue by stream, department cost budgets and FTE, with current headcount.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Board-approved budget for FY2027, approved at the board meeting on 22/09/2026.",
+     "Revenue budget £88.9m (FY2026 actual £84.6m). EBITDA budget £27.6m.",
+     "Department budgets are fully loaded staff and non-staff operating costs. Azure hosting, third-party licences and central property costs (£16.3m) are held centrally and not shown here. Headcount is the budgeted FTE at 30/09/2027; current headcount is on the 'Headcount now' sheet."
+    ]
+   },
+   {
+    "name": "Revenue",
+    "columns": [
+     "Stream",
+     "FY2026 actual",
+     "FY2027 budget",
+     "Growth"
+    ],
+    "rows": [
+     [
+      "Subscriptions and support",
+      44100000,
+      47800000,
+      "=C2/B2-1"
+     ],
+     [
+      "Managed services",
+      9300000,
+      9800000,
+      "=C3/B3-1"
+     ],
+     [
+      "Implementation services",
+      23900000,
+      23600000,
+      "=C4/B4-1"
+     ],
+     [
+      "Change requests and consultancy",
+      3700000,
+      3900000,
+      "=C5/B5-1"
+     ],
+     [
+      "Training and other",
+      3600000,
+      3800000,
+      "=C6/B6-1"
+     ],
+     [
+      "Total",
+      "=SUM(B2:B6)",
+      "=SUM(C2:C6)",
+      "=C7/B7-1"
+     ]
+    ],
+    "format": {
+     "FY2026 actual": "gbp",
+     "FY2027 budget": "gbp",
+     "Growth": "pct"
+    }
+   },
+   {
+    "name": "Department costs",
+    "columns": [
+     "Department",
+     "Site",
+     "FY2027 budget",
+     "Budgeted FTE"
+    ],
+    "rows": [
+     [
+      "Board & Strategy",
+      "exec",
+      1210000,
+      9
+     ],
+     [
+      "Finance & Commercial",
+      "finance",
+      1640000,
+      24
+     ],
+     [
+      "Sales & Bids",
+      "bids",
+      3150000,
+      37
+     ],
+     [
+      "People & Workplace",
+      "people",
+      1380000,
+      16
+     ],
+     [
+      "Avica Hub / Internal Comms",
+      "hub",
+      1020000,
+      17
+     ],
+     [
+      "Implementation Services",
+      "delivery",
+      7920000,
+      105
+     ],
+     [
+      "Customer Support",
+      "support",
+      7560000,
+      107
+     ],
+     [
+      "Managed Services",
+      "managed",
+      7980000,
+      170
+     ],
+     [
+      "Product & Engineering",
+      "product",
+      11650000,
+      142
+     ],
+     [
+      "Trust, Security & Legal",
+      "trust",
+      1490000,
+      13
+     ]
+    ],
+    "format": {
+     "FY2027 budget": "gbp"
+    },
+    "totals": [
+     "FY2027 budget",
+     "Budgeted FTE"
+    ]
+   },
+   {
+    "name": "Headcount now",
+    "sql": "SELECT department AS Department, COUNT(*) AS Headcount, SUM(fte) AS FTE, SUM(salary_gbp) AS \"Annual salaries\" FROM employees GROUP BY department ORDER BY 2 DESC",
+    "format": {
+     "Annual salaries": "gbp",
+     "FTE": "num"
+    },
+    "totals": [
+     "Headcount",
+     "FTE",
+     "Annual salaries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-forecast-q1",
+  "type": "xlsx",
+  "title": "Q1 FY2027 Reforecast (October to December 2026)",
+  "site": "finance",
+  "library": "Budgets & Forecasts",
+  "category": "Forecast",
+  "author": "P015",
+  "owner": "P002",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Highly Confidential",
+  "tags": [
+   "forecast",
+   "Harrowfield",
+   "scenarios"
+  ],
+  "summary": "Q1 FY2027 revenue reforecast with Harrowfield-loss and Lindenshire-slip scenarios.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Q1 reforecast prepared by Oliver Bratt on 27/11/2026 for the executive team.",
+     "Scenario B assumes Avica loses the Harrowfield tender, in which case the Ratewise, Paylane and Frontdoor contracts end on 31/03/2027 (Frontdoor runs to 2029 but the customer has signalled it would terminate for convenience).",
+     "Do not circulate outside the executive team."
+    ]
+   },
+   {
+    "name": "Q1 forecast",
+    "columns": [
+     "Line",
+     "Budget Q1",
+     "Forecast Q1",
+     "Variance"
+    ],
+    "rows": [
+     [
+      "Subscriptions and support",
+      11950000,
+      11780000,
+      "=C2-B2"
+     ],
+     [
+      "Managed services",
+      2436000,
+      2371000,
+      "=C3-B3"
+     ],
+     [
+      "Implementation services",
+      5520000,
+      5105000,
+      "=C4-B4"
+     ],
+     [
+      "Change requests and consultancy",
+      930000,
+      760000,
+      "=C5-B5"
+     ],
+     [
+      "Training and other",
+      360000,
+      352000,
+      "=C6-B6"
+     ],
+     [
+      "Total revenue",
+      "=SUM(B2:B6)",
+      "=SUM(C2:C6)",
+      "=C7-B7"
+     ]
+    ],
+    "format": {
+     "Budget Q1": "gbp",
+     "Forecast Q1": "gbp",
+     "Variance": "gbp"
+    }
+   },
+   {
+    "name": "Harrowfield at risk",
+    "sql": "SELECT contract_id AS Contract, product_name AS Product, annual_value_gbp AS ARR, end_date AS \"End date\", status AS Status, route AS Route FROM contracts WHERE customer_id='CUS1004'",
+    "format": {
+     "ARR": "gbp",
+     "End date": "date"
+    },
+    "totals": [
+     "ARR"
+    ]
+   },
+   {
+    "name": "Scenarios",
+    "columns": [
+     "Scenario",
+     "FY2027 revenue",
+     "FY2027 EBITDA",
+     "Note"
+    ],
+    "rows": [
+     [
+      "A - budget",
+      88900000,
+      27600000,
+      "Harrowfield retained, Lindenshire go-live May 2027"
+     ],
+     [
+      "B - Harrowfield lost",
+      88650000,
+      27420000,
+      "Six months' lost ARR in FY2027; full-year effect in FY2028"
+     ],
+     [
+      "C - B plus Lindenshire slips to Sep 2027",
+      88100000,
+      26980000,
+      "Implementation revenue deferred; extra testing cost"
+     ]
+    ],
+    "format": {
+     "FY2027 revenue": "gbp",
+     "FY2027 EBITDA": "gbp"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fin-pricing-book",
+  "type": "xlsx",
+  "title": "Price Book 2026/27",
+  "site": "finance",
+  "library": "Pricing",
+  "category": "Price list",
+  "author": "P015",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2026-03-20",
+  "modified": "2026-04-01",
+  "version": "2026.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "pricing",
+   "discount",
+   "day rates"
+  ],
+  "summary": "2026/27 list prices, G-Cloud and direct day rates, discount approval matrix and discounts in force by tier.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "List prices effective 01/04/2026 (after the 3.8% CPI uplift). Prices exclude VAT.",
+     "Discounts above the limits on the 'Approval matrix' sheet need the approver shown before the price is given to a customer or put in a bid.",
+     "G-Cloud prices must match the published G-Cloud service definition; do not discount below the G-Cloud price for call-offs."
+    ]
+   },
+   {
+    "name": "List prices",
+    "sql": "SELECT product_code AS Code, product_name AS Product, family AS Family, pricing_basis AS \"Pricing basis\", base_annual_fee_gbp AS \"Typical annual fee\", implementation_days AS \"Typical implementation days\", hosting AS Hosting FROM products ORDER BY family, product_code",
+    "format": {
+     "Typical annual fee": "gbp"
+    }
+   },
+   {
+    "name": "Day rates",
+    "columns": [
+     "Role",
+     "Day rate (G-Cloud)",
+     "Day rate (direct)"
+    ],
+    "rows": [
+     [
+      "Project Manager",
+      850,
+      925
+     ],
+     [
+      "Senior Implementation Consultant",
+      800,
+      875
+     ],
+     [
+      "Implementation Consultant",
+      695,
+      760
+     ],
+     [
+      "Data Migration Specialist",
+      780,
+      850
+     ],
+     [
+      "Trainer",
+      620,
+      680
+     ],
+     [
+      "Solution Architect",
+      1050,
+      1150
+     ]
+    ],
+    "format": {
+     "Day rate (G-Cloud)": "gbp",
+     "Day rate (direct)": "gbp"
+    }
+   },
+   {
+    "name": "Approval matrix",
+    "columns": [
+     "Discount on list (ARR)",
+     "Approver",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Up to 5%",
+      "Account Director",
+      "Record reason in Pipewell CRM"
+     ],
+     [
+      "5% to 10%",
+      "Chief Revenue Officer",
+      "Deal approval form required"
+     ],
+     [
+      "10% to 15%",
+      "Chief Financial Officer",
+      "Deal approval form plus margin analysis"
+     ],
+     [
+      "Over 15%",
+      "CEO and CFO",
+      "Exceptional - strategic accounts only"
+     ]
+    ]
+   },
+   {
+    "name": "Discounts in force",
+    "sql": "SELECT tier AS Tier, COUNT(*) AS Contracts, ROUND(AVG(discount_pct),1) AS \"Average discount %\", MAX(discount_pct) AS \"Max discount %\" FROM contracts GROUP BY tier"
+   }
+  ]
+ },
+ {
+  "id": "fin-cpi-uplift-letter",
+  "type": "docx",
+  "title": "Template - Annual CPI Price Uplift Notification (April 2026)",
+  "site": "finance",
+  "library": "Billing & Invoices",
+  "category": "Template",
+  "author": "P016",
+  "owner": "P014",
+  "created": "2026-02-10",
+  "modified": "2026-02-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "CPI",
+   "uplift",
+   "template",
+   "letter"
+  ],
+  "summary": "Standard letter notifying customers of the 3.8% CPI price uplift from 01/04/2026 and asking for updated purchase orders.",
+  "blocks": [
+   {
+    "p": "[Customer name]\n[Address]"
+   },
+   {
+    "p": "Dear [contact name],"
+   },
+   {
+    "h2": "Annual price review: [product name], contract [contract reference]"
+   },
+   {
+    "p": "Under clause 7.3 (Price Review) of our agreement, charges are reviewed each year on 1 April in line with the Consumer Prices Index (CPI) published by the Office for National Statistics for the preceding January."
+   },
+   {
+    "p": "CPI for January 2026 was 3.8%. Your charges will therefore increase by 3.8% from 01/04/2026. Your annual charge will change from £[old charge] to £[new charge] (excluding VAT). Invoices issued for periods starting on or after 01/04/2026 will show the new price."
+   },
+   {
+    "p": "If your organisation needs a new or amended purchase order to cover the revised amount, please send it to accounts.receivable@avica-publictech.co.uk by 31/03/2026. Invoices that do not quote a valid purchase order may be rejected by your accounts payable team, which delays payment for both of us."
+   },
+   {
+    "p": "If you have any questions, please contact your account manager or our Billing & Credit Control team."
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "signature": "P016",
+    "date": "2026-02-16"
+   }
+  ]
+ },
+ {
+  "id": "fin-credit-control-procedure",
+  "type": "docx",
+  "title": "Credit Control Procedure",
+  "site": "finance",
+  "library": "Credit Control",
+  "category": "Procedure",
+  "author": "P016",
+  "owner": "P014",
+  "approved_by": "P002",
+  "created": "2025-06-02",
+  "modified": "2026-05-11",
+  "version": "2.2",
+  "status": "Approved",
+  "review_date": "2027-05-01",
+  "classification": "Internal",
+  "tags": [
+   "credit control",
+   "disputes",
+   "dunning",
+   "purchase order"
+  ],
+  "summary": "How invoices are issued, chased and disputed: PO rules, dunning timetable from +7 to +90 days, dispute reason codes and handling of at-risk accounts.",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This procedure explains how Billing & Credit Control issues invoices, chases payment and handles disputes. Most of our customers are public bodies that pay reliably, but only when the invoice matches their purchase order and their approval process. Most late payment is caused by our own paperwork."
+   },
+   {
+    "h1": "2. Before invoicing"
+   },
+   {
+    "bullets": [
+     "Every invoice must quote the customer's current purchase order (PO) number. If there is no PO on file, ask the customer contact for one at least 10 working days before the invoice date.",
+     "Check the billing period, frequency and price against the contract in Corvus Finance Cloud, including any CPI uplift from 1 April.",
+     "Check whether service credits are due for the period (Customer Support's service credits log). Credits must be shown on the invoice or issued as a credit note in the same month."
+    ]
+   },
+   {
+    "h1": "3. Dunning timetable"
+   },
+   {
+    "table": {
+     "columns": [
+      "Day (after due date)",
+      "Action",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "-7",
+       "Courtesy check that the invoice is approved for payment (strategic and key accounts)",
+       "Credit controller"
+      ],
+      [
+       "+7",
+       "First reminder email with statement",
+       "Credit controller"
+      ],
+      [
+       "+14",
+       "Phone call to accounts payable; confirm PO and approval status",
+       "Credit controller"
+      ],
+      [
+       "+30",
+       "Escalate to account director; second written reminder",
+       "Billing & Credit Control Lead"
+      ],
+      [
+       "+60",
+       "Letter from Financial Controller; consider suspending non-essential services (never statutory services)",
+       "Financial Controller"
+      ],
+      [
+       "+90",
+       "CFO and Chief Customer Officer decide on next steps, including interest under the Late Payment of Commercial Debts (Interest) Act 1998",
+       "CFO"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Disputes"
+   },
+   {
+    "numbered": [
+     "Record the dispute in Corvus Finance Cloud with a reason code: No purchase order number, Service credit not applied, Duplicate invoice query or Wrong billing period.",
+     "Acknowledge the dispute to the customer within 2 working days.",
+     "Resolve PO disputes by obtaining the PO and re-issuing the invoice. Do not wait for the customer to chase.",
+     "Service credit disputes go to the Commercial Contracts Manager to confirm entitlement under the SLA schedule.",
+     "Disputes older than 30 days are reported weekly to the CFO."
+    ]
+   },
+   {
+    "h1": "5. Strategic and at-risk accounts"
+   },
+   {
+    "p": "For customers rated Red in customer health (currently including Harrowfield District Council), no reminder or escalation letter is sent without the account director's agreement. Collection activity must not undermine a retention plan."
+   },
+   {
+    "h1": "6. Reporting"
+   },
+   {
+    "p": "The aged debt report is produced every Friday from Corvus Finance Cloud and reviewed at the month-end meeting."
+   }
+  ]
+ },
+ {
+  "id": "fin-aged-debt-nov",
+  "type": "xlsx",
+  "title": "Aged Debt Report - 27 November 2026",
+  "site": "finance",
+  "library": "Credit Control",
+  "category": "Report",
+  "author": "P016",
+  "owner": "P014",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "classification": "Confidential",
+  "tags": [
+   "aged debt",
+   "credit control",
+   "disputes",
+   "purchase order"
+  ],
+  "summary": "Aged debt at 27/11/2026: all unpaid invoices with age buckets, disputes by reason, PO gaps and Harrowfield position.",
+  "sheets": [
+   {
+    "name": "Summary",
+    "text": [
+     "Aged debt at 27/11/2026, from Corvus Finance Cloud.",
+     "Unpaid invoices (not yet due, overdue and disputed) total {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status IN ('Overdue','Disputed','Not yet due')|gbp}}.",
+     "Overdue: {{sql:SELECT COUNT(*) FROM invoices WHERE status='Overdue'}} invoices. Disputed: {{sql:SELECT COUNT(*) FROM invoices WHERE status='Disputed'}} invoices, {{sql:SELECT SUM(gross_gbp) FROM invoices WHERE status='Disputed'|gbp}}.",
+     "Unpaid invoices without a purchase order: {{fact:fin_unpaid_no_po_count}} worth {{fact:fin_unpaid_no_po_value}}. These will not be paid until a PO is supplied.",
+     "Harrowfield District Council: two invoices disputed ({{fact:fin_harrowfield_disputed}}). Account is Red; collection is on hold under the retention plan (see the Credit Control Procedure, section 5)."
+    ]
+   },
+   {
+    "name": "Unpaid invoices",
+    "sql": "SELECT invoice_no AS Invoice, customer_name AS Customer, product_code AS Product, invoice_date AS \"Invoice date\", due_date AS \"Due date\", COALESCE(po_number, '') AS PO, gross_gbp AS Gross, status AS Status, COALESCE(dispute_reason, '') AS \"Dispute reason\", days_overdue AS \"Days overdue\", CASE WHEN days_overdue = 0 THEN 'Current' WHEN days_overdue <= 30 THEN '1-30' WHEN days_overdue <= 60 THEN '31-60' WHEN days_overdue <= 90 THEN '61-90' ELSE '90+' END AS Bucket FROM invoices WHERE status IN ('Overdue','Disputed','Not yet due') ORDER BY days_overdue DESC, gross_gbp DESC",
+    "format": {
+     "Gross": "gbp2",
+     "Invoice date": "date",
+     "Due date": "date"
+    },
+    "totals": [
+     "Gross"
+    ]
+   },
+   {
+    "name": "By bucket",
+    "sql": "SELECT CASE WHEN days_overdue = 0 THEN '0 Current' WHEN days_overdue <= 30 THEN '1-30' WHEN days_overdue <= 60 THEN '31-60' WHEN days_overdue <= 90 THEN '61-90' ELSE '90+' END AS Bucket, COUNT(*) AS Invoices, SUM(gross_gbp) AS Gross FROM invoices WHERE status IN ('Overdue','Disputed','Not yet due') GROUP BY 1 ORDER BY 1",
+    "format": {
+     "Gross": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Bucket",
+     "val_cols": [
+      "Gross"
+     ],
+     "title": "Unpaid debt by age"
+    }
+   },
+   {
+    "name": "Disputes by reason",
+    "sql": "SELECT dispute_reason AS Reason, COUNT(*) AS Invoices, SUM(gross_gbp) AS Gross FROM invoices WHERE status='Disputed' GROUP BY 1 ORDER BY 3 DESC",
+    "format": {
+     "Gross": "gbp"
+    },
+    "totals": [
+     "Invoices",
+     "Gross"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-debtors-export",
+  "type": "xlsx",
+  "title": "Corvus Finance Cloud - Debtors Export 27-11-2026 (raw)",
+  "site": "finance",
+  "library": "Credit Control",
+  "folder": "Exports",
+  "category": "Export",
+  "author": "P016",
+  "owner": "P016",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "classification": "Confidential",
+  "tags": [
+   "export",
+   "debtors",
+   "raw data"
+  ],
+  "summary": "Raw debtors export from Corvus Finance Cloud (invoices dated since 01/05/2026), unformatted and uncleaned, used to build the aged debt report.",
+  "sheets": [
+   {
+    "name": "debtors_export",
+    "sql": "SELECT invoice_no AS \"Doc No\", customer_name AS \"Account Name\", customer_id AS \"Account Ref\", invoice_date AS \"Doc Date\", due_date AS \"Due Date\", COALESCE(po_number, '') AS \"Cust PO\", net_gbp AS \"Net\", vat_gbp AS \"VAT\", gross_gbp AS \"Gross\", status AS \"Status\", COALESCE(dispute_reason, '') AS \"Query\", credit_controller_id AS \"Controller\" FROM invoices WHERE invoice_date >= '2026-05-01' ORDER BY customer_name, invoice_date",
+    "messy": {
+     "rate": 0.07,
+     "duplicates": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "fin-unbilled-cr-review",
+  "type": "xlsx",
+  "title": "Unbilled Change Requests Review (DRAFT)",
+  "site": "finance",
+  "library": "Billing & Invoices",
+  "category": "Analysis",
+  "author": "P015",
+  "owner": "P015",
+  "created": "2026-11-16",
+  "modified": "2026-11-20",
+  "version": "0.2",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "change requests",
+   "unbilled",
+   "margin leakage",
+   "draft"
+  ],
+  "summary": "DRAFT review of implemented chargeable change requests that were never invoiced: first batch of 9 listed, later CRs not yet checked.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "DRAFT - work in progress, Oliver Bratt, 20/11/2026.",
+     "Purpose: find chargeable change requests (CRs) that were implemented but never invoiced.",
+     "Method so far: compared Projectory CR records with invoice descriptions in Corvus Finance Cloud for CRs approved from December 2024 to June 2025.",
+     "Only the first batch is listed. CRs approved after June 2025 are still to be checked.",
+     "The Change Request Procedure says chargeable CRs must be raised for billing within 5 days of implementation; no one is checking this.",
+     "Next steps: extend to all CRs, agree with Simon Ashworth (PMO) who raises the billing request, and draft customer letters for back-billing."
+    ]
+   },
+   {
+    "name": "Unbilled - batch 1",
+    "sql": "SELECT cr_id AS \"CR\", customer_name AS Customer, product_code AS Product, title AS Title, decision_date AS \"Approved\", cost_gbp AS Value, 'Not raised in Corvus' AS Finding, '' AS \"Action\" FROM change_requests WHERE chargeable=1 AND status='Implemented' AND invoiced=0 ORDER BY decision_date LIMIT 9",
+    "format": {
+     "Value": "gbp",
+     "Approved": "date"
+    },
+    "totals": [
+     "Value"
+    ]
+   },
+   {
+    "name": "CR summary",
+    "sql": "SELECT status AS Status, CASE chargeable WHEN 1 THEN 'Chargeable' ELSE 'Not chargeable' END AS Type, CASE invoiced WHEN 1 THEN 'Invoiced' ELSE 'Not invoiced' END AS Billing, COUNT(*) AS CRs, SUM(cost_gbp) AS Value FROM change_requests GROUP BY 1,2,3 ORDER BY 1,2,3",
+    "format": {
+     "Value": "gbp"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fin-procurement-policy",
+  "type": "docx",
+  "title": "Purchasing and Supplier Policy",
+  "site": "finance",
+  "library": "Procurement & Suppliers",
+  "category": "Policy",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2025-02-03",
+  "modified": "2026-02-02",
+  "version": "3.1",
+  "status": "Approved",
+  "review_date": "2027-02-01",
+  "classification": "Internal",
+  "tags": [
+   "procurement",
+   "purchase orders",
+   "suppliers",
+   "delegated authority"
+  ],
+  "summary": "Purchasing rules: PO required for all commitments, delegated authority limits and quotes, new supplier checks and payment terms.",
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This policy covers all purchases of goods and services by Avica, including software, subcontractors, print and post, travel, facilities and professional services. It does not cover employee expenses (see the Expenses Policy)."
+   },
+   {
+    "h1": "2. Purchase orders"
+   },
+   {
+    "bullets": [
+     "No purchase may be committed without an approved purchase order (PO) raised in Corvus Finance Cloud, except purchases through the corporate card under £500.",
+     "Supplier invoices without an Avica PO number are returned to the supplier unpaid.",
+     "POs are approved against the delegated authority limits below."
+    ]
+   },
+   {
+    "table": {
+     "columns": [
+      "Value of commitment (whole contract, excl. VAT)",
+      "Approver",
+      "Quotes required"
+     ],
+     "rows": [
+      [
+       "Up to £2,500",
+       "Budget holder",
+       "None"
+      ],
+      [
+       "£2,500 to £10,000",
+       "Department head",
+       "Two written quotes"
+      ],
+      [
+       "£10,000 to £50,000",
+       "Department head and Financial Controller",
+       "Three written quotes"
+      ],
+      [
+       "£50,000 to £250,000",
+       "CFO",
+       "Competitive tender or documented single-source justification"
+      ],
+      [
+       "Over £250,000",
+       "CEO and CFO",
+       "Competitive tender; board notified"
+      ]
+     ],
+     "caption": "Table 1 - Delegated authority"
+    }
+   },
+   {
+    "h1": "3. New suppliers"
+   },
+   {
+    "numbered": [
+     "The requester completes the new supplier form in Corvus, including company number and VAT number.",
+     "Finance checks Companies House, VAT validity and sanctions lists, and obtains bank details on the supplier's letterhead.",
+     "Suppliers that will handle customer or personal data must complete the information security and data protection questionnaire and be approved by the Data Protection Officer as sub-processors before any data is shared.",
+     "Finance adds the supplier to the Approved Supplier List."
+    ]
+   },
+   {
+    "h1": "4. Bank detail changes"
+   },
+   {
+    "p": "Changes to supplier bank details are the most common route for invoice fraud. They are only made under the Supplier Bank Detail Change Procedure, which requires a call-back to a known contact."
+   },
+   {
+    "h1": "5. Paying suppliers"
+   },
+   {
+    "p": "Our standard payment terms are 30 days from receipt of a valid invoice. Small and medium-sized suppliers on public sector contracts are paid within 30 days in line with our Prompt Payment commitments, which we report in bids."
+   }
+  ]
+ },
+ {
+  "id": "fin-supplier-list",
+  "type": "xlsx",
+  "title": "Approved Supplier List - November 2026",
+  "site": "finance",
+  "library": "Procurement & Suppliers",
+  "category": "Register",
+  "author": "P043",
+  "owner": "P014",
+  "created": "2025-04-01",
+  "modified": "2026-11-23",
+  "classification": "Confidential",
+  "tags": [
+   "suppliers",
+   "purchase ledger",
+   "bank details",
+   "sub-processors"
+  ],
+  "summary": "Approved suppliers with services, data processing role, approval status, masked bank details and verified contacts, including Halcyon Print Services.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Approved Supplier List maintained by Finance (Purchase Ledger). Last updated 23/11/2026 by Liam O'Connor.",
+     "Bank details are shown masked. Full details are held in Corvus Finance Cloud and may only be changed under the Supplier Bank Detail Change Procedure (call-back required).",
+     "Sub-processors handle customer personal data and must also be on the Trust, Security & Legal sub-processor list.",
+     "Halcyon Print Services has NOT notified any change of bank details. Any request to change them is suspect."
+    ]
+   },
+   {
+    "name": "Suppliers",
+    "columns": [
+     "Supplier ref",
+     "Supplier",
+     "Goods / services",
+     "Data processing",
+     "Status",
+     "Bank account on file",
+     "Verified contact",
+     "Bank details last verified"
+    ],
+    "rows": [
+     [
+      "SUP-0104",
+      "Halcyon Print Services Ltd",
+      "Print and post (annual bills, recovery notices)",
+      "Yes - sub-processor",
+      "Approved",
+      "Harbourline Bank ****4471",
+      "Martin Greaves, Account Manager, 0161 496 0712",
+      "2026-03-12"
+     ],
+     [
+      "SUP-0112",
+      "Northgate Mailing Solutions Ltd",
+      "Print and post (overflow)",
+      "Yes - sub-processor",
+      "Approved",
+      "Pennant Bank ****2290",
+      "Accounts team, 0113 496 0855",
+      "2025-11-04"
+     ],
+     [
+      "SUP-0120",
+      "Cloudwell Technology Partners Ltd",
+      "Microsoft Azure reseller",
+      "Yes - sub-processor",
+      "Approved",
+      "Thameside Bank ****8810",
+      "Sana Iqbal, 0118 496 0331",
+      "2026-01-15"
+     ],
+     [
+      "SUP-0131",
+      "Payflux Acquiring Ltd",
+      "Card acquiring for Paylane",
+      "Yes - sub-processor",
+      "Approved",
+      "Northmoor Bank ****0076",
+      "Partner desk, 0203 496 0190",
+      "2025-09-30"
+     ],
+     [
+      "SUP-0138",
+      "Brightline Telecom Ltd",
+      "Telephone payments IVR",
+      "Yes - sub-processor",
+      "Approved",
+      "Thameside Bank ****5524",
+      "Service desk, 0330 496 0417",
+      "2026-05-20"
+     ],
+     [
+      "SUP-0142",
+      "Clearpath Testing Associates",
+      "Interim test analysts",
+      "No",
+      "Approved",
+      "Castlegate Bank ****3307",
+      "Rob Haines, 07700 900 318",
+      "2026-08-11"
+     ],
+     [
+      "SUP-0147",
+      "Meridian Shore Services",
+      "Proposed offshore follow-the-sun support",
+      "Yes - sub-processor",
+      "PENDING - not approved",
+      "",
+      "Contact via Trust, Security & Legal",
+      ""
+     ],
+     [
+      "SUP-0150",
+      "Stonebridge Facilities Ltd",
+      "Office cleaning and facilities (London, Leeds)",
+      "No",
+      "Approved",
+      "Pennant Bank ****6610",
+      "Facilities desk, 0207 946 0855",
+      "2025-12-01"
+     ],
+     [
+      "SUP-0153",
+      "Quillon Legal LLP",
+      "External legal advice",
+      "Yes - controller",
+      "Approved",
+      "Coutts ****1102",
+      "Partner: commercial team",
+      "2026-02-20"
+     ],
+     [
+      "SUP-0158",
+      "Ledgerwise Audit LLP",
+      "External auditor",
+      "Yes - controller",
+      "Approved",
+      "Harbourline Bank ****7735",
+      "Audit senior, 0207 946 0127",
+      "2026-06-30"
+     ],
+     [
+      "SUP-0161",
+      "Talentry Ltd",
+      "HR system (Talentry HR)",
+      "Yes - sub-processor",
+      "Approved",
+      "Thameside Bank ****9183",
+      "Customer success, 0203 496 0644",
+      "2026-04-01"
+     ],
+     [
+      "SUP-0166",
+      "Claimly Ltd",
+      "Expenses app",
+      "Yes - sub-processor",
+      "Approved",
+      "Kestrel Digital Bank ****2208",
+      "Support portal",
+      "2026-04-01"
+     ],
+     [
+      "SUP-0170",
+      "Ravenway Travel Management",
+      "Travel booking portal",
+      "Yes - sub-processor",
+      "Approved",
+      "Northmoor Bank ****4415",
+      "Account desk, 0161 496 0588",
+      "2025-10-10"
+     ],
+     [
+      "SUP-0174",
+      "Corvid Systems Ltd",
+      "Competitor - NOT a supplier (do not set up)",
+      "",
+      "Blocked",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "format": {
+     "Bank details last verified": "date"
+    }
+   }
+  ]
+ },
+ {
+  "id": "fin-bank-change-procedure",
+  "type": "docx",
+  "title": "Supplier Bank Detail Change Procedure",
+  "site": "finance",
+  "library": "Procurement & Suppliers",
+  "category": "Procedure",
+  "author": "P014",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2024-09-02",
+  "modified": "2026-06-15",
+  "version": "2.0",
+  "status": "Approved",
+  "review_date": "2027-06-01",
+  "classification": "Internal",
+  "tags": [
+   "fraud",
+   "bank details",
+   "suppliers",
+   "phishing"
+  ],
+  "summary": "Mandatory call-back procedure for supplier bank detail changes, with warning signs of invoice fraud and what to do if you suspect it.",
+  "blocks": [
+   {
+    "callout": "Never change supplier bank details on the strength of an email, a letter or a phone call you did not make. Fraudsters copy real invoices, logos and names.",
+    "title": "The one rule"
+   },
+   {
+    "h1": "1. When this applies"
+   },
+   {
+    "p": "Any request, from any source, to change the bank account to which Avica pays a supplier, including requests that appear to come from the supplier's finance team, from an Avica colleague or from a director."
+   },
+   {
+    "h1": "2. Steps"
+   },
+   {
+    "numbered": [
+     "Do not reply to the email or use any phone number, link or attachment in it.",
+     "Log the request in the Corvus bank change log with the date, sender address and the details requested.",
+     "Phone the supplier on the **verified contact number in the Approved Supplier List**, not the number in the request, and speak to a named contact you can verify.",
+     "Ask the supplier to confirm the old and new sort code and account number. Use the Confirmation of Payee check in the banking portal.",
+     "A second member of Finance (Financial Controller or Billing & Credit Control Lead) reviews the evidence and approves the change in Corvus.",
+     "Make the first payment to the new account a test payment of £1 and confirm receipt by phone before releasing any invoice payments.",
+     "Write to the supplier's registered address to confirm the change has been made."
+    ]
+   },
+   {
+    "h1": "3. Warning signs"
+   },
+   {
+    "bullets": [
+     "Urgency (\"pay today to avoid legal action\") or threats of suspension.",
+     "Sender domains that are slightly different from the real one, for example an extra hyphen, a different ending such as .top or .co, or a capital I in place of a lower-case l.",
+     "Invoices Avica does not recognise, or invoice numbers out of sequence with the supplier's normal numbering.",
+     "Links to \"view invoice\" or \"update details\" pages."
+    ]
+   },
+   {
+    "h1": "4. Suspected fraud"
+   },
+   {
+    "p": "Forward the email as an attachment to the Information Security team and tell the Financial Controller straight away. If a payment has already been made, call the bank immediately: speed is the best chance of recovering money."
+   }
+  ]
+ },
+ {
+  "id": "fin-vat-guide",
+  "type": "docx",
+  "title": "Quick Guide - VAT on Public Sector Invoices",
+  "site": "finance",
+  "library": "Billing & Invoices",
+  "category": "Guide",
+  "author": "P014",
+  "owner": "P014",
+  "created": "2025-07-01",
+  "modified": "2025-07-01",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "VAT",
+   "invoices"
+  ],
+  "summary": "One-page guide to VAT on Avica's invoices to public sector customers.",
+  "blocks": [
+   {
+    "p": "A one-page guide for anyone raising or checking sales invoices."
+   },
+   {
+    "bullets": [
+     "Avica's software subscriptions, support, hosting, implementation services and managed services are standard-rated: 20% VAT on all invoices to UK customers.",
+     "Councils, NHS bodies and central government departments are charged VAT in the normal way. Most can recover it, which is why they insist on a valid VAT invoice.",
+     "A valid VAT invoice must show: our VAT number, invoice number, invoice date, the customer's name and address, a description of the service and period, net amount, VAT rate, VAT amount and gross total.",
+     "Credit notes for service credits must reference the original invoice and reverse the VAT at 20%.",
+     "Pass-through costs such as postage paid on the customer's behalf are not disbursements unless Avica acts purely as the customer's agent; check with the Financial Controller.",
+     "Our VAT registration number is shown on every invoice template. Never type it by hand."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-service-credits-log",
+  "type": "xlsx",
+  "title": "Service Credits Log FY2025-FY2027",
+  "site": "finance",
+  "library": "Billing & Invoices",
+  "category": "Register",
+  "author": "P016",
+  "owner": "P014",
+  "created": "2025-01-10",
+  "modified": "2026-11-24",
+  "classification": "Confidential",
+  "tags": [
+   "service credits",
+   "SLA",
+   "major incidents"
+  ],
+  "summary": "Log of service credits by major incident and escalation, with MI-128 still estimated pending its overdue PIR.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Service credits payable to customers under SLA schedules, by major incident and by individual escalation.",
+     "Credits are capped by each contract's service credit cap (see the contracts register).",
+     "MI-128 (Frontdoor sign-in, 03/11/2026): credits estimated; the post-incident review is overdue and the final calculation is waiting for it.",
+     "Disputed invoices with reason 'Service credit not applied' should be checked against this log."
+    ]
+   },
+   {
+    "name": "Major incidents",
+    "sql": "SELECT mi_id AS \"MI\", substr(start_at,1,10) AS \"Date\", product_code AS Product, title AS Incident, severity AS Severity, duration_minutes AS \"Minutes\", customers_affected AS \"Customers affected\", service_credits_gbp AS \"Service credits\", pir_status AS \"PIR\" FROM major_incidents ORDER BY start_at",
+    "format": {
+     "Service credits": "gbp",
+     "Date": "date"
+    },
+    "totals": [
+     "Service credits"
+    ]
+   },
+   {
+    "name": "Escalation credits",
+    "sql": "SELECT escalation_id AS Escalation, customer_name AS Customer, product_code AS Product, raised_date AS Raised, root_cause_theme AS Theme, service_credit_gbp AS \"Service credit\" FROM escalations WHERE service_credit_gbp > 0 ORDER BY raised_date",
+    "format": {
+     "Service credit": "gbp",
+     "Raised": "date"
+    },
+    "totals": [
+     "Service credit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-board-finance-paper",
+  "type": "docx",
+  "title": "Board Paper - Finance Report (November 2026)",
+  "site": "finance",
+  "library": "Management Accounts",
+  "category": "Board paper",
+  "author": "P002",
+  "owner": "P002",
+  "approved_by": "P002",
+  "created": "2026-11-17",
+  "modified": "2026-11-18",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Highly Confidential",
+  "tags": [
+   "board",
+   "finance report",
+   "November 2026"
+  ],
+  "summary": "CFO's November 2026 board paper: trading, ARR, cash, debt and risks to the forecast.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Meeting",
+      "Board of Directors, 24/11/2026"
+     ],
+     [
+      "Paper",
+      "B4 - Finance report"
+     ],
+     [
+      "Author",
+      "Anand Mistry, Chief Financial Officer"
+     ],
+     [
+      "Purpose",
+      "For noting"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "bullets": [
+     "October trading was 5% below budget on revenue and 15% below on EBITDA, driven by delays to implementation services. Recurring revenue was on budget.",
+     "Annual recurring revenue (ARR) stands at {{fact:arr_total}} across {{fact:customers_active}} customers.",
+     "Cash at 31/10/2026 was £11.4m. Headroom under the revolving credit facility covenants remains comfortable (net leverage 2.1x against a 4.5x test).",
+     "Overdue and disputed debt is {{fact:fin_overdue_disputed_value}}. Most disputes are about purchase orders, not about our services."
+    ]
+   },
+   {
+    "h1": "2. Risks to the forecast"
+   },
+   {
+    "table": {
+     "columns": [
+      "Risk",
+      "Exposure",
+      "Mitigation"
+     ],
+     "rows": [
+      [
+       "Harrowfield tender lost (decision expected February 2027)",
+       "{{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}} ARR",
+       "Retention plan led by the Chief Customer Officer; bid due 11/12/2026"
+      ],
+      [
+       "Lindenshire go-live slips beyond May 2027",
+       "c. £0.6m implementation revenue deferred",
+       "Recovery plan, extra testers"
+      ],
+      [
+       "Unbilled change requests",
+       "{{fact:fin_unbilled_cr_value}} identified so far",
+       "Commercial Finance review; billing control to be added to Projectory"
+      ],
+      [
+       "Service credits from MI-128",
+       "Up to £8,200 estimated",
+       "PIR overdue; credits accrued"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Decisions requested"
+   },
+   {
+    "p": "None. The board is asked to note the report. The October board approved up to £85,000 for automated certificate management (action EX-26-041), but the budget has not been released and no spend is committed. A costed delivery plan with a named owner will come to the December meeting."
+   }
+  ]
+ },
+ {
+  "id": "fin-commercial-approval-harrowfield",
+  "type": "docx",
+  "title": "Deal Approval Form - Harrowfield Renewal Pricing (DRAFT)",
+  "site": "finance",
+  "library": "Pricing",
+  "category": "Approval",
+  "author": "P019",
+  "owner": "P015",
+  "modified_by": "P015",
+  "created": "2026-11-19",
+  "modified": "2026-11-26",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Highly Confidential",
+  "tags": [
+   "Harrowfield",
+   "pricing",
+   "discount",
+   "approval",
+   "draft"
+  ],
+  "summary": "DRAFT deal approval form requesting a 12% discount on Ratewise for the Harrowfield re-procurement, with unresolved review comments from Finance and Sales.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Customer",
+      "Harrowfield District Council (CUS1004)"
+     ],
+     [
+      "Opportunity",
+      "BID-2463 - Ratewise re-procurement, competitive flexible procedure"
+     ],
+     [
+      "Account director",
+      "Laura Kendrick"
+     ],
+     [
+      "Current ARR (all contracts)",
+      "{{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1004'|gbp}}"
+     ],
+     [
+      "Ratewise contract",
+      "CON-20015, ends 31/03/2027, status Renewal due - at risk"
+     ],
+     [
+      "Discount requested",
+      "12% on Ratewise list price for a 5-year term"
+     ],
+     [
+      "Approval level required",
+      "CFO (10% to 15% band)"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Why the discount is requested"
+   },
+   {
+    "p": "Harrowfield's evaluation is 70% quality and 30% price. We expect at least two competitors (Corvid Systems and Brightgate GovTech) to price aggressively. The council's revenues manager has told us informally that our current price is \"the highest in the county\". Our service record over the last year is weak: 12 escalations, two disputed invoices and a formal notice of breach of SLA. We will lose quality marks on service history, so price has to work harder."
+   },
+   {
+    "p": "A 12% discount on the Ratewise element brings the annual price to about £225k from 01/04/2027, before CPI.",
+    "comment": {
+     "by": "P015",
+     "text": "£225k is 12% off the CURRENT price, which already includes April's 3.8% uplift. Off list it would be different - which base are we using?"
+    }
+   },
+   {
+    "h1": "2. Margin"
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "Current",
+      "Proposed"
+     ],
+     "rows": [
+      [
+       "Ratewise annual charge",
+       "£255,600",
+       "£225,000"
+      ],
+      [
+       "Direct hosting and support cost",
+       "£96,000",
+       "£92,000"
+      ],
+      [
+       "Contribution",
+       "£159,600",
+       "£133,000"
+      ],
+      [
+       "Contribution margin",
+       "62%",
+       "59%"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P002",
+     "text": "Hosting saving of £4k assumes the move to the new shared Azure tenancy - that is not funded yet. Take it out."
+    }
+   },
+   {
+    "h1": "3. Conditions proposed"
+   },
+   {
+    "bullets": [
+     "Five-year term with a break at year three.",
+     "Service improvement plan written into the contract with quarterly reviews.",
+     "Service credits regime unchanged, cap at 10% of annual charges.",
+     "Disputed invoices settled before contract award."
+    ],
+    "comment": [
+     {
+      "by": "P019",
+      "text": "Making settlement of the disputes a condition will go down badly while they are evaluating us. Suggest we drop this bullet."
+     },
+     {
+      "by": "P003",
+      "text": "Agree with Laura. Settle the disputes separately and quickly."
+     }
+    ]
+   },
+   {
+    "h1": "4. Approval"
+   },
+   {
+    "p": "Recommended by: Fiona Gallagher, Chief Revenue Officer. Approval by: Anand Mistry, Chief Financial Officer. [Not yet approved]"
+   }
+  ]
+ },
+ {
+  "id": "fin-month-end-checklist",
+  "type": "xlsx",
+  "title": "Month-End Close Checklist - November 2026",
+  "site": "finance",
+  "library": "Management Accounts",
+  "category": "Checklist",
+  "author": "P014",
+  "owner": "P014",
+  "created": "2026-11-25",
+  "modified": "2026-11-30",
+  "classification": "Internal",
+  "tags": [
+   "month end",
+   "close",
+   "checklist"
+  ],
+  "summary": "November 2026 month-end close checklist with owners, deadlines and status.",
+  "sheets": [
+   {
+    "name": "Checklist",
+    "columns": [
+     "#",
+     "Task",
+     "Owner",
+     "Due (working day)",
+     "Status",
+     "Notes"
+    ],
+    "rows": [
+     [
+      1,
+      "Raise all November sales invoices, including monthly managed service charges",
+      "Jade Whitfield",
+      "WD1",
+      "Done",
+      ""
+     ],
+     [
+      2,
+      "Accrue unbilled implementation days from Projectory",
+      "Helen Pryce",
+      "WD2",
+      "Open",
+      "Waiting for PMO to lock timesheets"
+     ],
+     [
+      3,
+      "Reconcile Paylane settlement bank account",
+      "Liam O'Connor",
+      "WD2",
+      "Open",
+      ""
+     ],
+     [
+      4,
+      "Accrue service credits (MI-128)",
+      "Jade Whitfield",
+      "WD2",
+      "Open",
+      "PIR overdue - estimate only"
+     ],
+     [
+      5,
+      "Post payroll journal from Talentry HR",
+      "Helen Pryce",
+      "WD3",
+      "Open",
+      ""
+     ],
+     [
+      6,
+      "Expenses: weekly sample check and all claims over £250",
+      "Liam O'Connor",
+      "WD3",
+      "Not started",
+      "November sample not yet done"
+     ],
+     [
+      7,
+      "Review disputed invoices over 30 days with CFO",
+      "Jade Whitfield",
+      "WD3",
+      "Open",
+      ""
+     ],
+     [
+      8,
+      "Unbilled change requests: raise invoices for agreed items",
+      "Oliver Bratt",
+      "WD4",
+      "Not started",
+      "Depends on CR review"
+     ],
+     [
+      9,
+      "Deferred income roll-forward and ARR reconciliation",
+      "Helen Pryce",
+      "WD4",
+      "Open",
+      ""
+     ],
+     [
+      10,
+      "Fixed asset additions and depreciation",
+      "Liam O'Connor",
+      "WD4",
+      "Open",
+      ""
+     ],
+     [
+      11,
+      "Balance sheet reconciliations signed off",
+      "Helen Pryce",
+      "WD5",
+      "Open",
+      ""
+     ],
+     [
+      12,
+      "Management accounts and commentary to CFO",
+      "Helen Pryce",
+      "WD6",
+      "Open",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fin-payroll-summary-oct",
+  "type": "scan",
+  "site": "finance",
+  "library": "Management Accounts",
+  "folder": "Payroll",
+  "title": "Payroll Summary - October 2026 (signed)",
+  "format": "pdf",
+  "quality": "good",
+  "colour": false,
+  "letterhead": true,
+  "show_title": true,
+  "category": "Payroll",
+  "author": "P014",
+  "created": "2026-10-27",
+  "modified": "2026-10-28",
+  "classification": "Highly Confidential",
+  "tags": [
+   "payroll",
+   "scan",
+   "October 2026"
+  ],
+  "summary": "Scanned, signed payroll summary for October 2026 (totals only).",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Pay period",
+      "October 2026 (paid 28/10/2026)"
+     ],
+     [
+      "Employees paid",
+      "{{sql:SELECT COUNT(*) FROM employees WHERE contract_type != 'Non-executive'}}"
+     ],
+     [
+      "Gross salaries",
+      "{{sql:SELECT SUM(salary_gbp*fte)/12.0 FROM employees WHERE contract_type != 'Non-executive'|gbp}}"
+     ],
+     [
+      "Employer NI (est.)",
+      "{{sql:SELECT SUM(salary_gbp*fte)/12.0*0.118 FROM employees WHERE contract_type != 'Non-executive'|gbp}}"
+     ],
+     [
+      "Employer pension (6%)",
+      "{{sql:SELECT SUM(salary_gbp*fte)/12.0*0.06 FROM employees WHERE contract_type != 'Non-executive'|gbp}}"
+     ],
+     [
+      "Expenses paid through payroll",
+      "£14,286.40"
+     ],
+     [
+      "Leavers in period",
+      "7"
+     ],
+     [
+      "Starters in period",
+      "11"
+     ]
+    ]
+   },
+   {
+    "checks": [
+     [
+      "Payroll report reconciled to Talentry HR headcount",
+      true
+     ],
+     [
+      "Variances over 10% investigated",
+      true
+     ],
+     [
+      "Bank file checked against summary",
+      true
+     ]
+    ]
+   },
+   {
+    "hand": "Checked to BACS file 27/10 - agrees. HP",
+    "ink": "blue"
+   },
+   {
+    "signature": "P014",
+    "date": "2026-10-27"
+   },
+   {
+    "stamp": "Approved for payment",
+    "date": "2026-10-27"
+   },
+   {
+    "signature": "P002",
+    "date": "2026-10-27"
+   }
+  ]
+ },
+ {
+  "id": "fin-invoices",
+  "type": "series",
+  "site": "finance",
+  "library": "Billing & Invoices",
+  "folder": "Sales Invoices/{{row.month}}",
+  "sql": "SELECT i.*, cu.region, cu.org_type, cu.contact_name, cu.contact_title, cu.contact_email, c.billing_frequency, c.route, c.start_date AS contract_start, c.end_date AS contract_end, c.sla_schedule, p.product_name, strftime('%Y-%m', i.invoice_date) AS month, CASE WHEN i.po_number IS NULL THEN 'NOT QUOTED - please send your purchase order number to accounts.receivable@avica-publictech.co.uk' ELSE i.po_number END AS po_line, CASE WHEN c.billing_frequency = 'Monthly in arrears' THEN 'Monthly service charge in arrears under the Managed Revenues & Benefits Service agreement, including volume bands for the month.' WHEN c.billing_frequency = 'Quarterly in advance' THEN 'Quarterly subscription and support charge, payable in advance.' ELSE 'Annual subscription and support charge, payable in advance.' END AS charge_note, CASE WHEN c.start_date < '2026-04-01' THEN 'Charges include the annual CPI uplift of 3.8% applied from 01/04/2026 under clause 7.3 (Price Review) of your contract.' ELSE 'Charges are at the contract price for the first contract year. The annual CPI review applies from the first 1 April after the first anniversary.' END AS uplift_note FROM invoices i JOIN customers cu USING(customer_id) JOIN contracts c USING(contract_id) JOIN products p ON p.product_code = i.product_code WHERE i.invoice_date >= '2026-11-01' ORDER BY i.invoice_date, i.invoice_no",
+  "filename": "{{row.invoice_no}} - {{row.customer_name}}",
+  "author": "P016",
+  "classification": "Confidential",
+  "category": "Invoice",
+  "doc_type_label": "Tax Invoice",
+  "tags": [
+   "invoice",
+   "sales ledger",
+   "November 2026"
+  ],
+  "template": {
+   "type": "pdf",
+   "title": "Tax Invoice {{row.invoice_no}}",
+   "created": "{{row.invoice_date}}",
+   "modified": "{{row.invoice_date}}",
+   "status": "Issued",
+   "doc_control": false,
+   "summary": "Sales invoice {{row.invoice_no}} to {{row.customer_name}} for {{row.product_name}}, {{row.gross_gbp|gbp2}} gross, due {{row.due_date|date}}; PO {{row.po_line}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Invoice number",
+       "{{row.invoice_no}}"
+      ],
+      [
+       "Invoice date",
+       "{{row.invoice_date|date}}"
+      ],
+      [
+       "Due date",
+       "{{row.due_date|date}} (30 days)"
+      ],
+      [
+       "Customer",
+       "{{row.customer_name}} (account {{row.customer_id}})"
+      ],
+      [
+       "For the attention of",
+       "{{row.contact_name}}, {{row.contact_title}}"
+      ],
+      [
+       "Customer purchase order",
+       "{{row.po_line}}"
+      ],
+      [
+       "Contract",
+       "{{row.contract_id}} - {{row.product_name}} ({{row.route}})"
+      ],
+      [
+       "Supplier",
+       "Avica Public Technology Ltd, Linnet House, 18 Mermaid Court, London SE1 1HR. Company number 04871226."
+      ]
+     ]
+    },
+    {
+     "table": {
+      "columns": [
+       "Description",
+       "Billing period",
+       "Net",
+       "VAT @ 20%",
+       "Total"
+      ],
+      "rows": [
+       [
+        "{{row.description}}",
+        "{{row.period_start|date}} to {{row.period_end|date}}",
+        "{{row.net_gbp|gbp2}}",
+        "{{row.vat_gbp|gbp2}}",
+        "{{row.gross_gbp|gbp2}}"
+       ]
+      ]
+     }
+    },
+    {
+     "kv": [
+      [
+       "Total net",
+       "{{row.net_gbp|gbp2}}"
+      ],
+      [
+       "Total VAT",
+       "{{row.vat_gbp|gbp2}}"
+      ],
+      [
+       "**Amount due**",
+       "**{{row.gross_gbp|gbp2}}**"
+      ]
+     ]
+    },
+    {
+     "p": "{{row.charge_note}} {{row.uplift_note}}"
+    },
+    {
+     "p": "Service levels: {{row.sla_schedule}}. Any service credits due for this period will be issued as a separate credit note referencing this invoice."
+    },
+    {
+     "h3": "How to pay"
+    },
+    {
+     "p": "BACS to Avica Public Technology Ltd, sort code 40-11-62, account 71938845. Please quote the invoice number as the payment reference and send remittance advice to accounts.receivable@avica-publictech.co.uk. Avica will never write to tell you our bank details have changed; if you receive such a request, call your account manager."
+    },
+    {
+     "h3": "Account statement for this contract"
+    },
+    {
+     "table": {
+      "sql": "SELECT invoice_no AS Invoice, invoice_date AS Date, period_start AS \"Period from\", gross_gbp AS Gross, status AS Status FROM invoices WHERE contract_id='{{row.contract_id}}' AND invoice_date < '{{row.invoice_date}}' ORDER BY invoice_date DESC LIMIT 6",
+      "format": {
+       "Gross": "gbp2",
+       "Date": "date",
+       "Period from": "date"
+      },
+      "caption": "Previous invoices on contract {{row.contract_id}} (most recent first)"
+     }
+    }
+   ]
+  }
+ }
+]

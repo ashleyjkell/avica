@@ -1,0 +1,2083 @@
+[
+ {
+  "id": "hub-intranet-guide",
+  "type": "docx",
+  "title": "Using the Avica Hub",
+  "site": "hub",
+  "library": "New Starters",
+  "category": "Guide",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2026-09-14",
+  "modified": "2026-10-05",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How the Avica Hub and department sites are organised, who owns what, how to publish news and how to report access problems.",
+  "blocks": [
+   {
+    "h1": "1. What the Hub is for"
+   },
+   {
+    "p": "The Avica Hub is the front door to our intranet. It holds company news, company-wide policies, templates and brand material, and it links the ten department sites. If something applies to everyone at Avica, it lives on the Hub. If it belongs to one team, it lives on that team's site."
+   },
+   {
+    "h1": "2. Which site owns what"
+   },
+   {
+    "table": {
+     "columns": [
+      "Site",
+      "Owner",
+      "Go here for"
+     ],
+     "rows": [
+      [
+       "Avica Hub",
+       "Head of Internal Communications",
+       "News, company policies (AI, IT acceptable use), templates, brand, new starter information"
+      ],
+      [
+       "Board & Strategy",
+       "Chief of Staff",
+       "Board packs and minutes, strategy, corporate risk register, executive actions"
+      ],
+      [
+       "Finance & Commercial",
+       "Financial Controller",
+       "Expenses, management accounts, budgets, billing, credit control, pricing, suppliers"
+      ],
+      [
+       "Sales & Bids",
+       "Head of Bids & Proposals",
+       "Tenders, frameworks (G-Cloud), the bid answer library, account plans, order forms, case studies"
+      ],
+      [
+       "People & Workplace",
+       "Head of People Operations",
+       "HR policies, handbook, recruitment, probation, learning, wellbeing"
+      ],
+      [
+       "Implementation Services",
+       "Head of PMO",
+       "Project status reports, change requests, methodology, data migration, go-live"
+      ],
+      [
+       "Customer Support",
+       "Service Desk Manager",
+       "Service desk procedures, major incidents and PIRs, escalations, knowledge base, maintenance notices"
+      ],
+      [
+       "Managed Services",
+       "Operations Director, R&B Processing",
+       "Client service reviews, processing procedures, QA, performance reports, workforce plans"
+      ],
+      [
+       "Product & Engineering",
+       "Head of Engineering",
+       "Roadmaps, requirements, release notes, architecture, Lighthouse Lab"
+      ],
+      [
+       "Trust, Security & Legal",
+       "General Counsel",
+       "Information security, data protection (DPIAs, breaches), certifications, contracts, legal templates"
+      ]
+     ],
+     "caption": "Table 1 - Site ownership"
+    }
+   },
+   {
+    "h1": "3. Finding things"
+   },
+   {
+    "bullets": [
+     "Use the search box at the top of any site. Search covers every site you have access to, plus Teams files.",
+     "The quick links on the Hub home page go straight to the most-used documents: the priority and SLA matrix, the major incident process, the expenses policy, the bid/no-bid process, the information security policy, the AI acceptable use policy and the brand guidelines.",
+     "Microsoft 365 Copilot can find and summarise documents for you, but it only sees what you already have permission to see. If Copilot shows you something you think you should not have access to, report it (section 6)."
+    ]
+   },
+   {
+    "h1": "4. Publishing on the Hub"
+   },
+   {
+    "p": "News posts on the Hub are published by Internal Communications. To get a story on the Hub, send a draft (300 words or fewer, with one photo you have the rights to use) to Sinead Moran by Wednesday for the following Monday. Department sites can publish their own news; the best stories are promoted to the Hub."
+   },
+   {
+    "h1": "5. Requesting a new site or library"
+   },
+   {
+    "numbered": [
+     "Raise a request in Helmsman ITSM under *Collaboration > New SharePoint site or library*.",
+     "Say who owns it, who needs access and whether it will hold customer or personal data.",
+     "If it holds customer personal data, Information Security will apply the *Confidential - Customer Data* sensitivity label and restrict sharing to named groups.",
+     "Sites are normally ready within three working days."
+    ]
+   },
+   {
+    "h1": "6. Access problems and oversharing"
+   },
+   {
+    "p": "Permissions follow the principle of least privilege. If you can open a document that is clearly meant for a small group (salary data, HR cases, board-only papers, customer personal data), do not open it further, do not share it, and report it in Helmsman under *Security > Access concern* or email the Information Security Manager. You will never get into trouble for reporting an access problem in good faith."
+   },
+   {
+    "callout": "Copilot and search respect permissions, so overshared files become easy to find. Report them - do not use them.",
+    "title": "Remember"
+   }
+  ]
+ },
+ {
+  "id": "hub-ceo-update-oct",
+  "type": "docx",
+  "title": "CEO update - October 2026",
+  "site": "hub",
+  "library": "News",
+  "category": "News",
+  "doc_type_label": "CEO update",
+  "author": "P001",
+  "owner": "P009",
+  "created": "2026-10-09",
+  "modified": "2026-10-09",
+  "classification": "Internal",
+  "summary": "Rebecca Thorne's October 2026 update: FY2026 results, ARR, priorities for FY2027 and the Copilot rollout.",
+  "doc_control": false,
+  "blocks": [
+   {
+    "p": "Hello everyone,"
+   },
+   {
+    "p": "We closed FY2026 on 30 September and I want to start by saying thank you. Revenue for the year was £84.6m and about two-thirds of it is now recurring, which is exactly where our strategy says we should be heading. Annual recurring revenue across our live contracts stands at {{fact:arr_total}} and we now serve {{fact:customers_active}} public bodies across England, Wales, Scotland and Northern Ireland."
+   },
+   {
+    "h2": "What went well"
+   },
+   {
+    "bullets": [
+     "Annual billing in March went out on time for every Ratewise customer, despite the capacity incident on the first print day (MI-119). The Leeds and Altrincham teams worked a very long weekend and residents never knew.",
+     "We won major new work through G-Cloud and our first tenders under the Procurement Act 2023, including the Frontdoor resident portal at Brackenfold.",
+     "Our customer support teams met SLA on {{fact:sla_met_12m}} of tickets over the last twelve months, and customer satisfaction scores are the highest we have recorded.",
+     "We passed our ISO 27001 surveillance audit and renewed Cyber Essentials Plus and Paylane's PCI DSS Level 1 attestation."
+    ]
+   },
+   {
+    "h2": "Where we have to be better"
+   },
+   {
+    "bullets": [
+     "**Paylane resilience.** The direct debit failure on 1 June (MI-122) affected thousands of residents and cost us service credits. The Paylane resilience programme is our top engineering priority for FY2027.",
+     "**Delivery predictability.** We have {{fact:projects_in_flight}} implementation projects in flight. Most are on track, but Kindred at Lindenshire is not, and our customers judge us on the ones that slip.",
+     "**Keeping our promises at renewal.** Harrowfield District Council has told us plainly that they will test the market in December. We will be bidding, and we will be fixing the service issues they have raised whether we win or not."
+    ]
+   },
+   {
+    "h2": "Microsoft 365 Copilot"
+   },
+   {
+    "p": "Every colleague now has Microsoft 365 Copilot. It is a powerful tool and I want us to use it well: to spend less time searching and more time on the work that matters to our customers. Please read the AI Acceptable Use Standard and complete the 30-minute Copilot essentials module by 30 November. The short version: Copilot stays inside our Microsoft 365 tenant, you are responsible for checking everything it produces, and customer personal data never goes into external AI tools."
+   },
+   {
+    "h2": "Priorities for the year"
+   },
+   {
+    "numbered": [
+     "Keep Harrowfield and every other customer at renewal by being honest and fixing what is broken.",
+     "Recover Lindenshire and deliver predictable go-lives.",
+     "Make Paylane boringly reliable.",
+     "Move our Ratewise Classic customers to Ratewise Cloud before end of support on 30/09/2028.",
+     "Use AI, including Copilot and Ratewise Assist, safely and where it genuinely helps people."
+    ]
+   },
+   {
+    "p": "Thank you for everything you do. Our customers keep the lights on for millions of residents, and we keep the lights on for them."
+   },
+   {
+    "p": "Rebecca"
+   }
+  ]
+ },
+ {
+  "id": "hub-copilot-launch",
+  "type": "pptx",
+  "title": "Copilot at Avica - launch briefing",
+  "site": "hub",
+  "library": "News",
+  "category": "Presentation",
+  "author": "P024",
+  "owner": "P009",
+  "created": "2026-10-01",
+  "modified": "2026-10-06",
+  "classification": "Internal",
+  "summary": "Launch briefing for Microsoft 365 Copilot at Avica: what it can see, how to use it safely, the champions network and training.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Copilot at Avica",
+    "subtitle": "Launch briefing for all colleagues",
+    "meta": "October 2026 | Lighthouse Lab and Internal Communications"
+   },
+   {
+    "layout": "bullets",
+    "title": "What Copilot is",
+    "bullets": [
+     "An AI assistant built into Word, Excel, PowerPoint, Outlook, Teams and SharePoint",
+     "Works on the documents, emails, chats and meetings you can already open",
+     "Runs inside our Microsoft 365 tenant in the UK - prompts and responses are not used to train models",
+     "Licensed for every colleague from October 2026"
+    ],
+    "notes": "Keep this simple. The main misconception to tackle is that Copilot 'knows everything about Avica'. It only knows what the user can already access."
+   },
+   {
+    "layout": "two_column",
+    "title": "What Copilot can see",
+    "left": {
+     "heading": "It can use",
+     "bullets": [
+      "Files on SharePoint sites and OneDrive you have access to",
+      "Your email and calendar",
+      "Teams chats and meetings you were in",
+      "Pages on the Hub and department sites"
+     ]
+    },
+    "right": {
+     "heading": "It cannot use",
+     "bullets": [
+      "Files you do not have permission to open",
+      "Customer systems (Ratewise, Paylane, Keyhold) unless an approved agent is connected",
+      "Other people's mailboxes",
+      "Anything outside our tenant (unless web grounding is on)"
+     ]
+    },
+    "notes": "Permissions are the whole story. If a file is overshared, Copilot makes it easy to find. That is why the oversharing clean-up in R09 matters."
+   },
+   {
+    "layout": "steps",
+    "title": "Using it well",
+    "steps": [
+     {
+      "label": "Ask clearly",
+      "text": "Say who it is for, what you need and the format"
+     },
+     {
+      "label": "Point to sources",
+      "text": "Reference the file, email or meeting with /"
+     },
+     {
+      "label": "Check it",
+      "text": "Read every word; check numbers against the source"
+     },
+     {
+      "label": "Own it",
+      "text": "You are accountable for what you send"
+     }
+    ],
+    "notes": "Encourage people to reference specific files - it gives much better answers than asking Copilot to 'find the latest version'."
+   },
+   {
+    "layout": "bullets",
+    "title": "Check before you share",
+    "bullets": [
+     "Never paste resident or customer personal data into external AI tools",
+     "Do not use Copilot to make decisions about individuals (benefit awards, HR outcomes)",
+     "If Copilot shows you something you should not see, report it - do not use it",
+     "Label confidential documents so the right protections apply"
+    ],
+    "notes": "This slide is the AI Acceptable Use Standard in four bullets. Link to the full standard on the Hub."
+   },
+   {
+    "layout": "kpis",
+    "title": "Rollout at a glance",
+    "kpis": [
+     {
+      "value": "640",
+      "label": "Licences assigned",
+      "note": "All colleagues"
+     },
+     {
+      "value": "38",
+      "label": "Copilot champions",
+      "note": "At least two per team"
+     },
+     {
+      "value": "30 min",
+      "label": "Essentials module",
+      "note": "Due 30/11/2026"
+     },
+     {
+      "value": "4",
+      "label": "Live clinics a week",
+      "note": "Teams, Tue and Thu"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Where to get help",
+    "bullets": [
+     "Copilot FAQ on the Hub",
+     "Ask your team's Copilot champion",
+     "Weekly clinics run by the Lighthouse Lab",
+     "Raise a Helmsman ticket for access or licensing problems"
+    ]
+   },
+   {
+    "layout": "quote",
+    "quote": "Copilot will not do our jobs for us. It will give us back time to spend on the parts of the job that need a person.",
+    "by": "Rebecca Thorne, Chief Executive"
+   }
+  ]
+ },
+ {
+  "id": "hub-copilot-faq",
+  "type": "docx",
+  "title": "Microsoft 365 Copilot - frequently asked questions",
+  "site": "hub",
+  "library": "Company Policies",
+  "category": "Guide",
+  "author": "P024",
+  "owner": "P024",
+  "modified_by": "P009",
+  "created": "2026-10-02",
+  "modified": "2026-11-12",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Twenty questions and answers about Microsoft 365 Copilot at Avica, including data handling, agents and training.",
+  "blocks": [
+   {
+    "p": "Answers to the questions colleagues asked most often during the October 2026 rollout. Read alongside the AI Acceptable Use Standard."
+   },
+   {
+    "h2": "Who has a Copilot licence?"
+   },
+   {
+    "p": "Every permanent and fixed-term colleague has had a Microsoft 365 Copilot licence since October 2026. Contractors receive one only if their manager requests it in Helmsman."
+   },
+   {
+    "h2": "What can Copilot see?"
+   },
+   {
+    "p": "Only content you already have permission to open: your mailbox and calendar, Teams chats and meetings you took part in, and files on SharePoint and OneDrive that are shared with you."
+   },
+   {
+    "h2": "Is my data used to train the AI?"
+   },
+   {
+    "p": "No. Copilot runs within our Microsoft 365 tenant. Prompts, responses and our documents are not used to train the underlying models."
+   },
+   {
+    "h2": "Can I paste resident data into Copilot?"
+   },
+   {
+    "p": "You may work with customer data in Copilot inside Microsoft 365 when your role requires it and the data is already in our tenant, for example summarising a support ticket thread. You must never paste resident or customer data into external AI tools such as public chatbots."
+   },
+   {
+    "h2": "Can Copilot make decisions about benefit claims?"
+   },
+   {
+    "p": "No. Copilot and Ratewise Assist may help assessors summarise evidence, but a trained person makes every decision about a resident's entitlement. See the AI Acceptable Use Standard, section 5."
+   },
+   {
+    "h2": "Can I use Copilot to write HR documents?"
+   },
+   {
+    "p": "You can use it to draft letters and summaries, but HR outcomes (probation, disciplinary, redundancy) must be decided and checked by the manager and HR. Do not ask Copilot to rank or score individuals."
+   },
+   {
+    "h2": "Copilot showed me a document I should not see. What do I do?"
+   },
+   {
+    "p": "Stop, do not share or use it, and report it in Helmsman under Security > Access concern. Information Security will fix the permissions. Reporting in good faith is always the right thing to do."
+   },
+   {
+    "h2": "Why does Copilot give a different answer each time?"
+   },
+   {
+    "p": "It generates text rather than looking up a fixed answer. Reference the specific document with / and ask it to quote its source, then check the source."
+   },
+   {
+    "h2": "Copilot gave me the wrong number. Why?"
+   },
+   {
+    "p": "It may have used an older version of a document or misread a table. Check the 'modified' date of the sources it cites, and always check figures against the system of record (for example Corvus Finance Cloud or Helmsman)."
+   },
+   {
+    "h2": "Can Copilot read scanned PDFs?"
+   },
+   {
+    "p": "Not reliably. Scanned images without a text layer cannot be read until they are processed with OCR."
+   },
+   {
+    "h2": "Can I use Copilot in customer meetings?"
+   },
+   {
+    "p": "Only with the customer's agreement to recording and transcription. Tell attendees at the start. Some customers do not allow transcription - check the account plan."
+   },
+   {
+    "h2": "Can Copilot send emails for me?"
+   },
+   {
+    "p": "Copilot drafts; you send. Read every draft before it goes, especially to customers."
+   },
+   {
+    "h2": "What is a Copilot agent?"
+   },
+   {
+    "p": "An agent is a Copilot configured for one job, such as answering questions from the expenses policy. Agents that use customer data or act on systems must be approved by the Lighthouse Lab and Information Security before they are shared."
+   },
+   {
+    "h2": "Can I build my own agent?"
+   },
+   {
+    "p": "Yes, for your own use or your team, using SharePoint content you are allowed to share. Register team agents with the Lighthouse Lab so they can be supported."
+   },
+   {
+    "h2": "Does Copilot work in Welsh?"
+   },
+   {
+    "p": "Copilot can read and draft in Welsh, but anything published to Welsh customers or residents must be checked by a fluent speaker."
+   },
+   {
+    "h2": "Is web search turned on?"
+   },
+   {
+    "p": "Yes, Copilot may search the public web for general questions. It does not send our files to the web search. Turn web content off in the Copilot settings when you only want internal answers."
+   },
+   {
+    "h2": "Who are the Copilot champions?"
+   },
+   {
+    "p": "38 volunteers across every team. The list is on the Copilot page of the Hub."
+   },
+   {
+    "h2": "Do I have to complete training?"
+   },
+   {
+    "p": "Yes. The 30-minute Copilot essentials module is mandatory and due by 30/11/2026."
+   },
+   {
+    "h2": "How do I give feedback?"
+   },
+   {
+    "p": "Use the thumbs up or down in Copilot, and share good prompts in the Copilot at Avica Teams channel."
+   },
+   {
+    "h2": "Who owns Copilot at Avica?"
+   },
+   {
+    "p": "The Lighthouse Lab (Hannah Kowalski, AI & Innovation Lead) owns adoption. Information Security (Owen Pritchard) owns the controls."
+   }
+  ]
+ },
+ {
+  "id": "hub-ai-acceptable-use",
+  "type": "docx",
+  "title": "AI Acceptable Use Standard",
+  "site": "hub",
+  "library": "Company Policies",
+  "category": "Policy",
+  "doc_type_label": "Standard",
+  "author": "P024",
+  "owner": "P013",
+  "approved_by": "P001",
+  "created": "2026-08-18",
+  "modified": "2026-09-29",
+  "version": "1.0",
+  "status": "Approved",
+  "review_date": "2027-09-30",
+  "classification": "Internal",
+  "tags": [
+   "AI",
+   "Copilot",
+   "policy",
+   "data protection"
+  ],
+  "summary": "Rules for using AI tools at Avica: approved tools, no customer data in external AI, human review of AI outputs that affect residents, and agent approvals.",
+  "version_history": [
+   {
+    "version": "0.2",
+    "date": "2026-08-18",
+    "by": "P024",
+    "change": "First draft for Information Security review"
+   },
+   {
+    "version": "0.4",
+    "date": "2026-09-10",
+    "by": "P013",
+    "change": "Added agent rules and customer data section"
+   },
+   {
+    "version": "1.0",
+    "date": "2026-09-29",
+    "by": "P001",
+    "change": "Approved by the executive team"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "This standard sets the rules for using artificial intelligence (AI) tools at Avica. It applies to all employees, contractors and agency workers, and to every AI tool: Microsoft 365 Copilot, Copilot Studio agents, GitHub Copilot, Azure OpenAI services built into our products (including Ratewise Assist) and any other tool that generates text, code, images or decisions."
+   },
+   {
+    "p": "It supports the Information Security Policy, the Data Protection Policy and corporate risks R08 (AI produces inaccurate or unfair outputs affecting residents) and R09 (staff overshare confidential data through Copilot and SharePoint permissions)."
+   },
+   {
+    "h1": "2. Approved tools"
+   },
+   {
+    "table": {
+     "columns": [
+      "Tool",
+      "Approved for",
+      "Conditions"
+     ],
+     "rows": [
+      [
+       "Microsoft 365 Copilot",
+       "All colleagues, all Avica data you can access",
+       "Within the Avica tenant only"
+      ],
+      [
+       "Copilot Studio (personal and team agents)",
+       "Internal knowledge agents",
+       "Team agents registered with the Lighthouse Lab"
+      ],
+      [
+       "Copilot Studio (agents using customer data or connectors)",
+       "Approved use cases only",
+       "DPIA screening, Information Security approval"
+      ],
+      [
+       "GitHub Copilot",
+       "Engineering",
+       "No customer data or secrets in prompts"
+      ],
+      [
+       "Azure OpenAI (in products)",
+       "Product teams",
+       "Product DPIA, model evaluation and human review"
+      ],
+      [
+       "Public AI chatbots and browser plug-ins",
+       "Not approved for any Avica or customer data",
+       "Public, non-confidential information only"
+      ]
+     ],
+     "caption": "Table 1 - Approved AI tools"
+    }
+   },
+   {
+    "h1": "3. Rules for everyone"
+   },
+   {
+    "numbered": [
+     "Never enter customer, resident or personal data, credentials or confidential Avica information into an AI tool that is not approved in Table 1.",
+     "Check every output before you use it. You are accountable for anything you send, publish or decide, whether or not AI helped.",
+     "Do not use AI to make or recommend decisions about individuals (residents, patients, tenants or colleagues) unless the use case has been approved under section 5.",
+     "Say when AI helped. Customer-facing documents produced substantially with AI must be reviewed by a second person before they are sent.",
+     "Respect permissions. If an AI tool shows you information you should not see, stop, do not share it and report it.",
+     "Label documents. Apply the correct sensitivity label (Public, Internal, Confidential, Highly Confidential) so protections follow the document.",
+     "Do not use AI to impersonate a colleague, customer or resident, or to create misleading content."
+    ]
+   },
+   {
+    "h1": "4. Customer data"
+   },
+   {
+    "p": "We are almost always a data processor for our customers. We may only process their data on their documented instructions (UK GDPR Article 28). Using Microsoft 365 Copilot on customer data that is already in our tenant for the purpose of supporting that customer is within our instructions. Using customer data to build, train or test a new AI capability is not, unless the customer has agreed in writing and a DPIA has been completed."
+   },
+   {
+    "h1": "5. AI that affects residents"
+   },
+   {
+    "bullets": [
+     "Any AI feature in our products that summarises, scores or recommends something about a resident requires a product DPIA, an equality impact assessment and approval by the Data Protection Officer.",
+     "A trained person must review every AI output before it affects a decision (human in the loop). Ratewise Assist summaries are advisory only.",
+     "We evaluate accuracy before launch and every quarter, and we publish the results to the customer."
+    ]
+   },
+   {
+    "h1": "6. Agents"
+   },
+   {
+    "p": "Personal agents built from documents you can access are allowed. Team agents must be registered with the Lighthouse Lab. Agents that use customer data, connect to line-of-business systems, send emails or take actions on your behalf need Information Security approval before they are shared with anyone else."
+   },
+   {
+    "h1": "7. Breaches of this standard"
+   },
+   {
+    "p": "Report any suspected misuse or data leak to Information Security straight away. Breaches may lead to disciplinary action and, where personal data is involved, must be handled under the Personal Data Breach Procedure."
+   }
+  ]
+ },
+ {
+  "id": "hub-brand-guidelines",
+  "type": "pdf",
+  "title": "Avica brand guidelines",
+  "site": "hub",
+  "library": "Brand & Communications",
+  "category": "Guide",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2025-04-07",
+  "modified": "2026-06-02",
+  "version": "3.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Avica logo, colour palette, typography and tone of voice.",
+  "blocks": [
+   {
+    "h1": "1. Our brand in one line"
+   },
+   {
+    "p": "Avica makes public services work: dependable, plain-spoken and on the side of residents."
+   },
+   {
+    "h1": "2. Logo"
+   },
+   {
+    "bullets": [
+     "The Avica logo is a hexagon containing the lower-case wordmark 'avica'. The hexagon stands for structure and dependability; lower case keeps us approachable.",
+     "Minimum clear space is the height of the letter 'a' on every side. Minimum size is 20 mm wide in print and 96 px on screen.",
+     "Do not stretch, recolour, add effects or place the logo on busy photography. Use the white version on Avica Green or Deep Green backgrounds."
+    ]
+   },
+   {
+    "h1": "3. Colour palette"
+   },
+   {
+    "table": {
+     "columns": [
+      "Name",
+      "Hex",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Avica Green",
+       "#1E6B52",
+       "Primary colour: logo, headings, buttons"
+      ],
+      [
+       "Civic Blue",
+       "#3D8FB6",
+       "Secondary: charts, links, highlights"
+      ],
+      [
+       "Signal Coral",
+       "#F26B4F",
+       "Accent only: calls to action, alerts - never more than 10% of a page"
+      ],
+      [
+       "Deep Green",
+       "#12322A",
+       "Text on light backgrounds, dark panels"
+      ],
+      [
+       "Mist",
+       "#EEF5F2",
+       "Backgrounds and table banding"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Typography"
+   },
+   {
+    "p": "Use Segoe UI Semibold for headings and Segoe UI for body text in all Microsoft 365 documents. Body text is 11 pt in documents and at least 18 pt in presentations."
+   },
+   {
+    "h1": "5. Tone of voice"
+   },
+   {
+    "bullets": [
+     "Plain English. Write 'council tax bill', not 'liability notification'. Aim for a reading age of 12 for anything residents see.",
+     "Honest. If something has gone wrong, say so and say what we are doing about it.",
+     "Warm but not chatty. We are trusted with people's money and care records.",
+     "Use UK English, dates as DD/MM/YYYY and amounts as £1,234.56."
+    ]
+   },
+   {
+    "h1": "6. Accessibility"
+   },
+   {
+    "p": "All customer-facing documents must meet WCAG 2.2 AA where they are published online: alt text on images, colour contrast of at least 4.5:1, meaningful link text and real headings."
+   },
+   {
+    "h1": "7. Co-branding with customers"
+   },
+   {
+    "p": "Resident-facing screens in Frontdoor and Paylane carry the customer's brand, not ours. 'Powered by Avica' may appear in the footer only."
+   }
+  ]
+ },
+ {
+  "id": "hub-email-template",
+  "type": "docx",
+  "title": "Customer letter template",
+  "site": "hub",
+  "library": "Templates",
+  "category": "Template",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2025-03-10",
+  "modified": "2026-05-18",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Branded template and guidance for formal letters to customers.",
+  "doc_control": false,
+  "blocks": [
+   {
+    "p": "[Customer name]\n[Address line 1]\n[Town] [Postcode]"
+   },
+   {
+    "p": "[DD Month YYYY]"
+   },
+   {
+    "p": "Our reference: [AVC-YYYY-NNN]   Your reference: [if given]"
+   },
+   {
+    "p": "Dear [Title Surname],"
+   },
+   {
+    "p": "**[Subject line in bold - say what the letter is about in under ten words]**"
+   },
+   {
+    "p": "[Opening paragraph: why we are writing, in one or two sentences.]"
+   },
+   {
+    "p": "[Main paragraphs: the facts, what it means for the customer, and what happens next. Use short paragraphs. Put dates and amounts in full.]"
+   },
+   {
+    "p": "[Closing paragraph: who to contact and how. Give a named person, not a generic mailbox, for anything contractual.]"
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "p": "[Name]\n[Job title]\nAvica Public Technology Ltd"
+   },
+   {
+    "h2": "Guidance (delete before sending)"
+   },
+   {
+    "bullets": [
+     "Use 'Yours sincerely' when you name the recipient and 'Yours faithfully' for 'Dear Sir or Madam'.",
+     "Contractual notices (price changes, termination, breach responses) must be approved by Legal before sending and sent to the notice address in the contract.",
+     "Apply the sensitivity label in the footer: Internal for routine letters, Confidential for commercial or contractual letters.",
+     "Never include resident personal data in a letter to a customer unless it is essential; refer to the ticket or case number instead."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-holiday-calendar",
+  "type": "xlsx",
+  "title": "Bank holidays and office closures 2026-27",
+  "site": "hub",
+  "library": "Company Policies",
+  "category": "Reference",
+  "author": "P009",
+  "owner": "P039",
+  "created": "2026-09-01",
+  "modified": "2026-11-02",
+  "classification": "Internal",
+  "summary": "Bank holidays for England and Wales and Northern Ireland, office closures and the Christmas change freeze 2026-27.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Bank holidays and office closures, December 2026 to August 2027.",
+     "Northern Ireland colleagues (Belfast) also take St Patrick's Day and the Battle of the Boyne holiday.",
+     "Service teams on rota (Customer Support, Cloud Operations, Managed Services peak cover) work bank holidays by rota and receive time off in lieu.",
+     "Christmas change freeze: no production changes to customer services from 18/12/2026 to 04/01/2027 without CAB emergency approval."
+    ]
+   },
+   {
+    "name": "Holidays",
+    "columns": [
+     "Date",
+     "Day",
+     "Holiday",
+     "Applies to",
+     "Offices closed"
+    ],
+    "format": {
+     "Date": "date"
+    },
+    "rows": [
+     [
+      "2026-12-25",
+      "Friday",
+      "Christmas Day",
+      "UK",
+      "All"
+     ],
+     [
+      "2026-12-28",
+      "Monday",
+      "Boxing Day (substitute day)",
+      "UK",
+      "All"
+     ],
+     [
+      "2027-01-01",
+      "Friday",
+      "New Year's Day",
+      "UK",
+      "All"
+     ],
+     [
+      "2027-03-17",
+      "Wednesday",
+      "St Patrick's Day",
+      "Northern Ireland",
+      "Belfast"
+     ],
+     [
+      "2027-03-26",
+      "Friday",
+      "Good Friday",
+      "UK",
+      "All"
+     ],
+     [
+      "2027-03-29",
+      "Monday",
+      "Easter Monday",
+      "England, Wales, NI",
+      "All"
+     ],
+     [
+      "2027-05-03",
+      "Monday",
+      "Early May bank holiday",
+      "UK",
+      "All"
+     ],
+     [
+      "2027-05-31",
+      "Monday",
+      "Spring bank holiday",
+      "UK",
+      "All"
+     ],
+     [
+      "2027-07-12",
+      "Monday",
+      "Battle of the Boyne (Orangemen's Day)",
+      "Northern Ireland",
+      "Belfast"
+     ],
+     [
+      "2027-08-30",
+      "Monday",
+      "Summer bank holiday",
+      "England, Wales, NI",
+      "All"
+     ]
+    ]
+   },
+   {
+    "name": "Closures",
+    "columns": [
+     "From",
+     "To",
+     "What",
+     "Notes"
+    ],
+    "format": {
+     "From": "date",
+     "To": "date"
+    },
+    "rows": [
+     [
+      "2026-12-18",
+      "2027-01-04",
+      "Christmas change freeze",
+      "Emergency changes only, approved by CAB chair"
+     ],
+     [
+      "2026-12-24",
+      "2026-12-24",
+      "Offices close at 14:00",
+      "Service desk and on-call rota unaffected"
+     ],
+     [
+      "2026-12-29",
+      "2026-12-31",
+      "Reduced cover",
+      "Offices open with skeleton staff; Leeds processing floor open"
+     ],
+     [
+      "2027-02-22",
+      "2027-03-31",
+      "Annual billing period",
+      "Leave restrictions for Ratewise support, Cloud Operations and Managed Services"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-office-guide-leeds",
+  "type": "docx",
+  "title": "Leeds office guide - Aire Point",
+  "site": "hub",
+  "library": "New Starters",
+  "category": "Guide",
+  "author": "P033",
+  "owner": "P033",
+  "modified_by": "P009",
+  "created": "2025-11-03",
+  "modified": "2026-07-14",
+  "version": "1.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Practical guide to the Leeds office: access, travel, processing floor security rules, health and safety and facilities.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Address",
+      "Aire Point, 3 Whitehall Quay, Leeds LS1 4BF"
+     ],
+     [
+      "Opening hours",
+      "07:00-19:00 Monday to Friday; processing floor 07:30-18:30"
+     ],
+     [
+      "Site lead",
+      "Andrea Clarke, Operations Director, Revenues & Benefits Processing"
+     ],
+     [
+      "Reception",
+      "Ground floor, staffed 08:00-17:00"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Getting in"
+   },
+   {
+    "p": "Your access pass is issued on your first day. Passes give access to floors 2 and 3. The processing floor (floor 3) has its own access control and only managed services staff and named visitors are allowed in."
+   },
+   {
+    "h1": "2. Getting here"
+   },
+   {
+    "bullets": [
+     "Leeds station is a six-minute walk.",
+     "There is no staff parking. The nearest public car park is on Whitehall Road; season tickets can be bought through salary sacrifice.",
+     "Secure cycle storage and showers are in the basement."
+    ]
+   },
+   {
+    "h1": "3. The processing floor"
+   },
+   {
+    "p": "Floor 3 handles residents' benefit claims and council tax records for five councils. Because of the volume of personal data, these rules apply at all times:"
+   },
+   {
+    "numbered": [
+     "Clear desk: no paper evidence left on desks at break or end of day. Use the locked cabinets and confidential waste consoles.",
+     "No personal phones on the floor. Lockers are provided by the entrance.",
+     "No photographs, no visitors without a host and a visitor log entry.",
+     "Printing only on the floor 3 secure printers with pull printing.",
+     "Report any lost evidence or misdirected post to your team leader straight away - it may be a data breach."
+    ]
+   },
+   {
+    "h1": "4. Health and safety"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Name"
+     ],
+     "rows": [
+      [
+       "Fire marshal, floor 2",
+       "Liam Haworth"
+      ],
+      [
+       "Fire marshal, floor 3",
+       "Kerry Dawson"
+      ],
+      [
+       "First aider",
+       "Sanjay Bhatt"
+      ],
+      [
+       "First aider",
+       "Megan Ryder"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The assembly point is the Whitehall Quay riverside walkway. Fire alarm tests are every Wednesday at 10:00."
+   },
+   {
+    "h1": "5. Facilities"
+   },
+   {
+    "bullets": [
+     "Kitchen and break-out area on floor 2.",
+     "Two bookable meeting rooms (Aire and Calder) and one Teams room (Wharfe). Book through Outlook.",
+     "Quiet room for prayer and reflection on floor 2."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-org-chart",
+  "type": "pptx",
+  "title": "Organisation chart - November 2026",
+  "site": "hub",
+  "library": "New Starters",
+  "category": "Reference",
+  "author": "P009",
+  "owner": "P005",
+  "created": "2026-11-02",
+  "modified": "2026-11-02",
+  "classification": "Internal",
+  "summary": "Avica executive team and department heads, November 2026.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Who's who at Avica",
+    "subtitle": "Organisation chart",
+    "meta": "November 2026"
+   },
+   {
+    "layout": "table",
+    "title": "Executive team",
+    "table": {
+     "columns": [
+      "Name",
+      "Role",
+      "Base"
+     ],
+     "rows": [
+      [
+       "Rebecca Thorne",
+       "Chief Executive Officer",
+       "London"
+      ],
+      [
+       "Anand Mistry",
+       "Chief Financial Officer",
+       "London"
+      ],
+      [
+       "Fiona Gallagher",
+       "Chief Revenue Officer",
+       "London"
+      ],
+      [
+       "Marcus Adeyemi",
+       "Chief Product & Technology Officer",
+       "Bristol"
+      ],
+      [
+       "Claire Donnelly",
+       "Chief People Officer",
+       "London"
+      ],
+      [
+       "Jonathan Hale",
+       "Chief Customer Officer",
+       "Altrincham"
+      ],
+      [
+       "Edward Langford",
+       "General Counsel & Company Secretary",
+       "London"
+      ],
+      [
+       "Priya Raman",
+       "Chief of Staff",
+       "London"
+      ]
+     ]
+    },
+    "notes": "The Chair of the Board is Margaret Ellison (non-executive)."
+   },
+   {
+    "layout": "table",
+    "title": "Department heads",
+    "table": {
+     "columns": [
+      "Department",
+      "Head"
+     ],
+     "rows": [
+      [
+       "Implementation Services",
+       "Gareth Llewellyn"
+      ],
+      [
+       "Customer Support",
+       "Nicola Barnes"
+      ],
+      [
+       "Managed Services",
+       "David Okonjo"
+      ],
+      [
+       "Information Security",
+       "Tomasz Nowak (CISO)"
+      ],
+      [
+       "Finance (Controller)",
+       "Helen Pryce"
+      ],
+      [
+       "Bids & Proposals",
+       "Kathryn Shaw"
+      ],
+      [
+       "Engineering",
+       "Ravi Chandran"
+      ],
+      [
+       "PMO",
+       "Simon Ashworth"
+      ],
+      [
+       "People Operations",
+       "Rachel Forsyth"
+      ],
+      [
+       "Internal Communications",
+       "Sinead Moran"
+      ],
+      [
+       "Data Protection Officer",
+       "Natalie Vaughan"
+      ]
+     ]
+    }
+   },
+   {
+    "layout": "chart",
+    "title": "Headcount by department",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT CASE department WHEN 'managed' THEN 'Managed Services' WHEN 'product' THEN 'Product & Engineering' WHEN 'support' THEN 'Customer Support' WHEN 'delivery' THEN 'Implementation Services' WHEN 'bids' THEN 'Sales & Bids' WHEN 'finance' THEN 'Finance & Commercial' WHEN 'hub' THEN 'Central (Hub)' WHEN 'people' THEN 'People & Workplace' WHEN 'trust' THEN 'Trust, Security & Legal' WHEN 'exec' THEN 'Board & Strategy' ELSE department END AS Department, COUNT(*) AS Colleagues FROM employees GROUP BY 1 ORDER BY 2 DESC",
+     "labels": true
+    },
+    "notes": "Managed Services is the largest department because of the Leeds processing centre."
+   }
+  ]
+ },
+ {
+  "id": "hub-values-awards",
+  "type": "docx",
+  "title": "Values awards - Q3 FY2026 nominations",
+  "site": "hub",
+  "library": "Brand & Communications",
+  "category": "Report",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2026-10-14",
+  "modified": "2026-10-15",
+  "classification": "Internal",
+  "doc_control": false,
+  "summary": "Nominations and winners of the Q3 FY2026 values awards with panel notes.",
+  "blocks": [
+   {
+    "p": "Nominations received for the Q3 values awards (July to September 2026). The panel (Claire Donnelly, Sinead Moran and two colleagues from the engagement forum) met on 14/10/2026. Winners are marked."
+   },
+   {
+    "table": {
+     "columns": [
+      "Nominee",
+      "Team",
+      "Value",
+      "Nominated by",
+      "What they did",
+      "Outcome"
+     ],
+     "rows": [
+      [
+       "Kerry Dawson",
+       "Managed Services, Leeds",
+       "Public service first",
+       "Andrea Clarke",
+       "Organised Saturday overtime to clear the Westmere backlog of new claims while keeping QC checks in place",
+       "Winner"
+      ],
+      [
+       "Lucy Brennan",
+       "Customer Support",
+       "Own the outcome",
+       "Nicola Barnes",
+       "Ran the MI-122 Paylane direct debit incident bridge for 19 hours and wrote the customer updates",
+       "Winner"
+      ],
+      [
+       "Stuart Mackay",
+       "Implementation",
+       "Simple, safe, secure",
+       "Gareth Llewellyn",
+       "Rewrote the data migration reconciliation scripts so test data is pseudonymised by default",
+       "Winner"
+      ],
+      [
+       "Ellis Grant",
+       "Product",
+       "Better together",
+       "Megan Foley",
+       "Brought support analysts into Ratewise sprint reviews",
+       "Highly commended"
+      ],
+      [
+       "Tariq Hussain",
+       "Customer Support",
+       "Public service first",
+       "Wayne Fisher",
+       "Spotted a misdirected email containing resident data and reported it within ten minutes",
+       "Highly commended"
+      ],
+      [
+       "Bethan Hughes",
+       "Implementation",
+       "Better together",
+       "Amara Nwosu",
+       "Delivered Welsh-language training for Copperdale's revenues team",
+       "Nominated"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Panel notes"
+   },
+   {
+    "bullets": [
+     "The panel wants more nominations from Belfast and Bristol - only one nomination came from each.",
+     "Winners receive a £150 voucher and an extra day of leave; highly commended receive a £50 voucher.",
+     "Q4 nominations close on 18/12/2026."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-new-starter-checklist",
+  "type": "docx",
+  "title": "New starter checklist",
+  "site": "hub",
+  "library": "New Starters",
+  "category": "Checklist",
+  "author": "P039",
+  "owner": "P039",
+  "modified_by": "P009",
+  "created": "2025-06-02",
+  "modified": "2026-10-20",
+  "version": "2.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "First-month checklist for new starters: day one, mandatory training deadlines, probation objectives and induction.",
+  "blocks": [
+   {
+    "p": "Use this checklist for your first month. Your manager has a matching checklist and will go through it with you at your one-week and one-month check-ins."
+   },
+   {
+    "h1": "Before day one (manager)"
+   },
+   {
+    "bullets": [
+     "Laptop, access pass and Microsoft 365 account requested in Helmsman at least five working days before the start date.",
+     "Buddy assigned and introduced by email.",
+     "First-week diary set up (team meetings, induction, systems training)."
+    ]
+   },
+   {
+    "h1": "Day one"
+   },
+   {
+    "bullets": [
+     "Collect laptop and pass; set up multi-factor authentication.",
+     "Read the Employee Handbook and the Information Security Policy.",
+     "Meet your buddy and your team.",
+     "Join the Avica All Colleagues team and your department's team in Microsoft Teams."
+    ]
+   },
+   {
+    "h1": "Week one"
+   },
+   {
+    "table": {
+     "columns": [
+      "Mandatory training",
+      "Time",
+      "Due"
+     ],
+     "rows": [
+      [
+       "Data protection and UK GDPR essentials",
+       "45 minutes",
+       "Within 5 working days"
+      ],
+      [
+       "Information security and phishing awareness",
+       "30 minutes",
+       "Within 5 working days"
+      ],
+      [
+       "PCI DSS awareness (Paylane, Finance, Support only)",
+       "20 minutes",
+       "Within 10 working days"
+      ],
+      [
+       "Microsoft 365 Copilot essentials",
+       "30 minutes",
+       "Within 10 working days"
+      ],
+      [
+       "Safeguarding awareness (Managed Services, Kindred and Keyhold teams)",
+       "40 minutes",
+       "Within 10 working days"
+      ],
+      [
+       "Equality, diversity and inclusion",
+       "30 minutes",
+       "Within 20 working days"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Month one"
+   },
+   {
+    "bullets": [
+     "Agree probation objectives with your manager (see the Probation Policy - probation lasts six months with reviews at three and five months).",
+     "Book onto the quarterly 'Avica in a day' induction.",
+     "Shadow a customer-facing colleague for half a day (service desk, a project meeting or a processing team).",
+     "Set up your expenses profile in Claimly if you travel."
+    ]
+   },
+   {
+    "callout": "Questions? Ask your buddy first, then your manager. HR questions go to your HR Business Partner.",
+    "title": "Help"
+   }
+  ]
+ },
+ {
+  "id": "hub-staff-survey-results",
+  "type": "xlsx",
+  "title": "Pulse survey results - October 2026",
+  "site": "hub",
+  "library": "Brand & Communications",
+  "category": "Report",
+  "author": "P009",
+  "owner": "P005",
+  "created": "2026-10-28",
+  "modified": "2026-10-30",
+  "classification": "Internal",
+  "summary": "October 2026 pulse survey scores by department: engagement, workload, wellbeing, manager support and confidence in leadership. Managed Services scored lowest on workload.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Pulse survey run 05/10/2026 to 19/10/2026 in Talentry HR. Anonymous; results are not shown for groups smaller than 8.",
+     "Scores are % favourable (agree or strongly agree). Workload = 'My workload is manageable most of the time'.",
+     "Company engagement index: 74% (FY2025: 76%). Response rate 81%."
+    ]
+   },
+   {
+    "name": "By department",
+    "columns": [
+     "Department",
+     "Site id",
+     "Headcount",
+     "Response rate %",
+     "Engagement %",
+     "Workload %",
+     "Manager support %",
+     "Wellbeing %",
+     "Confidence in leadership %"
+    ],
+    "rows": [
+     [
+      "Board & Strategy",
+      "exec",
+      9,
+      89,
+      78,
+      71,
+      82,
+      84,
+      80
+     ],
+     [
+      "Finance & Commercial",
+      "finance",
+      24,
+      83,
+      74,
+      62,
+      75,
+      78,
+      70
+     ],
+     [
+      "Sales & Bids",
+      "bids",
+      37,
+      78,
+      72,
+      58,
+      71,
+      76,
+      68
+     ],
+     [
+      "People & Workplace",
+      "people",
+      16,
+      94,
+      77,
+      64,
+      79,
+      81,
+      74
+     ],
+     [
+      "Internal Communications and central",
+      "hub",
+      17,
+      82,
+      76,
+      66,
+      77,
+      80,
+      72
+     ],
+     [
+      "Implementation Services",
+      "delivery",
+      105,
+      74,
+      66,
+      49,
+      68,
+      73,
+      59
+     ],
+     [
+      "Customer Support",
+      "support",
+      107,
+      81,
+      70,
+      55,
+      73,
+      79,
+      64
+     ],
+     [
+      "Managed Services",
+      "managed",
+      170,
+      69,
+      58,
+      38,
+      61,
+      70,
+      52
+     ],
+     [
+      "Product & Engineering",
+      "product",
+      142,
+      72,
+      71,
+      60,
+      70,
+      77,
+      63
+     ],
+     [
+      "Trust, Security & Legal",
+      "trust",
+      13,
+      92,
+      79,
+      67,
+      80,
+      82,
+      76
+     ]
+    ],
+    "chart": {
+     "type": "bar",
+     "cat_col": "Department",
+     "val_cols": [
+      "Engagement %",
+      "Workload %"
+     ],
+     "title": "Engagement and workload by department"
+    }
+   },
+   {
+    "name": "Top comments",
+    "columns": [
+     "Theme",
+     "Mentions",
+     "Example (anonymised)"
+    ],
+    "rows": [
+     [
+      "Workload and vacancies (Managed Services)",
+      64,
+      "We're covering empty seats every week and the Westmere backlog never goes down."
+     ],
+     [
+      "Overtime fatigue",
+      38,
+      "Saturday overtime was fine once, not every week since August."
+     ],
+     [
+      "Positive: Copilot",
+      31,
+      "Copilot meeting recaps have saved me an hour a day."
+     ],
+     [
+      "Project pressure (Implementation)",
+      29,
+      "Too many go-lives in the same month and no slack when one slips."
+     ],
+     [
+      "Pay benchmarking",
+      22,
+      "Engineers in Belfast are being offered a lot more elsewhere."
+     ],
+     [
+      "Positive: team spirit",
+      47,
+      "My team is brilliant - we really do look after each other."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-comms-plan-q1",
+  "type": "docx",
+  "title": "Internal communications plan - Q1 FY2027 (December to February)",
+  "site": "hub",
+  "library": "Brand & Communications",
+  "category": "Plan",
+  "author": "P009",
+  "owner": "P009",
+  "created": "2026-11-20",
+  "modified": "2026-11-27",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Internal",
+  "summary": "Draft internal communications plan for December 2026 to February 2027, with review comments from the Chief of Staff, General Counsel, CRO and AI lead.",
+  "blocks": [
+   {
+    "h1": "1. Objectives"
+   },
+   {
+    "bullets": [
+     "Keep colleagues informed about the Harrowfield tender and the Lindenshire recovery without sharing commercially sensitive detail.",
+     "Drive Copilot adoption from launch to habit: 70% of colleagues using Copilot weekly by the end of February.",
+     "Prepare everyone for annual billing 2027 (the Ratewise and Paylane peak from late February)."
+    ],
+    "comment": {
+     "by": "P007",
+     "text": "Can we add an objective on the Managed Services workload feedback from the pulse survey? It was the lowest score in the company and people will expect a response."
+    }
+   },
+   {
+    "h1": "2. Key messages"
+   },
+   {
+    "table": {
+     "columns": [
+      "Month",
+      "Theme",
+      "Channel",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "December",
+       "CEO year-end message; Christmas change freeze; values award winners",
+       "Hub news, all-colleague call 15/12",
+       "P001 / P009"
+      ],
+      [
+       "December",
+       "Harrowfield bid submitted - thank you to the team",
+       "Hub news (after submission on 11/12)",
+       "P003"
+      ],
+      [
+       "January",
+       "FY2027 priorities and OKRs",
+       "All-colleague call, Hub page",
+       "P007"
+      ],
+      [
+       "January",
+       "Copilot: 'one prompt a day' campaign",
+       "Teams, champions network",
+       "P024"
+      ],
+      [
+       "February",
+       "Annual billing readiness",
+       "Department sites, Leeds and Altrincham huddles",
+       "P011 / P033"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "We will announce the Harrowfield tender outcome internally on the same day the council publishes its award notice.",
+    "comment": [
+     {
+      "by": "P008",
+      "text": "Please do not commit to a date. Under the Procurement Act there is a standstill period after the assessment summaries go out - Legal must approve any internal announcement before the contract award notice."
+     },
+     {
+      "by": "P003",
+      "text": "Agree with Edward. Suggest 'when the outcome is confirmed'."
+     }
+    ]
+   },
+   {
+    "h1": "3. Measures"
+   },
+   {
+    "bullets": [
+     "Hub news reach: 80% of colleagues reading at least one post a week.",
+     "Copilot weekly active users (Microsoft 365 admin centre usage reports).",
+     "Pulse survey follow-up in February: engagement index back to 76%."
+    ],
+    "comment": {
+     "by": "P024",
+     "text": "The usage report gives us active users but not 'habit'. Could we add the number of colleagues who used Copilot on 3+ days a week?"
+    }
+   }
+  ]
+ },
+ {
+  "id": "hub-copilot-champions",
+  "type": "xlsx",
+  "title": "Copilot champions network",
+  "site": "hub",
+  "library": "News",
+  "category": "Reference",
+  "author": "P024",
+  "owner": "P024",
+  "created": "2026-10-03",
+  "modified": "2026-11-18",
+  "classification": "Internal",
+  "summary": "Copilot champions by team, with clinic slots and the number of colleagues each champion has supported.",
+  "sheets": [
+   {
+    "name": "Champions",
+    "columns": [
+     "Champion",
+     "Team",
+     "Office",
+     "Clinic slot",
+     "Colleagues supported"
+    ],
+    "rows": [
+     [
+      "Ellis Grant",
+      "Product",
+      "Bristol",
+      "Tue 13:00",
+      22
+     ],
+     [
+      "Tariq Hussain",
+      "Customer Support",
+      "Altrincham",
+      "Thu 10:00",
+      31
+     ],
+     [
+      "Kerry Dawson",
+      "Managed Services",
+      "Leeds",
+      "Wed 15:30",
+      17
+     ],
+     [
+      "Samir Haddad",
+      "Bids",
+      "Bristol",
+      "Tue 13:00",
+      14
+     ],
+     [
+      "Joel Ferreira",
+      "People",
+      "Altrincham",
+      "Thu 10:00",
+      12
+     ],
+     [
+      "Liam O'Connor",
+      "Finance",
+      "London",
+      "Mon 12:30",
+      9
+     ],
+     [
+      "Bethan Hughes",
+      "Implementation",
+      "Cardiff (home)",
+      "Wed 15:30",
+      15
+     ],
+     [
+      "Amara Nwosu",
+      "Implementation",
+      "Nottingham (home)",
+      "Thu 10:00",
+      11
+     ],
+     [
+      "Hollie Marsh",
+      "People",
+      "Leeds",
+      "Mon 12:30",
+      6
+     ],
+     [
+      "Charlotte Webb",
+      "Customer Success",
+      "Leeds",
+      "Wed 15:30",
+      13
+     ]
+    ],
+    "totals": [
+     "Colleagues supported"
+    ]
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "38 champions in total; this sheet lists the ten most active.",
+     "Champions get two hours a month for the role, agreed with their manager.",
+     "Most common questions: referencing files with '/', getting meeting recaps, and why Copilot cannot read scanned PDFs."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hub-page-welcome",
+  "type": "page",
+  "site": "hub",
+  "title": "Welcome to the Avica Hub",
+  "author": "P009",
+  "created": "2026-09-14",
+  "summary": "Start here: what is on the Hub, where to find your department's site and how to get help.",
+  "blocks": [
+   {
+    "p": "The Avica Hub is home to company news, company-wide policies and everything new starters need. Every department has its own site, linked from the navigation bar."
+   },
+   {
+    "h2": "Most-used links"
+   },
+   {
+    "bullets": [
+     "Priority and SLA matrix (Customer Support)",
+     "Major incident process (Customer Support)",
+     "Expenses policy (Finance & Commercial)",
+     "Bid/no-bid process (Sales & Bids)",
+     "Information security policy (Trust, Security & Legal)",
+     "AI acceptable use standard (this site)",
+     "Brand guidelines (this site)"
+    ]
+   },
+   {
+    "h2": "Our sites"
+   },
+   {
+    "table": {
+     "columns": [
+      "Site",
+      "What you'll find"
+     ],
+     "rows": [
+      [
+       "Board & Strategy",
+       "Board papers, strategy, risk"
+      ],
+      [
+       "Finance & Commercial",
+       "Expenses, billing, budgets, suppliers"
+      ],
+      [
+       "Sales & Bids",
+       "Tenders, frameworks, bid library, account plans"
+      ],
+      [
+       "People & Workplace",
+       "HR policies, handbook, probation, learning"
+      ],
+      [
+       "Implementation Services",
+       "Projects, change requests, data migration"
+      ],
+      [
+       "Customer Support",
+       "Service desk, incidents, knowledge base"
+      ],
+      [
+       "Managed Services",
+       "Processing procedures, QA, client reviews"
+      ],
+      [
+       "Product & Engineering",
+       "Roadmaps, release notes, Lighthouse Lab"
+      ],
+      [
+       "Trust, Security & Legal",
+       "Security, data protection, contracts"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Need help?"
+   },
+   {
+    "p": "IT problems: raise a ticket in Helmsman or call the internal IT line on extension 4000. HR questions: your HR Business Partner. Something wrong on the Hub: email Internal Communications."
+   },
+   {
+    "callout": "Copilot only shows you what you can already open. If it surfaces something you should not see, report it through Helmsman (Security > Access concern).",
+    "title": "Copilot and permissions"
+   }
+  ]
+ },
+ {
+  "id": "hub-news-ceo-nov",
+  "type": "page",
+  "site": "hub",
+  "news": true,
+  "title": "CEO update: November 2026",
+  "author": "P001",
+  "created": "2026-11-26",
+  "summary": "Rebecca Thorne on Paylane resilience, the bid pipeline, the Managed Services team and what's next before Christmas.",
+  "blocks": [
+   {
+    "p": "As we head into December I want to share where we are on the priorities I set out in October, and to say a particular thank you to one team."
+   },
+   {
+    "h2": "Paylane"
+   },
+   {
+    "p": "The Paylane resilience programme has started. The first changes - automated certificate renewal and a second direct debit submission path - are being designed now. We are also writing the review of this month's Frontdoor sign-in incident (MI-128), which, like several before it, was caused by an expired certificate. We will fix the cause, not just the symptom."
+   },
+   {
+    "h2": "Bids"
+   },
+   {
+    "p": "The bids team is working flat out. Harrowfield's tender closes on 11 December and Highfold's on 14 December, alongside four bids awaiting outcomes. Harrowfield matters to all of us. Our bid will be honest about the problems we have had and specific about how we are fixing them."
+   },
+   {
+    "h2": "Managed Services"
+   },
+   {
+    "p": "The pulse survey told us that our Managed Services colleagues in Leeds are carrying too much. Processing times for Westmere rose sharply over the summer. Recruitment for nine processing roles is under way, and David Okonjo and Andrea Clarke will hold listening sessions on the floor in early December. Thank you to everyone who has given up Saturdays to keep residents' claims moving."
+   },
+   {
+    "h2": "Before Christmas"
+   },
+   {
+    "bullets": [
+     "Complete the Copilot essentials module if you have not already (it was due on 30 November).",
+     "The Christmas change freeze runs from 18/12/2026 to 04/01/2027.",
+     "Our all-colleague call is on 15 December at 11:00."
+    ]
+   },
+   {
+    "p": "Rebecca"
+   }
+  ]
+ },
+ {
+  "id": "hub-news-copilot-launch",
+  "type": "page",
+  "site": "hub",
+  "news": true,
+  "title": "Copilot is here: what you need to know",
+  "author": "P024",
+  "created": "2026-10-05",
+  "summary": "Every colleague now has Microsoft 365 Copilot. Here's what it can do, what it can see and the three rules to remember.",
+  "blocks": [
+   {
+    "p": "From today every Avica colleague has Microsoft 365 Copilot in Word, Excel, PowerPoint, Outlook and Teams. Copilot can summarise long email threads, recap meetings you missed, draft documents from your notes and analyse data in Excel."
+   },
+   {
+    "h2": "What it can see"
+   },
+   {
+    "p": "Copilot works only with information you already have permission to open. It does not see other people's mailboxes, customer systems such as Ratewise or Paylane, or files you cannot access."
+   },
+   {
+    "h2": "Three rules"
+   },
+   {
+    "numbered": [
+     "Never paste customer or resident data into external AI tools. Copilot inside Microsoft 365 is the approved tool.",
+     "Check everything Copilot produces before you use it - you are accountable for it.",
+     "If Copilot shows you something you should not see, report it in Helmsman. Don't use it."
+    ]
+   },
+   {
+    "h2": "Get started"
+   },
+   {
+    "bullets": [
+     "Complete the 30-minute Copilot essentials module by 30 November.",
+     "Join a weekly clinic run by the Lighthouse Lab.",
+     "Ask one of our 38 Copilot champions.",
+     "Read the Copilot FAQ and the AI Acceptable Use Standard on the Hub."
+    ]
+   },
+   {
+    "quote": "Start small. Ask Copilot to recap your next meeting, then build from there.",
+    "by": "Hannah Kowalski, AI & Innovation Lead"
+   }
+  ]
+ },
+ {
+  "id": "hub-page-it-status",
+  "type": "page",
+  "site": "hub",
+  "title": "IT service status",
+  "author": "P037",
+  "created": "2026-11-30",
+  "summary": "Current status of internal IT services and planned maintenance. Customer service status is on StatusBeacon.",
+  "blocks": [
+   {
+    "callout": "This page covers internal IT only. For customer-facing services (Ratewise Cloud, Paylane, Frontdoor, Keyhold, Kindred, Casefile, Pathway), check StatusBeacon or the Customer Support site.",
+    "title": "Internal services only"
+   },
+   {
+    "table": {
+     "columns": [
+      "Service",
+      "Status",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Microsoft 365 (email, Teams, SharePoint)",
+       "Operational",
+       ""
+      ],
+      [
+       "Microsoft 365 Copilot",
+       "Operational",
+       "Meeting recaps may take up to 30 minutes to appear"
+      ],
+      [
+       "Helmsman ITSM",
+       "Operational",
+       ""
+      ],
+      [
+       "Corvus Finance Cloud",
+       "Planned maintenance",
+       "Unavailable Saturday 05/12/2026 18:00-22:00"
+      ],
+      [
+       "Talentry HR",
+       "Operational",
+       ""
+      ],
+      [
+       "Claimly expenses",
+       "Operational",
+       ""
+      ],
+      [
+       "VPN (Belfast, Bristol)",
+       "Degraded",
+       "Intermittent disconnects on the Bristol VPN gateway; workaround: use the Leeds gateway"
+      ],
+      [
+       "Leeds floor 3 secure printers",
+       "Operational",
+       ""
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Planned maintenance"
+   },
+   {
+    "bullets": [
+     "Corvus Finance Cloud upgrade, Saturday 05/12/2026 18:00-22:00. Finance month-end tasks should be completed by 17:00 that day.",
+     "Laptop security updates roll out on Tuesday nights; leave your laptop on and connected."
+    ]
+   },
+   {
+    "h2": "Report a problem"
+   },
+   {
+    "p": "Raise a ticket in Helmsman or call extension 4000. Suspected phishing: use the Report button in Outlook. Never enter your password on a page you reached from an email link."
+   }
+  ]
+ },
+ {
+  "id": "hub-news-values-q3",
+  "type": "page",
+  "site": "hub",
+  "news": true,
+  "title": "Values awards: Q3 winners",
+  "author": "P009",
+  "created": "2026-10-16",
+  "summary": "Congratulations to Kerry Dawson, Lucy Brennan and Stuart Mackay, our Q3 values award winners.",
+  "blocks": [
+   {
+    "p": "The values panel met last week to choose the winners from six excellent nominations. Thank you to everyone who took the time to nominate a colleague."
+   },
+   {
+    "h2": "Public service first: Kerry Dawson, Managed Services"
+   },
+   {
+    "p": "Kerry organised weekend cover to keep Westmere's new benefit claims moving over the summer, while making sure every quality check still happened. Residents waiting for their first payment got it sooner because of her team."
+   },
+   {
+    "h2": "Own the outcome: Lucy Brennan, Customer Support"
+   },
+   {
+    "p": "When the Paylane direct debit run failed on 1 June, Lucy ran the incident bridge for 19 hours, kept customers informed every hour and made sure no council was left guessing."
+   },
+   {
+    "h2": "Simple, safe, secure: Stuart Mackay, Implementation"
+   },
+   {
+    "p": "Stuart rewrote our data migration reconciliation scripts so that test environments use pseudonymised data by default - a small change that removes a real data protection risk on every project."
+   },
+   {
+    "h2": "Highly commended"
+   },
+   {
+    "p": "Ellis Grant (Product) and Tariq Hussain (Customer Support). Q4 nominations close on 18 December."
+   }
+  ]
+ }
+]

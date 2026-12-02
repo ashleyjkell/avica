@@ -1,0 +1,2206 @@
+[
+ {
+  "id": "ppl-handbook",
+  "type": "docx",
+  "title": "Employee Handbook",
+  "site": "people",
+  "library": "Employee Handbook",
+  "category": "Handbook",
+  "author": "P039",
+  "owner": "P005",
+  "approved_by": "P005",
+  "created": "2024-01-08",
+  "modified": "2026-06-01",
+  "version": "5.2",
+  "status": "Approved",
+  "review_date": "2027-06-01",
+  "classification": "Internal",
+  "tags": [
+   "handbook",
+   "hours",
+   "benefits",
+   "conduct",
+   "new starter"
+  ],
+  "summary": "Avica's employee handbook: values, hours and hybrid working, pay and benefits, leave, probation, conduct, data protection and AI, learning, wellbeing and leaving.",
+  "blocks": [
+   {
+    "h1": "1. Welcome"
+   },
+   {
+    "p": "Welcome to Avica Public Technology Ltd. We build, host and run the software that councils, housing associations, NHS trusts and government bodies use to collect council tax, pay benefits, take payments, manage homes and support people who need care. When our systems work, residents get paid and services run. When they don't, people notice. This handbook explains how we work together and what you can expect from us."
+   },
+   {
+    "p": "The handbook is not part of your contract of employment unless a section says so. Your contract and the policies on the People & Workplace site take priority if anything here is different."
+   },
+   {
+    "h2": "Our values"
+   },
+   {
+    "bullets": [
+     "**Public service first** - we remember that behind every record is a resident.",
+     "**Own the outcome** - we finish what we start and say early when something is going wrong.",
+     "**Simple, safe, secure** - we keep data safe and processes simple.",
+     "**Better together** - we share knowledge and help colleagues across teams and offices."
+    ]
+   },
+   {
+    "h1": "2. Working hours and where you work"
+   },
+   {
+    "p": "Standard full-time hours are 37.5 a week, Monday to Friday, normally between 08:00 and 18:00 with an hour for lunch. Teams with service hours (Customer Support, Managed Services processing, Cloud Operations) work to rotas published at least four weeks ahead."
+   },
+   {
+    "p": "Most roles are hybrid. Colleagues are expected in their office at least two days a week, on the days agreed with their team. Processing floor roles in Leeds are office-based because of the security controls on customer data. Home-based roles are stated in the contract. See the Hybrid Working Policy for details."
+   },
+   {
+    "h2": "Our offices"
+   },
+   {
+    "table": {
+     "columns": [
+      "Office",
+      "Main teams"
+     ],
+     "rows": [
+      [
+       "London SE1 (head office)",
+       "Executive, Finance, Legal, Sales"
+      ],
+      [
+       "Leeds",
+       "Managed Services processing centre, Finance (billing), People"
+      ],
+      [
+       "Bristol",
+       "Product, Implementation, Bids, Paylane"
+      ],
+      [
+       "Belfast",
+       "Engineering studio, Information Security"
+      ],
+      [
+       "Altrincham",
+       "Customer Support centre, Implementation"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Pay and benefits"
+   },
+   {
+    "bullets": [
+     "Salaries are paid monthly on the 28th (or the previous working day) by BACS.",
+     "Salaries are reviewed each April. Increases depend on company performance and your performance rating.",
+     "Pension: Avica contributes 6% of salary when you contribute at least 4%. You are auto-enrolled after your first month.",
+     "Life assurance at four times salary, private medical insurance for L4 and above, and a health cash plan for everyone.",
+     "Cycle to work and electric car salary sacrifice schemes.",
+     "Employee assistance programme: free, confidential counselling and advice 24 hours a day."
+    ]
+   },
+   {
+    "h1": "4. Holidays and absence"
+   },
+   {
+    "p": "Full-time colleagues receive 25 days' annual leave plus bank holidays, rising by one day for every two years of service to a maximum of 28 days. The holiday year runs from 1 January. Up to five days may be carried over with your manager's agreement. See the Annual Leave and Absence Policy for sickness reporting, family leave and other time off."
+   },
+   {
+    "h1": "5. Probation"
+   },
+   {
+    "p": "All new colleagues have a six-month probation period with reviews at three and five months. Your manager will agree objectives with you in your first two weeks. See the Probation Policy."
+   },
+   {
+    "h1": "6. Conduct"
+   },
+   {
+    "bullets": [
+     "Treat colleagues, customers and residents with respect. Bullying, harassment and discrimination are never acceptable.",
+     "Declare conflicts of interest, including personal relationships with customers, suppliers or bid evaluators. This matters more than ever under the Procurement Act 2023.",
+     "Gifts and hospitality over £25 must be declared in the register. Never accept anything from a customer during a live procurement.",
+     "Do not speak to the media or post about customers on social media without approval from Internal Communications."
+    ]
+   },
+   {
+    "h1": "7. Information security, data protection and AI"
+   },
+   {
+    "p": "We handle personal data about millions of residents on behalf of our customers, including benefit claims, social care records and payment details. You must complete mandatory data protection, information security and PCI awareness training in your first month and every year."
+   },
+   {
+    "bullets": [
+     "Only access customer data you need for your work, and only in approved systems.",
+     "Never copy customer data to personal devices, personal email or unapproved cloud services.",
+     "Report a suspected data breach immediately to the Data Protection Officer. Avica must tell the customer without delay so they can meet the ICO's 72-hour deadline.",
+     "Microsoft 365 Copilot is available to all colleagues. Copilot can see what you can see, so check sharing settings before you store sensitive files, and never paste customer data into AI tools outside Microsoft 365. See the AI Acceptable Use Standard on the Avica Hub."
+    ]
+   },
+   {
+    "h1": "8. Learning and development"
+   },
+   {
+    "p": "Every colleague has a learning budget of £750 a year plus five learning days. Product certifications, Copilot training paths and apprenticeships are listed in the Learning Catalogue. Talk to your manager about your development plan at your mid-year and year-end reviews."
+   },
+   {
+    "h1": "9. Wellbeing"
+   },
+   {
+    "p": "We have trained mental health first aiders in every office. Our Wellbeing Plan 2026/27 sets out what we are doing, including workload actions for Managed Services following the October pulse survey."
+   },
+   {
+    "h1": "10. Raising concerns"
+   },
+   {
+    "p": "If something is wrong, tell your manager or the People team. You can raise a formal grievance under the Grievance Policy. Concerns about wrongdoing (fraud, safety, data misuse) can be raised confidentially under the Whistleblowing Policy with the General Counsel or the Chair of the Board."
+   },
+   {
+    "h1": "11. Leaving Avica"
+   },
+   {
+    "p": "Notice periods are in your contract: usually one week during probation, one month for L5 to L7 roles and three months for L1 to L4. Return all equipment and hand over your work and files. Customer data must never leave with you."
+   }
+  ]
+ },
+ {
+  "id": "ppl-probation-policy",
+  "type": "docx",
+  "title": "Probation Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P040",
+  "owner": "P039",
+  "approved_by": "P005",
+  "created": "2025-01-06",
+  "modified": "2026-02-02",
+  "version": "3.0",
+  "status": "Approved",
+  "review_date": "2027-02-01",
+  "classification": "Internal",
+  "tags": [
+   "probation",
+   "policy",
+   "reviews"
+  ],
+  "summary": "Six-month probation with reviews at 3 and 5 months, a single extension of up to 3 months, and automatic pass if the final review is missed.",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Probation gives new colleagues and Avica a structured way to confirm that the role is a good fit. It applies to all new employees, including internal transfers into a different job family, but not to fixed-term contracts of under six months."
+   },
+   {
+    "h1": "2. Length"
+   },
+   {
+    "p": "Probation lasts **six months** from the start date. It can be extended once, by **up to three months**, if the manager believes the standard can be reached with more time and support."
+   },
+   {
+    "h1": "3. Reviews"
+   },
+   {
+    "table": {
+     "columns": [
+      "When",
+      "What happens",
+      "Recorded in"
+     ],
+     "rows": [
+      [
+       "Week 2",
+       "Manager agrees three to five objectives and the support plan",
+       "Talentry HR"
+      ],
+      [
+       "Month 3",
+       "Mid-point review: progress against objectives, any concerns stated clearly in writing",
+       "Probation review form"
+      ],
+      [
+       "Month 5",
+       "Final review meeting, held before the probation end date",
+       "Probation review form"
+      ],
+      [
+       "End date",
+       "Outcome confirmed in writing within 5 working days",
+       "Outcome letter"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Outcomes"
+   },
+   {
+    "bullets": [
+     "**Pass** - the employee is confirmed in post and the contractual notice period applies from then on.",
+     "**Extend** - by up to three months, with specific objectives and a support plan. The extension must be confirmed in writing before the original end date.",
+     "**Not passed** - employment ends with one week's notice (or pay in lieu). The employee has the right to be accompanied at the final meeting and the right of appeal within 5 working days."
+    ]
+   },
+   {
+    "h1": "5. Missed reviews"
+   },
+   {
+    "p": "Managers must hold the final review before the probation end date. **If no review has been held by the end date, the employee is treated as having passed probation** and Avica loses the option to extend. Talentry HR sends reminders to managers 4 weeks and 1 week before the end date, and HR Business Partners chase overdue reviews weekly."
+   },
+   {
+    "h1": "6. Absence during probation"
+   },
+   {
+    "p": "Where an employee is absent for more than 10 working days during probation, the probation period may be extended by the length of the absence. This is not counted as the single extension in section 2."
+   },
+   {
+    "h1": "7. Responsibilities"
+   },
+   {
+    "bullets": [
+     "Line managers: set objectives, hold reviews on time, record outcomes in Talentry HR.",
+     "HR Business Partners: advise managers, attend 'not passed' meetings, chase overdue reviews.",
+     "Employees: take part in reviews, ask for help early."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-probation-guidance-mgr",
+  "type": "docx",
+  "title": "Manager's Guide to Probation Reviews",
+  "site": "people",
+  "library": "Probation & Performance",
+  "category": "Guide",
+  "author": "P040",
+  "owner": "P039",
+  "created": "2025-02-03",
+  "modified": "2026-02-02",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "probation",
+   "managers",
+   "guide"
+  ],
+  "summary": "How managers prepare for, rate and record probation reviews.",
+  "blocks": [
+   {
+    "p": "This guide supports the Probation Policy. It explains how to complete the probation review form in Talentry HR."
+   },
+   {
+    "h1": "Before the meeting"
+   },
+   {
+    "numbered": [
+     "Re-read the objectives agreed in week 2 and the notes from the three-month review.",
+     "Gather evidence: ticket or processing statistics, QC results, customer feedback, peer feedback.",
+     "Decide your provisional recommendation and talk to your HR Business Partner if it is 'extend' or 'not passed'.",
+     "Book the meeting at least a week before the end date. Do not let it slip past the end date."
+    ]
+   },
+   {
+    "h1": "Rating the criteria"
+   },
+   {
+    "table": {
+     "columns": [
+      "Rating",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Exceeds",
+       "Consistently above the standard for the role at this stage"
+      ],
+      [
+       "Meets",
+       "At the standard expected"
+      ],
+      [
+       "Partly meets",
+       "Some gaps that can be closed with support"
+      ],
+      [
+       "Does not meet",
+       "Significant gaps; standard unlikely to be reached"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Rate four criteria: objectives, quality of work, values and behaviours, and attendance and reliability."
+   },
+   {
+    "h1": "Writing the outcome"
+   },
+   {
+    "bullets": [
+     "Pass: say what went well, and one or two development areas for the first year.",
+     "Extend: list specific, measurable objectives for the extension and the support you will give. State the new end date (no more than three months later).",
+     "Not passed: describe the gaps factually, the support given and why the standard has not been reached. HR must review the form before the meeting."
+    ]
+   },
+   {
+    "h1": "After the meeting"
+   },
+   {
+    "p": "Upload the signed form to Talentry HR and save a copy to the Probation & Performance library. HR sends the outcome letter within 5 working days."
+   }
+  ]
+ },
+ {
+  "id": "ppl-probation-reviews",
+  "type": "series",
+  "site": "people",
+  "library": "Probation & Performance",
+  "folder": "Probation Reviews 2026/{{row.department}}",
+  "sql": "SELECT e.*, m.full_name AS manager_name, m.job_title AS manager_title, CASE e.probation_status WHEN 'Passed' THEN 'Pass - confirmed in post' WHEN 'Extended' THEN 'Extend - probation extended by three months' WHEN 'Not passed' THEN 'Not passed - employment to end' ELSE 'REVIEW NOT YET HELD' END AS outcome, CASE e.probation_status WHEN 'Review overdue' THEN 'Draft' ELSE 'Final' END AS doc_status, COALESCE(e.probation_review_date, e.probation_end) AS doc_date, COALESCE(strftime('%d/%m/%Y', e.probation_review_date), 'Not held') AS review_held, strftime('%d/%m/%Y', date(e.start_date, '+3 months')) AS mid_review, strftime('%d/%m/%Y', date(e.probation_end, '+3 months')) AS extended_to, CASE e.department WHEN 'support' THEN 'Resolve assigned tickets within SLA; pass product certification for at least one product; publish two knowledge articles.' WHEN 'managed' THEN 'Reach the productivity target for the main work type; keep QC accuracy at 95% or above; complete Housing Benefit and Council Tax Reduction assessment training.' WHEN 'product' THEN 'Deliver assigned backlog items to the definition of done; complete secure coding training; shadow the on-call rota.' WHEN 'delivery' THEN 'Lead workstreams on at least one live implementation; follow the delivery methodology and time recording; receive positive customer feedback.' WHEN 'hub' THEN 'Deliver the internal news calendar; support the Copilot launch communications; build relationships with site owners.' WHEN 'bids' THEN 'Support at least three bids; learn the bid answer library; deliver product demonstrations to buyers.' WHEN 'exec' THEN 'Complete the corporate development target screen; produce board-quality papers; build relationships across the executive team.' ELSE 'Objectives agreed with line manager.' END AS objectives, CASE e.probation_status WHEN 'Passed' THEN CASE CAST(substr(e.employee_id, -1) AS INTEGER) % 3 WHEN 0 THEN 'Exceeds' ELSE 'Meets' END WHEN 'Extended' THEN 'Partly meets' WHEN 'Not passed' THEN 'Does not meet' ELSE '' END AS r_obj, CASE e.probation_status WHEN 'Passed' THEN 'Meets' WHEN 'Extended' THEN 'Partly meets' WHEN 'Not passed' THEN 'Does not meet' ELSE '' END AS r_quality, CASE e.probation_status WHEN 'Review overdue' THEN '' WHEN 'Not passed' THEN 'Partly meets' ELSE 'Meets' END AS r_values, CASE e.probation_status WHEN 'Review overdue' THEN '' WHEN 'Extended' THEN CASE WHEN CAST(substr(e.employee_id, -1) AS INTEGER) % 2 = 0 THEN 'Partly meets' ELSE 'Meets' END ELSE 'Meets' END AS r_attend, CASE e.probation_status  WHEN 'Passed' THEN e.full_name || ' has met the standard expected for a ' || e.job_title || ' at this stage. ' ||    CASE CAST(substr(e.employee_id, -1) AS INTEGER) % 3 WHEN 0 THEN 'They have taken on more than expected and colleagues already go to them for help. They are ready for a full workload and should be considered for the next stretch project.'    WHEN 1 THEN 'There were early gaps in product knowledge, noted at the three-month review, which have been closed through training and shadowing.'    ELSE 'Feedback from colleagues and customers has been consistently positive and they settled into the team quickly.' END  WHEN 'Extended' THEN 'Performance has improved since the three-month review on ' || strftime('%d/%m/%Y', date(e.start_date, '+3 months')) || ' but has not yet reached the standard in all areas, in particular ' ||    CASE e.department WHEN 'support' THEN 'resolving P3 tickets within SLA without escalation and the accuracy of ticket notes' WHEN 'product' THEN 'code review feedback and estimating work reliably'    WHEN 'bids' THEN 'turning round demonstration scripts on time and accuracy of technical answers' ELSE 'consistency of output' END ||    '. Probation is extended by three months to ' || strftime('%d/%m/%Y', date(e.probation_end, '+3 months')) || ' with fortnightly one-to-ones and the support plan below.'  WHEN 'Not passed' THEN 'Despite the support plan agreed at the three-month review, including buddying and extra product training, performance has not reached the required standard. ' ||    'Ticket resolution and quality checks remained well below target and there were two customer complaints about the accuracy of advice. The recommendation is that employment ends with one week''s notice in line with the Probation Policy. The employee was informed of the right of appeal.'  ELSE 'The final probation review was due before ' || strftime('%d/%m/%Y', e.probation_end) || ' but has not been held. This form was issued to ' || m.full_name || ' for completion and has not been returned. Under section 5 of the Probation Policy the employee is treated as having passed probation from the end date.' END AS narrative FROM employees e LEFT JOIN employees m ON m.employee_id = e.manager_id WHERE e.probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND e.probation_status != 'In probation' ORDER BY e.probation_end",
+  "filename": "Probation Review - {{row.employee_id}} {{row.full_name}}",
+  "author": "P040",
+  "classification": "Confidential",
+  "category": "Probation review",
+  "doc_type_label": "Probation Review",
+  "tags": [
+   "probation",
+   "review",
+   "HR"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Probation Review - {{row.full_name}}",
+   "created": "{{row.doc_date}}",
+   "modified": "{{row.doc_date}}",
+   "status": "{{row.doc_status}}",
+   "doc_control": false,
+   "summary": "Final probation review for {{row.full_name}} ({{row.job_title}}, {{row.location}}), manager {{row.manager_name}}: {{row.outcome}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Employee",
+       "{{row.full_name}} ({{row.employee_id}})"
+      ],
+      [
+       "Role and grade",
+       "{{row.job_title}}, {{row.grade}}"
+      ],
+      [
+       "Department / location",
+       "{{row.department}} / {{row.location}}"
+      ],
+      [
+       "Line manager",
+       "{{row.manager_name}}, {{row.manager_title}}"
+      ],
+      [
+       "Start date",
+       "{{row.start_date|date}}"
+      ],
+      [
+       "Three-month review",
+       "{{row.mid_review}}"
+      ],
+      [
+       "Probation end date",
+       "{{row.probation_end|date}}"
+      ],
+      [
+       "Final review held",
+       "{{row.review_held}}"
+      ],
+      [
+       "Outcome",
+       "**{{row.outcome}}**"
+      ]
+     ]
+    },
+    {
+     "h2": "Objectives agreed in week 2"
+    },
+    {
+     "p": "{{row.objectives}}"
+    },
+    {
+     "h2": "Assessment"
+    },
+    {
+     "table": {
+      "columns": [
+       "Criterion",
+       "Rating"
+      ],
+      "rows": [
+       [
+        "Objectives",
+        "{{row.r_obj}}"
+       ],
+       [
+        "Quality of work",
+        "{{row.r_quality}}"
+       ],
+       [
+        "Values and behaviours",
+        "{{row.r_values}}"
+       ],
+       [
+        "Attendance and reliability",
+        "{{row.r_attend}}"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Manager's summary"
+    },
+    {
+     "p": "{{row.narrative}}"
+    },
+    {
+     "h2": "Agreed next steps"
+    },
+    {
+     "table": {
+      "sql": "SELECT CASE probation_status WHEN 'Passed' THEN 'Confirm in post in Talentry HR; agree first-year development plan' WHEN 'Extended' THEN 'Issue extension letter confirming new end date ' || strftime('%d/%m/%Y', date(probation_end, '+3 months')) WHEN 'Not passed' THEN 'Issue outcome letter with one week''s notice and right of appeal' ELSE 'Manager to hold review immediately; HRBP to advise (policy: treated as passed)' END AS Action, CASE probation_status WHEN 'Review overdue' THEN 'Overdue' ELSE 'Open' END AS Status FROM employees WHERE employee_id = '{{row.employee_id}}'"
+     }
+    },
+    {
+     "p": "Signed (manager): {{row.manager_name}}    Signed (employee): ____________________"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ppl-hybrid-policy",
+  "type": "docx",
+  "title": "Hybrid Working Policy (DRAFT v0.3 for consultation)",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P040",
+  "owner": "P039",
+  "modified_by": "P039",
+  "created": "2026-11-02",
+  "modified": "2026-11-24",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Internal",
+  "tags": [
+   "hybrid",
+   "policy",
+   "draft",
+   "consultation"
+  ],
+  "summary": "DRAFT revision of the hybrid working policy (anchor days, three days for managers and new starters) with open review comments from People, Implementation, Managed Services and the DPO.",
+  "blocks": [
+   {
+    "callout": "This is a draft for consultation with the Employee Forum. The current rule (two office days a week, set out in the Employee Handbook) applies until this policy is approved.",
+    "title": "Draft"
+   },
+   {
+    "h1": "1. Why we are updating the policy"
+   },
+   {
+    "p": "Our October 2026 pulse survey showed that colleagues value flexibility highly but that new starters and project teams feel less connected. Office attendance is uneven: Belfast and Leeds are busy, while London and Bristol are often below 30% on Mondays and Fridays."
+   },
+   {
+    "h1": "2. The proposal"
+   },
+   {
+    "bullets": [
+     "A minimum of two office days a week remains the standard for hybrid roles.",
+     "Each team agrees one **anchor day** a week when everyone attends.",
+     "New starters attend at least three days a week during their first three months.",
+     "Managers of people attend at least three days a week."
+    ],
+    "comment": [
+     {
+      "by": "P039",
+      "text": "Three days for all people managers will be unpopular in Implementation, where managers are on customer sites. Can we say 'three days in the office or on customer sites'?"
+     },
+     {
+      "by": "P010",
+      "text": "Agree with Rachel. Half my PMs are at Lindenshire or Northbridge most weeks."
+     }
+    ]
+   },
+   {
+    "h1": "3. Roles that are office-based"
+   },
+   {
+    "p": "Processing floor roles in the Leeds processing centre remain office-based (five days) because of the clear-desk, no-phones and evidence handling controls required by our customers. Benefits processors may work from home one day a week on approved non-casework tasks such as training.",
+    "comment": {
+     "by": "P033",
+     "text": "One home day for processors is new and will be hard to manage during the Westmere backlog. Can we pilot it from April instead?"
+    }
+   },
+   {
+    "h1": "4. Working from home safely"
+   },
+   {
+    "bullets": [
+     "Work only on an Avica-managed device and never print customer data at home.",
+     "Take calls about residents or customers where you cannot be overheard.",
+     "Complete the home working assessment in Talentry HR before working from home."
+    ]
+   },
+   {
+    "h1": "5. Requests to work differently"
+   },
+   {
+    "p": "Anyone can make a flexible working request from their first day of employment. Requests are considered under the Flexible Working Policy and answered within two months."
+   },
+   {
+    "h1": "6. Monitoring"
+   },
+   {
+    "p": "Office attendance will be reported by team each quarter using desk booking data, not badge data. Individual attendance will not be monitored centrally.",
+    "comment": {
+     "by": "P036",
+     "text": "If we use desk booking data per team, please confirm teams under 5 people are grouped - otherwise individuals are identifiable. Needs a quick DPIA screening."
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-leave-policy",
+  "type": "docx",
+  "title": "Annual Leave and Absence Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P039",
+  "owner": "P005",
+  "approved_by": "P005",
+  "created": "2024-11-04",
+  "modified": "2026-01-05",
+  "version": "2.3",
+  "status": "Approved",
+  "review_date": "2027-01-01",
+  "classification": "Internal",
+  "tags": [
+   "annual leave",
+   "sickness",
+   "family leave",
+   "absence"
+  ],
+  "summary": "Leave entitlement (25 days rising to 28), booking rules and quotas, sickness reporting and pay, family leave and other paid time off.",
+  "blocks": [
+   {
+    "h1": "1. Annual leave"
+   },
+   {
+    "bullets": [
+     "Full-time entitlement: 25 days plus the 8 bank holidays in England and Wales (Northern Ireland colleagues: 10 public holidays, with leave adjusted so the total is the same).",
+     "One extra day for every two complete years of service, to a maximum of 28 days plus bank holidays.",
+     "Part-time entitlement is pro rata.",
+     "The leave year runs from 1 January to 31 December. Up to 5 days may be carried over with manager agreement and used by 31 March."
+    ]
+   },
+   {
+    "h2": "Booking leave"
+   },
+   {
+    "p": "Book leave in Talentry HR with at least twice as much notice as the length of the leave. Customer Support and Managed Services operate leave quotas per team; no more than 15% of a processing team may be on leave at once between 1 February and 30 April (annual billing and year-end)."
+   },
+   {
+    "h2": "Change freeze"
+   },
+   {
+    "p": "During the Christmas change freeze (18/12/2026 to 04/01/2027) on-call rotas take priority. Colleagues on the rota may not book leave on their rota days without arranging a swap."
+   },
+   {
+    "h1": "2. Sickness absence"
+   },
+   {
+    "numbered": [
+     "Call (not text) your manager before your normal start time on the first day.",
+     "Record the absence in Talentry HR on your return, or ask your manager to record it.",
+     "Self-certify for up to 7 calendar days; provide a fit note after that.",
+     "Have a return-to-work conversation with your manager after every absence."
+    ]
+   },
+   {
+    "p": "Company sick pay: up to 4 weeks at full pay in the first year of service, rising to 12 weeks' full pay and 12 weeks' half pay after 5 years."
+   },
+   {
+    "h1": "3. Family leave"
+   },
+   {
+    "bullets": [
+     "Maternity and adoption: 16 weeks at full pay, then statutory pay.",
+     "Paternity and partner leave: 4 weeks at full pay.",
+     "Shared parental leave matched to the enhanced maternity scheme.",
+     "Neonatal leave in line with the statutory scheme."
+    ]
+   },
+   {
+    "h1": "4. Other time off"
+   },
+   {
+    "bullets": [
+     "Compassionate leave: up to 5 days paid, more at the manager's discretion.",
+     "Volunteering: 2 paid days a year.",
+     "Public duties and jury service: paid, with any allowance deducted.",
+     "Time off for dependants: reasonable unpaid time; managers may agree paid time."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-recruitment-tracker",
+  "type": "xlsx",
+  "title": "Recruitment Tracker - November 2026",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Tracker",
+  "author": "P041",
+  "owner": "P039",
+  "created": "2026-06-01",
+  "modified": "2026-11-27",
+  "classification": "Confidential",
+  "tags": [
+   "recruitment",
+   "vacancies",
+   "hiring"
+  ],
+  "summary": "22 open requisitions (27 vacancies) by department, stage and hiring manager, mostly Leeds processing and Belfast engineering.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Open requisitions at 27/11/2026, maintained by Hollie Marsh (Talent Acquisition Partner).",
+     "22 open requisitions covering 27 vacancies. Managed Services has 9 processing vacancies in Leeds (REQ-2611, 2612, 2613, plus 1 quality checker); Belfast engineering has 4.",
+     "Time to hire (offer accepted) year to date: 54 days average; Belfast engineering 71 days."
+    ]
+   },
+   {
+    "name": "Open roles",
+    "columns": [
+     "Req",
+     "Role",
+     "Department",
+     "Location",
+     "Hiring manager",
+     "Grade",
+     "Salary range",
+     "Stage",
+     "Opened",
+     "Applicants",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "REQ-2611",
+      "Benefits Processor (x4)",
+      "managed",
+      "Leeds",
+      "Kerry Dawson",
+      "L7",
+      "£24,750 - £29,500",
+      "Interviewing",
+      "2026-09-14",
+      63,
+      "Assessment centre 03/12"
+     ],
+     [
+      "REQ-2612",
+      "Benefits Processor (x3)",
+      "managed",
+      "Leeds",
+      "Kerry Dawson",
+      "L7",
+      "£24,750 - £29,500",
+      "Advertised",
+      "2026-10-26",
+      21,
+      ""
+     ],
+     [
+      "REQ-2613",
+      "Senior Benefits Processor",
+      "managed",
+      "Leeds",
+      "Andrea Clarke",
+      "L7",
+      "£26,000 - £29,250",
+      "Offer made",
+      "2026-09-01",
+      17,
+      "Start date 05/01/2027"
+     ],
+     [
+      "REQ-2614",
+      "Quality Checker",
+      "managed",
+      "Leeds",
+      "Imran Sheikh",
+      "L6",
+      "£28,250 - £31,500",
+      "Shortlisting",
+      "2026-10-19",
+      29,
+      "Priority for Kestrel QC"
+     ],
+     [
+      "REQ-2615",
+      "Workforce Planner",
+      "managed",
+      "Leeds",
+      "Andrea Clarke",
+      "L6",
+      "£31,000 - £37,250",
+      "Advertised",
+      "2026-11-09",
+      8,
+      ""
+     ],
+     [
+      "REQ-2601",
+      "Software Engineer (x2)",
+      "product",
+      "Belfast",
+      "Ravi Chandran",
+      "L6",
+      "£42,250 - £59,750",
+      "Interviewing",
+      "2026-08-03",
+      88,
+      "Two candidates withdrew - counter-offers"
+     ],
+     [
+      "REQ-2602",
+      "Senior Software Engineer",
+      "product",
+      "Belfast",
+      "Ravi Chandran",
+      "L5",
+      "£45,250 - £61,000",
+      "Interviewing",
+      "2026-08-03",
+      41,
+      ""
+     ],
+     [
+      "REQ-2603",
+      "Site Reliability Engineer",
+      "product",
+      "Belfast",
+      "Ravi Chandran",
+      "L6",
+      "£48,000 - £60,000",
+      "Advertised",
+      "2026-10-05",
+      19,
+      "Needed for certificate automation"
+     ],
+     [
+      "REQ-2604",
+      "Data Engineer",
+      "product",
+      "Bristol",
+      "Ravi Chandran",
+      "L6",
+      "£45,000 - £57,000",
+      "On hold",
+      "2026-07-20",
+      35,
+      "Budget review"
+     ],
+     [
+      "REQ-2605",
+      "Product Manager, Housing & Care",
+      "product",
+      "Altrincham",
+      "Zoe Harcourt",
+      "L4",
+      "£58,000 - £72,000",
+      "Offer accepted",
+      "2026-08-24",
+      52,
+      "Starts 04/01/2027"
+     ],
+     [
+      "REQ-2606",
+      "Test Analyst (Kindred)",
+      "delivery",
+      "Home-based",
+      "Simon Ashworth",
+      "L6",
+      "£38,000 - £46,000",
+      "Interviewing",
+      "2026-10-12",
+      34,
+      "Lindenshire recovery"
+     ],
+     [
+      "REQ-2607",
+      "Implementation Consultant (R&B)",
+      "delivery",
+      "Bristol",
+      "Gareth Llewellyn",
+      "L6",
+      "£41,000 - £51,250",
+      "Shortlisting",
+      "2026-10-26",
+      27,
+      ""
+     ],
+     [
+      "REQ-2608",
+      "Data Migration Specialist",
+      "delivery",
+      "Altrincham",
+      "Stuart Mackay",
+      "L5",
+      "£48,000 - £58,000",
+      "Advertised",
+      "2026-11-16",
+      6,
+      "Northbridge"
+     ],
+     [
+      "REQ-2609",
+      "Customer Support Analyst (x2)",
+      "support",
+      "Altrincham",
+      "Wayne Fisher",
+      "L6",
+      "£29,500 - £37,500",
+      "Interviewing",
+      "2026-10-05",
+      71,
+      ""
+     ],
+     [
+      "REQ-2610",
+      "Problem Manager",
+      "support",
+      "Altrincham",
+      "Nicola Barnes",
+      "L4",
+      "£53,500 - £72,000",
+      "Advertised",
+      "2026-11-23",
+      3,
+      ""
+     ],
+     [
+      "REQ-2616",
+      "Bid Writer",
+      "bids",
+      "Bristol",
+      "Kathryn Shaw",
+      "L6",
+      "£34,250 - £39,750",
+      "Interviewing",
+      "2026-10-01",
+      26,
+      "Needed for Highfold bid"
+     ],
+     [
+      "REQ-2617",
+      "Account Director, Housing",
+      "bids",
+      "London",
+      "Callum Reid",
+      "L3",
+      "£86,000 - £99,000",
+      "Shortlisting",
+      "2026-09-28",
+      22,
+      "Agency: retained search"
+     ],
+     [
+      "REQ-2618",
+      "Credit Controller",
+      "finance",
+      "Leeds",
+      "Jade Whitfield",
+      "L6",
+      "£28,000 - £33,000",
+      "Offer made",
+      "2026-10-12",
+      39,
+      ""
+     ],
+     [
+      "REQ-2619",
+      "Information Security Analyst",
+      "trust",
+      "Belfast",
+      "Owen Pritchard",
+      "L6",
+      "£40,000 - £50,000",
+      "Interviewing",
+      "2026-09-21",
+      30,
+      ""
+     ],
+     [
+      "REQ-2620",
+      "Privacy Officer",
+      "trust",
+      "London",
+      "Natalie Vaughan",
+      "L6",
+      "£42,000 - £50,000",
+      "Advertised",
+      "2026-11-02",
+      12,
+      "DPIA workload"
+     ],
+     [
+      "REQ-2621",
+      "Learning & Development Partner",
+      "people",
+      "Leeds",
+      "Rachel Forsyth",
+      "L5",
+      "£45,000 - £52,000",
+      "Shortlisting",
+      "2026-10-19",
+      44,
+      "Copilot adoption programme"
+     ],
+     [
+      "REQ-2622",
+      "Internal Communications Officer",
+      "hub",
+      "London",
+      "Sinead Moran",
+      "L6",
+      "£32,000 - £38,000",
+      "On hold",
+      "2026-09-07",
+      58,
+      "Hiring freeze review"
+     ]
+    ],
+    "format": {
+     "Opened": "date"
+    }
+   },
+   {
+    "name": "By department",
+    "columns": [
+     "Department",
+     "Requisitions"
+    ],
+    "rows": [
+     [
+      "bids",
+      2
+     ],
+     [
+      "delivery",
+      3
+     ],
+     [
+      "finance",
+      1
+     ],
+     [
+      "hub",
+      1
+     ],
+     [
+      "managed",
+      5
+     ],
+     [
+      "people",
+      1
+     ],
+     [
+      "product",
+      5
+     ],
+     [
+      "support",
+      2
+     ],
+     [
+      "trust",
+      2
+     ]
+    ],
+    "chart": {
+     "type": "bar",
+     "cat_col": "Department",
+     "val_cols": [
+      "Requisitions"
+     ],
+     "title": "Open requisitions by department"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-job-desc-processor",
+  "type": "docx",
+  "title": "Job Description - Benefits Processing Officer",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Job description",
+  "author": "P041",
+  "owner": "P033",
+  "created": "2026-09-10",
+  "modified": "2026-09-10",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Public",
+  "tags": [
+   "job description",
+   "benefits processor",
+   "Leeds"
+  ],
+  "summary": "Job description for Benefits Processing Officer, Leeds processing centre.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Grade",
+      "L7 Associate"
+     ],
+     [
+      "Salary",
+      "£24,750 - £29,500"
+     ],
+     [
+      "Location",
+      "Leeds processing centre (office-based)"
+     ],
+     [
+      "Reports to",
+      "Processing Team Leader"
+     ],
+     [
+      "Hours",
+      "37.5 a week, between 08:00 and 18:00 on a rota"
+     ]
+    ]
+   },
+   {
+    "h1": "About the role"
+   },
+   {
+    "p": "You will assess Housing Benefit and Council Tax Reduction claims and changes of circumstances on behalf of the councils that use our Managed Revenues & Benefits Service. Your decisions affect whether residents can pay their rent and council tax, so accuracy and fairness matter as much as speed."
+   },
+   {
+    "h1": "What you will do"
+   },
+   {
+    "bullets": [
+     "Assess new claims and changes of circumstances in Ratewise against the regulations and each council's local scheme.",
+     "Check evidence and request missing information from claimants.",
+     "Process Universal Credit data share notifications and DWP updates.",
+     "Meet productivity targets while keeping quality-check accuracy at 95% or above.",
+     "Follow strict security rules: clear desk, no personal phones on the floor, and evidence handled only in approved systems."
+    ]
+   },
+   {
+    "h1": "What you will bring"
+   },
+   {
+    "bullets": [
+     "Experience of benefits assessment, or strong numeracy and attention to detail with a willingness to learn (full training given).",
+     "Good written English for letters to residents.",
+     "Commitment to treating residents fairly and with respect."
+    ]
+   },
+   {
+    "h1": "What we offer"
+   },
+   {
+    "p": "25 days' holiday plus bank holidays, 6% employer pension, health cash plan, a structured 12-week training programme and a route to Senior Benefits Processor."
+   }
+  ]
+ },
+ {
+  "id": "ppl-job-desc-csa",
+  "type": "docx",
+  "title": "Job Description - Customer Support Analyst",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Job description",
+  "author": "P041",
+  "owner": "P029",
+  "created": "2026-09-28",
+  "modified": "2026-09-28",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Public",
+  "tags": [
+   "job description",
+   "customer support"
+  ],
+  "summary": "Job description for Customer Support Analyst, Altrincham.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Grade",
+      "L6 Specialist"
+     ],
+     [
+      "Salary",
+      "£29,500 - £37,500"
+     ],
+     [
+      "Location",
+      "Altrincham customer support centre (hybrid, two office days)"
+     ],
+     [
+      "Reports to",
+      "Service Desk Manager"
+     ],
+     [
+      "Hours",
+      "37.5 a week on a rota covering 07:00 to 19:00, plus an on-call allowance"
+     ]
+    ]
+   },
+   {
+    "h1": "About the role"
+   },
+   {
+    "p": "You will be the first point of contact for councils and other public bodies using Avica's software. You will log, triage and resolve tickets from the customer portal, the servicedesk@ shared mailbox and the phone line, and escalate incidents quickly when residents are affected."
+   },
+   {
+    "h1": "What you will do"
+   },
+   {
+    "bullets": [
+     "Triage emails and calls against the priority matrix (P1 to P4) and SLA targets.",
+     "Resolve how-to questions, access requests and common faults using the knowledge base.",
+     "Spot phishing and data protection issues and route them to the right team immediately.",
+     "Keep customers updated and write clear ticket notes.",
+     "Contribute knowledge articles and suggest improvements."
+    ]
+   },
+   {
+    "h1": "What you will bring"
+   },
+   {
+    "bullets": [
+     "Experience in an IT service desk or customer support role.",
+     "Calm, clear communication by phone and in writing.",
+     "Interest in public services; knowledge of revenues, benefits or payments is a plus."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-interview-scorecard",
+  "type": "docx",
+  "title": "Template - Interview Scorecard",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Template",
+  "author": "P041",
+  "owner": "P039",
+  "created": "2025-05-12",
+  "modified": "2026-03-02",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "template",
+   "interview",
+   "recruitment"
+  ],
+  "summary": "Values-based interview scorecard template.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Candidate",
+      ""
+     ],
+     [
+      "Role and requisition",
+      ""
+     ],
+     [
+      "Interviewers",
+      ""
+     ],
+     [
+      "Date",
+      ""
+     ]
+    ]
+   },
+   {
+    "p": "Score each area from 1 (no evidence) to 4 (strong evidence). Write evidence, not impressions. Interviewers score independently before the wash-up."
+   },
+   {
+    "table": {
+     "columns": [
+      "Area",
+      "Question prompts",
+      "Score (1-4)",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Role skills",
+       "Tell us about a time you had to get a complex task right under time pressure.",
+       "",
+       ""
+      ],
+      [
+       "Customer focus",
+       "Describe a difficult customer conversation and what you did.",
+       "",
+       ""
+      ],
+      [
+       "Public service first",
+       "Why do you want to work on services for residents?",
+       "",
+       ""
+      ],
+      [
+       "Simple, safe, secure",
+       "How would you handle a request to send personal data by email?",
+       "",
+       ""
+      ],
+      [
+       "Better together",
+       "Tell us about helping a colleague outside your team.",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   {
+    "kv": [
+     [
+      "Total",
+      "/20"
+     ],
+     [
+      "Recommendation",
+      "Hire / Do not hire / Second interview"
+     ],
+     [
+      "Reasonable adjustments made",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-learning-catalogue",
+  "type": "xlsx",
+  "title": "Learning Catalogue 2026/27",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Catalogue",
+  "author": "P039",
+  "owner": "P005",
+  "created": "2026-04-01",
+  "modified": "2026-10-05",
+  "classification": "Internal",
+  "tags": [
+   "learning",
+   "training",
+   "Copilot"
+  ],
+  "summary": "2026/27 learning catalogue including Copilot learning paths, mandatory compliance courses and product certifications.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Learning catalogue for 2026/27. Book through Talentry HR > Learning.",
+     "Every colleague has £750 and five learning days a year. Mandatory courses do not count against the budget.",
+     "Copilot learning paths were added in October 2026 for the Microsoft 365 Copilot rollout."
+    ]
+   },
+   {
+    "name": "Catalogue",
+    "columns": [
+     "Course",
+     "Area",
+     "Audience",
+     "Duration",
+     "Format",
+     "Requirement"
+    ],
+    "rows": [
+     [
+      "Copilot Foundations: Copilot Chat and grounding",
+      "Microsoft 365 Copilot",
+      "All colleagues",
+      "1.5 hours",
+      "e-learning + live session",
+      "Mandatory by 31/12/2026"
+     ],
+     [
+      "Copilot in Outlook and Teams: email and meeting recaps",
+      "Microsoft 365 Copilot",
+      "All colleagues",
+      "1 hour",
+      "Live session",
+      "Recommended"
+     ],
+     [
+      "Copilot in Excel: analysis and data clean-up",
+      "Microsoft 365 Copilot",
+      "Finance, PMO, Managed Services planners",
+      "2 hours",
+      "Workshop",
+      "Recommended"
+     ],
+     [
+      "Copilot in Word and PowerPoint: drafting bids and reports",
+      "Microsoft 365 Copilot",
+      "Bids, Product, Delivery",
+      "2 hours",
+      "Workshop",
+      "Recommended"
+     ],
+     [
+      "Building agents with Copilot Studio",
+      "Microsoft 365 Copilot",
+      "Champions network",
+      "1 day",
+      "Workshop",
+      "By nomination"
+     ],
+     [
+      "Check before you share: oversharing and sensitivity labels",
+      "Microsoft 365 Copilot",
+      "All colleagues",
+      "45 minutes",
+      "e-learning",
+      "Mandatory by 31/12/2026"
+     ],
+     [
+      "Data protection essentials (UK GDPR for processors)",
+      "Compliance",
+      "All colleagues",
+      "1 hour",
+      "e-learning",
+      "Mandatory annually"
+     ],
+     [
+      "Information security awareness",
+      "Compliance",
+      "All colleagues",
+      "45 minutes",
+      "e-learning",
+      "Mandatory annually"
+     ],
+     [
+      "PCI DSS awareness",
+      "Compliance",
+      "All colleagues; Paylane teams in depth",
+      "30 minutes",
+      "e-learning",
+      "Mandatory annually"
+     ],
+     [
+      "Procurement Act 2023 for bid teams",
+      "Commercial",
+      "Bids, Sales, Legal",
+      "3 hours",
+      "Workshop",
+      "Mandatory for role"
+     ],
+     [
+      "Ratewise Cloud certified administrator",
+      "Product",
+      "Support, Delivery",
+      "3 days",
+      "Classroom + exam",
+      "Role-based"
+     ],
+     [
+      "Kindred certified consultant",
+      "Product",
+      "Support, Delivery",
+      "4 days",
+      "Classroom + exam",
+      "Role-based"
+     ],
+     [
+      "Housing Benefit and CTR assessment (12-week programme)",
+      "Managed Services",
+      "New processors",
+      "12 weeks",
+      "Blended",
+      "Mandatory for role"
+     ],
+     [
+      "Managing people at Avica",
+      "Leadership",
+      "New managers",
+      "4 half-days",
+      "Cohort",
+      "Mandatory for new managers"
+     ],
+     [
+      "Level 3 Team Leader apprenticeship",
+      "Apprenticeship",
+      "Team leaders",
+      "15 months",
+      "Apprenticeship",
+      "By application"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-mandatory-training",
+  "type": "xlsx",
+  "title": "Mandatory Training Completion - November 2026",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Report",
+  "author": "P039",
+  "owner": "P005",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "classification": "Internal",
+  "tags": [
+   "mandatory training",
+   "compliance",
+   "data protection"
+  ],
+  "summary": "Mandatory training completion by department; Managed Services 81% on data protection, Copilot Foundations still rolling out.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Completion of mandatory annual training at 27/11/2026, from Talentry HR.",
+     "Target: 95% for data protection, information security and PCI awareness. Copilot Foundations is due by 31/12/2026.",
+     "Managed Services is the furthest behind: 81% on data protection. The processing team has had little time for e-learning during the Westmere backlog. A customer audit could pick this up."
+    ]
+   },
+   {
+    "name": "Completion",
+    "columns": [
+     "Department",
+     "Headcount",
+     "Data protection",
+     "Information security",
+     "PCI awareness",
+     "Copilot Foundations"
+    ],
+    "rows": [
+     [
+      "Board & Strategy",
+      9,
+      1.0,
+      1.0,
+      1.0,
+      0.78
+     ],
+     [
+      "Finance & Commercial",
+      24,
+      0.96,
+      0.96,
+      1.0,
+      0.71
+     ],
+     [
+      "Sales & Bids",
+      37,
+      0.92,
+      0.95,
+      0.89,
+      0.62
+     ],
+     [
+      "People & Workplace",
+      16,
+      1.0,
+      1.0,
+      1.0,
+      0.88
+     ],
+     [
+      "Avica Hub / Internal Comms",
+      17,
+      0.94,
+      1.0,
+      0.94,
+      0.82
+     ],
+     [
+      "Implementation Services",
+      105,
+      0.9,
+      0.92,
+      0.88,
+      0.55
+     ],
+     [
+      "Customer Support",
+      107,
+      0.93,
+      0.94,
+      0.95,
+      0.61
+     ],
+     [
+      "Managed Services",
+      170,
+      0.81,
+      0.86,
+      0.84,
+      0.38
+     ],
+     [
+      "Product & Engineering",
+      142,
+      0.91,
+      0.97,
+      0.9,
+      0.66
+     ],
+     [
+      "Trust, Security & Legal",
+      13,
+      1.0,
+      1.0,
+      1.0,
+      0.92
+     ]
+    ],
+    "format": {
+     "Data protection": "pct",
+     "Information security": "pct",
+     "PCI awareness": "pct",
+     "Copilot Foundations": "pct"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Department",
+     "val_cols": [
+      "Data protection",
+      "Copilot Foundations"
+     ],
+     "title": "Completion by department"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-salary-bands",
+  "type": "xlsx",
+  "title": "Salary Bands and Pay Data 2026-27",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Reward",
+  "author": "P039",
+  "owner": "P005",
+  "created": "2026-04-01",
+  "modified": "2026-11-26",
+  "classification": "Highly Confidential",
+  "tags": [
+   "salary",
+   "pay",
+   "reward",
+   "confidential"
+  ],
+  "summary": "Salary bands by grade with actual pay by role and named leadership salaries. Highly confidential but stored in a library all staff can read.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "CONFIDENTIAL - People team and executive only.",
+     "Salary bands effective from the April 2026 pay review, with actual pay ranges from Talentry HR at 27/11/2026.",
+     "The 'Leadership pay' sheet is for the Remuneration Committee only.",
+     "NOTE: this file sits in the HR Policies library, which all staff can read. It should be moved to the restricted Reward folder (raised by Rachel Forsyth, 26/11/2026)."
+    ]
+   },
+   {
+    "name": "Bands",
+    "columns": [
+     "Grade",
+     "Band minimum",
+     "Band midpoint",
+     "Band maximum",
+     "Typical roles"
+    ],
+    "rows": [
+     [
+      "L1 Executive",
+      165000,
+      195000,
+      225000,
+      "Executive team"
+     ],
+     [
+      "L2 Director",
+      120000,
+      138000,
+      158000,
+      "Directors, MD Managed Services"
+     ],
+     [
+      "L3 Head of",
+      85000,
+      92500,
+      100000,
+      "Heads of function, account directors"
+     ],
+     [
+      "L4 Manager",
+      52000,
+      66000,
+      85000,
+      "Managers, project managers, team leaders"
+     ],
+     [
+      "L5 Senior specialist",
+      45000,
+      56000,
+      72000,
+      "Senior engineers, senior consultants"
+     ],
+     [
+      "L6 Specialist",
+      27000,
+      40000,
+      60000,
+      "Analysts, consultants, engineers"
+     ],
+     [
+      "L7 Associate",
+      23500,
+      27000,
+      31500,
+      "Processors, advisers"
+     ]
+    ],
+    "format": {
+     "Band minimum": "gbp",
+     "Band midpoint": "gbp",
+     "Band maximum": "gbp"
+    }
+   },
+   {
+    "name": "Actual pay by role",
+    "sql": "SELECT department AS Department, job_title AS Role, grade AS Grade, COUNT(*) AS Employees, MIN(salary_gbp) AS \"Lowest\", MAX(salary_gbp) AS \"Highest\", CAST(AVG(salary_gbp) AS INTEGER) AS \"Average\" FROM employees WHERE contract_type != 'Non-executive' GROUP BY 1,2,3 ORDER BY 1,2",
+    "format": {
+     "Lowest": "gbp",
+     "Highest": "gbp",
+     "Average": "gbp"
+    }
+   },
+   {
+    "name": "Leadership pay",
+    "sql": "SELECT employee_id AS \"Employee\", full_name AS Name, job_title AS Role, grade AS Grade, salary_gbp AS Salary FROM employees WHERE grade IN ('L1 Executive', 'L2 Director', 'L3 Head of') ORDER BY salary_gbp DESC",
+    "format": {
+     "Salary": "gbp"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-wellbeing-plan",
+  "type": "docx",
+  "title": "Wellbeing Plan 2026/27",
+  "site": "people",
+  "library": "Wellbeing & Engagement",
+  "category": "Plan",
+  "author": "P039",
+  "owner": "P005",
+  "approved_by": "P005",
+  "created": "2026-10-28",
+  "modified": "2026-11-10",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "wellbeing",
+   "pulse survey",
+   "workload"
+  ],
+  "summary": "2026/27 wellbeing priorities responding to the October pulse survey: Managed Services workload, on-call fatigue, mental health support.",
+  "blocks": [
+   {
+    "h1": "1. Where we are"
+   },
+   {
+    "p": "Our October 2026 pulse survey had a 71% response rate. Overall wellbeing scored 6.8 out of 10 (6.9 in 2025). Managed Services scored lowest on workload (4.9) and Customer Support on 'I can switch off after work' (5.4), reflecting the on-call load after this year's major incidents."
+   },
+   {
+    "h1": "2. Priorities"
+   },
+   {
+    "numbered": [
+     "**Workload in Managed Services.** Fill the 9 processing vacancies in Leeds, cap overtime at 8 hours a week per person, and review targets with clients during the Westmere backlog recovery.",
+     "**On-call fatigue in Customer Support.** Introduce a day off in lieu after any overnight P1 call-out and expand the on-call pool by six people.",
+     "**Mental health support.** Train ten more mental health first aiders (two per office) and promote the employee assistance programme.",
+     "**Financial wellbeing.** Offer salary advance and budgeting workshops through the health cash plan provider.",
+     "**Managers.** Add a wellbeing module to 'Managing people at Avica'."
+    ]
+   },
+   {
+    "h1": "3. Measures"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "October 2026",
+      "Target October 2027"
+     ],
+     "rows": [
+      [
+       "Overall wellbeing score",
+       "6.8",
+       "7.2"
+      ],
+      [
+       "Managed Services workload score",
+       "4.9",
+       "6.0"
+      ],
+      [
+       "Sickness absence rate",
+       "3.4%",
+       "3.0%"
+      ],
+      [
+       "Voluntary turnover (12 months)",
+       "14.2%",
+       "12.0%"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Budget"
+   },
+   {
+    "p": "£68,000 for 2026/27, held by People & Workplace, plus overtime budget within Managed Services."
+   }
+  ]
+ },
+ {
+  "id": "ppl-engagement-actions",
+  "type": "docx",
+  "title": "Pulse Survey October 2026 - Action Plan",
+  "site": "people",
+  "library": "Wellbeing & Engagement",
+  "category": "Action plan",
+  "author": "P039",
+  "owner": "P005",
+  "created": "2026-11-04",
+  "modified": "2026-11-20",
+  "classification": "Internal",
+  "tags": [
+   "engagement",
+   "pulse survey",
+   "actions"
+  ],
+  "summary": "Company-wide actions from the October 2026 pulse survey, with owners, due dates and anonymised comments.",
+  "blocks": [
+   {
+    "p": "The executive team reviewed the pulse survey on 03/11/2026. These are the company-wide actions; each department has its own plan."
+   },
+   {
+    "actions": [
+     {
+      "action": "Publish survey results by department on the Avica Hub",
+      "owner": "P009",
+      "due": "2026-11-13",
+      "status": "Done"
+     },
+     {
+      "action": "Run 'you said, we did' sessions in Leeds and Altrincham",
+      "owner": "P039",
+      "due": "2026-12-11",
+      "status": "Open"
+     },
+     {
+      "action": "Agree overtime cap and backlog plan for Managed Services",
+      "owner": "P012",
+      "due": "2026-11-30",
+      "status": "Open"
+     },
+     {
+      "action": "Introduce day off in lieu after overnight P1 call-outs",
+      "owner": "P011",
+      "due": "2026-12-01",
+      "status": "Open"
+     },
+     {
+      "action": "Explain how Copilot will and will not be used to monitor work (survey concern)",
+      "owner": "P005",
+      "due": "2026-12-04",
+      "status": "Open"
+     },
+     {
+      "action": "Review career paths for L7 processors",
+      "owner": "P040",
+      "due": "2027-01-29",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "h2": "What colleagues told us"
+   },
+   {
+    "bullets": [
+     "\"Targets haven't changed but the work has got harder since the Westmere volumes went up.\" (Managed Services)",
+     "\"Three Sev 1s in six months and the same people get called every time.\" (Customer Support)",
+     "\"I'd like to know whether Copilot is reading my emails for performance management.\" (Product & Engineering)",
+     "\"Good to see the CEO in Leeds - more of that please.\" (Finance)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-onboarding-copilot",
+  "type": "docx",
+  "title": "Copilot Onboarding Guide for Managers",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Guide",
+  "author": "P040",
+  "owner": "P039",
+  "created": "2026-10-12",
+  "modified": "2026-11-02",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "Copilot",
+   "onboarding",
+   "managers",
+   "oversharing"
+  ],
+  "summary": "Guide for managers on adopting Microsoft 365 Copilot safely: training deadlines, use cases, oversharing and what Copilot is not used for.",
+  "blocks": [
+   {
+    "p": "Microsoft 365 Copilot was rolled out to every Avica colleague in October 2026. This guide helps managers get their teams using it well and safely."
+   },
+   {
+    "h1": "1. Your role"
+   },
+   {
+    "bullets": [
+     "Make sure everyone completes Copilot Foundations and 'Check before you share' by 31/12/2026.",
+     "Agree two or three team use cases in your next team meeting.",
+     "Model good habits: check Copilot's sources, never forward an AI draft without reading it, and keep sensitive files in restricted libraries."
+    ]
+   },
+   {
+    "h1": "2. Good first use cases"
+   },
+   {
+    "table": {
+     "columns": [
+      "Team",
+      "Use case"
+     ],
+     "rows": [
+      [
+       "Customer Support",
+       "Summarise long ticket threads; draft customer updates from the knowledge base"
+      ],
+      [
+       "Implementation",
+       "Summarise steering committee recaps; draft status report commentary"
+      ],
+      [
+       "Finance",
+       "Analyse aged debt in Excel; check expense claims against policy"
+      ],
+      [
+       "Bids",
+       "First drafts from the bid answer library; compliance matrix checks"
+      ],
+      [
+       "Managed Services",
+       "Draft performance report commentary from monthly figures (never case data)"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. What Copilot can see"
+   },
+   {
+    "p": "Copilot can only see what the user can already see. If a file is shared too widely (for example salary data in a library everyone can read), Copilot will find it for anyone who asks. If your team finds something it should not be able to see, report it to Information Security and tell the file owner. Do not forward or open it further."
+   },
+   {
+    "h1": "4. What Copilot is not used for"
+   },
+   {
+    "p": "Avica does not use Copilot to monitor individual performance or to make decisions about employees. Copilot must not be used to draft probation, disciplinary or grievance outcomes without HR review."
+   }
+  ]
+ },
+ {
+  "id": "ppl-er-case-note",
+  "type": "docx",
+  "title": "Employee Relations Case Note - ER-2026-017 (Grievance, Leeds)",
+  "site": "people",
+  "library": "Probation & Performance",
+  "category": "Case note",
+  "author": "P040",
+  "owner": "P039",
+  "created": "2026-11-06",
+  "modified": "2026-11-24",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Highly Confidential",
+  "tags": [
+   "employee relations",
+   "grievance",
+   "confidential"
+  ],
+  "summary": "Confidential grievance case note for a Leeds processing team: overtime allocation and team leader conduct, investigation in progress.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Case",
+      "ER-2026-017"
+     ],
+     [
+      "Type",
+      "Formal grievance"
+     ],
+     [
+      "Employee",
+      "Ben Berry (E10089), Senior Benefits Processor, Leeds"
+     ],
+     [
+      "Subject of grievance",
+      "Damien Norris (E10216), Processing Team Leader"
+     ],
+     [
+      "Investigating officer",
+      "Joel Ferreira, HR Business Partner"
+     ],
+     [
+      "Grievance received",
+      "02/11/2026"
+     ],
+     [
+      "Status",
+      "Investigation in progress"
+     ]
+    ]
+   },
+   {
+    "h1": "Summary of grievance"
+   },
+   {
+    "p": "Mr Berry says overtime during the Westmere backlog has been offered mainly to a small group of colleagues, and that he has been left out since he raised concerns about processing targets in a team meeting on 15/10/2026. He also says the team leader made a comment in front of the team that he was \"not a team player\", which he found humiliating. He has had two days off sick with stress since then."
+   },
+   {
+    "h1": "Investigation so far"
+   },
+   {
+    "bullets": [
+     "Meeting with Mr Berry held 06/11/2026, accompanied by a colleague. Notes agreed and signed.",
+     "Overtime records for October and November requested from Workforce Planning. Initial data shows 11 of 16 team members had overtime; Mr Berry had none.",
+     "Interview with Mr Norris scheduled for 02/12/2026.",
+     "Two witnesses to the team meeting identified."
+    ]
+   },
+   {
+    "h1": "Wellbeing and adjustments"
+   },
+   {
+    "p": "Mr Berry has been referred to occupational health and reminded of the employee assistance programme. He has asked not to work on Mr Norris's team while the investigation runs; he has temporarily moved to Kerry Dawson's team."
+   },
+   {
+    "h1": "Next steps"
+   },
+   {
+    "actions": [
+     {
+      "action": "Interview Damien Norris",
+      "owner": "P040",
+      "due": "2026-12-02",
+      "status": "Open"
+     },
+     {
+      "action": "Interview two witnesses",
+      "owner": "P040",
+      "due": "2026-12-04",
+      "status": "Open"
+     },
+     {
+      "action": "Outcome meeting and letter",
+      "owner": "P040",
+      "due": "2026-12-11",
+      "status": "Open"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-headcount-report",
+  "type": "xlsx",
+  "title": "Headcount Report - November 2026",
+  "site": "people",
+  "library": "Probation & Performance",
+  "category": "Report",
+  "author": "P039",
+  "owner": "P005",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "classification": "Confidential",
+  "tags": [
+   "headcount",
+   "workforce",
+   "report"
+  ],
+  "summary": "Headcount at 30/11/2026 by department, location and grade, with fixed-term, probation and starters.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Headcount at 30/11/2026 from Talentry HR. Includes permanent and fixed-term employees and the non-executive Chair.",
+     "Total headcount: {{fact:ppl_headcount}}. Colleagues still in probation: {{fact:ppl_in_probation}}."
+    ]
+   },
+   {
+    "name": "By department",
+    "sql": "SELECT department AS Department, COUNT(*) AS Headcount, SUM(fte) AS FTE, SUM(CASE WHEN contract_type='Fixed term' THEN 1 ELSE 0 END) AS \"Fixed term\", SUM(CASE WHEN probation_status='In probation' THEN 1 ELSE 0 END) AS \"In probation\" FROM employees GROUP BY 1 ORDER BY 2 DESC",
+    "format": {
+     "FTE": "num"
+    },
+    "totals": [
+     "Headcount",
+     "FTE",
+     "Fixed term",
+     "In probation"
+    ],
+    "chart": {
+     "type": "bar",
+     "cat_col": "Department",
+     "val_cols": [
+      "Headcount"
+     ],
+     "title": "Headcount by department"
+    }
+   },
+   {
+    "name": "By location",
+    "sql": "SELECT location AS Location, COUNT(*) AS Headcount FROM employees GROUP BY 1 ORDER BY 2 DESC",
+    "totals": [
+     "Headcount"
+    ]
+   },
+   {
+    "name": "By grade",
+    "sql": "SELECT grade AS Grade, COUNT(*) AS Headcount FROM employees GROUP BY 1 ORDER BY 1"
+   },
+   {
+    "name": "Starters by month",
+    "sql": "SELECT substr(start_date,1,7) AS Month, COUNT(*) AS Starters FROM employees WHERE start_date >= '2025-12-01' GROUP BY 1 ORDER BY 1",
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "Starters"
+     ],
+     "title": "Starters in the last 12 months"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-page-new-starters",
+  "type": "page",
+  "site": "people",
+  "title": "New starter hub",
+  "author": "P040",
+  "created": "2026-10-19",
+  "summary": "Your first weeks at Avica: what happens on day one, the training you must complete, how probation works and who to ask.",
+  "blocks": [
+   {
+    "p": "Welcome to Avica. Whether you have joined the processing team in Leeds, the engineering studio in Belfast or a home-based project team, this page tells you what to expect in your first six months."
+   },
+   {
+    "h2": "Day one"
+   },
+   {
+    "bullets": [
+     "Collect your laptop and pass (or receive them by courier if you are home-based).",
+     "Meet your manager and your buddy.",
+     "Read the Employee Handbook and the AI Acceptable Use Standard.",
+     "Set up Claimly on your phone if you will travel."
+    ]
+   },
+   {
+    "h2": "Your first month"
+   },
+   {
+    "table": {
+     "columns": [
+      "Training",
+      "Deadline"
+     ],
+     "rows": [
+      [
+       "Data protection essentials",
+       "Week 2"
+      ],
+      [
+       "Information security awareness",
+       "Week 2"
+      ],
+      [
+       "PCI DSS awareness",
+       "Week 4"
+      ],
+      [
+       "Copilot Foundations and 'Check before you share'",
+       "Week 4"
+      ],
+      [
+       "Role training (e.g. product certification)",
+       "Agreed with your manager"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Probation"
+   },
+   {
+    "p": "Probation lasts six months. Your manager will agree objectives with you in your first two weeks, review progress at three months and hold a final review before the end date. If you are unsure how you are doing, ask; nothing in your final review should be a surprise."
+   },
+   {
+    "h2": "Hybrid working"
+   },
+   {
+    "p": "Most roles work at least two days a week in the office on agreed team days. New starters are encouraged to come in more often during the first three months; it is the fastest way to learn."
+   },
+   {
+    "h2": "Who to ask"
+   },
+   {
+    "bullets": [
+     "Your manager and buddy for day-to-day questions.",
+     "Joel Ferreira (HR Business Partner) for probation, policies and wellbeing.",
+     "The IT service portal for access and equipment.",
+     "Liam O'Connor in Finance for expenses."
+    ]
+   }
+  ]
+ }
+]

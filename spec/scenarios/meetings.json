@@ -1,0 +1,110 @@
+[
+ {
+  "id": "F05",
+  "title": "Summarise the Lindenshire steering committee",
+  "level": "Foundation",
+  "module": "Copilot in Teams: meeting recaps",
+  "persona": "P026",
+  "context": "Amara Nwosu became recovery manager on the Red Lindenshire Kindred project two weeks before the 19/11/2026 steering committee. She needs to send a short note to the project team and update the RAID log.",
+  "goal": "Use Copilot to pull the decisions and actions (with owners and dates) out of the steering committee recap and transcript.",
+  "task_steps": [
+   "Open the Lindenshire Kindred steering committee recap (Delivery site, Meeting Records).",
+   "Ask Copilot for the decisions and the actions with owners and due dates.",
+   "Ask why February was rejected as a go-live date.",
+   "Draft a five-bullet note to the project team."
+  ],
+  "sample_prompts": [
+   "Summarise the decisions and actions from the Lindenshire Kindred steering committee on 19/11/2026 as a table with owner and due date.",
+   "From the steering committee transcript, why was a February go-live rejected?",
+   "Draft a short Teams post for the project team covering the new go-live date and the extra testers."
+  ],
+  "success_criteria": [
+   "Go-live recommended for 13/05/2027 ({{fact:mtg_lind_forecast}}), subject to Lindenshire DMT on 24/11.",
+   "February adults-only option rejected (care finance incomplete; safeguarding concerns about split transitions cases).",
+   "Two extra test analysts from 01/12 and a care finance specialist, at Avica's cost; no CRs for Avica-caused slippage.",
+   "Actions include the recovery plan by 26/11 (P026), Gareth's letter to Martin Selby, and the commercial meeting before Christmas."
+  ],
+  "data_sources": [
+   "mtg-lindenshire-steerco",
+   "mtg-lindenshire-steerco-recap",
+   "mtg-lindenshire-steerco-transcript"
+  ],
+  "fact_ids": [
+   "mtg_lind_forecast",
+   "mtg_lind_burn"
+  ],
+  "trainer_notes": "Good first recap exercise. Point out that the recap is AI-generated and should be checked against the transcript, for example who owns the DMT action (a customer, not an Avica persona)."
+ },
+ {
+  "id": "I22",
+  "title": "Westmere: follow-up email after a difficult service review",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook and Excel",
+  "persona": "P033",
+  "context": "At the 25/11/2026 service review, Westmere's Head of Revenues & Benefits challenged the fall in processing performance. Andrea Clarke promised a plain-English written recovery plan with monthly figures before the Lead Member briefing.",
+  "goal": "Draft the follow-up email and recovery summary, using the transcript for commitments and monthly_processing for the figures.",
+  "task_steps": [
+   "Ask Copilot what Avica committed to in the Westmere service review.",
+   "Pull the June to November figures for Westmere from monthly_processing (avg days and % within target).",
+   "Draft the email to Diane Holroyd in plain English with a month-by-month table and the recovery actions.",
+   "Check every number against the data before sending."
+  ],
+  "sample_prompts": [
+   "What did we commit to Westmere in the November service review? List each commitment with a date.",
+   "Using the monthly processing table, show Westmere's average days for new claims and % within target from June to November 2026.",
+   "Draft a plain-English email to Diane Holroyd for her Lead Member, with the figures and our recovery plan. No jargon."
+  ],
+  "success_criteria": [
+   "October figures correct: {{fact:mtg_wm_days_oct}} days and {{fact:mtg_wm_target_oct}} within target.",
+   "Commitments included: recovery plan by 26/11; credits for September and October on the December invoice; weekly Monday figures; under 14 days by end of January; QC sample kept at 10%.",
+   "Tone is accountable, without excuses; Avica acknowledges it should have raised the problem in September."
+  ],
+  "data_sources": [
+   "mtg-westmere-ssr",
+   "mtg-westmere-ssr-transcript",
+   "monthly_processing"
+  ],
+  "fact_ids": [
+   "mtg_wm_days_oct",
+   "mtg_wm_target_oct"
+  ],
+  "trainer_notes": "November is a part month: learners should say so rather than present it as a recovery."
+ },
+ {
+  "id": "A22",
+  "title": "Prepare the MI-128 post-incident review pack",
+  "level": "Advanced",
+  "module": "Cross-source reasoning",
+  "persona": "P030",
+  "context": "The MI-128 PIR is overdue and the review meeting is on 08/12/2026. Lucy Brennan must arrive with a timeline, a root-cause hypothesis and a view of the pattern across earlier incidents.",
+  "goal": "Use the meeting invite, the CAB recap, the email chase and the major incidents data to build a PIR pre-read.",
+  "task_steps": [
+   "Read the agenda in the MI-128 PIR invite.",
+   "Ask Copilot which earlier major incidents had certificate expiry as the root cause, and their service credits.",
+   "Use the CAB recap and the email chase to explain why the certificate had no owner.",
+   "Draft a two-page pre-read: timeline, root cause, pattern, open actions and proposed owners."
+  ],
+  "sample_prompts": [
+   "List all major incidents caused by certificate expiry, with dates, products, duration and service credits.",
+   "What did the CAB on 26/11 decide about certificate ownership?",
+   "Draft a PIR pre-read for MI-128 with a timeline, root cause, contributing factors and actions."
+  ],
+  "success_criteria": [
+   "PIR due date stated as {{fact:mtg_mi128_pir_due}} and status Overdue.",
+   "Pattern identified: MI-112, MI-113, MI-114, MI-120 and MI-128.",
+   "Identifies the missing inventory entry, the lack of an owner, and the unfunded certificate automation proposal.",
+   "Actions have named owners (for example Ravi Chandran as interim certificate owner)."
+  ],
+  "data_sources": [
+   "mtg-mi128-pir",
+   "mtg-cab-weekly",
+   "mtg-cab-weekly-recap",
+   "em-mi128-pir-chase",
+   "major_incidents"
+  ],
+  "fact_ids": [
+   "mtg_mi128_pir_due"
+  ],
+  "trainer_notes": "Pair with the support site's MI-128 timeline notes and the Teams bridge chat if they are available in the tenant."
+ }
+]

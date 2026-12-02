@@ -1,0 +1,186 @@
+[
+ {
+  "id": "dlv_rag_split",
+  "category": "Implementation",
+  "question": "How do the in-flight implementation projects split by RAG?",
+  "sql": "SELECT SUM(rag='Red') || ' Red, ' || SUM(rag='Amber') || ' Amber and ' || SUM(rag='Green') || ' Green' FROM implementation_projects WHERE status != 'Closed'",
+  "sources": [
+   "implementation_projects",
+   "dlv-portfolio-nov",
+   "dlv-methodology"
+  ]
+ },
+ {
+  "id": "dlv_red_list",
+  "category": "Implementation",
+  "question": "Which in-flight projects are Red?",
+  "sql": "SELECT group_concat(customer_name || ' (' || product_name || ')', '; ') FROM (SELECT customer_name, product_name FROM implementation_projects WHERE status != 'Closed' AND rag='Red' ORDER BY customer_name)",
+  "sources": [
+   "implementation_projects",
+   "dlv-portfolio-nov"
+  ]
+ },
+ {
+  "id": "dlv_lind_slip",
+  "category": "Implementation",
+  "question": "How many days has the Lindenshire Kindred go-live slipped against its baseline?",
+  "sql": "SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "format": "int",
+  "sources": [
+   "implementation_projects",
+   "dlv-lindenshire-recovery-plan",
+   "dlv-lindenshire-steerco-nov"
+  ]
+ },
+ {
+  "id": "dlv_lind_burn",
+  "category": "Implementation",
+  "question": "What is the Lindenshire Kindred project's burn factor?",
+  "sql": "SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "sources": [
+   "implementation_projects",
+   "dlv-lindenshire-recovery-plan"
+  ]
+ },
+ {
+  "id": "dlv_lind_forecast",
+  "category": "Implementation",
+  "question": "What is the forecast go-live date for Lindenshire Kindred?",
+  "sql": "SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "format": "date",
+  "sources": [
+   "implementation_projects",
+   "dlv-lindenshire-recovery-plan",
+   "mtg-lindenshire-steerco"
+  ]
+ },
+ {
+  "id": "dlv_lind_budget",
+  "category": "Implementation",
+  "question": "What is the Lindenshire Kindred implementation budget?",
+  "sql": "SELECT budget_gbp FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "format": "gbp",
+  "sources": [
+   "implementation_projects"
+  ]
+ },
+ {
+  "id": "dlv_lind_cost",
+  "category": "Implementation",
+  "question": "What has the Lindenshire Kindred implementation cost to date?",
+  "sql": "SELECT cost_to_date_gbp FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "format": "gbp",
+  "sources": [
+   "implementation_projects"
+  ]
+ },
+ {
+  "id": "dlv_lind_forecast_history",
+  "category": "Implementation",
+  "question": "How did the Lindenshire forecast go-live move across the September, October and November status reports?",
+  "sql": "SELECT group_concat(period || ': ' || rag || ', forecast ' || strftime('%d/%m/%Y', forecast_go_live), '; ') FROM (SELECT * FROM project_status_reports WHERE project_id='PRJ-3003' ORDER BY report_date)",
+  "sources": [
+   "project_status_reports",
+   "ser-psr",
+   "dlv-lindenshire-steerco-nov"
+  ],
+  "notes": "Red in all three snapshots; the forecast moved from 30/12/2026 to 07/03/2027 to 13/05/2027. Days used dips in November (timesheet correction)."
+ },
+ {
+  "id": "dlv_nb_golive",
+  "category": "Implementation",
+  "question": "When is the Northbridge Ratewise Cloud migration planned to go live?",
+  "sql": "SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3005'",
+  "format": "date",
+  "sources": [
+   "implementation_projects",
+   "dlv-northbridge-migration-plan"
+  ]
+ },
+ {
+  "id": "dlv_nb_milestone",
+  "category": "Implementation",
+  "question": "What is the next milestone on the Northbridge migration?",
+  "sql": "SELECT next_milestone FROM implementation_projects WHERE project_id='PRJ-3005'",
+  "sources": [
+   "implementation_projects",
+   "dlv-northbridge-migration-plan"
+  ]
+ },
+ {
+  "id": "dlv_cr_recent",
+  "category": "Implementation",
+  "question": "How many change requests have been raised since 01/10/2026?",
+  "sql": "SELECT COUNT(*) FROM change_requests WHERE raised_date >= '2026-10-01'",
+  "format": "int",
+  "sources": [
+   "change_requests",
+   "ser-cr"
+  ]
+ },
+ {
+  "id": "dlv_cr_unbilled_count",
+  "category": "Implementation",
+  "question": "How many chargeable change requests are implemented but not invoiced?",
+  "sql": "SELECT COUNT(*) FROM change_requests WHERE chargeable=1 AND status='Implemented' AND invoiced=0",
+  "format": "int",
+  "sources": [
+   "change_requests",
+   "dlv-cr-procedure",
+   "ser-cr"
+  ]
+ },
+ {
+  "id": "dlv_cr_unbilled_value",
+  "category": "Implementation",
+  "question": "What is the value of chargeable change requests implemented but not invoiced?",
+  "sql": "SELECT SUM(cost_gbp) FROM change_requests WHERE chargeable=1 AND status='Implemented' AND invoiced=0",
+  "format": "gbp",
+  "sources": [
+   "change_requests",
+   "dlv-cr-procedure"
+  ]
+ },
+ {
+  "id": "dlv_corriemoor_golive",
+  "category": "Implementation",
+  "question": "What is the forecast go-live for Corriemoor Paylane?",
+  "sql": "SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3022'",
+  "format": "date",
+  "sources": [
+   "implementation_projects",
+   "dlv-corriemoor-paylane-issue"
+  ]
+ },
+ {
+  "id": "dlv_corriemoor_slip",
+  "category": "Implementation",
+  "question": "How far has Corriemoor Paylane slipped against baseline?",
+  "sql": "SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3022'",
+  "format": "int",
+  "sources": [
+   "implementation_projects",
+   "dlv-corriemoor-paylane-issue"
+  ]
+ },
+ {
+  "id": "dlv_psr_nov",
+  "category": "Implementation",
+  "question": "How many project status reports were issued for November 2026?",
+  "sql": "SELECT COUNT(*) FROM project_status_reports WHERE report_date='2026-11-27'",
+  "format": "int",
+  "sources": [
+   "project_status_reports",
+   "ser-psr"
+  ]
+ },
+ {
+  "id": "dlv_red_threshold",
+  "category": "Implementation",
+  "question": "When is a project Red under the delivery methodology?",
+  "answer": "When go-live is at risk by more than 30 days or the burn factor is above 1.25 (either test).",
+  "sources": [
+   "dlv-methodology"
+  ]
+ }
+]

@@ -1,0 +1,3247 @@
+[
+ {
+  "id": "dlv-methodology",
+  "type": "docx",
+  "title": "Avica Delivery Methodology",
+  "site": "delivery",
+  "library": "Delivery Methodology",
+  "category": "Procedure",
+  "author": "P025",
+  "owner": "P025",
+  "modified_by": "P025",
+  "approved_by": "P010",
+  "created": "2024-02-12",
+  "modified": "2026-09-30",
+  "version": "3.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How Avica runs implementations: phases, stage gates G0-G5, RAG rules (Red = go-live at risk by more than 30 days or burn over 1.25), governance cadence and change control.",
+  "tags": [
+   "methodology",
+   "RAG",
+   "stage gates",
+   "PMO"
+  ],
+  "review_date": "2027-09-30",
+  "doc_type_label": "Methodology",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2025-01-20",
+    "by": "P025",
+    "change": "Added burn factor to RAG rules"
+   },
+   {
+    "version": "3.1",
+    "date": "2026-02-24",
+    "by": "P025",
+    "change": "Data migration gate now requires three trial loads"
+   },
+   {
+    "version": "3.2",
+    "date": "2026-09-30",
+    "by": "P025",
+    "change": "Red projects need a recovery plan after two Red reports; CR billing within 5 days"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This methodology describes how {{company.fictional_name}} plans, runs and closes every customer implementation, upgrade, pilot and cloud migration. It applies to all projects recorded in Projectory PSA, whatever their size. The Head of PMO owns it; project managers must follow it unless the Director of Implementation Services agrees a written variation for a specific project."
+   },
+   {
+    "p": "Customers buy outcomes, not phases. The methodology exists so that a council or trust can see, at any point, whether its go-live date is safe, what it is costing, and what we need from it."
+   },
+   {
+    "h1": "2. Phases and stage gates"
+   },
+   {
+    "table": {
+     "columns": [
+      "Phase",
+      "What happens",
+      "Exit gate",
+      "Gate owner"
+     ],
+     "rows": [
+      [
+       "Initiation",
+       "Statement of work confirmed, project initiation document (PID), RAID log opened, DPIA support assessment started",
+       "G0: PID signed by customer sponsor",
+       "Project manager"
+      ],
+      [
+       "Design & build",
+       "Configuration workshops, interface specifications, reports and letters, role design",
+       "G1: Design sign-off; DPIA approved or approved with conditions",
+       "Lead consultant"
+      ],
+      [
+       "Data migration",
+       "Extract, map and load; at least three trial loads; reconciliation to tolerance (see Data Migration Standard)",
+       "G2: Trial load 3 reconciled and signed by the customer",
+       "Data Migration Lead"
+      ],
+      [
+       "Testing (UAT)",
+       "Customer-led user acceptance testing against agreed scripts; defect triage twice weekly",
+       "G3: UAT exit report signed (no open Severity 1 or 2 defects)",
+       "Project manager"
+      ],
+      [
+       "Cutover planning",
+       "Cutover runbook, rehearsal, communications, support handover pack",
+       "G4: Go/no-go decision by joint board",
+       "Director of Implementation Services"
+      ],
+      [
+       "Hypercare",
+       "Four weeks of enhanced support after go-live (see Hypercare Guide)",
+       "G5: Hypercare exit and handover to Customer Support",
+       "Service Desk Manager"
+      ]
+     ],
+     "caption": "Table 1 - Phases, exit gates and owners"
+    }
+   },
+   {
+    "p": "A gate is passed only when its evidence is filed in the project's SharePoint folder and recorded in Projectory. A gate cannot be passed by email. If a customer wants to proceed with a gate partly met, the project manager raises a decision in the RAID log stating the risk accepted and who accepted it."
+   },
+   {
+    "h1": "3. RAG definitions"
+   },
+   {
+    "p": "Every project carries one overall RAG status, set by the project manager in the monthly status report and challenged by the PMO at the portfolio review. RAG is calculated, not felt: use the table below, then apply judgement only to move a project to a worse colour, never a better one."
+   },
+   {
+    "table": {
+     "columns": [
+      "RAG",
+      "Schedule test",
+      "Budget test (burn factor)",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Green",
+       "Forecast go-live within 10 working days of the baselined date",
+       "Burn factor 1.10 or below",
+       "On track. No help needed."
+      ],
+      [
+       "Amber",
+       "Go-live at risk by 10 to 30 days",
+       "Burn factor above 1.10 and up to 1.25",
+       "Recoverable within the project's own resources. Recovery actions in the report."
+      ],
+      [
+       "Red",
+       "Go-live at risk by more than 30 days",
+       "Burn factor above 1.25",
+       "Not recoverable without help: extra resource, a replan or a commercial decision. Director must be told within 2 working days."
+      ]
+     ],
+     "caption": "Table 2 - RAG rules"
+    }
+   },
+   {
+    "p": "**Burn factor** is days used divided by the days that should have been used for the work completed so far (earned days). A burn factor of 1.42 means we are spending £1.42 for every £1.00 of planned effort."
+   },
+   {
+    "callout": "A project that is Red on either test is Red overall. Two consecutive Red reports trigger a formal recovery plan and a steering committee with the customer within 15 working days.",
+    "title": "Red projects"
+   },
+   {
+    "h1": "4. Current portfolio position"
+   },
+   {
+    "p": "As at {{today}}, {{fact:projects_in_flight}} projects are in flight: {{fact:dlv_rag_split}}. The Red projects are: {{fact:dlv_red_list}}."
+   },
+   {
+    "table": {
+     "sql": "SELECT status AS Phase, COUNT(*) AS Projects, SUM(rag='Red') AS Red, SUM(rag='Amber') AS Amber, SUM(rag='Green') AS Green FROM implementation_projects WHERE status != 'Closed' GROUP BY status ORDER BY Projects DESC",
+     "caption": "Table 3 - In-flight projects by phase (Projectory, live)"
+    }
+   },
+   {
+    "h1": "5. Governance cadence"
+   },
+   {
+    "bullets": [
+     "Weekly: project team meeting; RAID log updated; timesheets submitted by Friday 16:00.",
+     "Monthly: status report issued on the last Friday of the month (see Project Manager Handbook); portfolio review chaired by the Head of PMO on the following Tuesday.",
+     "Monthly or on demand: customer steering committee for projects over £150,000 or any Red project.",
+     "Quarterly: lessons learned review across closed projects; methodology updates agreed by the Director."
+    ]
+   },
+   {
+    "h1": "6. Change control"
+   },
+   {
+    "p": "Any change to scope, timeline, cost or approach goes through the Change Request Procedure. Chargeable change requests must be raised for billing in Projectory within 5 working days of implementation. Project managers must not absorb customer-requested work without a CR, even when the change is small: unbilled change is the single largest cause of margin leakage in the portfolio."
+   },
+   {
+    "h1": "7. Data protection"
+   },
+   {
+    "p": "No project may load live personal data into any Avica environment until its DPIA support assessment is at least Approved with conditions. Test environments use pseudonymised data unless the DPO has approved otherwise in writing."
+   },
+   {
+    "h1": "8. Related documents"
+   },
+   {
+    "bullets": [
+     "Project Manager Handbook",
+     "Change Request Procedure",
+     "Data Migration Standard",
+     "Go-live readiness checklist",
+     "Hypercare Guide",
+     "Statement of Work template"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-raid-lindenshire",
+  "type": "xlsx",
+  "title": "Lindenshire Kindred RAID log",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "category": "Log",
+  "author": "P026",
+  "owner": "P026",
+  "modified_by": "P026",
+  "created": "2025-07-02",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Risks, actions, issues and decisions for the Red Lindenshire Kindred implementation (PRJ-3003), including the November replan to 13/05/2027.",
+  "tags": [
+   "Lindenshire",
+   "Kindred",
+   "RAID",
+   "Red project"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "RAID log for PRJ-3003, Lindenshire County Council - Avica Kindred implementation.",
+     "Exported from Projectory PSA on 26/11/2026 by Amara Nwosu (recovery manager).",
+     "Scores: High / Medium / Low. Owners include council staff (Leigh Carroll is the council sponsor).",
+     "Review weekly at the Thursday project meeting. Closed items stay for audit."
+    ]
+   },
+   {
+    "name": "Project",
+    "sql": "SELECT project_id AS Project, customer_sponsor AS 'Customer sponsor', status AS Phase, rag AS RAG, pct_complete AS 'Complete %', planned_go_live AS 'Baseline go-live', forecast_go_live AS 'Forecast go-live', slip_days AS 'Slip (days)', burn_factor AS 'Burn factor', budget_gbp AS Budget, cost_to_date_gbp AS 'Cost to date' FROM implementation_projects WHERE project_id='PRJ-3003'"
+   },
+   {
+    "name": "Risks",
+    "columns": [
+     "Ref",
+     "Risk",
+     "Area",
+     "Likelihood",
+     "Impact",
+     "Mitigation",
+     "Owner",
+     "Status",
+     "Updated"
+    ],
+    "rows": [
+     [
+      "R-01",
+      "Case note migration volume exceeds load window (4.1m notes vs 2.6m scoped)",
+      "Kindred data migration",
+      "High",
+      "High",
+      "Split load into archive and live sets; archive loaded post go-live",
+      "Stuart Mackay",
+      "Open",
+      "2026-11-18"
+     ],
+     [
+      "R-02",
+      "Care finance configuration under-scoped: 31 charging rules vs 12 in SoW",
+      "Care finance",
+      "High",
+      "High",
+      "Care finance specialist for 8 weeks from 01/12/2026 at Avica cost",
+      "Amara Nwosu",
+      "Open",
+      "2026-11-19"
+     ],
+     [
+      "R-03",
+      "Lindenshire UAT testers released to winter pressures work",
+      "Testing",
+      "High",
+      "Medium",
+      "Two Avica test analysts from 01/12/2026; council to ring-fence 4 testers",
+      "Leigh Carroll",
+      "Open",
+      "2026-11-19"
+     ],
+     [
+      "R-04",
+      "Go-live clashes with year-end care finance (March) if moved earlier than May",
+      "Cutover",
+      "Medium",
+      "High",
+      "Single go-live 13/05/2027 agreed at steering committee",
+      "Amara Nwosu",
+      "Closed",
+      "2026-11-19"
+     ],
+     [
+      "R-05",
+      "Interface to council finance system (Corvane ERP) certification lead time",
+      "Integration",
+      "Medium",
+      "Medium",
+      "Book certification slot in January",
+      "Christian Peacock",
+      "Open",
+      "2026-11-06"
+     ],
+     [
+      "R-06",
+      "Legacy system support contract ends 31/03/2027; extension needed for May go-live",
+      "Commercial",
+      "High",
+      "Medium",
+      "Council to extend legacy support to 30/06/2027",
+      "Leigh Carroll",
+      "Open",
+      "2026-11-19"
+     ],
+     [
+      "R-07",
+      "Avica commercial exposure from overrun (burn 1.42)",
+      "Commercial",
+      "High",
+      "High",
+      "Commercial meeting before Christmas; no CRs for Avica-caused slippage",
+      "Jonathan Hale",
+      "Open",
+      "2026-11-19"
+     ],
+     [
+      "R-08",
+      "Safeguarding workflow sign-off by children's services",
+      "Design",
+      "Low",
+      "Medium",
+      "Signed 14/10/2026",
+      "Bethan Hughes",
+      "Closed",
+      "2026-10-14"
+     ]
+    ]
+   },
+   {
+    "name": "Actions",
+    "columns": [
+     "Ref",
+     "Action",
+     "Owner",
+     "Due",
+     "Status",
+     "Note"
+    ],
+    "rows": [
+     [
+      "A-31",
+      "Send recovery plan v2 with go/no-go criteria to Lindenshire",
+      "Amara Nwosu",
+      "2026-11-26",
+      "Done",
+      "Sent 26/11 as draft for comment"
+     ],
+     [
+      "A-32",
+      "Write to Martin Selby confirming the replan",
+      "Gareth Llewellyn",
+      "2026-11-27",
+      "Open",
+      ""
+     ],
+     [
+      "A-33",
+      "Arrange commercial meeting before Christmas",
+      "Jonathan Hale",
+      "2026-11-26",
+      "Open",
+      "Diary clash; proposed 15/12"
+     ],
+     [
+      "A-34",
+      "Onboard two additional test analysts",
+      "Amara Nwosu",
+      "2026-12-01",
+      "In progress",
+      "Names confirmed; access requested"
+     ],
+     [
+      "A-35",
+      "Case note archive load design",
+      "Stuart Mackay",
+      "2026-12-11",
+      "In progress",
+      ""
+     ],
+     [
+      "A-36",
+      "Confirm legacy support extension to 30/06/2027",
+      "Leigh Carroll",
+      "2026-12-04",
+      "Open",
+      "Council procurement involved"
+     ],
+     [
+      "A-37",
+      "Rebaseline Projectory plan and budget",
+      "Christian Peacock",
+      "2026-12-04",
+      "Open",
+      ""
+     ],
+     [
+      "A-28",
+      "Confirm UAT tester availability for November",
+      "Leigh Carroll",
+      "2026-10-30",
+      "Overdue",
+      "Testers released to winter pressures"
+     ]
+    ]
+   },
+   {
+    "name": "Issues",
+    "columns": [
+     "Ref",
+     "Issue",
+     "Severity",
+     "Owner",
+     "Status",
+     "Raised"
+    ],
+    "rows": [
+     [
+      "I-14",
+      "UAT cycle 2: 143 defects open, 9 Severity 2 (care finance calculations)",
+      "High",
+      "Christian Peacock",
+      "Open",
+      "2026-11-25"
+     ],
+     [
+      "I-15",
+      "Trial load 3 case notes took 61 hours against a 36-hour window",
+      "High",
+      "Stuart Mackay",
+      "Open",
+      "2026-11-12"
+     ],
+     [
+      "I-16",
+      "Provider payment file format changed by council finance",
+      "Medium",
+      "Bethan Hughes",
+      "Open",
+      "2026-11-20"
+     ],
+     [
+      "I-12",
+      "Test environment refresh failed twice",
+      "Low",
+      "Christian Peacock",
+      "Closed",
+      "2026-10-09"
+     ]
+    ]
+   },
+   {
+    "name": "Decisions",
+    "columns": [
+     "Ref",
+     "Date",
+     "Decision",
+     "Made by",
+     "Note"
+    ],
+    "rows": [
+     [
+      "D-09",
+      "2026-10-15",
+      "Move go-live from 30/12/2026 to 07/03/2027 (recovery plan v1)",
+      "Project board",
+      "Superseded by D-11"
+     ],
+     [
+      "D-10",
+      "2026-11-19",
+      "Reject a February adults-only partial go-live",
+      "Steering committee",
+      "Two cutovers double the risk"
+     ],
+     [
+      "D-11",
+      "2026-11-19",
+      "Recommend single go-live 13/05/2027, subject to Lindenshire DMT",
+      "Steering committee",
+      "DMT on 24/11"
+     ],
+     [
+      "D-12",
+      "2026-11-19",
+      "Extra test analysts and care finance specialist at Avica's cost",
+      "Steering committee",
+      "No CRs for Avica-caused slippage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-lindenshire-recovery-plan-v1",
+  "type": "docx",
+  "title": "Lindenshire Kindred recovery plan",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "folder": "Lindenshire County Council",
+  "category": "Plan",
+  "author": "P026",
+  "owner": "P026",
+  "approved_by": "P010",
+  "created": "2026-10-14",
+  "modified": "2026-10-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "First recovery plan for Lindenshire Kindred (October 2026): go-live moved to 07/03/2027. Superseded by v2.0.",
+  "tags": [
+   "Lindenshire",
+   "Kindred",
+   "recovery plan",
+   "superseded"
+  ],
+  "filename": "Lindenshire Kindred recovery plan v1.0",
+  "blocks": [
+   {
+    "h1": "1. Why this plan exists"
+   },
+   {
+    "p": "The Lindenshire County Council Kindred implementation (PRJ-3003) has reported Red since September. Under the delivery methodology, two consecutive Red reports require a formal recovery plan agreed with the customer. This plan sets out the causes, the new plan, the resources we are adding and the commercial position."
+   },
+   {
+    "kv": [
+     [
+      "Baseline go-live",
+      "{{sql:SELECT planned_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}"
+     ],
+     [
+      "Proposed go-live",
+      "07/03/2027"
+     ],
+     [
+      "Budget",
+      "{{fact:dlv_lind_budget}}"
+     ],
+     [
+      "Project manager",
+      "Christian Peacock"
+     ]
+    ]
+   },
+   {
+    "h1": "2. What went wrong"
+   },
+   {
+    "numbered": [
+     "**Case note migration volume.** The SoW assumed 2.6 million case notes. The council's legacy system holds 4.1 million, including archived notes older than the retention period. Trial load 3 took 61 hours against a 36-hour cutover window.",
+     "**Care finance under-scoped.** The SoW listed 12 charging rules; the council's charging policy needs 31, including the disability-related expenditure disregard and deferred payment agreements. Avica accepts that this should have been found in design.",
+     "**UAT capacity.** Council testers were released to winter pressures work in October, so UAT cycle 2 ran at about half the planned rate."
+    ]
+   },
+   {
+    "h1": "3. The plan"
+   },
+   {
+    "p": "We will move go-live from 30/12/2026 to 07/03/2027, giving UAT cycle 2 eight more weeks and allowing care finance rules to be completed in December. Case notes will be loaded in full at cutover."
+   },
+   {
+    "table": {
+     "columns": [
+      "Milestone",
+      "Date"
+     ],
+     "rows": [
+      [
+       "Care finance rules complete",
+       "18/12/2026"
+      ],
+      [
+       "UAT cycle 2 exit",
+       "15/01/2027"
+      ],
+      [
+       "UAT cycle 3 exit",
+       "12/02/2027"
+      ],
+      [
+       "Go/no-go",
+       "26/02/2027"
+      ],
+      [
+       "Go-live",
+       "07/03/2027"
+      ]
+     ],
+     "caption": "Table 1 - Revised milestones"
+    }
+   },
+   {
+    "h1": "4. Resources"
+   },
+   {
+    "p": "The current team continues. We will ask Lindenshire to restore UAT tester time to the planned level from November."
+   },
+   {
+    "h1": "5. Commercial position"
+   },
+   {
+    "p": "The overrun will be reviewed at the November steering committee."
+   },
+   {
+    "callout": "Superseded. This version was overtaken by the November steering committee, which rejected 07/03/2027 as unachievable. See version 2.0.",
+    "title": "Status"
+   }
+  ]
+ },
+ {
+  "id": "dlv-lindenshire-recovery-plan",
+  "type": "docx",
+  "title": "Lindenshire Kindred recovery plan",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "folder": "Lindenshire County Council",
+  "category": "Plan",
+  "author": "P026",
+  "owner": "P026",
+  "modified_by": "P026",
+  "created": "2026-10-14",
+  "modified": "2026-11-26",
+  "version": "2.0",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Recovery plan v2.0 (draft) for the Red Lindenshire Kindred project: single go-live on 13/05/2027, extra testers and a care finance specialist at Avica's cost, commercial exposure.",
+  "tags": [
+   "Lindenshire",
+   "Kindred",
+   "recovery plan",
+   "Red project",
+   "draft"
+  ],
+  "filename": "Lindenshire Kindred recovery plan v2.0 DRAFT",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-10-16",
+    "by": "P026",
+    "change": "First recovery plan: go-live 07/03/2027"
+   },
+   {
+    "version": "2.0",
+    "date": "2026-11-26",
+    "by": "P026",
+    "change": "Replan to single go-live in May 2027 after the 19/11 steering committee; options, go/no-go criteria, commercial section"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Why this plan exists"
+   },
+   {
+    "p": "The Lindenshire County Council Kindred implementation (PRJ-3003) has reported Red since September. Under the delivery methodology, two consecutive Red reports require a formal recovery plan agreed with the customer. This plan sets out the causes, the new plan, the resources we are adding and the commercial position."
+   },
+   {
+    "kv": [
+     [
+      "Baseline go-live",
+      "{{sql:SELECT planned_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}"
+     ],
+     [
+      "Proposed go-live",
+      "{{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}} (single go-live, adults' and children's services together)"
+     ],
+     [
+      "Slip against baseline",
+      "{{fact:dlv_lind_slip}} days"
+     ],
+     [
+      "Burn factor",
+      "{{fact:dlv_lind_burn}}"
+     ],
+     [
+      "Budget / cost to date",
+      "{{fact:dlv_lind_budget}} / {{fact:dlv_lind_cost}}"
+     ],
+     [
+      "Recovery manager",
+      "Amara Nwosu (Senior Project Manager), from 09/11/2026"
+     ]
+    ]
+   },
+   {
+    "h1": "2. What went wrong"
+   },
+   {
+    "numbered": [
+     "**Case note migration volume.** The SoW assumed 2.6 million case notes. The council's legacy system holds 4.1 million, including archived notes older than the retention period. Trial load 3 took 61 hours against a 36-hour cutover window.",
+     "**Care finance under-scoped.** The SoW listed 12 charging rules; the council's charging policy needs 31, including the disability-related expenditure disregard and deferred payment agreements. Avica accepts that this should have been found in design.",
+     "**UAT capacity.** Council testers were released to winter pressures work in October, so UAT cycle 2 ran at about half the planned rate."
+    ]
+   },
+   {
+    "h1": "3. Options considered"
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "Go-live",
+      "For",
+      "Against",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "A. Hold 07/03/2027 (plan v1)",
+       "07/03/2027",
+       "Earliest date",
+       "Collides with care finance year-end; UAT cannot finish; case note load does not fit",
+       "Rejected"
+      ],
+      [
+       "B. Partial go-live (adults only) in February",
+       "February 2027",
+       "Earlier benefit for adults' services",
+       "Two cutovers, two sets of interfaces, double the hypercare; children's services stay on legacy",
+       "Rejected at steering committee 19/11"
+      ],
+      [
+       "C. Single go-live in May",
+       "{{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}",
+       "Clear of year-end; time for UAT cycle 3 and archive load design",
+       "Legacy support must be extended; further cost to Avica",
+       "Recommended"
+      ]
+     ],
+     "caption": "Table 1 - Options"
+    }
+   },
+   {
+    "h1": "4. The new plan",
+    "comment": {
+     "by": "P010",
+     "text": "Can we show the plan against the old one on one page for Martin Selby? He reads tables, not Gantt charts."
+    }
+   },
+   {
+    "table": {
+     "columns": [
+      "Milestone",
+      "Plan v1 (Oct)",
+      "Plan v2 (Nov)",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Care finance rules complete",
+       "18/12/2026",
+       "05/02/2027",
+       "Avica care finance specialist"
+      ],
+      [
+       "UAT cycle 2 exit",
+       "15/01/2027",
+       "26/02/2027",
+       "Christian Peacock"
+      ],
+      [
+       "Trial load 4 (live/archive split)",
+       "n/a",
+       "19/03/2027",
+       "Stuart Mackay"
+      ],
+      [
+       "UAT cycle 3 exit report signed",
+       "12/02/2027",
+       "09/04/2027",
+       "Leigh Carroll"
+      ],
+      [
+       "Go/no-go decision",
+       "26/02/2027",
+       "29/04/2027",
+       "Joint board"
+      ],
+      [
+       "Go-live",
+       "07/03/2027",
+       "{{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}",
+       "Joint board"
+      ],
+      [
+       "Hypercare exit",
+       "04/04/2027",
+       "10/06/2027",
+       "Wayne Fisher"
+      ]
+     ],
+     "caption": "Table 2 - Milestones, v1 and v2"
+    }
+   },
+   {
+    "h2": "4.1 Go/no-go criteria"
+   },
+   {
+    "bullets": [
+     "No open Severity 1 defects and no more than 5 Severity 2 defects, each with an agreed workaround.",
+     "Trial load 4 completed inside a 36-hour window and reconciled to tolerance.",
+     "Care finance parallel run for 50 sample service users with no unexplained differences.",
+     "Lindenshire business readiness confirmed by both Assistant Directors.",
+     "Legacy system support extended to at least 30/06/2027."
+    ]
+   },
+   {
+    "h1": "5. Resources we are adding"
+   },
+   {
+    "bullets": [
+     "Two Avica test analysts from 01/12/2026 until UAT cycle 3 exit.",
+     "A Kindred care finance specialist for 8 weeks from 01/12/2026.",
+     "Amara Nwosu as recovery manager alongside the project manager, reporting to the Director of Implementation Services weekly."
+    ]
+   },
+   {
+    "p": "All three are at Avica's cost. No change request will be raised for slippage caused by Avica.",
+    "comment": {
+     "by": "P002",
+     "text": "Agree in principle, but I need the cost of these three added to the EAC before this goes to the customer. Oliver can help."
+    }
+   },
+   {
+    "h1": "6. Commercial position"
+   },
+   {
+    "p": "At the current burn factor of {{fact:dlv_lind_burn}}, the estimate at completion is about {{sql:SELECT budget_gbp*burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'|gbp}} against a budget of {{fact:dlv_lind_budget}}. The overrun of about {{sql:SELECT budget_gbp*burn_factor-budget_gbp FROM implementation_projects WHERE project_id='PRJ-3003'|gbp}} sits with Avica unless part of it relates to council-caused delay (UAT capacity). The commercial discussion with Lindenshire will be held separately, before Christmas.",
+    "comment": [
+     {
+      "by": "P006",
+      "text": "Please take the split of responsibility out of the customer version. We discuss that face to face, not in a document they forward to their finance director."
+     },
+     {
+      "by": "P026",
+      "text": "Agreed - I'll make a customer version without section 6 and keep this one internal."
+     }
+    ]
+   },
+   {
+    "h1": "7. Approval"
+   },
+   {
+    "p": "Lindenshire's Departmental Management Team considered the May date on 24/11/2026. Formal written confirmation from Martin Selby is awaited."
+   }
+  ]
+ },
+ {
+  "id": "dlv-lindenshire-steerco-nov",
+  "type": "pptx",
+  "title": "Lindenshire Kindred steering committee - 19/11/2026",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "folder": "Lindenshire County Council",
+  "category": "Presentation",
+  "author": "P026",
+  "owner": "P026",
+  "created": "2026-11-17",
+  "modified": "2026-11-18",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Steering committee deck for Lindenshire Kindred (19/11/2026): status, forecast history, root causes, options and the recommended May 2027 go-live.",
+  "tags": [
+   "Lindenshire",
+   "Kindred",
+   "steering committee"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Kindred implementation: steering committee",
+    "subtitle": "Lindenshire County Council and Avica Public Tech",
+    "meta": "19/11/2026 - Council Offices, Lindenshire and Teams"
+   },
+   {
+    "layout": "kpis",
+    "title": "Where we are",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT rag FROM implementation_projects WHERE project_id='PRJ-3003'}}",
+      "label": "Overall RAG",
+      "note": "Red since September"
+     },
+     {
+      "value": "{{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3003'}}%",
+      "label": "Complete",
+      "note": "UAT cycle 2"
+     },
+     {
+      "value": "{{fact:dlv_lind_slip}}",
+      "label": "Days of slip",
+      "note": "against the 03/10/2026 baseline"
+     },
+     {
+      "value": "{{fact:dlv_lind_burn}}",
+      "label": "Burn factor",
+      "note": "Red above 1.25"
+     }
+    ],
+    "notes": "Be straight about this. Martin Selby has said he wants a straight answer, not a better-looking chart."
+   },
+   {
+    "layout": "table",
+    "title": "How the forecast has moved",
+    "table": {
+     "sql": "SELECT period AS Report, rag AS RAG, phase AS Phase, pct_complete || '%' AS Complete, strftime('%d/%m/%Y', forecast_go_live) AS 'Forecast go-live', days_used || ' of ' || budget_days AS 'Days used' FROM project_status_reports WHERE project_id='PRJ-3003' ORDER BY report_date"
+    },
+    "notes": "Three reports, three dates. The October replan to March did not address the case note volume or care finance scope."
+   },
+   {
+    "layout": "bullets",
+    "title": "Root causes",
+    "bullets": [
+     "Case notes: 4.1m to migrate vs 2.6m scoped; trial load 3 took 61 hours (window 36)",
+     "Care finance: 31 charging rules vs 12 in the SoW - Avica under-scoped this",
+     "UAT: council testers released to winter pressures; cycle 2 at half rate"
+    ],
+    "notes": "Accept responsibility for the care finance scoping. The UAT point is a shared one; don't lead with it."
+   },
+   {
+    "layout": "two_column",
+    "title": "Options",
+    "left": {
+     "heading": "February partial go-live (adults only)",
+     "bullets": [
+      "Earlier benefit for adults' services",
+      "Two cutovers and two hypercare periods",
+      "Children's services stay on legacy longer",
+      "Not recommended"
+     ]
+    },
+    "right": {
+     "heading": "Single go-live in May",
+     "bullets": [
+      "Clear of care finance year-end",
+      "Time for UAT cycle 3 and archive load",
+      "Legacy support extension needed",
+      "Recommended: {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}"
+     ]
+    }
+   },
+   {
+    "layout": "steps",
+    "title": "Recovery plan",
+    "steps": [
+     {
+      "label": "Dec",
+      "text": "Two test analysts and a care finance specialist join (Avica cost)"
+     },
+     {
+      "label": "Feb",
+      "text": "Care finance rules complete; UAT cycle 2 exit"
+     },
+     {
+      "label": "Mar",
+      "text": "Trial load 4 with archive split"
+     },
+     {
+      "label": "Apr",
+      "text": "UAT cycle 3 exit; go/no-go on 29/04"
+     },
+     {
+      "label": "May",
+      "text": "Go-live {{sql:SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'|date}}"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Decisions needed today",
+    "bullets": [
+     "Agree to recommend the May date to Lindenshire DMT (24/11)",
+     "Agree that the February partial option is closed",
+     "Agree ring-fenced council testers (4) from January",
+     "Agree a separate commercial meeting before Christmas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-northbridge-migration-plan",
+  "type": "docx",
+  "title": "Northbridge Ratewise Cloud data migration plan",
+  "site": "delivery",
+  "library": "Data Migration",
+  "folder": "Northbridge City Council",
+  "category": "Plan",
+  "author": "P027",
+  "owner": "P027",
+  "modified_by": "P027",
+  "approved_by": "P010",
+  "created": "2026-05-11",
+  "modified": "2026-11-27",
+  "version": "1.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Northbridge Ratewise Classic to Cloud migration plan: data in scope, trial loads 1-3, reconciliation tolerances and the trial load 2 arrears finding (reversed write-offs).",
+  "tags": [
+   "Northbridge",
+   "data migration",
+   "Ratewise Cloud",
+   "reconciliation"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This plan covers the migration of Northbridge City Council's revenues and benefits data from Ratewise Classic (19.8 LTS, council data centre) to Ratewise Cloud as part of project PRJ-3005. The project is {{sql:SELECT pct_complete FROM implementation_projects WHERE project_id='PRJ-3005'}}% complete and {{sql:SELECT rag FROM implementation_projects WHERE project_id='PRJ-3005'}}, with go-live planned for {{fact:dlv_nb_golive}}. Amara Nwosu is the project manager; Stuart Mackay leads the data migration."
+   },
+   {
+    "kv": [
+     [
+      "Customer sponsor",
+      "{{sql:SELECT customer_sponsor FROM implementation_projects WHERE project_id='PRJ-3005'}}"
+     ],
+     [
+      "Council migration lead",
+      "Liam Foster, Revenues Systems Manager"
+     ],
+     [
+      "Next milestone",
+      "{{fact:dlv_nb_milestone}}"
+     ],
+     [
+      "Key risk",
+      "{{sql:SELECT key_risk FROM implementation_projects WHERE project_id='PRJ-3005'}}"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Data in scope"
+   },
+   {
+    "table": {
+     "columns": [
+      "Area",
+      "Approximate records",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Council tax accounts (live and closed since 2019)",
+       "212,000",
+       "Including 38,000 single person discount awards"
+      ],
+      [
+       "Council tax arrears and recovery history",
+       "9 years",
+       "Liability orders, arrangements, attachment of earnings"
+      ],
+      [
+       "Business rates (NNDR) hereditaments",
+       "11,400",
+       "Reliefs, including backdated small business rate relief"
+      ],
+      [
+       "Housing Benefit and Council Tax Reduction claims",
+       "41,000 live",
+       "Award history 6 years; evidence documents via Casefile link"
+      ],
+      [
+       "Sundry debt",
+       "18,500 invoices",
+       "Open items only"
+      ]
+     ],
+     "caption": "Table 1 - Data in scope"
+    }
+   },
+   {
+    "h1": "3. Trial loads"
+   },
+   {
+    "table": {
+     "columns": [
+      "Load",
+      "Window",
+      "Purpose",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Trial load 1",
+       "July 2026",
+       "Prove extracts and mappings; volumes only",
+       "Complete"
+      ],
+      [
+       "Trial load 2",
+       "October 2026",
+       "Full load with financial reconciliation",
+       "Complete - arrears variance found (see reconciliation workbook)"
+      ],
+      [
+       "Trial load 3",
+       "04/12/2026, reconciled by 11/12/2026",
+       "Dress rehearsal with cutover timings",
+       "Planned"
+      ],
+      [
+       "Cutover load",
+       "05-07/02/2027",
+       "Live migration over a weekend",
+       "Planned"
+      ]
+     ],
+     "caption": "Table 2 - Trial loads"
+    }
+   },
+   {
+    "h1": "4. Reconciliation tolerances"
+   },
+   {
+    "p": "Each trial load is reconciled at three levels: record counts, financial balances by account type and year, and a sample of 200 accounts checked screen-by-screen by the council's revenues team."
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Tolerance",
+      "Sign-off"
+     ],
+     "rows": [
+      [
+       "Record counts by entity",
+       "Exact match, or every difference explained",
+       "Data Migration Lead"
+      ],
+      [
+       "Council tax and NNDR balances by year",
+       "Within 0.01% of the Classic balance and every account over £50 explained",
+       "Council Revenues Manager"
+      ],
+      [
+       "Benefit awards (weekly amount)",
+       "Exact match on 100% of live claims",
+       "Council Benefits Manager"
+      ],
+      [
+       "Sample accounts (200)",
+       "No unexplained differences",
+       "Council migration lead"
+      ]
+     ],
+     "caption": "Table 3 - Tolerances"
+    }
+   },
+   {
+    "h1": "5. Trial load 2 finding"
+   },
+   {
+    "p": "Trial load 2 found a shortfall of {{fact:em_nb_trial2_variance}} on council tax arrears. The cause was reversed write-offs: Ratewise Classic holds a reversed write-off as a negative write-off on the original year, and our mapping treated these as zero-value adjustments. The mapping now loads reversals as recovery debits against the original liability year. A re-run against the trial 2 extract brought the variance within tolerance. Remaining exceptions (former-debtor part-payments and backdated business rates reliefs) need the council to confirm balances by 02/12/2026."
+   },
+   {
+    "h1": "6. Roles"
+   },
+   {
+    "bullets": [
+     "Avica Data Migration Lead: mappings, loads, reconciliation workbook.",
+     "Avica Implementation Consultant (Bethan Hughes): plain-English exception notes for the council.",
+     "Council migration lead: balance confirmations and sample checks.",
+     "Council Revenues Manager: sign-off of balances."
+    ]
+   },
+   {
+    "h1": "7. Test data"
+   },
+   {
+    "p": "Trial loads go to the pre-production environment, which holds live personal data under DPIA conditions. Copies used for development and defect fixing are pseudonymised in line with the Data Migration Standard."
+   }
+  ]
+ },
+ {
+  "id": "dlv-northbridge-trial2-recon",
+  "type": "xlsx",
+  "title": "Northbridge trial load 2 reconciliation",
+  "site": "delivery",
+  "library": "Data Migration",
+  "folder": "Northbridge City Council",
+  "category": "Report",
+  "author": "P027",
+  "owner": "P027",
+  "modified_by": "P027",
+  "created": "2026-10-26",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Trial load 2 reconciliation for Northbridge: balances by account type (council tax arrears short because of reversed write-offs), exceptions needing council confirmation and record counts.",
+  "tags": [
+   "Northbridge",
+   "reconciliation",
+   "trial load 2",
+   "data migration"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Trial load 2 reconciliation, Northbridge City Council (PRJ-3005), Ratewise Classic to Ratewise Cloud.",
+     "Extract taken 16/10/2026; loaded 19-21/10/2026; reconciled 22/10-25/11/2026.",
+     "Variance = Cloud minus Classic. Negative means Cloud is short.",
+     "Tolerance: within 0.01% of the Classic balance and every account over £50 explained.",
+     "Status at 25/11: council tax arrears cause found (reversed write-offs); mapping fixed and re-run within tolerance. Exceptions sheet lists accounts needing council confirmation."
+    ]
+   },
+   {
+    "name": "Balances",
+    "columns": [
+     "Account type",
+     "Classic balance",
+     "Cloud balance",
+     "Variance",
+     "Explanation",
+     "Status"
+    ],
+    "rows": [
+     [
+      "Council tax - current year charge",
+      98412633.17,
+      98412633.17,
+      "=C2-B2",
+      "",
+      "Within tolerance"
+     ],
+     [
+      "Council tax - arrears 2018/19 to 2025/26",
+      7944108.42,
+      7895896.42,
+      "=C3-B3",
+      "Reversed write-offs loaded as zero",
+      "Outside tolerance"
+     ],
+     [
+      "Council tax - credits on account",
+      -612455.09,
+      -612455.09,
+      "=C4-B4",
+      "",
+      "Within tolerance"
+     ],
+     [
+      "Business rates - current year",
+      61207110.55,
+      61207110.55,
+      "=C5-B5",
+      "",
+      "Within tolerance"
+     ],
+     [
+      "Business rates - arrears",
+      2310447.8,
+      2306902.3,
+      "=C6-B6",
+      "Backdated SBRR on 14 accounts",
+      "Outside tolerance"
+     ],
+     [
+      "Sundry debt - open invoices",
+      1406322.14,
+      1406322.14,
+      "=C7-B7",
+      "",
+      "Within tolerance"
+     ],
+     [
+      "Housing Benefit overpayments",
+      3102894.66,
+      3102771.3,
+      "=C8-B8",
+      "9 former-debtor accounts, part-payments split across years",
+      "Outside tolerance"
+     ]
+    ],
+    "format": {
+     "Classic balance": "gbp2",
+     "Cloud balance": "gbp2",
+     "Variance": "gbp2"
+    }
+   },
+   {
+    "name": "Exceptions",
+    "columns": [
+     "Account ref",
+     "Type",
+     "Classic",
+     "Cloud",
+     "Difference",
+     "Reason",
+     "Action owner",
+     "Status"
+    ],
+    "rows": [
+     [
+      "CT-4410982",
+      "Council tax arrears",
+      1880.4,
+      1022.65,
+      "=D2-C2",
+      "Reversed write-off 2021/22",
+      "Avica",
+      "Fixed in re-run"
+     ],
+     [
+      "CT-4471305",
+      "Council tax arrears",
+      2614.12,
+      1709.12,
+      "=D3-C3",
+      "Reversed write-off 2019/20",
+      "Avica",
+      "Fixed in re-run"
+     ],
+     [
+      "CT-4502218",
+      "Council tax arrears",
+      742.9,
+      0,
+      "=D4-C4",
+      "Reversed write-off 2023/24",
+      "Avica",
+      "Fixed in re-run"
+     ],
+     [
+      "CT-4388761",
+      "Council tax arrears",
+      1310.0,
+      1260.0,
+      "=D5-C5",
+      "Part-payment split across two years",
+      "Northbridge",
+      "Awaiting confirmation"
+     ],
+     [
+      "NN-0071190",
+      "Business rates arrears",
+      18420.0,
+      16190.5,
+      "=D6-C6",
+      "Backdated SBRR 2024/25",
+      "Northbridge",
+      "Awaiting confirmation"
+     ],
+     [
+      "NN-0080412",
+      "Business rates arrears",
+      4105.0,
+      2779.0,
+      "=D7-C7",
+      "Backdated SBRR 2025/26",
+      "Northbridge",
+      "Awaiting confirmation"
+     ],
+     [
+      "HB-OP-221904",
+      "HB overpayment",
+      1450.22,
+      1388.86,
+      "=D8-C8",
+      "Former debtor, part-payments",
+      "Northbridge",
+      "Awaiting confirmation"
+     ],
+     [
+      "HB-OP-230177",
+      "HB overpayment",
+      612.0,
+      550.0,
+      "=D9-C9",
+      "Former debtor, part-payments",
+      "Northbridge",
+      "Awaiting confirmation"
+     ]
+    ]
+   },
+   {
+    "name": "Counts",
+    "columns": [
+     "Entity",
+     "Classic",
+     "Cloud",
+     "Difference",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Council tax accounts",
+      212318,
+      212318,
+      "=C2-B2",
+      ""
+     ],
+     [
+      "NNDR hereditaments",
+      11402,
+      11402,
+      "=C3-B3",
+      ""
+     ],
+     [
+      "HB/CTR claims (live)",
+      41077,
+      41077,
+      "=C4-B4",
+      ""
+     ],
+     [
+      "Recovery documents",
+      1184402,
+      1184396,
+      "=C5-B5",
+      "6 corrupt PDFs in Classic, logged"
+     ],
+     [
+      "Sundry debt invoices",
+      18533,
+      18533,
+      "=C6-B6",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-data-migration-standard",
+  "type": "docx",
+  "title": "Data Migration Standard",
+  "site": "delivery",
+  "library": "Data Migration",
+  "category": "Standard",
+  "author": "P027",
+  "owner": "P027",
+  "approved_by": "P010",
+  "created": "2023-09-04",
+  "modified": "2026-03-02",
+  "version": "2.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Minimum controls for data migration: three trial loads, four-level reconciliation sign-off, tolerances and test data pseudonymisation.",
+  "tags": [
+   "data migration",
+   "reconciliation",
+   "pseudonymisation",
+   "standard"
+  ],
+  "review_date": "2027-03-01",
+  "doc_type_label": "Standard",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This standard sets the minimum controls for moving customer data into any Avica product. Customer data is the council's or trust's data; we are the processor. A migration that loses a penny of arrears or a single safeguarding flag is a failed migration, however fast it ran."
+   },
+   {
+    "h1": "2. Principles"
+   },
+   {
+    "bullets": [
+     "Reconcile, don't assume: every load is reconciled by counts, balances and samples.",
+     "The customer signs off balances, not Avica.",
+     "Migrate only what the customer needs: data past its retention period is left behind unless the customer instructs otherwise in writing.",
+     "Live personal data never leaves the UK and never goes into a development environment."
+    ]
+   },
+   {
+    "h1": "3. Trial loads"
+   },
+   {
+    "p": "Every migration has at least three trial loads before cutover. Trial load 1 proves extraction and mapping. Trial load 2 is a full load with financial reconciliation. Trial load 3 is a dress rehearsal timed against the cutover window. A fourth load is required if trial load 3 fails any tolerance."
+   },
+   {
+    "h1": "4. Reconciliation sign-off"
+   },
+   {
+    "table": {
+     "columns": [
+      "Level",
+      "What is compared",
+      "Default tolerance",
+      "Who signs"
+     ],
+     "rows": [
+      [
+       "1 Counts",
+       "Records by entity",
+       "Exact, or every difference explained",
+       "Data Migration Lead"
+      ],
+      [
+       "2 Balances",
+       "Financial balances by account type and year",
+       "0.01% and every account over £50 explained",
+       "Customer finance or revenues manager"
+      ],
+      [
+       "3 Samples",
+       "Screen-by-screen checks",
+       "200 records, no unexplained differences",
+       "Customer migration lead"
+      ],
+      [
+       "4 Business rules",
+       "Awards, charges, discounts recalculated",
+       "Exact on live cases",
+       "Customer service lead"
+      ]
+     ],
+     "caption": "Table 1 - Reconciliation levels"
+    }
+   },
+   {
+    "p": "Tolerances may be tightened in the SoW but never loosened without the Director of Implementation Services' written agreement."
+   },
+   {
+    "h1": "5. Test data pseudonymisation"
+   },
+   {
+    "p": "Copies of customer data used for development, defect reproduction or training must be pseudonymised using the approved Lighthouse masking scripts: names, addresses, NI numbers, dates of birth, bank details, phone numbers and free-text notes are replaced. Pre-production environments may hold live data only where the DPIA allows it and access is limited to named staff."
+   },
+   {
+    "callout": "Never attach live extracts to tickets, emails or Teams chats. Use the secure migration share and send the path.",
+    "title": "Do not"
+   },
+   {
+    "h1": "6. Retention"
+   },
+   {
+    "p": "Extract files are deleted 30 days after go-live, or earlier if the customer asks. The deletion is logged in the project folder."
+   }
+  ]
+ },
+ {
+  "id": "dlv-cr-procedure",
+  "type": "docx",
+  "title": "Change Request Procedure",
+  "site": "delivery",
+  "library": "Delivery Methodology",
+  "category": "Procedure",
+  "author": "P025",
+  "owner": "P025",
+  "modified_by": "P025",
+  "approved_by": "P010",
+  "created": "2024-05-07",
+  "modified": "2026-09-30",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How to raise, approve, implement and bill change requests; chargeable CRs must be raised for billing in Projectory within 5 days of implementation.",
+  "tags": [
+   "change request",
+   "CR",
+   "billing",
+   "Projectory"
+  ],
+  "review_date": "2027-09-30",
+  "blocks": [
+   {
+    "h1": "1. When a CR is needed"
+   },
+   {
+    "p": "Raise a change request (CR) in Projectory PSA for any change to an agreed statement of work: scope, timeline, cost, configuration approach, data migration scope, integrations or training. Small changes still need a CR. If in doubt, raise one and let the approver reject it."
+   },
+   {
+    "h1": "2. Steps"
+   },
+   {
+    "numbered": [
+     "Project manager records the CR in Projectory with a description, category, who requested it, impact in days and schedule impact.",
+     "Lead consultant estimates effort within 5 working days. Commercial Finance prices chargeable CRs at the SoW day rate (£975 a day unless the contract says otherwise).",
+     "Customer approver and Avica approver both approve. Avica approval: project manager up to £5,000; Director of Implementation Services up to £25,000; Chief Customer Officer above that.",
+     "Work starts only after both approvals are recorded.",
+     "When the change is implemented, the project manager sets status to Implemented and, **for chargeable CRs, raises it for billing in Projectory within 5 working days of implementation**. Finance invoices from the Projectory billing queue; it does not chase project managers.",
+     "The CR log is reviewed at every monthly portfolio review."
+    ]
+   },
+   {
+    "h1": "3. Chargeable or not"
+   },
+   {
+    "table": {
+     "columns": [
+      "Situation",
+      "Chargeable?"
+     ],
+     "rows": [
+      [
+       "Customer asks for something not in the SoW",
+       "Yes"
+      ],
+      [
+       "Customer-caused delay that costs Avica effort",
+       "Yes, if the contract allows; otherwise record and discuss"
+      ],
+      [
+       "Avica error or under-scoping",
+       "No - record as a non-chargeable CR so the effort is visible"
+      ],
+      [
+       "Regulatory change affecting all customers",
+       "No - product roadmap"
+      ]
+     ],
+     "caption": "Table 1 - Chargeability"
+    }
+   },
+   {
+    "h1": "4. How we are doing"
+   },
+   {
+    "p": "Since October, {{fact:dlv_cr_recent}} CRs have been raised. Across the portfolio, {{fact:dlv_cr_unbilled_count}} chargeable CRs are marked Implemented but have not been invoiced, worth {{fact:dlv_cr_unbilled_value}}. That is money for work we have already done."
+   },
+   {
+    "table": {
+     "sql": "SELECT status AS Status, SUM(chargeable=1) AS Chargeable, SUM(chargeable=0) AS 'Non-chargeable', SUM(CASE WHEN chargeable=1 THEN cost_gbp ELSE 0 END) AS 'Chargeable value', SUM(CASE WHEN chargeable=1 AND invoiced=0 THEN cost_gbp ELSE 0 END) AS 'Not yet invoiced' FROM change_requests GROUP BY status ORDER BY 4 DESC",
+     "format": {
+      "Chargeable value": "gbp",
+      "Not yet invoiced": "gbp"
+     },
+     "caption": "Table 2 - CR log by status (Projectory, live)"
+    }
+   },
+   {
+    "callout": "If a chargeable CR is Implemented and not invoiced after 5 working days, the PMO flags it at the portfolio review and the project manager explains why.",
+    "title": "Control"
+   }
+  ]
+ },
+ {
+  "id": "dlv-golive-checklist",
+  "type": "xlsx",
+  "title": "Go-live readiness checklist",
+  "site": "delivery",
+  "library": "Go-Live & Hypercare",
+  "category": "Template",
+  "author": "P025",
+  "owner": "P025",
+  "created": "2024-03-18",
+  "modified": "2026-06-08",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Go-live readiness checklist used at the G4 go/no-go gate: testing, data, DPIA, security (incl. certificate inventory), interfaces, support handover, rollback.",
+  "tags": [
+   "go-live",
+   "checklist",
+   "cutover",
+   "G4"
+  ],
+  "sheets": [
+   {
+    "name": "How to use",
+    "text": [
+     "Complete for every go-live and file with the G4 go/no-go pack.",
+     "Each line needs evidence (link or document name) and an owner.",
+     "Any 'No' on a line marked Critical means no-go unless the joint board records an accepted risk.",
+     "Template version 4.0, June 2026."
+    ]
+   },
+   {
+    "name": "Checklist",
+    "columns": [
+     "Area",
+     "Check",
+     "Critical",
+     "Owner",
+     "Evidence",
+     "Status"
+    ],
+    "rows": [
+     [
+      "Testing",
+      "UAT exit report signed, no open Sev 1, Sev 2 with workarounds",
+      "Yes",
+      "Project manager",
+      "",
+      ""
+     ],
+     [
+      "Testing",
+      "Performance test at 120% of peak volume passed",
+      "Yes",
+      "Lead consultant",
+      "",
+      ""
+     ],
+     [
+      "Data",
+      "Trial load 3 reconciled and signed by customer",
+      "Yes",
+      "Data Migration Lead",
+      "",
+      ""
+     ],
+     [
+      "Data",
+      "Cutover load timed inside the window in rehearsal",
+      "Yes",
+      "Data Migration Lead",
+      "",
+      ""
+     ],
+     [
+      "Data protection",
+      "DPIA approved (or approved with conditions met)",
+      "Yes",
+      "DPO",
+      "",
+      ""
+     ],
+     [
+      "Security",
+      "Pen test findings High/Critical closed",
+      "Yes",
+      "Information Security Manager",
+      "",
+      ""
+     ],
+     [
+      "Security",
+      "TLS and identity certificates recorded in the certificate inventory with owner and expiry",
+      "Yes",
+      "Cloud Operations",
+      "",
+      ""
+     ],
+     [
+      "Interfaces",
+      "Bank, DWP, finance and print interfaces tested end to end",
+      "Yes",
+      "Lead consultant",
+      "",
+      ""
+     ],
+     [
+      "Payments",
+      "Acquirer onboarding complete and live test transaction succeeded",
+      "Yes (Paylane)",
+      "Project manager",
+      "",
+      ""
+     ],
+     [
+      "People",
+      "Customer users trained; super-users named",
+      "No",
+      "Implementation consultant",
+      "",
+      ""
+     ],
+     [
+      "Support",
+      "Handover pack accepted by Service Desk; known errors logged",
+      "Yes",
+      "Service Desk Manager",
+      "",
+      ""
+     ],
+     [
+      "Support",
+      "Customer told how to log P1s out of hours",
+      "No",
+      "Customer Success Manager",
+      "",
+      ""
+     ],
+     [
+      "Comms",
+      "Resident-facing messages agreed (if service changes)",
+      "No",
+      "Customer",
+      "",
+      ""
+     ],
+     [
+      "Rollback",
+      "Rollback plan written and decision point timed",
+      "Yes",
+      "Project manager",
+      "",
+      ""
+     ],
+     [
+      "Commercial",
+      "All implemented chargeable CRs raised for billing",
+      "No",
+      "Project manager",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-hypercare-guide",
+  "type": "docx",
+  "title": "Hypercare Guide",
+  "site": "delivery",
+  "library": "Go-Live & Hypercare",
+  "category": "Guide",
+  "author": "P025",
+  "owner": "P025",
+  "approved_by": "P010",
+  "created": "2024-03-18",
+  "modified": "2026-04-22",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Hypercare: four weeks after go-live, daily calls in weeks 1-2, exit criteria and formal handover to Customer Support at G5.",
+  "tags": [
+   "hypercare",
+   "go-live",
+   "handover"
+  ],
+  "blocks": [
+   {
+    "h1": "1. What hypercare is"
+   },
+   {
+    "p": "Hypercare is the four weeks after go-live when the project team stays close to the customer while the new system beds in. It ends with a formal handover to Customer Support at gate G5."
+   },
+   {
+    "h1": "2. Duration and exit"
+   },
+   {
+    "bullets": [
+     "Standard length: 4 weeks from go-live. It may be extended by up to 2 weeks by the Director of Implementation Services.",
+     "Exit criteria: no open P1 or P2 tickets caused by the implementation; fewer than 10 open P3s; first month-end or billing run completed; known errors documented in Helmsman; customer satisfied (sponsor confirms in writing).",
+     "Handover meeting with the Service Desk Manager, the Customer Success Manager and the customer."
+    ]
+   },
+   {
+    "h1": "3. During hypercare"
+   },
+   {
+    "table": {
+     "columns": [
+      "Week",
+      "Cadence",
+      "Focus"
+     ],
+     "rows": [
+      [
+       "1",
+       "Daily 09:00 call; project team on site or on Teams",
+       "Stabilise; first payments, bills or rent runs"
+      ],
+      [
+       "2",
+       "Daily call",
+       "Defect fixes; reports; user questions"
+      ],
+      [
+       "3",
+       "Three calls a week",
+       "First month-end; train super-users on Helmsman"
+      ],
+      [
+       "4",
+       "Twice weekly",
+       "Handover pack; agree exit"
+      ]
+     ],
+     "caption": "Table 1 - Hypercare cadence"
+    }
+   },
+   {
+    "p": "All issues are logged in Helmsman ITSM from day one, tagged with the project ID, so that support has the full history at handover. Do not run hypercare from a spreadsheet."
+   },
+   {
+    "h1": "4. Current projects in hypercare"
+   },
+   {
+    "table": {
+     "sql": "SELECT customer_name AS Customer, product_name AS Product, strftime('%d/%m/%Y', actual_go_live) AS 'Went live', rag AS RAG, next_milestone AS 'Next milestone' FROM implementation_projects WHERE status='Hypercare' ORDER BY actual_go_live",
+     "caption": "Table 2 - Projects in hypercare"
+    }
+   }
+  ]
+ },
+ {
+  "id": "dlv-portfolio-nov",
+  "type": "xlsx",
+  "title": "Project portfolio - November 2026",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "category": "Report",
+  "author": "P025",
+  "owner": "P025",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "November 2026 portfolio of in-flight implementation projects from Projectory: RAG summary, full list, load by project manager and go-lives in the next 90 days.",
+  "tags": [
+   "portfolio",
+   "RAG",
+   "PMO",
+   "November 2026"
+  ],
+  "sheets": [
+   {
+    "name": "Summary",
+    "sql": "SELECT rag AS RAG, COUNT(*) AS Projects, SUM(budget_gbp) AS Budget, SUM(cost_to_date_gbp) AS 'Cost to date', ROUND(AVG(burn_factor),2) AS 'Avg burn', ROUND(AVG(slip_days),0) AS 'Avg slip (days)' FROM implementation_projects WHERE status != 'Closed' GROUP BY rag ORDER BY CASE rag WHEN 'Red' THEN 1 WHEN 'Amber' THEN 2 ELSE 3 END",
+    "chart": {
+     "type": "column",
+     "cat_col": "RAG",
+     "val_cols": [
+      "Projects"
+     ],
+     "title": "In-flight projects by RAG"
+    }
+   },
+   {
+    "name": "Portfolio",
+    "sql": "SELECT p.project_id AS Project, p.customer_name AS Customer, p.product_name AS Product, p.project_type AS Type, COALESCE(e.full_name, p.project_manager_id) AS 'Project manager', p.status AS Phase, p.rag AS RAG, p.pct_complete AS 'Complete %', p.planned_go_live AS 'Baseline go-live', p.forecast_go_live AS 'Forecast go-live', p.slip_days AS 'Slip days', p.burn_factor AS Burn, p.budget_gbp AS Budget, p.cost_to_date_gbp AS 'Cost to date', p.next_milestone AS 'Next milestone', p.key_risk AS 'Key risk' FROM implementation_projects p LEFT JOIN employees e ON e.employee_id = p.project_manager_id WHERE p.status != 'Closed' ORDER BY CASE p.rag WHEN 'Red' THEN 1 WHEN 'Amber' THEN 2 ELSE 3 END, p.slip_days DESC"
+   },
+   {
+    "name": "By PM",
+    "sql": "SELECT COALESCE(e.full_name, p.project_manager_id) AS 'Project manager', COUNT(*) AS Projects, SUM(p.rag='Red') AS Red, SUM(p.rag='Amber') AS Amber, SUM(budget_gbp) AS 'Budget managed' FROM implementation_projects p LEFT JOIN employees e ON e.employee_id = p.project_manager_id WHERE p.status != 'Closed' GROUP BY 1 ORDER BY 2 DESC"
+   },
+   {
+    "name": "Go-lives next 90 days",
+    "sql": "SELECT customer_name AS Customer, product_name AS Product, forecast_go_live AS 'Forecast go-live', status AS Phase, rag AS RAG FROM implementation_projects WHERE status != 'Closed' AND actual_go_live IS NULL AND forecast_go_live BETWEEN '2026-11-30' AND '2027-02-28' ORDER BY forecast_go_live"
+   }
+  ]
+ },
+ {
+  "id": "dlv-resource-plan",
+  "type": "xlsx",
+  "title": "Consultant resource plan - December 2026 to March 2027",
+  "site": "delivery",
+  "library": "Delivery Methodology",
+  "category": "Plan",
+  "author": "P025",
+  "owner": "P025",
+  "modified_by": "P025",
+  "created": "2026-11-20",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Consultant and PM resource plan for December 2026 to March 2027, with formulas flagging over-allocation in January.",
+  "tags": [
+   "resource plan",
+   "capacity",
+   "over-allocation"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Planned billable and project days per person per month, December 2026 to March 2027.",
+     "Available days: Dec 16 (Christmas shutdown and change freeze), Jan 20, Feb 19, Mar 21.",
+     "Anyone over 20 days in a month is flagged. January is over-allocated because the Lindenshire recovery, Northbridge trial load 3 follow-up and four Paylane go-lives all land at once.",
+     "Owner: Simon Ashworth, Head of PMO. Discuss at the portfolio review on 01/12/2026."
+    ]
+   },
+   {
+    "name": "Plan",
+    "columns": [
+     "Name",
+     "Role",
+     "Projects",
+     "Dec",
+     "Jan",
+     "Feb",
+     "Mar",
+     "Total",
+     "Flag"
+    ],
+    "rows": [
+     [
+      "Bethan Hughes",
+      "R&B consultant",
+      "Northbridge (PRJ-3005)",
+      12,
+      14,
+      12,
+      8,
+      "=SUM(D2:G2)",
+      "=IF(MAX(D2:G2)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Stuart Mackay",
+      "Data Migration Lead",
+      "Northbridge / Lindenshire",
+      14,
+      22,
+      18,
+      16,
+      "=SUM(D3:G3)",
+      "=IF(MAX(D3:G3)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Amara Nwosu",
+      "Senior PM",
+      "Lindenshire / Northbridge / pilots",
+      18,
+      21,
+      19,
+      20,
+      "=SUM(D4:G4)",
+      "=IF(MAX(D4:G4)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Christian Peacock",
+      "PM",
+      "Lindenshire",
+      18,
+      20,
+      19,
+      20,
+      "=SUM(D5:G5)",
+      "=IF(MAX(D5:G5)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Declan Smith",
+      "PM",
+      "NTH Casefile / Pelham Vale",
+      15,
+      20,
+      18,
+      17,
+      "=SUM(D6:G6)",
+      "=IF(MAX(D6:G6)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Trevor Roberts",
+      "PM",
+      "Corriemoor / Kelderby / Fernshire",
+      17,
+      23,
+      19,
+      19,
+      "=SUM(D7:G7)",
+      "=IF(MAX(D7:G7)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Ronald Robinson",
+      "PM",
+      "Quenbury / Pinemoor / Stannerley",
+      16,
+      22,
+      18,
+      18,
+      "=SUM(D8:G8)",
+      "=IF(MAX(D8:G8)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Kindred test analyst 1 (new)",
+      "Test analyst",
+      "Lindenshire",
+      14,
+      20,
+      19,
+      20,
+      "=SUM(D9:G9)",
+      "=IF(MAX(D9:G9)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Kindred test analyst 2 (new)",
+      "Test analyst",
+      "Lindenshire",
+      14,
+      20,
+      19,
+      20,
+      "=SUM(D10:G10)",
+      "=IF(MAX(D10:G10)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Care finance specialist (contract)",
+      "Specialist",
+      "Lindenshire",
+      14,
+      20,
+      0,
+      0,
+      "=SUM(D11:G11)",
+      "=IF(MAX(D11:G11)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Priyesh Anand",
+      "Keyhold consultant",
+      "Corriemoor / Orchardway / Oakhallow",
+      15,
+      24,
+      20,
+      19,
+      "=SUM(D12:G12)",
+      "=IF(MAX(D12:G12)>20,\"Over-allocated\",\"OK\")"
+     ],
+     [
+      "Megan Ollerton",
+      "Paylane consultant",
+      "Wexshire / Yewmere / Kestrel Vale",
+      16,
+      22,
+      17,
+      16,
+      "=SUM(D13:G13)",
+      "=IF(MAX(D13:G13)>20,\"Over-allocated\",\"OK\")"
+     ]
+    ]
+   },
+   {
+    "name": "Capacity",
+    "columns": [
+     "Month",
+     "Working days",
+     "Planned days",
+     "Available days (12 people)",
+     "Utilisation"
+    ],
+    "rows": [
+     [
+      "Dec",
+      16,
+      "=SUM(Plan!D2:D13)",
+      "=B2*12",
+      "=C2/D2"
+     ],
+     [
+      "Jan",
+      20,
+      "=SUM(Plan!E2:E13)",
+      "=B3*12",
+      "=C3/D3"
+     ],
+     [
+      "Feb",
+      19,
+      "=SUM(Plan!F2:F13)",
+      "=B4*12",
+      "=C4/D4"
+     ],
+     [
+      "Mar",
+      21,
+      "=SUM(Plan!G2:G13)",
+      "=B5*12",
+      "=C5/D5"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-lessons-paylane",
+  "type": "docx",
+  "title": "Lessons learned: Paylane implementations 2025-26",
+  "site": "delivery",
+  "library": "Lessons Learned",
+  "category": "Report",
+  "author": "P025",
+  "owner": "P025",
+  "approved_by": "P010",
+  "created": "2026-09-08",
+  "modified": "2026-09-22",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Lessons from Paylane implementations 2025-26: start bank and acquirer onboarding at initiation, mandate data quality, PCI scope, release freezes around collection dates.",
+  "tags": [
+   "lessons learned",
+   "Paylane",
+   "bank onboarding"
+  ],
+  "doc_type_label": "Lessons Learned",
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "This review covers Paylane implementations and re-implementations that closed between October 2025 and September 2026, plus those still running. It draws on project closure reports, the hypercare logs and interviews with six project managers and four customers."
+   },
+   {
+    "table": {
+     "sql": "SELECT status AS Phase, COUNT(*) AS Projects, ROUND(AVG(slip_days),0) AS 'Avg slip (days)', ROUND(AVG(burn_factor),2) AS 'Avg burn' FROM implementation_projects WHERE product_code='PAY' GROUP BY status ORDER BY 2 DESC",
+     "caption": "Table 1 - Paylane projects by phase"
+    }
+   },
+   {
+    "h1": "2. What went well"
+   },
+   {
+    "bullets": [
+     "Standard configuration packs cut design time to an average of 9 days.",
+     "Card payment testing with the acquirer's sandbox is now routine and reliable.",
+     "Customers rated training highly (4.6 out of 5)."
+    ]
+   },
+   {
+    "h1": "3. What did not go well"
+   },
+   {
+    "numbered": [
+     "**Bank and acquirer onboarding.** This is the most common cause of slippage. Merchant IDs and BACS service user numbers took 6 to 14 weeks; we started them after design instead of at initiation.",
+     "**Direct debit mandate migration.** Legacy mandate files had inconsistent reference formats; three councils needed manual clean-up of over 1,000 mandates each.",
+     "**PCI scope confusion.** Some councils assumed Paylane took their telephone payments fully out of PCI scope; it reduces scope but agent desktops still need controls.",
+     "**Change at peak dates.** The 1 June 2026 direct debit failure (MI-122) followed a release in the week before a collection date. Release freezes around collection runs were not in project plans."
+    ]
+   },
+   {
+    "h1": "4. Recommendations"
+   },
+   {
+    "actions": [
+     {
+      "action": "Start acquirer and BACS onboarding at G0, not after design",
+      "owner": "P025",
+      "due": "2026-10-31",
+      "status": "Done"
+     },
+     {
+      "action": "Add a mandate data quality check to trial load 1",
+      "owner": "P027",
+      "due": "2026-11-30",
+      "status": "Open"
+     },
+     {
+      "action": "Publish a one-page PCI responsibilities guide for customers",
+      "owner": "P021",
+      "due": "2026-12-18",
+      "status": "Open"
+     },
+     {
+      "action": "Put collection-date release freezes into every Paylane project plan",
+      "owner": "P025",
+      "due": "2026-10-31",
+      "status": "Done"
+     }
+    ]
+   },
+   {
+    "callout": "Projects still Red or Amber on bank onboarding: Corriemoor, Wexshire, Fernshire and Brantshire. The Corriemoor go-live is at risk.",
+    "title": "Still live"
+   }
+  ]
+ },
+ {
+  "id": "dlv-lessons-kindred",
+  "type": "docx",
+  "title": "Lessons learned: Kindred at Fernhallow County Council",
+  "site": "delivery",
+  "library": "Lessons Learned",
+  "category": "Report",
+  "author": "P010",
+  "owner": "P010",
+  "modified_by": "P025",
+  "created": "2024-11-04",
+  "modified": "2024-11-20",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Closure lessons from the Fernhallow Kindred implementation (2024): case note volumes, care finance scope, ring-fenced UAT, avoid split go-lives. Several were repeated at Lindenshire.",
+  "tags": [
+   "lessons learned",
+   "Kindred",
+   "Fernhallow",
+   "Lindenshire"
+  ],
+  "doc_type_label": "Lessons Learned",
+  "blocks": [
+   {
+    "h1": "1. Background"
+   },
+   {
+    "p": "Fernhallow County Council went live with Kindred for adults' and children's social care in September 2024, four months late and 18% over budget. This review was written at project closure, before the Lindenshire implementation started."
+   },
+   {
+    "h1": "2. Key lessons"
+   },
+   {
+    "numbered": [
+     "**Case note volumes are always bigger than the council thinks.** Fernhallow estimated 1.8 million notes; we migrated 2.9 million. Get a count from the legacy database in pre-sales, not an estimate.",
+     "**Care finance is a project in its own right.** Charging rules, deferred payments and provider payments took 40% of the configuration effort. Scope rules one by one against the council's charging policy before signing the SoW.",
+     "**UAT needs ring-fenced social care staff.** Social care testers get pulled back to front-line work in winter. Plan UAT for spring or summer, or fund backfill.",
+     "**Split go-lives double the work.** Fernhallow considered an adults-first go-live and rejected it; the interfaces and finance would have needed two cutovers.",
+     "**Safeguarding sign-off takes longer than expected.** Allow six weeks for children's services to sign off safeguarding workflows."
+    ]
+   },
+   {
+    "h1": "3. Recommendations for future Kindred projects"
+   },
+   {
+    "bullets": [
+     "Pre-sales database count of case notes, with archive and retention analysis.",
+     "Care finance discovery workshop before SoW signature.",
+     "Contractual commitment from the council on UAT tester days.",
+     "No go-live between January and April (care finance year-end)."
+    ]
+   },
+   {
+    "callout": "Lindenshire (2025-27) repeated lessons 1, 2 and 3. This document was not referenced in the Lindenshire SoW review.",
+    "title": "Note added 19/11/2026 by the PMO"
+   }
+  ]
+ },
+ {
+  "id": "dlv-pm-handbook",
+  "type": "docx",
+  "title": "Project Manager Handbook",
+  "site": "delivery",
+  "library": "Delivery Methodology",
+  "category": "Guide",
+  "author": "P025",
+  "owner": "P025",
+  "modified_by": "P025",
+  "approved_by": "P010",
+  "created": "2023-06-01",
+  "modified": "2026-10-05",
+  "version": "4.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Handbook for Avica project managers: first week, monthly status reports on the last Friday of the month, timesheets and burn, steering committees, safe Copilot use, escalation.",
+  "tags": [
+   "project management",
+   "status report",
+   "handbook"
+  ],
+  "doc_type_label": "Handbook",
+  "blocks": [
+   {
+    "h1": "1. Your first week on a project"
+   },
+   {
+    "bullets": [
+     "Read the SoW, order form and pre-sales notes; check the contract's SLA schedule and service credit cap.",
+     "Open the project in Projectory, the RAID log and the SharePoint folder (Implementation Services > Project Status Reports > <customer>).",
+     "Book the kick-off and the first steering committee.",
+     "Ask the DPO's team whether a DPIA support assessment exists for this customer and product."
+    ]
+   },
+   {
+    "h1": "2. Monthly status reports"
+   },
+   {
+    "p": "Status reports are issued on the **last Friday of every month** using the Projectory template, so the PMO portfolio review the following Tuesday works from a consistent snapshot. The November 2026 reports were issued on 27/11/2026 ({{fact:dlv_psr_nov}} projects)."
+   },
+   {
+    "table": {
+     "columns": [
+      "Section",
+      "What good looks like"
+     ],
+     "rows": [
+      [
+       "RAG",
+       "Calculated from the methodology rules, with the schedule and budget tests shown"
+      ],
+      [
+       "Progress",
+       "What was finished this month, not what was worked on"
+      ],
+      [
+       "Forecast",
+       "Forecast go-live and the reason if it moved"
+      ],
+      [
+       "Risks and issues",
+       "Top three, with owner and date; link to the RAID log"
+      ],
+      [
+       "Change requests",
+       "Open CRs and any implemented but not raised for billing"
+      ],
+      [
+       "Help needed",
+       "Specific asks of the customer or Avica leadership"
+      ]
+     ],
+     "caption": "Table 1 - Status report sections"
+    }
+   },
+   {
+    "p": "Write for the customer's sponsor. Avoid internal jargon, and do not soften a Red: customers forgive bad news, not surprises."
+   },
+   {
+    "h1": "3. Timesheets and budget"
+   },
+   {
+    "p": "Timesheets are due by Friday 16:00. Burn factor is recalculated every Monday. If burn goes above 1.10, talk to the Head of PMO before the next status report."
+   },
+   {
+    "h1": "4. Steering committees"
+   },
+   {
+    "p": "Projects over £150,000 and all Red projects hold a monthly steering committee with the customer sponsor. Send the pack two working days before; record decisions and actions in the RAID log within one working day."
+   },
+   {
+    "h1": "5. Using Copilot safely"
+   },
+   {
+    "bullets": [
+     "Copilot can summarise your RAID log, draft status report commentary and prepare steering committee notes. Always check numbers against Projectory before issuing.",
+     "Do not paste live customer data (resident names, case notes, NI numbers) into prompts; refer to the document instead.",
+     "Customer-facing documents drafted with Copilot are still yours: read every line before sending."
+    ]
+   },
+   {
+    "h1": "6. Escalation"
+   },
+   {
+    "p": "Escalate to the Head of PMO for resourcing, to the Director of Implementation Services for Red status or commercial exposure, and to the Chief Customer Officer if the customer has escalated to their Chief Executive."
+   }
+  ]
+ },
+ {
+  "id": "dlv-sow-template",
+  "type": "docx",
+  "title": "Statement of Work template",
+  "site": "delivery",
+  "library": "Delivery Methodology",
+  "category": "Template",
+  "author": "P025",
+  "owner": "P025",
+  "approved_by": "P010",
+  "created": "2024-01-15",
+  "modified": "2026-07-01",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Statement of work template: parties, objectives, scope, customer responsibilities, milestones and payment, price, change control and data protection.",
+  "tags": [
+   "SoW",
+   "template",
+   "statement of work"
+  ],
+  "blocks": [
+   {
+    "callout": "Replace everything in [square brackets]. Delete guidance callouts before issue. Commercial Finance must approve the price schedule before the SoW goes to the customer.",
+    "title": "How to use this template"
+   },
+   {
+    "h1": "1. Parties and contract"
+   },
+   {
+    "kv": [
+     [
+      "Customer",
+      "[Council / trust name]"
+     ],
+     [
+      "Contract reference",
+      "[CON-xxxxx]"
+     ],
+     [
+      "Route",
+      "[G-Cloud 15 call-off / framework / Procurement Act 2023 procedure]"
+     ],
+     [
+      "Product(s)",
+      "[Ratewise / Paylane / ...]"
+     ],
+     [
+      "Avica project manager",
+      "[Name]"
+     ],
+     [
+      "Customer sponsor",
+      "[Name, title]"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Objectives"
+   },
+   {
+    "p": "[Two or three outcomes in the customer's words, e.g. 'Residents can pay council tax online and by direct debit through Paylane from [date]'.]"
+   },
+   {
+    "h1": "3. Scope"
+   },
+   {
+    "h2": "3.1 In scope"
+   },
+   {
+    "bullets": [
+     "[Configuration of ...]",
+     "[Data migration of ... (record counts from the legacy database)]",
+     "[Interfaces: bank, DWP, finance system, print]",
+     "[Training: train-the-trainer for up to [n] super-users]"
+    ]
+   },
+   {
+    "h2": "3.2 Out of scope"
+   },
+   {
+    "bullets": [
+     "[Business process redesign]",
+     "[Data cleansing in the legacy system]",
+     "[Archive data past its retention period]"
+    ]
+   },
+   {
+    "h1": "4. Assumptions and customer responsibilities"
+   },
+   {
+    "bullets": [
+     "Customer provides [n] UAT testers for [n] days each, ring-fenced.",
+     "Customer obtains bank and acquirer onboarding by [date].",
+     "Customer signs reconciliation of trial loads within 5 working days."
+    ]
+   },
+   {
+    "h1": "5. Milestones and payment"
+   },
+   {
+    "table": {
+     "columns": [
+      "Milestone",
+      "Target date",
+      "Payment %"
+     ],
+     "rows": [
+      [
+       "PID signed (G0)",
+       "[date]",
+       "20%"
+      ],
+      [
+       "Design sign-off (G1)",
+       "[date]",
+       "20%"
+      ],
+      [
+       "UAT exit (G3)",
+       "[date]",
+       "30%"
+      ],
+      [
+       "Go-live",
+       "[date]",
+       "20%"
+      ],
+      [
+       "Hypercare exit (G5)",
+       "[date]",
+       "10%"
+      ]
+     ],
+     "caption": "Table 1 - Milestones"
+    }
+   },
+   {
+    "h1": "6. Price"
+   },
+   {
+    "p": "[Fixed price / time and materials]. Day rate for change requests: £975 unless otherwise agreed. Expenses in line with the Avica expenses policy and charged at cost."
+   },
+   {
+    "h1": "7. Change control"
+   },
+   {
+    "p": "Changes follow the Change Request Procedure. Both parties must approve a CR before work starts."
+   },
+   {
+    "h1": "8. Data protection"
+   },
+   {
+    "p": "Avica acts as processor. Processing is described in the DPIA support assessment [DPIA-xxxx] and the Article 28 schedule of the contract. No offshore access to customer data."
+   },
+   {
+    "h1": "9. Signatures"
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "Avica Public Technology Ltd",
+      "[Customer]"
+     ],
+     "rows": [
+      [
+       "Name",
+       "",
+       ""
+      ],
+      [
+       "Title",
+       "",
+       ""
+      ],
+      [
+       "Signature",
+       "",
+       ""
+      ],
+      [
+       "Date",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "dlv-corriemoor-paylane-issue",
+  "type": "docx",
+  "title": "Corriemoor Paylane: go-live readiness issue note",
+  "site": "delivery",
+  "library": "Go-Live & Hypercare",
+  "folder": "Corriemoor Council",
+  "category": "Report",
+  "author": "P025",
+  "owner": "P025",
+  "created": "2026-11-25",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Corriemoor Paylane (Red) go-live readiness issue: acquirer MOTO merchant ID and BACS transfer outstanding; recommends moving go-live from 03/12/2026 to 14/01/2027.",
+  "tags": [
+   "Corriemoor",
+   "Paylane",
+   "go-live",
+   "Red project"
+  ],
+  "doc_type_label": "Issue Note",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Project",
+      "PRJ-3022 Corriemoor Council - Avica Paylane implementation"
+     ],
+     [
+      "Project manager",
+      "{{sql:SELECT full_name FROM employees WHERE employee_id='E10066'}}"
+     ],
+     [
+      "RAG",
+      "{{sql:SELECT rag FROM implementation_projects WHERE project_id='PRJ-3022'}}"
+     ],
+     [
+      "Phase",
+      "{{sql:SELECT status FROM implementation_projects WHERE project_id='PRJ-3022'}}"
+     ],
+     [
+      "Forecast go-live",
+      "{{fact:dlv_corriemoor_golive}}"
+     ],
+     [
+      "Slip against baseline",
+      "{{fact:dlv_corriemoor_slip}} days (baseline {{sql:SELECT planned_go_live FROM implementation_projects WHERE project_id='PRJ-3022'|date}})"
+     ],
+     [
+      "Burn factor",
+      "{{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3022'}}"
+     ]
+    ]
+   },
+   {
+    "h1": "1. The issue"
+   },
+   {
+    "p": "Corriemoor's go-live on {{fact:dlv_corriemoor_golive}} depends on the council's card acquirer completing merchant onboarding. As of 27/11/2026 the acquirer has issued the e-commerce merchant ID but not the telephone (MOTO) merchant ID, and the council's BACS service user number has not been transferred to Paylane. Without both, Paylane can take online card payments but not telephone payments or direct debits."
+   },
+   {
+    "h1": "2. Options for the go/no-go on 01/12/2026"
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "What it means",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "Go on 03/12 with online card payments only",
+       "Telephone payments stay on the legacy system; direct debits stay with the bank's bureau until January",
+       "Two systems to reconcile for up to 6 weeks; council's cashiers need both"
+      ],
+      [
+       "Delay to 14/01/2027",
+       "Single cutover after the change freeze",
+       "Further slip; Paylane's 2027 annual billing season starts soon after; council has told members the date"
+      ],
+      [
+       "Delay to 07/01/2027",
+       "Go-live in the first week after the freeze",
+       "Depends on acquirer; no buffer"
+      ]
+     ],
+     "caption": "Table 1 - Options"
+    }
+   },
+   {
+    "h1": "3. Recommendation"
+   },
+   {
+    "p": "Do not go live on 03/12. Recommend 14/01/2027 with a single cutover, unless the acquirer confirms the MOTO merchant ID and BACS transfer in writing by 30/11/2026. This is consistent with the Paylane lessons learned: bank onboarding is the most common cause of slippage."
+   },
+   {
+    "h1": "4. Commercial"
+   },
+   {
+    "p": "The project has used {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3022'}} of {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3022'}} budgeted days. A further delay adds about 6 days of PM and consultant time. The delay is not caused by Avica; the project manager will raise a chargeable CR if the contract allows."
+   },
+   {
+    "actions": [
+     {
+      "action": "Ask the acquirer for written confirmation of MOTO merchant ID",
+      "owner": "P025",
+      "due": "2026-11-30",
+      "status": "Open"
+     },
+     {
+      "action": "Brief Corriemoor's Head of Finance on the options",
+      "owner": "P010",
+      "due": "2026-11-30",
+      "status": "Open"
+     },
+     {
+      "action": "Go/no-go board",
+      "owner": "P010",
+      "due": "2026-12-01",
+      "status": "Open"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dlv-assist-pilot-eval",
+  "type": "docx",
+  "title": "Ratewise Assist pilot evaluation - interim report",
+  "site": "delivery",
+  "library": "Go-Live & Hypercare",
+  "category": "Report",
+  "author": "P026",
+  "owner": "P026",
+  "modified_by": "P024",
+  "created": "2026-11-09",
+  "modified": "2026-11-24",
+  "version": "0.8",
+  "status": "Under review",
+  "classification": "Confidential",
+  "summary": "Interim evaluation of the Ratewise Assist pilots at Westmere, Northbridge and Kestrel Vale: 92% of sampled summaries accurate; missed income is the main failure; human review remains a DPIA condition.",
+  "tags": [
+   "Ratewise Assist",
+   "AI",
+   "pilot",
+   "evaluation"
+  ],
+  "doc_type_label": "Pilot Evaluation",
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Ratewise Assist summarises benefit claim evidence (payslips, bank statements, tenancy agreements, letters) for assessors. The assessor reads the summary alongside the evidence and makes every decision. Three councils are piloting it: Westmere, Northbridge and Kestrel Vale. This interim report covers summaries produced from April to October 2026. The final reports are due to each council in December and January."
+   },
+   {
+    "table": {
+     "sql": "SELECT customer_name AS Council, strftime('%d/%m/%Y', start_date) AS 'Pilot start', strftime('%d/%m/%Y', forecast_go_live) AS 'Evaluation report due', pct_complete || '%' AS Complete, rag AS RAG, key_risk AS 'Key risk' FROM implementation_projects WHERE product_code='AIA' AND status != 'Closed' ORDER BY customer_name",
+     "caption": "Table 1 - Pilot projects"
+    }
+   },
+   {
+    "h1": "2. Accuracy findings"
+   },
+   {
+    "p": "Assessors rated a sample of summaries against the underlying evidence. A summary is 'accurate' if it contains every income source and every relevant date, with no invented content."
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Westmere",
+      "Northbridge",
+      "Kestrel Vale",
+      "All"
+     ],
+     "rows": [
+      [
+       "Summaries sampled",
+       "180",
+       "142",
+       "90",
+       "412"
+      ],
+      [
+       "Rated accurate",
+       "93.9%",
+       "92.3%",
+       "88.9%",
+       "92.2%"
+      ],
+      [
+       "Missed an income source",
+       "3.3%",
+       "4.2%",
+       "7.8%",
+       "4.6%"
+      ],
+      [
+       "Included content not in the evidence",
+       "0.6%",
+       "0.7%",
+       "1.1%",
+       "0.7%"
+      ],
+      [
+       "Assessor time saved per claim (median)",
+       "11 min",
+       "9 min",
+       "8 min",
+       "10 min"
+      ]
+     ],
+     "caption": "Table 2 - Sample results (April to October 2026)"
+    }
+   },
+   {
+    "p": "Missed income is the main failure. Most misses involve a second document uploaded after the first summary, or a handwritten letter. Kestrel Vale reported a further example on 25/11/2026 (an income document missed), now being investigated by the Lighthouse Lab."
+   },
+   {
+    "h1": "3. Human review"
+   },
+   {
+    "p": "The DPIA condition for every pilot is that a human reviews every summary, and the system makes no automated decisions. The audit log shows assessors opened the source evidence for 97% of claims. The remaining 3% were mostly simple claims with a single payslip. We have asked councils to remind assessors that the evidence must be checked every time."
+   },
+   {
+    "callout": "A missed income source that is not caught by the assessor can cause an overpayment that the council must recover from a resident. This is why human review is a condition, not a recommendation.",
+    "title": "Why this matters"
+   },
+   {
+    "h1": "4. Recommendations (interim)"
+   },
+   {
+    "numbered": [
+     "Re-summarise automatically when a new evidence document is added to a claim.",
+     "Flag handwritten documents as 'not summarised - read manually'.",
+     "Show a checklist of income types found and not found at the top of every summary.",
+     "Continue the pilots to the end of the evaluation period; do not extend scope until the final reports."
+    ]
+   },
+   {
+    "h1": "5. Next steps"
+   },
+   {
+    "p": "Final evaluation reports to each council; Northbridge has asked whether the pilot can be extended, which will be handled as a change request after the final report. Risk R08 (AI accuracy) stays on the corporate risk register."
+   }
+  ]
+ },
+ {
+  "id": "dlv-page-brackenfold-golive",
+  "type": "page",
+  "site": "delivery",
+  "news": true,
+  "title": "Brackenfold goes live on Keyhold",
+  "author": "P010",
+  "created": "2026-11-27",
+  "summary": "Brackenfold Metropolitan Borough Council's housing team moved to Keyhold on {{sql:SELECT actual_go_live FROM implementation_projects WHERE project_id='PRJ-3010'|date}}, completing the largest Keyhold implementation we have run.",
+  "blocks": [
+   {
+    "p": "On {{sql:SELECT actual_go_live FROM implementation_projects WHERE project_id='PRJ-3010'|date}} Brackenfold's housing officers, repairs planners and income team logged in to Keyhold for the first time. Over the weekend the data migration team moved tenancies, rent accounts, repairs history and estate records from the council's legacy system, finishing two hours inside the cutover window."
+   },
+   {
+    "p": "The project used {{sql:SELECT days_used FROM implementation_projects WHERE project_id='PRJ-3010'}} days against a budget of {{sql:SELECT budget_days FROM implementation_projects WHERE project_id='PRJ-3010'}}, with a burn factor of {{sql:SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3010'}}, and went live {{sql:SELECT slip_days FROM implementation_projects WHERE project_id='PRJ-3010'}} days after the original baseline. Hypercare runs until the end of December."
+   },
+   {
+    "h2": "What made the difference"
+   },
+   {
+    "bullets": [
+     "Rent account reconciliation was signed off by the council's income team after trial load 3, with no unexplained differences.",
+     "Housing officers were trained on their own patches using pseudonymised copies of their own data.",
+     "The council ring-fenced eight testers for UAT, which finished on time."
+    ]
+   },
+   {
+    "p": "Thank you to the project team, the data migration team in Altrincham, and colleagues in Customer Support who are already handling the first tickets. Brackenfold's Frontdoor implementation is next, in UAT now."
+   },
+   {
+    "callout": "Know the people? Please don't post resident or tenant details in comments on this page."
+   }
+  ]
+ },
+ {
+  "id": "dlv-page-status-reports",
+  "type": "page",
+  "site": "delivery",
+  "news": false,
+  "title": "How to write a monthly status report",
+  "author": "P025",
+  "created": "2026-10-05",
+  "summary": "A five-minute guide for project managers. Reports are issued on the last Friday of each month.",
+  "blocks": [
+   {
+    "p": "Every in-flight project issues a status report on the last Friday of the month. The PMO reviews the reports at the portfolio review on the following Tuesday, and customers' sponsors read them. A good report takes 30 minutes to write and saves hours of follow-up questions."
+   },
+   {
+    "h2": "The five rules"
+   },
+   {
+    "numbered": [
+     "**Calculate the RAG.** Use the methodology rules: Red means go-live at risk by more than 30 days or a burn factor over 1.25. Don't round a Red down to Amber.",
+     "**Say what finished.** List the milestones and deliverables completed, not the meetings held.",
+     "**Explain any forecast move.** If the go-live date changed, say why in one sentence.",
+     "**Name the help you need.** For example: 'Council to confirm four ring-fenced testers by 04/12.'",
+     "**Check your change requests.** List any chargeable CRs that are implemented but not yet raised for billing."
+    ]
+   },
+   {
+    "h2": "Using Copilot"
+   },
+   {
+    "p": "Copilot in Word can draft the commentary from your RAID log and last month's report. Try: *'Using the RAID log and the October status report for this project, draft the progress and risks sections for November. Keep it under 200 words and flag anything that changed.'* Check every date and number against Projectory before you issue the report."
+   },
+   {
+    "h2": "Where reports live"
+   },
+   {
+    "p": "Implementation Services > Project Status Reports > <customer name>. Do not email reports as attachments: send the link."
+   }
+  ]
+ },
+ {
+  "id": "ser-psr",
+  "type": "series",
+  "site": "delivery",
+  "library": "Project Status Reports",
+  "folder": "{{row.customer_name}}",
+  "sql": "SELECT p.report_id, p.project_id, p.project_name, p.customer_name, p.product_code, p.project_type, p.period, p.phase, p.rag, p.pct_complete,\n p.planned_go_live, p.forecast_go_live, p.budget_days, p.days_used, p.open_crs, p.approved_cr_value_gbp, p.key_risk,\n ip.customer_sponsor, ip.start_date, ip.burn_factor, ip.next_milestone, ip.budget_gbp, ip.cost_to_date_gbp, ip.contract_id, ip.product_name,\n COALESCE(e.full_name, p.project_manager_id) AS pm_name,\n CASE WHEN p.project_manager_id LIKE 'P%' THEN p.project_manager_id ELSE 'P025' END AS author_id,\n CAST(julianday(p.forecast_go_live) - julianday(p.planned_go_live) AS INTEGER) AS variance_days,\n CAST(ROUND(100.0 * p.days_used / p.budget_days) AS INTEGER) AS pct_budget_used,\n COALESCE(prev.rag, 'n/a') AS prev_rag,\n CASE WHEN prev.rag IS NULL THEN 'This is the first monthly report in the current reporting cycle.'\n      WHEN prev.rag = p.rag THEN 'RAG is unchanged from October (' || prev.rag || ').'\n      ELSE 'RAG has moved from ' || prev.rag || ' in October to ' || p.rag || ' this month.' END AS rag_change,\n CASE WHEN prev.forecast_go_live IS NULL THEN 'No previous forecast to compare.'\n      WHEN prev.forecast_go_live = p.forecast_go_live THEN 'The forecast go-live date has not moved since October.'\n      WHEN prev.forecast_go_live < p.forecast_go_live THEN 'The forecast go-live has moved later by ' || CAST(julianday(p.forecast_go_live) - julianday(prev.forecast_go_live) AS INTEGER) || ' days since the October report (was ' || strftime('%d/%m/%Y', prev.forecast_go_live) || ').'\n      ELSE 'The forecast go-live has come forward since October (was ' || strftime('%d/%m/%Y', prev.forecast_go_live) || ').' END AS forecast_change,\n CASE p.rag WHEN 'Red' THEN 'Red: the project cannot recover within its own resources. Under the delivery methodology the Director of Implementation Services has been informed, and a recovery plan and customer steering committee are required.'\n      WHEN 'Amber' THEN 'Amber: the project is at risk but recoverable with the actions below. The PMO will review it at the portfolio review on 01/12/2026.'\n      ELSE 'Green: on track against schedule and budget. No help needed from leadership this month.' END AS rag_text,\n CASE WHEN ip.burn_factor > 1.25 THEN 'Burn factor ' || ip.burn_factor || ' is above the Red threshold of 1.25.'\n      WHEN ip.burn_factor > 1.10 THEN 'Burn factor ' || ip.burn_factor || ' is in the Amber band (1.10 to 1.25).'\n      ELSE 'Burn factor ' || ip.burn_factor || ' is within the Green band (1.10 or below).' END AS burn_text,\n CASE p.phase\n   WHEN 'Initiation' THEN 'This month the team ran kick-off, agreed the project initiation document with the customer sponsor and opened the RAID log. Configuration workshops are being booked.'\n   WHEN 'Design & build' THEN 'Configuration workshops continued this month. Design decisions are logged in the RAID log and the build is tracking against the workshop plan.'\n   WHEN 'Data migration' THEN 'Data migration trial loads and reconciliation were the focus this month. Exceptions are logged in the reconciliation workbook and shared with the customer for confirmation.'\n   WHEN 'Testing (UAT)' THEN 'User acceptance testing continued this month. Defects are triaged twice weekly with the customer; the UAT exit report is the next gate.'\n   WHEN 'Cutover planning' THEN 'The cutover runbook and rehearsal were the focus this month, ahead of the go/no-go decision.'\n   WHEN 'Hypercare' THEN 'The service went live and the team is in hypercare: daily calls, defect fixes and preparation of the support handover pack.'\n   ELSE 'The pilot is in evaluation: assessors are rating outputs and the evaluation report is being drafted.' END AS progress_text,\n CASE WHEN p.open_crs > 0 THEN p.open_crs || ' change request(s) are open and awaiting decision.' ELSE 'No change requests are awaiting decision.' END AS cr_text,\n CASE WHEN p.rag = 'Red' THEN 'Decision on recovery approach and any commercial position from Avica leadership; customer to confirm resources against the recovery plan.'\n      WHEN p.rag = 'Amber' THEN 'Customer to confirm actions against the key risk (' || p.key_risk || ') by the next project meeting.'\n      ELSE 'None this month.' END AS help_text\nFROM project_status_reports p\nJOIN implementation_projects ip ON ip.project_id = p.project_id\nLEFT JOIN employees e ON e.employee_id = p.project_manager_id\nLEFT JOIN project_status_reports prev ON prev.project_id = p.project_id AND prev.report_date = '2026-10-30'\nWHERE p.report_date = '2026-11-27'\nORDER BY p.customer_name, p.project_id",
+  "filename": "Status Report - {{row.project_id}} - November 2026",
+  "author": "{{row.author_id}}",
+  "owner": "P025",
+  "classification": "Confidential",
+  "category": "Report",
+  "doc_type_label": "Project Status Report",
+  "tags": [
+   "status report",
+   "November 2026",
+   "{{row.customer_name}}",
+   "{{row.rag}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Project status report - {{row.project_name}} - {{row.period}}",
+   "summary": "November 2026 status report for {{row.project_id}} ({{row.customer_name}}, {{row.product_name}}): {{row.rag}}, {{row.phase}}, {{row.pct_complete}}% complete, forecast go-live {{row.forecast_go_live|date}}.",
+   "created": "2026-11-26",
+   "modified": "2026-11-27",
+   "version": "1.0",
+   "status": "Approved",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Report",
+       "{{row.report_id}}"
+      ],
+      [
+       "Project",
+       "{{row.project_id}} - {{row.project_name}}"
+      ],
+      [
+       "Reporting period",
+       "{{row.period}} (issued 27/11/2026)"
+      ],
+      [
+       "Customer sponsor",
+       "{{row.customer_sponsor}}"
+      ],
+      [
+       "Avica project manager",
+       "{{row.pm_name}}"
+      ],
+      [
+       "Project type",
+       "{{row.project_type}} ({{row.product_name}})"
+      ],
+      [
+       "Contract",
+       "{{row.contract_id}}"
+      ],
+      [
+       "Overall RAG",
+       "**{{row.rag}}** (October: {{row.prev_rag}})"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "{{row.rag_text}} {{row.rag_change}}"
+    },
+    {
+     "p": "The project is in **{{row.phase}}** and is {{row.pct_complete}}% complete. Baseline go-live was {{row.planned_go_live|date}}; the forecast is {{row.forecast_go_live|date}} ({{row.variance_days}} days against baseline). {{row.forecast_change}}"
+    },
+    {
+     "h1": "2. Progress this month"
+    },
+    {
+     "p": "{{row.progress_text}} Next milestone: **{{row.next_milestone}}**."
+    },
+    {
+     "h1": "3. Schedule and budget"
+    },
+    {
+     "table": {
+      "columns": [
+       "Measure",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Days used / budget",
+        "{{row.days_used}} of {{row.budget_days}} ({{row.pct_budget_used}}%)"
+       ],
+       [
+        "Burn factor",
+        "{{row.burn_factor}}"
+       ],
+       [
+        "Budget",
+        "{{row.budget_gbp|gbp}}"
+       ],
+       [
+        "Cost to date",
+        "{{row.cost_to_date_gbp|gbp}}"
+       ],
+       [
+        "Approved CR value to date",
+        "{{row.approved_cr_value_gbp|gbp}}"
+       ],
+       [
+        "Started",
+        "{{row.start_date|date}}"
+       ]
+      ],
+      "caption": "Table 1 - Schedule and budget"
+     }
+    },
+    {
+     "p": "{{row.burn_text}}"
+    },
+    {
+     "h1": "4. Trend"
+    },
+    {
+     "table": {
+      "sql": "SELECT period AS Report, rag AS RAG, phase AS Phase, pct_complete || '%' AS Complete, strftime('%d/%m/%Y', forecast_go_live) AS 'Forecast go-live', days_used || ' / ' || budget_days AS 'Days used / budget', open_crs AS 'Open CRs' FROM project_status_reports WHERE project_id='{{row.project_id}}' ORDER BY report_date",
+      "caption": "Table 2 - Monthly snapshots for this project"
+     }
+    },
+    {
+     "h1": "5. Key risk"
+    },
+    {
+     "p": "{{row.key_risk}}. Mitigations and owners are in the project RAID log."
+    },
+    {
+     "h1": "6. Change requests"
+    },
+    {
+     "p": "{{row.cr_text}}"
+    },
+    {
+     "table": {
+      "sql": "SELECT cr_id AS CR, title AS Title, status AS Status, CASE chargeable WHEN 1 THEN 'Yes' ELSE 'No' END AS Chargeable, cost_gbp AS Value, CASE WHEN chargeable=1 AND status='Implemented' AND invoiced=0 THEN 'NOT RAISED FOR BILLING' WHEN invoiced=1 THEN 'Invoiced' ELSE '-' END AS Billing FROM change_requests WHERE project_id='{{row.project_id}}' ORDER BY cr_number",
+      "format": {
+       "Value": "gbp"
+      },
+      "caption": "Table 3 - Change requests on this project"
+     }
+    },
+    {
+     "h1": "7. Help needed"
+    },
+    {
+     "p": "{{row.help_text}}"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ser-cr",
+  "type": "series",
+  "site": "delivery",
+  "library": "Change Requests",
+  "folder": "{{row.customer_name}}",
+  "sql": "SELECT c.*, ip.project_name, ip.status AS project_phase, ip.rag AS project_rag,\n COALESCE(pm.full_name, c.project_manager_id) AS pm_name, COALESCE(ap.full_name, c.approver_id) AS approver_name,\n CASE WHEN c.project_manager_id LIKE 'P%' THEN c.project_manager_id ELSE 'P025' END AS author_id,\n CASE c.chargeable WHEN 1 THEN 'Chargeable' ELSE 'Non-chargeable' END AS charge_label,\n CASE WHEN c.chargeable = 1 THEN CAST(ROUND(c.cost_gbp / 975.0) AS INTEGER) || ' days at £975' ELSE 'n/a (non-chargeable)' END AS pricing,\n COALESCE(strftime('%d/%m/%Y', c.decision_date), 'pending') AS decision_txt,\n CASE c.status\n   WHEN 'Proposed' THEN 'Proposed. Effort estimate due within 5 working days of the request.'\n   WHEN 'Under assessment' THEN 'Under assessment. Avica is estimating effort and impact; no work may start.'\n   WHEN 'Approved' THEN 'Approved by both parties. Work may proceed.'\n   WHEN 'Implemented' THEN 'Implemented.'\n   ELSE 'Rejected. No work will be carried out under this CR.' END AS status_text,\n CASE WHEN c.chargeable = 1 AND c.status = 'Implemented' AND c.invoiced = 0 THEN 'BILLING EXCEPTION: this chargeable CR is Implemented but has not been raised for billing. The Change Request Procedure requires it to be raised in Projectory within 5 working days of implementation. Project manager to raise it now and confirm to the PMO.'\n      WHEN c.chargeable = 1 AND c.invoiced = 1 THEN 'Invoiced. No further billing action.'\n      WHEN c.chargeable = 1 AND c.status = 'Approved' THEN 'To be raised for billing in Projectory within 5 working days of implementation.'\n      WHEN c.chargeable = 1 THEN 'Chargeable if approved; nothing to bill yet.'\n      ELSE 'Non-chargeable: effort recorded against the project for visibility only.' END AS billing_text,\n CASE c.category\n   WHEN 'Scope' THEN 'Adds to or changes the deliverables in the statement of work.'\n   WHEN 'Timeline' THEN 'Changes the agreed milestones or go-live date.'\n   WHEN 'Integration' THEN 'Adds or changes an interface with another system.'\n   WHEN 'Data migration' THEN 'Changes the data to be migrated or the migration approach.'\n   WHEN 'Training' THEN 'Changes the training to be delivered.'\n   ELSE 'Changes the configuration of the product.' END AS category_text,\n CASE WHEN c.schedule_impact_days > 0 THEN 'This change moves the go-live date by ' || c.schedule_impact_days || ' days.' ELSE 'No impact on the go-live date.' END AS schedule_text\nFROM change_requests c\nJOIN implementation_projects ip ON ip.project_id = c.project_id\nLEFT JOIN employees pm ON pm.employee_id = c.project_manager_id\nLEFT JOIN employees ap ON ap.employee_id = c.approver_id\nWHERE c.raised_date >= '2026-10-01'\nORDER BY c.cr_id",
+  "filename": "{{row.cr_id}} - {{row.title}}",
+  "author": "{{row.author_id}}",
+  "owner": "P025",
+  "classification": "Internal",
+  "category": "Form",
+  "doc_type_label": "Change Request",
+  "tags": [
+   "change request",
+   "{{row.customer_name}}",
+   "{{row.status}}",
+   "{{row.charge_label}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Change request {{row.cr_id}}: {{row.title}}",
+   "summary": "{{row.cr_id}} on {{row.project_id}} ({{row.customer_name}}): {{row.title}}. {{row.category}}, {{row.charge_label}}, {{row.cost_gbp|gbp}}, status {{row.status}}.",
+   "created": "{{row.raised_date}}",
+   "modified": "2026-11-27",
+   "version": "1.0",
+   "status": "Approved",
+   "doc_control": false,
+   "blocks": [
+    {
+     "kv": [
+      [
+       "CR reference",
+       "{{row.cr_id}} (CR {{row.cr_number}} on this project)"
+      ],
+      [
+       "Project",
+       "{{row.project_id}} - {{row.project_name}}"
+      ],
+      [
+       "Project phase / RAG",
+       "{{row.project_phase}} / {{row.project_rag}}"
+      ],
+      [
+       "Raised",
+       "{{row.raised_date|date}} by {{row.requested_by}}"
+      ],
+      [
+       "Avica project manager",
+       "{{row.pm_name}}"
+      ],
+      [
+       "Category",
+       "{{row.category}}"
+      ],
+      [
+       "Status",
+       "{{row.status}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Description of change"
+    },
+    {
+     "p": "**{{row.title}}.** {{row.category_text}} Requested by {{row.requested_by}} on {{row.raised_date|date}}."
+    },
+    {
+     "h1": "2. Impact assessment"
+    },
+    {
+     "table": {
+      "columns": [
+       "Measure",
+       "Assessment"
+      ],
+      "rows": [
+       [
+        "Effort",
+        "{{row.impact_days}} days"
+       ],
+       [
+        "Schedule",
+        "{{row.schedule_text}}"
+       ],
+       [
+        "Commercial",
+        "{{row.charge_label}}: {{row.cost_gbp|gbp}} ({{row.pricing}})"
+       ]
+      ],
+      "caption": "Table 1 - Impact"
+     }
+    },
+    {
+     "h1": "3. Decision"
+    },
+    {
+     "p": "{{row.status_text}}"
+    },
+    {
+     "table": {
+      "columns": [
+       "",
+       "Avica",
+       "Customer"
+      ],
+      "rows": [
+       [
+        "Approver",
+        "{{row.approver_name}}",
+        "{{row.customer_approver}}"
+       ],
+       [
+        "Decision date",
+        "{{row.decision_txt}}",
+        "{{row.decision_txt}}"
+       ]
+      ],
+      "caption": "Table 2 - Approvals"
+     }
+    },
+    {
+     "h1": "4. Billing"
+    },
+    {
+     "p": "{{row.billing_text}}"
+    },
+    {
+     "h1": "5. Other change requests on this project"
+    },
+    {
+     "table": {
+      "sql": "SELECT cr_id AS CR, strftime('%d/%m/%Y', raised_date) AS Raised, title AS Title, status AS Status, CASE chargeable WHEN 1 THEN 'Yes' ELSE 'No' END AS Chargeable, cost_gbp AS Value, CASE invoiced WHEN 1 THEN 'Yes' ELSE 'No' END AS Invoiced FROM change_requests WHERE project_id='{{row.project_id}}' AND cr_id != '{{row.cr_id}}' ORDER BY cr_number",
+      "format": {
+       "Value": "gbp"
+      },
+      "caption": "Table 3 - Related CRs"
+     }
+    }
+   ]
+  }
+ }
+]

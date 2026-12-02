@@ -1,0 +1,2295 @@
+[
+ {
+  "id": "prd-roadmap-2027",
+  "type": "pptx",
+  "title": "Product roadmap 2027",
+  "site": "product",
+  "library": "Product Roadmaps",
+  "category": "Strategy",
+  "author": "P004",
+  "owner": "P004",
+  "created": "2026-10-12",
+  "modified": "2026-11-18",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "2027 product roadmap: Ratewise Cloud migration, Paylane resilience, Frontdoor bilingual forms and the Ratewise Assist route to general release.",
+  "tags": [
+   "roadmap",
+   "2027",
+   "Ratewise",
+   "Paylane",
+   "Frontdoor",
+   "Assist"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Product roadmap 2027",
+    "subtitle": "Cloud, resilience, bilingual services and responsible AI",
+    "meta": "Marcus Adeyemi, Chief Product & Technology Officer | Product Council, 18/11/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Where we start from",
+    "kpis": [
+     {
+      "value": "{{fact:prd_classic_contracts}}",
+      "label": "Ratewise Classic contracts still on-premise",
+      "note": "End of support 30/09/2028"
+     },
+     {
+      "value": "{{fact:prd_paylane_customers}}",
+      "label": "Customers taking payments through Paylane",
+      "note": "PCI DSS Level 1"
+     },
+     {
+      "value": "{{fact:prd_cert_expiry_incidents}}",
+      "label": "Major incidents caused by expired certificates",
+      "note": "{{fact:prd_cert_expiry_credits}} in credits"
+     },
+     {
+      "value": "{{fact:prd_assist_pilots}}",
+      "label": "Ratewise Assist pilot councils",
+      "note": "Human decides, every time"
+     }
+    ],
+    "notes": "All four numbers come from the live registers. The certificate number is the one the board keeps asking about. It is an operations failure, but it has a product answer: automated certificate management is in Theme 2."
+   },
+   {
+    "layout": "bullets",
+    "title": "Four themes for 2027",
+    "bullets": [
+     "1. Ratewise Cloud everywhere: migrate every Classic customer before end of support",
+     "2. Paylane resilience: no single point of failure on collection days",
+     "3. Frontdoor for everyone: Welsh language forms and WCAG 2.2 AA",
+     "4. Ratewise Assist: from pilot to a controlled general release",
+     "Cross-cutting: certificate automation, access reviews and the Copilot-ready tenant"
+    ],
+    "notes": "We are deliberately not adding a fifth theme. Housing & Care (Keyhold, Kindred) has its own roadmap from Zoe Harcourt; the dependencies are on the last slide."
+   },
+   {
+    "layout": "two_column",
+    "title": "Theme 1: Ratewise Cloud everywhere",
+    "left": {
+     "heading": "What we will ship",
+     "bullets": [
+      "Migration factory: repeatable 16-week plan for district councils",
+      "Automated reconciliation reports for trial loads (arrears, credits, instalments)",
+      "Classic-to-Cloud data mapping v3 (NNDR reliefs, CTR schemes)",
+      "Release 26.4 (December) and quarterly releases from 27.1"
+     ]
+    },
+    "right": {
+     "heading": "Why it matters",
+     "bullets": [
+      "{{fact:prd_classic_arr}} ARR is still on Classic",
+      "Classic end of support is 30/09/2028",
+      "Northbridge trial load 2 showed arrears variances: tooling must catch these earlier",
+      "Annual billing freeze limits cutover windows to April-January"
+     ]
+    },
+    "notes": "The migration factory is the single biggest commercial lever in the 2029 strategy. Each slipped migration pushes another council into holding-over."
+   },
+   {
+    "layout": "two_column",
+    "title": "Theme 2: Paylane resilience",
+    "left": {
+     "heading": "Problems we are fixing",
+     "bullets": [
+      "MI-122: direct debit run failed for 1 June instalments",
+      "Reconciliation files delayed (MI-118, MI-123, MI-124)",
+      "DR test 2026: failover took 3 h 25 min against a 2 h RTO",
+      "Gateway certificate expired in MI-114"
+     ]
+    },
+    "right": {
+     "heading": "2027 deliverables",
+     "bullets": [
+      "Active-active payment gateway across UK South and UK West (Q2)",
+      "Collection-day release freeze enforced in the pipeline",
+      "Automated replica promotion and DNS failover (Q1)",
+      "Certificate automation for all public endpoints (Q1, subject to funding)"
+     ]
+    },
+    "notes": "The October board approved £85k for certificate tooling but none has been released. If it is released in December we can deliver it in Q1; otherwise it moves to the H2 budget and we carry the risk through annual billing."
+   },
+   {
+    "layout": "bullets",
+    "title": "Theme 3: Frontdoor for everyone",
+    "bullets": [
+     "Bilingual (Welsh/English) form builder: release 5.3, January 2027",
+     "Welsh resident account pages and email templates: release 5.4, April 2027",
+     "{{fact:prd_welsh_councils}} Welsh councils need this to meet their Welsh Language Standards",
+     "WCAG 2.2 AA re-audit of all standard forms by March 2027",
+     "Single sign-on with council identity providers (requested by Brackenfold; currently a rejected CR)"
+    ],
+    "notes": "Copperdale asked again on 25/11. The backlog is in prd-welsh-language-backlog; first epic is already in sprint."
+   },
+   {
+    "layout": "steps",
+    "title": "Theme 4: Ratewise Assist - pilot to general release",
+    "steps": [
+     {
+      "label": "Now",
+      "text": "Pilots at Westmere, Northbridge and Kestrel Vale; interim evaluation in December"
+     },
+     {
+      "label": "Q1",
+      "text": "Fix missed-document defect; accuracy target 95% on income evidence"
+     },
+     {
+      "label": "Q2",
+      "text": "AI governance board sign-off; model card and DPIA template published"
+     },
+     {
+      "label": "Q3",
+      "text": "Controlled release to 10 councils; human review mandatory"
+     },
+     {
+      "label": "Q4",
+      "text": "General availability, priced per assessor seat"
+     }
+    ],
+    "notes": "Guardrails are non-negotiable: no automated decisions, every summary shows its sources, assessors confirm before any award. Risk R08 owner is Hannah Kowalski."
+   },
+   {
+    "layout": "table",
+    "title": "2027 release plan",
+    "table": {
+     "columns": [
+      "Quarter",
+      "Ratewise",
+      "Paylane",
+      "Frontdoor",
+      "Assist"
+     ],
+     "rows": [
+      [
+       "Q1 (Jan-Mar)",
+       "27.1 (post-billing)",
+       "8.6: automated failover",
+       "5.3: Welsh forms",
+       "0.10: accuracy fixes"
+      ],
+      [
+       "Q2 (Apr-Jun)",
+       "27.2: CTR scheme changes",
+       "9.0: active-active gateway",
+       "5.4: Welsh accounts",
+       "Governance sign-off"
+      ],
+      [
+       "Q3 (Jul-Sep)",
+       "27.3: migration factory v2",
+       "9.1: open banking pilot",
+       "5.5: SSO",
+       "1.0 controlled release"
+      ],
+      [
+       "Q4 (Oct-Dec)",
+       "27.4: annual billing prep",
+       "9.2",
+       "5.6",
+       "1.1 general availability"
+      ]
+     ]
+    }
+   },
+   {
+    "layout": "chart",
+    "title": "Support demand by product (tickets since December 2025)",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT p.product_name AS Product, COUNT(*) AS Tickets FROM support_tickets t JOIN products p USING(product_code) WHERE t.opened_at >= '2025-12-01' GROUP BY 1 ORDER BY 2 DESC"
+    },
+    "notes": "Paylane generates the most tickets; that is part of the case for the resilience theme."
+   },
+   {
+    "layout": "bullets",
+    "title": "Decisions we need from the Product Council",
+    "bullets": [
+     "Approve the four themes and the release plan",
+     "Ask the board to release the £85k certificate tooling budget approved in October",
+     "Agree that Assist general release is gated on the AI governance board, not on the sales pipeline",
+     "Confirm Housing & Care dependencies: Keyhold 12.2 and Kindred 7.7 share the identity platform upgrade"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-ratewise-prd-assist",
+  "type": "docx",
+  "title": "PRD: Ratewise Assist v1",
+  "site": "product",
+  "library": "Product Requirements",
+  "category": "Requirements",
+  "author": "P024",
+  "owner": "P024",
+  "modified_by": "P023",
+  "created": "2026-09-02",
+  "modified": "2026-11-24",
+  "version": "0.7",
+  "status": "Draft",
+  "classification": "Confidential",
+  "summary": "Draft requirements for Ratewise Assist v1: evidence summaries for benefit assessors, guardrails, human-in-the-loop controls and success measures.",
+  "tags": [
+   "Ratewise Assist",
+   "AI",
+   "PRD",
+   "human in the loop",
+   "DPIA"
+  ],
+  "doc_type_label": "Product Requirements Document",
+  "version_history": [
+   {
+    "version": "0.5",
+    "date": "2026-09-02",
+    "by": "P024",
+    "change": "First draft from pilot learnings"
+   },
+   {
+    "version": "0.7",
+    "date": "2026-11-24",
+    "by": "P023",
+    "change": "Added skipped-document requirement after Kestrel Vale report; review comments from DPO"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Ratewise Assist reads the evidence a resident sends with a Housing Benefit or Council Tax Reduction claim (payslips, bank statements, Universal Credit award letters, tenancy agreements) and produces a short, sourced summary for the assessor. It does not decide anything. The assessor reviews the summary, checks the source documents and makes the decision in Ratewise as they do today."
+   },
+   {
+    "p": "Version 1 takes the product from the current pilot ({{fact:prd_assist_pilots}} councils on release 0.9 beta) to a controlled release that we can sell. This document sets out what v1 must do, what it must never do, and how we will know it is safe."
+   },
+   {
+    "h1": "2. Problem"
+   },
+   {
+    "bullets": [
+     "Assessors spend 20-35 minutes per new claim reading and keying evidence; most of that is finding the right figures in long documents.",
+     "Processing times at managed service clients rose sharply this autumn (Westmere averaged {{sql:SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'}} days for new claims in October).",
+     "Most QC failures at Kestrel Vale are income calculation errors: figures read from the wrong period or the wrong document."
+    ]
+   },
+   {
+    "h1": "3. Users"
+   },
+   {
+    "table": {
+     "columns": [
+      "User",
+      "Need"
+     ],
+     "rows": [
+      [
+       "Benefits assessor (council or Avica Managed Services)",
+       "See the relevant income, capital and household facts quickly, with a link to the page they came from"
+      ],
+      [
+       "Team leader / QC checker",
+       "See what the assessor saw and what they changed, for quality checking"
+      ],
+      [
+       "Council DPO",
+       "Evidence that processing is lawful, minimised and reviewed (DPIA support pack)"
+      ],
+      [
+       "Avica support",
+       "Diagnose a bad summary without seeing more personal data than necessary"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Requirements"
+   },
+   {
+    "h2": "4.1 Must have"
+   },
+   {
+    "numbered": [
+     "Summarise each uploaded evidence document into: document type, period covered, income amounts (gross and net), frequency, payer, and any capital figures.",
+     "Show, for every extracted figure, the source document name and page; clicking opens the page highlighted.",
+     "Flag documents it could not read (scans below quality threshold, handwritten pages, password-protected PDFs) instead of guessing.",
+     "List expected evidence that is missing for the claim type (for example, no payslip for a declared employer).",
+     "Record the assessor's confirm/amend action against each figure and keep the original AI output for 6 years (subsidy audit).",
+     "Process only in Azure UK South; no data leaves the council's Ratewise tenancy for model training."
+    ],
+    "comment": [
+     {
+      "by": "P036",
+      "text": "Point 6: please add that prompts and outputs are not retained by the model provider (abuse monitoring opt-out is approved for our subscription). The DPIA conditions on DPIA-7009 depend on this wording."
+     },
+     {
+      "by": "P023",
+      "text": "Point 3 is the fix for the Kestrel Vale incident (MBX-026): the summary skipped an income document without saying so. Can we make this a release blocker?"
+     }
+    ]
+   },
+   {
+    "h2": "4.2 Should have"
+   },
+   {
+    "bullets": [
+     "Compare declared income on the claim form with evidence and highlight differences above £5 a week.",
+     "Welsh language summaries for Welsh councils (depends on the Frontdoor bilingual work).",
+     "A QC view that samples AI-assisted claims for checking."
+    ]
+   },
+   {
+    "h2": "4.3 Will not do (v1)"
+   },
+   {
+    "bullets": [
+     "Calculate entitlement or recommend an award.",
+     "Contact the resident.",
+     "Process special category data beyond what is in the evidence (no inference of health or disability).",
+     "Run on Ratewise Classic."
+    ]
+   },
+   {
+    "h1": "5. Guardrails and human in the loop"
+   },
+   {
+    "callout": "No automated decisions. Ratewise will not allow an award to be made until the assessor has opened the evidence summary and confirmed or amended each figure. This is a hard control in the product, not a training message.",
+    "title": "Rule 1"
+   },
+   {
+    "bullets": [
+     "Every summary shows a banner: 'AI-generated summary - check against the evidence before you decide.'",
+     "Confidence below 0.85 on any figure shows it in amber and requires the assessor to open the source page.",
+     "Model and prompt versions are logged with every summary.",
+     "A council can switch Assist off for a claim type or for everyone, instantly, from Ratewise administration."
+    ]
+   },
+   {
+    "h1": "6. Success measures"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "Pilot baseline",
+      "v1 target"
+     ],
+     "rows": [
+      [
+       "Figures extracted correctly (sampled)",
+       "91%",
+       "95% or better"
+      ],
+      [
+       "Documents silently skipped",
+       "3 known cases",
+       "Zero (all unreadable documents flagged)"
+      ],
+      [
+       "Assessor time per new claim",
+       "27 min",
+       "18 min"
+      ],
+      [
+       "QC fail rate on AI-assisted claims",
+       "Not yet measured",
+       "No worse than non-assisted claims"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P004",
+     "text": "Where does the 91% come from? If it is the Westmere sample only, say so - Northbridge's numbers were lower."
+    }
+   },
+   {
+    "h1": "7. Open questions"
+   },
+   {
+    "numbered": [
+     "Pricing: per assessor seat or per claim? (Commercial, Fiona Gallagher's team)",
+     "Do we need DCB-style clinical safety for health evidence? Legal view expected December.",
+     "Can managed services use Assist for clients who have not bought it? (No, unless the client's DPIA covers it.)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-release-notes-rw-2611",
+  "type": "docx",
+  "title": "Ratewise 26.4 release notes (November 2026)",
+  "site": "product",
+  "library": "Release Notes",
+  "category": "Release Notes",
+  "author": "P023",
+  "owner": "P023",
+  "created": "2026-11-20",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Customer release notes for Ratewise 26.4: annual billing 2027/28 readiness, recovery batch monitoring after MI-127, SPD interface and fixes.",
+  "tags": [
+   "release notes",
+   "Ratewise",
+   "26.4",
+   "annual billing"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Product",
+      "Avica Ratewise (Cloud)"
+     ],
+     [
+      "Release",
+      "26.4"
+     ],
+     [
+      "Current production release",
+      "{{fact:prd_ratewise_release}}"
+     ],
+     [
+      "Deployment",
+      "Staged: early adopters 05/12/2026, all customers 12/12/2026 (before the change freeze)"
+     ],
+     [
+      "Downtime",
+      "None expected; overnight batch delayed by up to 30 minutes on deployment night"
+     ]
+    ]
+   },
+   {
+    "h1": "Highlights"
+   },
+   {
+    "bullets": [
+     "**Annual billing 2027/28 readiness:** new parameter screens for council tax increases, parish precepts and the long-term empty premium changes.",
+     "**Recovery batch monitoring:** the overnight reminder and final notice run now writes a completion record and alerts the service desk if it does not finish by 05:00 (follow-up from MI-127).",
+     "**Single person discount review interface:** import and export in the agreed file format (Northbridge CR-5013).",
+     "**Universal Credit data share:** clearer error messages when a file fails validation, with the line number."
+    ]
+   },
+   {
+    "h1": "Changes by module"
+   },
+   {
+    "table": {
+     "columns": [
+      "Module",
+      "Change",
+      "Ref"
+     ],
+     "rows": [
+      [
+       "Council tax",
+       "Empty homes premium: second homes premium supports a start date per council",
+       "RW-8812"
+      ],
+      [
+       "Council tax",
+       "Instalment profiles for 10 and 12 months generated in one run",
+       "RW-8790"
+      ],
+      [
+       "Business rates",
+       "Small business rate relief thresholds updated; transitional relief tables loaded",
+       "RW-8833"
+      ],
+      [
+       "Benefits",
+       "CTR scheme year 2027/28 cloning wizard",
+       "RW-8801"
+      ],
+      [
+       "Benefits",
+       "Ratewise Assist summaries now list unreadable documents (pilot councils only)",
+       "AIA-212"
+      ],
+      [
+       "Recovery",
+       "Batch completion record and 05:00 alert",
+       "RW-8846"
+      ],
+      [
+       "Integrations",
+       "UC data share validation messages",
+       "RW-8768"
+      ],
+      [
+       "Integrations",
+       "SPD review file import/export",
+       "RW-8821"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Fixed issues"
+   },
+   {
+    "bullets": [
+     "Refund report by fund code omitted refunds made by cheque (RW-8759).",
+     "Arrears balance on the account summary did not include costs added the same day (RW-8770).",
+     "Bulk letters with Welsh templates printed English headers (RW-8781)."
+    ]
+   },
+   {
+    "h1": "Known issues"
+   },
+   {
+    "bullets": [
+     "Reports run between 02:00 and 02:30 on deployment night may time out. Re-run after 03:00.",
+     "Ratewise Classic customers: these changes are not available in Classic 19.8 LTS."
+    ]
+   },
+   {
+    "h1": "What you need to do"
+   },
+   {
+    "numbered": [
+     "Read the annual billing checklist knowledge article before setting 2027/28 parameters.",
+     "Tell your recovery team about the new 05:00 alert; the service desk will call your named contact if the batch has not completed.",
+     "Raise any questions with the service desk quoting 'Release 26.4'."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-release-notes-pay-2610",
+  "type": "docx",
+  "title": "Paylane 8.4 release notes (October 2026)",
+  "site": "product",
+  "library": "Release Notes",
+  "category": "Release Notes",
+  "author": "P021",
+  "owner": "P021",
+  "created": "2026-10-09",
+  "modified": "2026-10-21",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Customer release notes for Paylane 8.4: direct debit pre-run checks (MI-122 fix), collection-day release freeze, faster reconciliation files and recurring card payments.",
+  "tags": [
+   "release notes",
+   "Paylane",
+   "direct debit",
+   "MI-122"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Product",
+      "Avica Paylane"
+     ],
+     [
+      "Release",
+      "{{sql:SELECT current_release FROM products WHERE product_code='PAY'}}"
+     ],
+     [
+      "Deployed",
+      "20/10/2026 22:00-23:30 (no customer downtime)"
+     ],
+     [
+      "PCI DSS impact",
+      "Assessed by the QSA as no change to scope"
+     ]
+    ]
+   },
+   {
+    "h1": "What's new"
+   },
+   {
+    "bullets": [
+     "**Direct debit pre-run checks.** Before each collection run Paylane now validates the file against the bank's format, checks the total against the expected instalments (tolerance 2%) and holds the run if either fails. This is the main fix from MI-122, when the 1 June run failed after a release changed the file header.",
+     "**Release freeze on collection days.** Deployments are blocked automatically in the pipeline on the 1st, 15th and 28th of each month and the two working days before.",
+     "**Reconciliation file delivery.** Files are now generated in parallel per customer; the late files seen in MI-118, MI-123 and MI-124 were caused by one large customer delaying the queue.",
+     "**Recurring card payments** for garden waste and other annual subscriptions (requested by several councils)."
+    ]
+   },
+   {
+    "h1": "Fixes"
+   },
+   {
+    "table": {
+     "columns": [
+      "Ref",
+      "Issue fixed"
+     ],
+     "rows": [
+      [
+       "PAY-2291",
+       "Telephone payments: IVR timeout after 90 seconds on 3-D Secure challenge"
+      ],
+      [
+       "PAY-2304",
+       "BACS reason code ADDACS 1 (instruction cancelled) not shown in the mandate history"
+      ],
+      [
+       "PAY-2312",
+       "Kiosk receipts printed the wrong fund name for sundry debt"
+      ],
+      [
+       "PAY-2320",
+       "Refund report rounding difference of 1p on split payments"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Actions for customers"
+   },
+   {
+    "bullets": [
+     "No action needed for the pre-run checks; your finance team will receive an email if a run is held.",
+     "To use recurring card payments, ask your Customer Success Manager - configuration is a chargeable change if new fund codes are needed."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-architecture-overview",
+  "type": "docx",
+  "title": "Platform architecture overview",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Architecture",
+  "author": "P022",
+  "owner": "P022",
+  "approved_by": "P004",
+  "created": "2025-04-14",
+  "modified": "2026-09-30",
+  "version": "3.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Reference overview of Avica's Azure UK hosting, tenancy model, identity, certificates, resilience targets and integration patterns.",
+  "tags": [
+   "architecture",
+   "Azure",
+   "identity",
+   "certificates",
+   "RTO"
+  ],
+  "review_date": "2027-03-31",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This overview explains how Avica's cloud products are built and hosted, for engineers, solution architects, bid writers and security reviewers. It is the reference for G-Cloud service definitions and for customer security questionnaires. Detailed designs are in Azure DevOps wikis."
+   },
+   {
+    "h1": "2. Hosting"
+   },
+   {
+    "bullets": [
+     "All cloud products run in Microsoft Azure UK South (primary) with UK West as the paired disaster recovery region. Customer data is stored and processed in the UK only.",
+     "Production, pre-production, UAT and development are separate subscriptions with separate access groups. Production data is never copied to lower environments without pseudonymisation (Data migration standard).",
+     "Ratewise Classic is the exception: it runs in customers' own data centres and Avica connects through customer-managed VPNs."
+    ]
+   },
+   {
+    "h1": "3. Tenancy model"
+   },
+   {
+    "table": {
+     "columns": [
+      "Product",
+      "Tenancy",
+      "Data store",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Ratewise",
+       "Single-tenant database per council; shared application tier",
+       "Azure SQL (Business Critical)",
+       "Batch jobs per tenant; DWP interface via the Public Services Network gateway"
+      ],
+      [
+       "Paylane",
+       "Multi-tenant with row-level isolation",
+       "Azure SQL + tokenisation vault",
+       "Card data never stored; PCI DSS Level 1 cardholder data environment is a separate subscription"
+      ],
+      [
+       "Frontdoor",
+       "Multi-tenant",
+       "Azure SQL + Blob storage",
+       "Resident identity via Avica Identity (Entra External ID)"
+      ],
+      [
+       "Keyhold",
+       "Single-tenant database",
+       "Azure SQL",
+       "Mobile app syncs through API Management"
+      ],
+      [
+       "Kindred",
+       "Single-tenant database",
+       "Azure SQL (Business Critical)",
+       "Special category data; field-level encryption on safeguarding notes"
+      ],
+      [
+       "Casefile",
+       "Multi-tenant",
+       "Azure SQL + Blob storage",
+       ""
+      ],
+      [
+       "Pathway",
+       "Single-tenant database per trust",
+       "Azure SQL",
+       "DSPT evidence held by Trust, Security & Legal"
+      ],
+      [
+       "Ratewise Assist",
+       "Per-council deployment",
+       "Azure OpenAI (UK South) + Azure SQL",
+       "No training on customer data; abuse monitoring opt-out approved"
+      ]
+     ],
+     "caption": "Table 1 - Tenancy by product"
+    }
+   },
+   {
+    "h1": "4. Identity and access"
+   },
+   {
+    "p": "Staff users of customer systems sign in with their council's identity provider where single sign-on is configured, or with Avica Identity. Residents sign in to Frontdoor and Paylane through Avica Identity, which federates to the identity platform using signed tokens. The token-signing and TLS certificates for Avica Identity are therefore critical: if the signing certificate expires, residents cannot sign in to any Frontdoor portal. This is what happened in MI-128 on 03/11/2026."
+   },
+   {
+    "p": "Avica engineers access production only through Privileged Identity Management with just-in-time elevation, approval and session recording. Standing access to production databases is not permitted."
+   },
+   {
+    "h1": "5. Certificates and secrets"
+   },
+   {
+    "p": "Secrets are held in Azure Key Vault per environment. TLS certificates for public endpoints are issued by a commercial certificate authority and stored in Key Vault. Renewal is currently **manual**: the owning team receives an email 30 days before expiry. There is no single inventory owner (see ISO 27001 audit NC-01 and prd-cert-mgmt-proposal). {{fact:prd_cert_expiry_incidents}} major incidents have been caused by expired certificates: {{fact:prd_cert_expiry_list}}."
+   },
+   {
+    "h1": "6. Resilience"
+   },
+   {
+    "table": {
+     "columns": [
+      "Product",
+      "RPO",
+      "RTO",
+      "2026 DR test result"
+     ],
+     "rows": [
+      [
+       "Ratewise",
+       "15 min",
+       "4 h",
+       "Met (2 h 50 min)"
+      ],
+      [
+       "Paylane",
+       "5 min",
+       "2 h",
+       "Missed (3 h 25 min)"
+      ],
+      [
+       "Frontdoor",
+       "15 min",
+       "4 h",
+       "Met (1 h 40 min)"
+      ],
+      [
+       "Keyhold",
+       "15 min",
+       "8 h",
+       "Met"
+      ],
+      [
+       "Kindred",
+       "15 min",
+       "4 h",
+       "Met"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "7. Integration"
+   },
+   {
+    "bullets": [
+     "Public APIs are published through Azure API Management with OAuth 2.0 client credentials (see the Ratewise API integration guide).",
+     "DWP data shares (Universal Credit, VEP) arrive over the government secure network and are processed by the Ratewise integration service.",
+     "Payment acquirer and bank file transfers use SFTP with key rotation every 12 months."
+    ]
+   },
+   {
+    "h1": "8. Monitoring"
+   },
+   {
+    "p": "Azure Monitor and Application Insights feed the 24x7 operations dashboard. Alerts route to the on-call engineer through Helmsman ITSM. StatusBeacon publishes customer-facing status and maintenance notices."
+   }
+  ]
+ },
+ {
+  "id": "prd-cert-mgmt-proposal",
+  "type": "docx",
+  "title": "Proposal: automated certificate management",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Proposal",
+  "author": "P022",
+  "owner": "P022",
+  "created": "2025-12-08",
+  "modified": "2026-11-05",
+  "version": "1.2",
+  "status": "Under review",
+  "classification": "Internal",
+  "summary": "Engineering proposal for automated certificate lifecycle management, written after MI-114 and never funded; links the recurring certificate-expiry root cause to MI-128.",
+  "tags": [
+   "certificates",
+   "MI-114",
+   "MI-128",
+   "problem management",
+   "funding"
+  ],
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2025-12-08",
+    "by": "P022",
+    "change": "Proposal after MI-114 PIR"
+   },
+   {
+    "version": "1.1",
+    "date": "2026-01-23",
+    "by": "P022",
+    "change": "Deferred at investment review; status note added"
+   },
+   {
+    "version": "1.2",
+    "date": "2026-11-05",
+    "by": "P022",
+    "change": "Status updated after MI-128; incident table now live from the MI register"
+   }
+  ],
+  "blocks": [
+   {
+    "callout": "Status at 05/11/2026: NOT FUNDED. Deferred at the January 2026 investment review in favour of Paylane resilience. The October 2026 board approved £85,000 for certificate tooling (the original scope plus identity certificates), but none of it has been released and no purchase order has been raised. MI-128 (03/11/2026, Frontdoor identity certificate) is the fifth major incident with this root cause.",
+    "title": "Status"
+   },
+   {
+    "h1": "1. Why we are writing this"
+   },
+   {
+    "p": "On 17/11/2025 the TLS certificate on the Paylane payment gateway expired at midnight. Residents of {{fact:prd_mi114_customers}} customers could not pay online for {{sql:SELECT duration_minutes FROM major_incidents WHERE mi_id='MI-114'}} minutes and we paid {{fact:prd_mi114_credits}} in service credits (MI-114). The renewal reminder went to a shared mailbox for a team that had been reorganised in September."
+   },
+   {
+    "p": "MI-114 was not the first. MI-112 (Ratewise reports) and MI-113 (Keyhold mobile sync) in October 2025 were also expired certificates. Each PIR recommended 'improve certificate monitoring'. Each time we added a calendar reminder."
+   },
+   {
+    "h1": "2. The problem"
+   },
+   {
+    "bullets": [
+     "We have roughly 140 certificates across production (TLS, token signing, SFTP keys, API client certificates); no one knows the exact number.",
+     "Ownership is by team, and teams change. 31 certificates have an owner field that is blank or names a leaver.",
+     "Renewal is manual, needs a change ticket and two people, and is often left to the last week.",
+     "Certificates outside Key Vault (identity token signing, some SFTP keys) are not covered by the 30-day email at all."
+    ]
+   },
+   {
+    "h1": "3. Proposal"
+   },
+   {
+    "numbered": [
+     "Buy a certificate lifecycle management tool that discovers certificates across Azure subscriptions and public endpoints and keeps one inventory.",
+     "Automate renewal through ACME for all public TLS certificates and through Key Vault auto-rotation where the CA supports it.",
+     "Bring identity token-signing certificates under Key Vault with automatic rollover and a 60-day overlap.",
+     "Alert at 60, 30, 14 and 7 days to the on-call rota through Helmsman ITSM (not to email), and make an expiring certificate a P2 ticket at 14 days.",
+     "Name a single service owner: Head of Cloud Operations."
+    ]
+   },
+   {
+    "h1": "4. Cost"
+   },
+   {
+    "table": {
+     "columns": [
+      "Item",
+      "Year 1",
+      "Year 2 onwards"
+     ],
+     "rows": [
+      [
+       "Certificate lifecycle tool (subscription)",
+       "£22,000",
+       "£22,000"
+      ],
+      [
+       "Implementation and integration (engineering, 45 days)",
+       "£27,000",
+       "-"
+      ],
+      [
+       "Professional services from the vendor",
+       "£19,000",
+       "-"
+      ],
+      [
+       "**Total**",
+       "**£68,000**",
+       "**£22,000**"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Benefit"
+   },
+   {
+    "p": "Service credits alone from certificate incidents to date total {{fact:prd_cert_expiry_credits}}, before counting the cost of the incident bridges, PIRs, customer escalations and reputational damage at bid time. The proposal pays back on avoided credits from one Sev 1 incident."
+   },
+   {
+    "h1": "6. Incident history"
+   },
+   {
+    "table": {
+     "sql": "SELECT mi_id AS Incident, title AS Title, substr(start_at,9,2)||'/'||substr(start_at,6,2)||'/'||substr(start_at,1,4) AS Date, severity AS Severity, customers_affected AS Customers, service_credits_gbp AS Credits, pir_status AS PIR FROM major_incidents WHERE root_cause_category='Certificate expiry' ORDER BY start_at",
+     "format": {
+      "Credits": "gbp"
+     },
+     "caption": "Major incidents with certificate expiry as root cause (live register)"
+    }
+   },
+   {
+    "h1": "7. Decision requested"
+   },
+   {
+    "p": "Approve £68,000 from the FY2026 engineering capital budget and name the service owner. Without funding, the mitigation remains a spreadsheet and calendar reminders."
+   }
+  ]
+ },
+ {
+  "id": "prd-dr-test-report",
+  "type": "docx",
+  "title": "Disaster recovery test report 2026",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Report",
+  "author": "P022",
+  "owner": "P022",
+  "approved_by": "P004",
+  "created": "2026-09-28",
+  "modified": "2026-10-06",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Results of the September 2026 disaster recovery test: four products met their RTO; Paylane missed it (3 h 25 min against 2 h) and the actions to fix it.",
+  "tags": [
+   "disaster recovery",
+   "RTO",
+   "Paylane",
+   "business continuity"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Test window",
+      "19/09/2026 20:00 to 20/09/2026 06:00"
+     ],
+     [
+      "Scope",
+      "Ratewise, Paylane, Frontdoor, Keyhold, Kindred"
+     ],
+     [
+      "Scenario",
+      "Loss of Azure UK South; fail over to UK West"
+     ],
+     [
+      "Test lead",
+      "Ravi Chandran, Head of Engineering"
+     ],
+     [
+      "Observers",
+      "Owen Pritchard (Information Security), Lucy Brennan (Major Incident Manager)"
+     ]
+    ]
+   },
+   {
+    "h1": "Summary"
+   },
+   {
+    "p": "Four of five products recovered within their recovery time objective. **Paylane missed its RTO**: the target is 2 hours and full service, including the payment gateway, was restored in 3 hours 25 minutes. Data loss was within the RPO for all products."
+   },
+   {
+    "h1": "Results"
+   },
+   {
+    "table": {
+     "columns": [
+      "Product",
+      "RTO target",
+      "Achieved",
+      "RPO target",
+      "Data loss",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Ratewise",
+       "4 h",
+       "2 h 50 min",
+       "15 min",
+       "6 min",
+       "Pass"
+      ],
+      [
+       "Paylane",
+       "2 h",
+       "3 h 25 min",
+       "5 min",
+       "2 min",
+       "Fail (RTO)"
+      ],
+      [
+       "Frontdoor",
+       "4 h",
+       "1 h 40 min",
+       "15 min",
+       "4 min",
+       "Pass"
+      ],
+      [
+       "Keyhold",
+       "8 h",
+       "3 h 05 min",
+       "15 min",
+       "9 min",
+       "Pass"
+      ],
+      [
+       "Kindred",
+       "4 h",
+       "2 h 15 min",
+       "15 min",
+       "5 min",
+       "Pass"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Why Paylane was late"
+   },
+   {
+    "numbered": [
+     "Database replica promotion was a manual step and the runbook named an engineer who had left (45 minutes lost finding the right access).",
+     "The payment gateway DNS change needed the acquirer to update an allow-list; their out-of-hours contact took 50 minutes to respond.",
+     "The UK West gateway certificate had been renewed for UK South only and had to be re-issued during the test."
+    ]
+   },
+   {
+    "h1": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Automate Paylane replica promotion and DNS failover",
+      "owner": "P022",
+      "due": "2027-03-31",
+      "status": "In progress"
+     },
+     {
+      "action": "Agree pre-approved DR allow-list with acquirer",
+      "owner": "P021",
+      "due": "2026-12-15",
+      "status": "Open"
+     },
+     {
+      "action": "Add UK West endpoints to the certificate inventory",
+      "owner": "P037",
+      "due": "2026-10-31",
+      "status": "Overdue"
+     },
+     {
+      "action": "Update all runbooks to name roles, not people",
+      "owner": "P022",
+      "due": "2026-11-30",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "p": "Retest of Paylane only is planned for March 2027, after annual billing."
+   }
+  ]
+ },
+ {
+  "id": "prd-welsh-language-backlog",
+  "type": "xlsx",
+  "title": "Frontdoor Welsh language feature backlog",
+  "site": "product",
+  "library": "Product Requirements",
+  "category": "Backlog",
+  "author": "P023",
+  "owner": "P023",
+  "created": "2026-07-01",
+  "modified": "2026-11-26",
+  "version": "1.4",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Azure DevOps export of the Frontdoor Welsh language backlog: bilingual forms (5.3), Welsh resident accounts (5.4), accessibility and payments stories.",
+  "tags": [
+   "Frontdoor",
+   "Welsh language",
+   "backlog",
+   "accessibility"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Frontdoor Welsh language (bilingual) backlog, exported from Azure DevOps 26/11/2026.",
+     "Driver: Welsh councils must meet the Welsh Language Standards. Customers affected: see Customers sheet.",
+     "Story points use the team's Fibonacci scale. Target releases: 5.3 (January 2027) and 5.4 (April 2027)."
+    ]
+   },
+   {
+    "name": "Backlog",
+    "columns": [
+     "ID",
+     "Epic",
+     "Story",
+     "Priority",
+     "Points",
+     "Status",
+     "Target release",
+     "Requested by"
+    ],
+    "rows": [
+     [
+      "FD-3101",
+      "Bilingual forms",
+      "Form builder: enter every question, hint and error in Welsh and English",
+      "Must",
+      13,
+      "In sprint",
+      "5.3",
+      "Copperdale County Borough Council"
+     ],
+     [
+      "FD-3102",
+      "Bilingual forms",
+      "Language toggle on every form page; remembers the resident's choice",
+      "Must",
+      5,
+      "In sprint",
+      "5.3",
+      "Copperdale County Borough Council"
+     ],
+     [
+      "FD-3103",
+      "Bilingual forms",
+      "Welsh validation messages for dates, postcodes and NI numbers",
+      "Must",
+      5,
+      "Ready",
+      "5.3",
+      "Ravensmere County Borough Council"
+     ],
+     [
+      "FD-3104",
+      "Bilingual forms",
+      "Submission emails in the language the form was completed in",
+      "Must",
+      3,
+      "Ready",
+      "5.3",
+      "Eldermoor County Borough Council"
+     ],
+     [
+      "FD-3105",
+      "Bilingual forms",
+      "Translation export/import (XLIFF) for council translators",
+      "Should",
+      8,
+      "Ready",
+      "5.3",
+      ""
+     ],
+     [
+      "FD-3110",
+      "Resident account",
+      "Account pages, menus and notifications in Welsh",
+      "Must",
+      13,
+      "Refinement",
+      "5.4",
+      "Copperdale County Borough Council"
+     ],
+     [
+      "FD-3111",
+      "Resident account",
+      "Welsh SMS templates",
+      "Should",
+      3,
+      "Refinement",
+      "5.4",
+      ""
+     ],
+     [
+      "FD-3112",
+      "Resident account",
+      "Welsh language preference stored and passed to Ratewise for bills",
+      "Must",
+      8,
+      "Refinement",
+      "5.4",
+      "Ravensmere County Borough Council"
+     ],
+     [
+      "FD-3120",
+      "Accessibility",
+      "Screen reader pronunciation: lang attribute on mixed-language pages",
+      "Must",
+      2,
+      "Ready",
+      "5.3",
+      "Accessibility audit"
+     ],
+     [
+      "FD-3121",
+      "Accessibility",
+      "WCAG 2.2 AA re-test of bilingual templates",
+      "Must",
+      5,
+      "New",
+      "5.4",
+      "Accessibility audit"
+     ],
+     [
+      "FD-3130",
+      "Payments",
+      "Paylane payment pages in Welsh (hand-off from Frontdoor)",
+      "Should",
+      8,
+      "New",
+      "Paylane 9.0",
+      "Copperdale County Borough Council"
+     ],
+     [
+      "FD-3131",
+      "Reporting",
+      "Report of form completions by language",
+      "Could",
+      3,
+      "New",
+      "5.5",
+      "Eldermoor County Borough Council"
+     ]
+    ],
+    "totals": [
+     "Points"
+    ]
+   },
+   {
+    "name": "Customers",
+    "sql": "SELECT customer_name AS Customer, contact_name AS Contact, contact_title AS Role, products_held AS Products, CASE WHEN products_held LIKE '%FDR%' THEN 'Yes' ELSE 'No' END AS \"Has Frontdoor\" FROM customers WHERE org_type='Welsh council' ORDER BY 1"
+   }
+  ]
+ },
+ {
+  "id": "prd-tech-debt-register",
+  "type": "xlsx",
+  "title": "Technical debt register",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Register",
+  "author": "P022",
+  "owner": "P022",
+  "created": "2025-06-02",
+  "modified": "2026-11-12",
+  "version": "2.6",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Engineering technical debt register: 12 items with risk scores and linked major incidents; the two highest risks are certificate-related.",
+  "tags": [
+   "technical debt",
+   "engineering",
+   "certificates",
+   "risk"
+  ],
+  "sheets": [
+   {
+    "name": "Register",
+    "columns": [
+     "Ref",
+     "Product",
+     "Item",
+     "Impact",
+     "Risk (1-5)",
+     "Effort (days)",
+     "Owner",
+     "Status",
+     "Linked incidents"
+    ],
+    "rows": [
+     [
+      "TD-001",
+      "All",
+      "Manual certificate renewal; no single inventory",
+      "Outages when certificates expire",
+      5,
+      45,
+      "Ravi Chandran",
+      "Proposal unfunded",
+      "MI-112, MI-113, MI-114, MI-120, MI-128"
+     ],
+     [
+      "TD-002",
+      "Paylane",
+      "Manual replica promotion in DR",
+      "RTO missed in DR test",
+      4,
+      15,
+      "Ravi Chandran",
+      "In progress",
+      ""
+     ],
+     [
+      "TD-003",
+      "Ratewise",
+      "Overnight recovery batch has no completion check",
+      "Notices silently not produced",
+      4,
+      8,
+      "Ellis Grant",
+      "Fixed in 26.4",
+      "MI-127"
+     ],
+     [
+      "TD-004",
+      "Paylane",
+      "Reconciliation files generated serially",
+      "Late files on busy days",
+      3,
+      12,
+      "Megan Foley",
+      "Fixed in 8.4",
+      "MI-118, MI-123, MI-124"
+     ],
+     [
+      "TD-005",
+      "Frontdoor",
+      "Form engine on .NET 6 (out of support)",
+      "Security patching gap",
+      4,
+      30,
+      "Ravi Chandran",
+      "Planned Q1 2027",
+      ""
+     ],
+     [
+      "TD-006",
+      "Ratewise Classic",
+      "19.x installer requires local admin",
+      "Customer patch failures",
+      2,
+      10,
+      "Ellis Grant",
+      "Won't fix (end of support 2028)",
+      ""
+     ],
+     [
+      "TD-007",
+      "Kindred",
+      "Case note search uses full-text index rebuilt nightly",
+      "Slow search in daytime peaks",
+      3,
+      20,
+      "Zoe Harcourt",
+      "Backlog",
+      "MI-108, MI-110, MI-121"
+     ],
+     [
+      "TD-008",
+      "Keyhold",
+      "Mobile sync API v1 still used by 40% of devices",
+      "Two APIs to support",
+      2,
+      18,
+      "Zoe Harcourt",
+      "Backlog",
+      ""
+     ],
+     [
+      "TD-009",
+      "All",
+      "Runbooks name individuals not roles",
+      "Delays in incidents and DR",
+      3,
+      5,
+      "Ravi Chandran",
+      "Open",
+      ""
+     ],
+     [
+      "TD-010",
+      "Ratewise",
+      "Annual billing print run competes with daytime reporting",
+      "Slow service in March",
+      4,
+      25,
+      "Ellis Grant",
+      "Planned Q1 2027",
+      "MI-119"
+     ],
+     [
+      "TD-011",
+      "Casefile",
+      "Document upload size limit set in two places",
+      "Uploads failing after config change",
+      2,
+      3,
+      "Zoe Harcourt",
+      "Fixed",
+      "MI-125"
+     ],
+     [
+      "TD-012",
+      "Frontdoor",
+      "Identity token-signing certificate outside Key Vault",
+      "Resident sign-in outage",
+      5,
+      6,
+      "Ravi Chandran",
+      "Open",
+      "MI-128"
+     ]
+    ]
+   },
+   {
+    "name": "Summary",
+    "text": [
+     "12 items. 2 rated risk 5, both certificate-related (TD-001, TD-012).",
+     "Reviewed monthly at the engineering leadership meeting; last review 12/11/2026."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-classic-eos-notice",
+  "type": "docx",
+  "title": "Ratewise Classic end-of-support notice",
+  "site": "product",
+  "library": "Product Roadmaps",
+  "category": "Notice",
+  "author": "P021",
+  "owner": "P021",
+  "created": "2025-10-01",
+  "modified": "2026-04-14",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Customer notice confirming Ratewise Classic end of support on 30/09/2028, the timetable for updates and how Avica will support migration to Ratewise Cloud.",
+  "tags": [
+   "Ratewise Classic",
+   "end of support",
+   "migration",
+   "customer notice"
+  ],
+  "doc_control": false,
+  "blocks": [
+   {
+    "p": "**To:** Revenues and benefits managers and ICT leads of councils using Avica Ratewise Classic"
+   },
+   {
+    "p": "**Subject:** Ratewise Classic support ends on 30/09/2028 - planning your move to Ratewise Cloud"
+   },
+   {
+    "p": "Dear colleague,"
+   },
+   {
+    "p": "We wrote to you in 2023 when we launched Ratewise Cloud to confirm that Ratewise Classic would be supported for five more years. This notice confirms the timetable and what it means for your council."
+   },
+   {
+    "h2": "Timetable"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "What happens"
+     ],
+     "rows": [
+      [
+       "Now",
+       "Release 19.8 LTS is the final feature release. Legislative updates (for example CTR uprating and annual billing parameters) continue."
+      ],
+      [
+       "31/03/2027",
+       "Last date to start a migration project and complete before the 2028 annual billing cycle"
+      ],
+      [
+       "01/10/2027",
+       "Security fixes only; no new legislative updates for 2028/29 scheme changes"
+      ],
+      [
+       "30/09/2028",
+       "End of support. No patches, no service desk support, no DWP interface certification"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Why this matters"
+   },
+   {
+    "bullets": [
+     "The DWP and HMRC interfaces change every year; unsupported software will not be certified.",
+     "Classic runs on database versions that reach end of extended support in 2028.",
+     "Cyber Essentials Plus and PSN compliance require supported software."
+    ]
+   },
+   {
+    "h2": "How we will help"
+   },
+   {
+    "bullets": [
+     "A fixed-price migration using our 16-week migration factory for most district councils.",
+     "Three trial data loads with reconciliation of balances, arrears and instalments before go-live.",
+     "Migration pricing that recognises your current annual support fee.",
+     "Cutover windows outside annual billing (April to January)."
+    ]
+   },
+   {
+    "p": "Your account manager will contact you to agree a migration date. If your contract is in a holding-over period, we will also discuss a call-off through G-Cloud 15."
+   },
+   {
+    "p": "Yours faithfully,"
+   },
+   {
+    "signature": "P021",
+    "date": "2026-04-14"
+   }
+  ]
+ },
+ {
+  "id": "prd-feature-requests",
+  "type": "xlsx",
+  "title": "Customer feature requests log",
+  "site": "product",
+  "library": "Product Requirements",
+  "category": "Register",
+  "author": "P023",
+  "owner": "P023",
+  "created": "2025-01-10",
+  "modified": "2026-11-27",
+  "version": "3.8",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Log of customer feature requests with votes, product decisions and target releases.",
+  "tags": [
+   "feature requests",
+   "roadmap",
+   "customers"
+  ],
+  "sheets": [
+   {
+    "name": "Requests",
+    "columns": [
+     "Ref",
+     "Date",
+     "Customer",
+     "Product",
+     "Request",
+     "Votes",
+     "Product decision",
+     "Roadmap"
+    ],
+    "rows": [
+     [
+      "FR-0412",
+      "2026-02-11",
+      "Northbridge City Council",
+      "Ratewise",
+      "Single person discount review interface",
+      9,
+      "Accepted",
+      "26.4"
+     ],
+     [
+      "FR-0418",
+      "2026-03-02",
+      "Kestrel Vale District Council",
+      "Paylane",
+      "Recurring card payments for garden waste",
+      14,
+      "Delivered",
+      "8.4"
+     ],
+     [
+      "FR-0423",
+      "2026-03-19",
+      "Copperdale County Borough Council",
+      "Frontdoor",
+      "Welsh language forms",
+      6,
+      "Accepted",
+      "5.3"
+     ],
+     [
+      "FR-0427",
+      "2026-04-07",
+      "Brackenfold Metropolitan Borough Council",
+      "Frontdoor",
+      "Single sign-on with council identity provider",
+      11,
+      "Accepted",
+      "5.5"
+     ],
+     [
+      "FR-0431",
+      "2026-05-12",
+      "Greywater Housing Group",
+      "Keyhold",
+      "Rent increase wizard for April changes",
+      8,
+      "Under review",
+      ""
+     ],
+     [
+      "FR-0436",
+      "2026-06-02",
+      "Westmere Borough Council",
+      "Ratewise Assist",
+      "Compare declared income with evidence",
+      5,
+      "Accepted",
+      "Assist 1.0"
+     ],
+     [
+      "FR-0440",
+      "2026-06-24",
+      "Office for Licensing Standards",
+      "Casefile",
+      "Configurable licence types without a release",
+      7,
+      "Under review",
+      ""
+     ],
+     [
+      "FR-0444",
+      "2026-07-15",
+      "Penhallow District Council",
+      "Paylane",
+      "Refund report by fund code",
+      4,
+      "Delivered",
+      "8.3"
+     ],
+     [
+      "FR-0449",
+      "2026-08-03",
+      "Northbridge Teaching Hospitals NHS Foundation Trust",
+      "Pathway",
+      "Clinic letters with digital signature",
+      3,
+      "Declined",
+      ""
+     ],
+     [
+      "FR-0452",
+      "2026-08-27",
+      "Saltmarsh District Council",
+      "Ratewise Classic",
+      "Annual billing performance improvements",
+      2,
+      "Declined (Classic end of support)",
+      ""
+     ],
+     [
+      "FR-0456",
+      "2026-09-30",
+      "Ashcombe District Council",
+      "Ratewise",
+      "Clearer UC data share error messages",
+      10,
+      "Delivered",
+      "26.4"
+     ],
+     [
+      "FR-0461",
+      "2026-10-20",
+      "Lindenshire County Council",
+      "Kindred",
+      "Bulk case note migration tool",
+      2,
+      "Under review",
+      ""
+     ],
+     [
+      "FR-0466",
+      "2026-11-25",
+      "Copperdale County Borough Council",
+      "Frontdoor",
+      "Welsh payment pages",
+      3,
+      "Accepted",
+      "Paylane 9.0"
+     ],
+     [
+      "FR-0467",
+      "2026-11-27",
+      "Northbridge City Council",
+      "Ratewise Assist",
+      "Extend pilot by six months",
+      1,
+      "Commercial decision",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Decision rules",
+    "text": [
+     "Accepted: on the roadmap with a target release.",
+     "Under review: assessed at monthly Product Council.",
+     "Declined: reason recorded and customer told within 10 working days.",
+     "Votes = number of customers who have asked for the same thing."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-lighthouse-lab-ideas",
+  "type": "docx",
+  "title": "Lighthouse Lab: AI experiment ideas",
+  "site": "product",
+  "library": "Lighthouse Lab",
+  "category": "Proposal",
+  "author": "P024",
+  "owner": "P024",
+  "created": "2026-10-15",
+  "modified": "2026-11-20",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Lighthouse Lab's proposed AI experiments for Q1 2027, including Copilot Studio agents for the service desk and an agent flow for mailbox triage.",
+  "tags": [
+   "Lighthouse Lab",
+   "AI",
+   "Copilot Studio",
+   "agent",
+   "experiments"
+  ],
+  "blocks": [
+   {
+    "h1": "Purpose"
+   },
+   {
+    "p": "Lighthouse Lab runs small, time-boxed experiments with AI and automation. This paper lists the ideas we propose for January to March 2027. Each experiment must use approved tools (Microsoft 365 Copilot, Copilot Studio, Azure OpenAI in UK South), must not use live resident data without a DPIA, and must have a named business owner."
+   },
+   {
+    "h1": "Shortlisted experiments"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Idea",
+      "Business owner",
+      "Data",
+      "Why now"
+     ],
+     "rows": [
+      [
+       "1",
+       "Service Desk Assistant: a Copilot Studio agent grounded on the knowledge base and service desk procedure",
+       "Wayne Fisher",
+       "Knowledge articles, procedures (no ticket data)",
+       "Analysts search five places for the same answer"
+      ],
+      [
+       "2",
+       "Mailbox triage flow: classify servicedesk@ emails, route data protection items to the DPO, flag phishing",
+       "Wayne Fisher",
+       "Mailbox (Avica tenant only)",
+       "{{sql:SELECT COUNT(*) FROM mailbox_queries}} emails arrived in the last week of November alone"
+      ],
+      [
+       "3",
+       "PIR drafting assistant: turn incident bridge chats and timelines into a first-draft PIR",
+       "Lucy Brennan",
+       "Teams chats, incident records",
+       "MI-128 PIR is overdue"
+      ],
+      [
+       "4",
+       "Bid answer finder: agent over the bid library with 'last reviewed' warnings",
+       "Kathryn Shaw",
+       "Bid library",
+       "Harrowfield and Highfold deadlines in December"
+      ],
+      [
+       "5",
+       "Status report summariser for the PMO",
+       "Simon Ashworth",
+       "Project status reports",
+       "{{sql:SELECT COUNT(*) FROM project_status_reports WHERE report_date='2026-11-27'}} reports in November"
+      ],
+      [
+       "6",
+       "Release notes in plain English for residents' services",
+       "Ellis Grant",
+       "Release notes",
+       "Customers ask for shorter versions"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Rules for every experiment"
+   },
+   {
+    "numbered": [
+     "Check what the agent can see before you build it: Copilot respects permissions, so overshared sites become overshared answers (risk R09).",
+     "No customer personal data in prompts outside Microsoft 365 or Azure UK South.",
+     "A human reviews every output before it reaches a customer.",
+     "Record results: accuracy on a test set of at least 20 questions, time saved, and failure cases.",
+     "Stop and report if the agent surfaces something it should not."
+    ]
+   },
+   {
+    "h1": "Not proposed"
+   },
+   {
+    "bullets": [
+     "Automated benefit decisions (out of scope, and against the AI Acceptable Use Standard).",
+     "Public-facing chatbots on Frontdoor before the AI governance board has approved a resident-facing pattern."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prd-engineering-standards",
+  "type": "docx",
+  "title": "Engineering standards",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Standard",
+  "author": "P022",
+  "owner": "P022",
+  "approved_by": "P004",
+  "created": "2024-02-05",
+  "modified": "2026-06-30",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Avica engineering standards: secure SDLC, code review, release rules and freezes, secrets and certificates, test data and AI-assisted coding.",
+  "tags": [
+   "engineering standards",
+   "secure SDLC",
+   "code review",
+   "secrets"
+  ],
+  "review_date": "2027-06-30",
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "These standards apply to everyone who writes, reviews or deploys code for Avica products, including contractors. They support the ISMS (ISO 27001 Annex A 8.25-8.31) and PCI DSS requirement 6."
+   },
+   {
+    "h1": "2. Secure development lifecycle"
+   },
+   {
+    "numbered": [
+     "Every change starts from a work item in Azure DevOps linked to the commit.",
+     "Threat model new services and any change to authentication, payments or data flows (STRIDE template).",
+     "Static analysis and dependency scanning run on every pull request; high or critical findings block the merge.",
+     "Secrets are never committed. Secret scanning runs on every push; a detected secret is treated as a security incident and rotated within 24 hours.",
+     "Penetration test every product annually and after major changes to authentication or payments."
+    ]
+   },
+   {
+    "h1": "3. Code review"
+   },
+   {
+    "bullets": [
+     "Two approvals for Paylane and identity code; one approval elsewhere.",
+     "Reviewers check: tests, logging (no personal data in logs), error handling, feature flags for risky changes.",
+     "Authors may not approve their own pull requests; administrators cannot bypass branch policies."
+    ]
+   },
+   {
+    "h1": "4. Releases"
+   },
+   {
+    "bullets": [
+     "Production releases only through the pipeline with a change record in Helmsman ITSM.",
+     "No releases on collection days (Paylane) or during the annual billing freeze (Ratewise, March).",
+     "Christmas change freeze 18/12/2026 to 04/01/2027 except emergency changes approved by the CAB chair.",
+     "Every release has a tested rollback."
+    ]
+   },
+   {
+    "h1": "5. Secrets and certificates"
+   },
+   {
+    "p": "All secrets and certificates live in Azure Key Vault. Each certificate must have a named owning team and an expiry alert. *Note: this standard is not met for identity token-signing certificates and some SFTP keys; see technical debt TD-001 and TD-012.*"
+   },
+   {
+    "h1": "6. Data in non-production environments"
+   },
+   {
+    "p": "Production personal data must not be used in development or test. Data migration trial loads use pseudonymised extracts unless the customer's DPIA explicitly allows otherwise and the environment has production-equivalent controls."
+   },
+   {
+    "h1": "7. AI-assisted coding"
+   },
+   {
+    "p": "GitHub Copilot is approved for Avica repositories. Do not paste customer data, secrets or production logs into any AI tool. Generated code is reviewed like any other code."
+   }
+  ]
+ },
+ {
+  "id": "prd-api-guide",
+  "type": "pdf",
+  "title": "Ratewise API integration guide",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Guide",
+  "author": "P023",
+  "owner": "P023",
+  "created": "2025-08-18",
+  "modified": "2026-09-15",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Public",
+  "summary": "Customer guide to the Ratewise Cloud REST APIs: access, OAuth 2.0 authentication, endpoints, limits and environments.",
+  "tags": [
+   "API",
+   "integration",
+   "Ratewise",
+   "OAuth"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Introduction"
+   },
+   {
+    "p": "This guide is for council ICT teams and their suppliers who want to integrate with Avica Ratewise Cloud. The REST APIs let you read account information, post payments and notes, and receive events, without screen-scraping or file transfers."
+   },
+   {
+    "h1": "2. Getting access"
+   },
+   {
+    "numbered": [
+     "Ask your Customer Success Manager for API access; there is no charge for the standard APIs.",
+     "We create a client application in Avica Identity for your test environment and send the client ID securely.",
+     "Generate your client secret in the Ratewise administration portal (it is shown once).",
+     "When testing is complete, request production credentials through the service desk."
+    ]
+   },
+   {
+    "h1": "3. Authentication"
+   },
+   {
+    "p": "Use OAuth 2.0 client credentials. Request a token from the token endpoint with your client ID, secret and the scopes you need. Tokens last 60 minutes. Client secrets expire after 12 months; you will receive a reminder at 30 days."
+   },
+   {
+    "table": {
+     "columns": [
+      "Scope",
+      "Allows"
+     ],
+     "rows": [
+      [
+       "accounts.read",
+       "Read council tax and business rates account summaries"
+      ],
+      [
+       "payments.write",
+       "Post payments received by other systems"
+      ],
+      [
+       "notes.write",
+       "Add notes to an account"
+      ],
+      [
+       "events.subscribe",
+       "Subscribe to webhooks"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Main endpoints"
+   },
+   {
+    "table": {
+     "columns": [
+      "Method",
+      "Path",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "GET",
+       "/v2/accounts/{accountRef}",
+       "Account summary: balance, instalments, recovery stage"
+      ],
+      [
+       "GET",
+       "/v2/accounts/{accountRef}/transactions",
+       "Transactions in a date range"
+      ],
+      [
+       "POST",
+       "/v2/payments",
+       "Post a payment (idempotency key required)"
+      ],
+      [
+       "POST",
+       "/v2/accounts/{accountRef}/notes",
+       "Add a note"
+      ],
+      [
+       "POST",
+       "/v2/webhooks",
+       "Register a webhook for account events"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Limits and good practice"
+   },
+   {
+    "bullets": [
+     "Rate limit: 50 requests per second per client; bursts up to 100.",
+     "Always send an Idempotency-Key on POST /payments to avoid duplicate payments.",
+     "Do not log personal data returned by the API.",
+     "Webhooks are signed; verify the signature before processing."
+    ]
+   },
+   {
+    "h1": "6. Environments"
+   },
+   {
+    "kv": [
+     [
+      "Test",
+      "https://api-test.ratewise.avica-publictech.co.uk"
+     ],
+     [
+      "Production",
+      "https://api.ratewise.avica-publictech.co.uk"
+     ],
+     [
+      "Status",
+      "Published on StatusBeacon"
+     ]
+    ]
+   },
+   {
+    "h1": "7. Support"
+   },
+   {
+    "p": "Raise API questions with the service desk (category 'Integration'). Breaking changes are announced at least six months ahead in the release notes."
+   }
+  ]
+ },
+ {
+  "id": "prd-sprint-review-nov",
+  "type": "pptx",
+  "title": "Sprint review, 25/11/2026",
+  "site": "product",
+  "library": "Architecture & Engineering",
+  "category": "Presentation",
+  "author": "P022",
+  "owner": "P022",
+  "created": "2026-11-25",
+  "modified": "2026-11-25",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Sprint 26.24 review: done and not done, demos, and the blocked MI-128 root-cause fix (token-signing certificate into Key Vault).",
+  "tags": [
+   "sprint review",
+   "engineering",
+   "MI-128",
+   "Ratewise 26.4"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Sprint 26.24 review",
+    "subtitle": "Revenues & Payments and Digital teams",
+    "meta": "25/11/2026 | Belfast studio and Teams"
+   },
+   {
+    "layout": "kpis",
+    "title": "Sprint at a glance",
+    "kpis": [
+     {
+      "value": "41 / 48",
+      "label": "Story points done / committed"
+     },
+     {
+      "value": "3",
+      "label": "Stories carried over"
+     },
+     {
+      "value": "2",
+      "label": "Production incidents during sprint"
+     },
+     {
+      "value": "26.4",
+      "label": "Ratewise release candidate cut"
+     }
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Done",
+    "bullets": [
+     "RW-8846 recovery batch completion check and 05:00 alert (MI-127 action)",
+     "RW-8821 SPD review file import/export",
+     "FD-3101 and FD-3102 first cut of bilingual form builder (demo)",
+     "AIA-212 Assist lists unreadable documents",
+     "PAY-2330 collection-day freeze extended to Paylane config changes"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Not done",
+    "bullets": [
+     "TD-012 move Frontdoor token-signing certificate into Key Vault: blocked, needs identity platform change window after the freeze",
+     "FD-3103 Welsh validation messages: translation not back from Copperdale",
+     "PAY-2335 automated replica promotion: spike only"
+    ],
+    "notes": "TD-012 is the MI-128 root-cause fix. It will not land before January because of the Christmas change freeze. Interim control: manual expiry check added to the weekly CAB agenda."
+   },
+   {
+    "layout": "bullets",
+    "title": "Demo",
+    "bullets": [
+     "Bilingual form builder (Hannah and the Digital team)",
+     "Batch completion alert firing in pre-production",
+     "Assist summary showing 'document could not be read' banner"
+    ]
+   },
+   {
+    "layout": "two_column",
+    "title": "Risks and asks",
+    "left": {
+     "heading": "Risks",
+     "bullets": [
+      "Change freeze from 18/12 compresses 26.4 roll-out",
+      "Identity certificate fix waits for January",
+      "Two engineers on leave in December"
+     ]
+    },
+    "right": {
+     "heading": "Asks",
+     "bullets": [
+      "Decision on certificate tooling funding",
+      "Copperdale translations by 04/12",
+      "Pilot councils to test Assist fix in UAT"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "prd-page-lighthouse-lab",
+  "type": "page",
+  "site": "product",
+  "news": false,
+  "title": "Lighthouse Lab: AI experiments",
+  "author": "P024",
+  "created": "2026-11-20",
+  "summary": "What Lighthouse Lab is testing next, how to suggest an idea, and the rules every AI experiment follows.",
+  "blocks": [
+   {
+    "p": "Lighthouse Lab is Avica's small innovation team. We try out AI and automation ideas quickly and safely, then either hand them to a product team or stop them. Since Microsoft 365 Copilot arrived in October, the most common question we get is: *can we build an agent for that?* Often the answer is yes - but first we check what the agent will be able to see."
+   },
+   {
+    "h2": "What we are testing next (January to March 2027)"
+   },
+   {
+    "bullets": [
+     "**Service Desk Assistant** - a Copilot Studio agent that answers analysts' questions from the knowledge base and the service desk procedure.",
+     "**Mailbox triage** - an agent flow that sorts emails to servicedesk@, sends data protection items to the DPO and flags phishing.",
+     "**PIR drafting** - turning an incident bridge chat and timeline into a first-draft post-incident review.",
+     "**Bid answer finder** - an agent over the bid library that warns when an answer has not been reviewed for 12 months."
+    ]
+   },
+   {
+    "h2": "Ratewise Assist pilot"
+   },
+   {
+    "p": "Our first product experiment, Ratewise Assist, is now in pilot with {{fact:prd_assist_pilots}} councils. It summarises benefit claim evidence for assessors. It never decides: an assessor checks every figure. The interim evaluation goes to councils in December."
+   },
+   {
+    "h2": "The five rules"
+   },
+   {
+    "numbered": [
+     "Check permissions first: Copilot shows people what they already have access to, so overshared sites become overshared answers.",
+     "Never put customer or resident data into AI tools outside Microsoft 365 or our Azure UK tenancy.",
+     "A human reviews every output before it reaches a customer.",
+     "Measure it: accuracy, time saved and failures.",
+     "If an agent shows you something it shouldn't, stop and tell us."
+    ]
+   },
+   {
+    "callout": "Got an idea? Post it in the Lighthouse Lab Teams channel with the problem, the data it needs and who owns the process.",
+    "title": "Suggest an experiment"
+   }
+  ]
+ },
+ {
+  "id": "prd-news-welsh-forms",
+  "type": "page",
+  "site": "product",
+  "news": true,
+  "title": "Frontdoor forms are going bilingual",
+  "author": "P021",
+  "created": "2026-11-26",
+  "summary": "The first Welsh language features for Frontdoor ship in release 5.3 in January, starting with a bilingual form builder.",
+  "blocks": [
+   {
+    "p": "Councils in Wales must offer their services in Welsh and English. Until now, Frontdoor customers in Wales have built two copies of every online form. From release 5.3 in January 2027, one form can hold both languages and residents choose which they see."
+   },
+   {
+    "h2": "What is in 5.3"
+   },
+   {
+    "bullets": [
+     "Bilingual form builder: every question, hint and error message in both languages.",
+     "A language toggle on every page that remembers the resident's choice.",
+     "Confirmation emails in the language the resident used.",
+     "Translation export and import for council translators."
+    ]
+   },
+   {
+    "h2": "What comes next"
+   },
+   {
+    "p": "Release 5.4 in April adds Welsh resident account pages and passes the resident's language preference to Ratewise so bills can be issued in Welsh. Welsh payment pages follow in Paylane 9.0."
+   },
+   {
+    "p": "Thanks to the {{fact:prd_welsh_councils}} Welsh councils who shared their requirements - and especially to Copperdale's revenues team, who tested the first demo in this week's sprint review."
+   }
+  ]
+ }
+]

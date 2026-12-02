@@ -1,0 +1,11 @@
+﻿product_code,product_name,family,description,hosting,pricing_basis,product_owner_id,current_release,base_annual_fee_gbp,implementation_days,typical_duration_days
+RWB,Avica Ratewise,Revenues & Payments,"Revenues and benefits: council tax, business rates, Housing Benefit, Council Tax Reduction and sundry debt.",Avica Cloud (Azure UK South/West),Per chargeable dwelling band,P021,26.3,265000,260,270
+RWC,Avica Ratewise Classic,Revenues & Payments,On-premise predecessor of Ratewise. Supported until 30/09/2028; customers are migrating to Ratewise.,On-premise (customer data centre),Annual support and maintenance,P021,19.8 LTS,150000,0,0
+PAY,Avica Paylane,Revenues & Payments,"Payments and income management: online, telephone, kiosk and direct debit. PCI DSS Level 1 service provider.",Avica Cloud (Azure UK South/West),Platform fee plus transaction bands,P021,8.4,92000,55,120
+FDR,Avica Frontdoor,Digital & Citizen,"Citizen self-service portal, online forms, resident accounts and customer contact.",Avica Cloud (Azure UK South/West),Per resident account band,P021,5.2,78000,70,120
+KEY,Avica Keyhold,Housing & Care,"Housing management: rents, tenancies, repairs, lettings and estates.",Avica Cloud (Azure UK South/West),Per home managed,P045,12.1,290000,320,330
+KIN,Avica Kindred,Housing & Care,"Adult and children's social care case management, assessments and care finance.",Avica Cloud (Azure UK South/West),Per named user band,P045,7.6,385000,450,420
+CSF,Avica Casefile,Housing & Care,"Workflow, document management and regulatory case management (licensing, environmental health, FOI).",Avica Cloud (Azure UK South/West),Per named user band,P045,4.9,98000,110,160
+PTH,Avica Pathway,Housing & Care,Occupational health and clinical pathways for NHS trusts.,Avica Cloud (Azure UK South/West),Per employee covered,P045,3.7,195000,160,200
+MRB,Managed Revenues & Benefits Service,Managed Services,Avica's Leeds team processes the council's revenues and benefits work in the council's own systems.,Delivered from Leeds processing centre,Fixed monthly fee plus volume bands,P012,n/a,1720000,90,150
+AIA,Ratewise Assist (pilot),Lighthouse Lab,AI summarisation of benefit claim evidence for assessors. Human decides. Pilot only.,Avica Cloud (Azure UK South) with Azure OpenAI,Pilot fee,P024,0.9 beta,26000,40,120

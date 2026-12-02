@@ -1,0 +1,119 @@
+[
+ {
+  "id": "hub_ai_external_rule",
+  "category": "Policy",
+  "question": "Can colleagues put customer or resident data into public AI chatbots?",
+  "answer": "No. Only the approved tools in the AI Acceptable Use Standard (e.g. Microsoft 365 Copilot within the Avica tenant) may be used with customer, resident or confidential data.",
+  "sources": [
+   "hub-ai-acceptable-use",
+   "hub-copilot-faq"
+  ]
+ },
+ {
+  "id": "hub_ai_resident_decisions",
+  "category": "Policy",
+  "question": "What controls apply to AI features that affect residents?",
+  "answer": "A product DPIA, an equality impact assessment, DPO approval, human review of every output before it affects a decision, and quarterly accuracy evaluation.",
+  "sources": [
+   "hub-ai-acceptable-use"
+  ]
+ },
+ {
+  "id": "hub_agent_approval",
+  "category": "Policy",
+  "question": "Who must approve a Copilot agent that uses customer data or takes actions?",
+  "answer": "Information Security must approve it before it is shared; team agents must also be registered with the Lighthouse Lab.",
+  "sources": [
+   "hub-ai-acceptable-use"
+  ]
+ },
+ {
+  "id": "hub_copilot_training_due",
+  "category": "Copilot",
+  "question": "When was the Copilot essentials module due?",
+  "answer": "30/11/2026 (30 minutes, mandatory)",
+  "sources": [
+   "hub-copilot-launch",
+   "hub-news-copilot-launch",
+   "hub-ceo-update-oct"
+  ]
+ },
+ {
+  "id": "hub_change_freeze",
+  "category": "Operations",
+  "question": "When is the Christmas change freeze?",
+  "answer": "18/12/2026 to 04/01/2027",
+  "sources": [
+   "hub-holiday-calendar",
+   "hub-news-ceo-nov"
+  ]
+ },
+ {
+  "id": "hub_survey_lowest_workload",
+  "category": "People",
+  "question": "Which department scored lowest on workload in the October 2026 pulse survey, and what was the score?",
+  "answer": "Managed Services: 38% favourable on workload (engagement 58%)",
+  "sources": [
+   "hub-staff-survey-results"
+  ]
+ },
+ {
+  "id": "hub_engagement_index",
+  "category": "People",
+  "question": "What was the company engagement index in the October 2026 pulse survey?",
+  "answer": "74% (down from 76% in FY2025), response rate 81%",
+  "sources": [
+   "hub-staff-survey-results"
+  ]
+ },
+ {
+  "id": "hub_leeds_headcount",
+  "category": "People",
+  "question": "How many colleagues are based in the Leeds office?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE location='Leeds'",
+  "format": "int",
+  "sources": [
+   "employees",
+   "hub-office-guide-leeds"
+  ]
+ },
+ {
+  "id": "hub_home_based",
+  "category": "People",
+  "question": "How many colleagues are home-based?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE location LIKE 'Home-based%'",
+  "format": "int",
+  "sources": [
+   "employees"
+  ]
+ },
+ {
+  "id": "hub_largest_department",
+  "category": "People",
+  "question": "Which department has the most colleagues?",
+  "sql": "SELECT CASE department WHEN 'managed' THEN 'Managed Services' WHEN 'product' THEN 'Product & Engineering' WHEN 'support' THEN 'Customer Support' WHEN 'delivery' THEN 'Implementation Services' WHEN 'bids' THEN 'Sales & Bids' WHEN 'finance' THEN 'Finance & Commercial' WHEN 'hub' THEN 'Central (Hub)' WHEN 'people' THEN 'People & Workplace' WHEN 'trust' THEN 'Trust, Security & Legal' WHEN 'exec' THEN 'Board & Strategy' ELSE department END || ' (' || COUNT(*) || ')' FROM employees GROUP BY department ORDER BY COUNT(*) DESC LIMIT 1",
+  "sources": [
+   "employees",
+   "hub-org-chart"
+  ]
+ },
+ {
+  "id": "hub_values_winners_q3",
+  "category": "Culture",
+  "question": "Who won the Q3 values awards?",
+  "answer": "Kerry Dawson (Public service first), Lucy Brennan (Own the outcome), Stuart Mackay (Simple, safe, secure)",
+  "sources": [
+   "hub-values-awards",
+   "hub-news-values-q3"
+  ]
+ },
+ {
+  "id": "hub_brand_primary",
+  "category": "Brand",
+  "question": "What is Avica's primary brand colour?",
+  "answer": "Avica Green, #1E6B52",
+  "sources": [
+   "hub-brand-guidelines"
+  ]
+ }
+]

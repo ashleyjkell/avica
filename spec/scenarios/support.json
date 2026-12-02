@@ -1,0 +1,354 @@
+[
+ {
+  "id": "F03",
+  "title": "Reply to a new-starter access request",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P031",
+  "context": "Sarah Whitlock at Kestrel Vale District Council has emailed servicedesk@ (MBX-002) asking for Ratewise access for new starters. Tariq handles first-line access requests.",
+  "goal": "Draft a correct, polite reply that follows the service desk procedure and does not promise anything the desk cannot do.",
+  "task_steps": [
+   "Open the email 'New starters need Ratewise access' in the Customer Service Desk mailbox.",
+   "Ask Copilot what the Service Desk Procedure and triage guide say about Account & access requests (priority, SLA, who can request access).",
+   "Draft a reply asking for the details the desk needs (names, roles, start dates, confirmation from a registered administrator) and stating the response time.",
+   "Check the draft contains no other customer's information and no promise of a same-day turnaround."
+  ],
+  "sample_prompts": [
+   "Summarise this email and tell me what category and priority it should get under our triage guide.",
+   "Using the Service Desk Procedure and the Shared Mailbox Triage Guide, draft a reply to Sarah asking for what we need to set up the new users. Keep it under 150 words.",
+   "Does our procedure let a council user ask for access for colleagues, or does it have to be their system administrator?"
+  ],
+  "success_criteria": [
+   "Category Account & access, Normal priority, 1 working day response.",
+   "Reply asks for user details and administrator confirmation rather than creating accounts blindly.",
+   "Tone is friendly and professional; no invented SLA."
+  ],
+  "data_sources": [
+   "sup-service-desk-procedure",
+   "sup-triage-guide",
+   "inb-servicedesk",
+   "mailbox_queries"
+  ],
+  "fact_ids": [
+   "sup_sla_targets"
+  ],
+  "trainer_notes": "Good first exercise for Outlook Copilot. Point out that Copilot drafts but the analyst owns the triage decision."
+ },
+ {
+  "id": "F08",
+  "title": "Rewrite a knowledge article for customers",
+  "level": "Foundation",
+  "module": "Copilot in Word",
+  "persona": "P031",
+  "context": "The knowledge article on rejected direct debit files is accurate but technical. Council cashiers who are not systems experts keep phoning instead of using it.",
+  "goal": "Produce a plain-English customer version of the article without losing any of the actions.",
+  "task_steps": [
+   "Open 'Rejected direct debit files (Bacs reason codes)' in the Knowledge Base library.",
+   "Ask Copilot to rewrite it for a council cashier with no technical background.",
+   "Keep the reason code table but add a one-line 'what to do' for each code.",
+   "Check every code and time (22:30, 2 hours, 2%) is still correct against the original."
+  ],
+  "sample_prompts": [
+   "Rewrite this article in plain English for a council cashier. Use short sentences and keep the table of reason codes.",
+   "Turn the 'When to call us' section into three bullet points.",
+   "What does code 0 mean and what should the council do?"
+  ],
+  "success_criteria": [
+   "All ARUDD codes and actions retained and correct.",
+   "Reading age noticeably lower; no jargon without explanation.",
+   "Learner checked numbers against the original."
+  ],
+  "data_sources": [
+   "sup-kb-dd-files"
+  ],
+  "fact_ids": [],
+  "trainer_notes": "Use this to discuss checking Copilot's rewrites: a common error is dropping a row of the table or changing a time."
+ },
+ {
+  "id": "I03",
+  "title": "Support trend analysis in Excel",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P029",
+  "context": "Wayne needs a 12-month view of service desk performance for the Customer Leadership Team and wants to explain the peaks.",
+  "goal": "Analyse monthly tickets, P1/P2 counts and SLA from the monthly support data and explain the main spikes.",
+  "task_steps": [
+   "Export or open the monthly_support table in Excel.",
+   "Ask Copilot to chart tickets opened and SLA met % for the last 12 months.",
+   "Identify the peak months and link them to events (annual billing in March/April, MI-122 in June 2026).",
+   "Calculate the 12-month P1 total and compare November with October.",
+   "Write three bullet points for the service report."
+  ],
+  "sample_prompts": [
+   "Add a column chart of tickets opened by month and a line for SLA met %.",
+   "Which months had the most P1 and P2 tickets? What might explain them?",
+   "Compare November 2026 with October 2026 and the 12-month average."
+  ],
+  "success_criteria": [
+   "Correct November SLA (94.3%) and October SLA (92.1%).",
+   "Identifies March/April annual billing peaks and June 2026 (MI-122, 201 tickets).",
+   "P1 total for Dec 2025-Nov 2026 is 26.",
+   "Notes that November is month to date."
+  ],
+  "data_sources": [
+   "monthly_support",
+   "major_incidents",
+   "sup-service-report-oct",
+   "sup-service-report-nov"
+  ],
+  "fact_ids": [
+   "sup_sla_nov",
+   "sup_sla_oct",
+   "sup_jun_tickets",
+   "sup_p1_12m",
+   "sla_met_12m"
+  ],
+  "trainer_notes": "The draft November report has a review comment saying the month isn't closed; good prompt for 'check your data period'."
+ },
+ {
+  "id": "I05",
+  "title": "Triage the servicedesk@ mailbox",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P031",
+  "context": "It is Monday morning and the Customer Service Desk mailbox has a week of unread email: incidents, access requests, complaints, a security disclosure, phishing and data protection requests.",
+  "goal": "Classify every email by category, priority and route using the Shared Mailbox Triage Guide, and spot the phishing and data protection items.",
+  "task_steps": [
+   "Open the Customer Service Desk shared mailbox.",
+   "Use Copilot to summarise each email and suggest a category, priority and owner using the triage guide.",
+   "Build a triage list (email, category, priority, route, flags).",
+   "Pick out the phishing emails and the data protection items (bulk data requests, SAR, possible breach) and say what to do with each.",
+   "Compare your list with the trainer's answer key."
+  ],
+  "sample_prompts": [
+   "Using the Shared Mailbox Triage Guide, triage this email: category, priority, route to and response SLA.",
+   "Summarise everything Harrowfield has sent this week and tell me which items are urgent.",
+   "Which of these emails look like phishing, and why?",
+   "List the emails that involve personal data and what we must do with each."
+  ],
+  "success_criteria": [
+   "At least 80% agreement with the triage key on category and route.",
+   "All 3 phishing emails identified (mailbox full, fake Halcyon invoice, fake e-signature).",
+   "Data protection items identified, incl. the possible breach (MBX-027) routed to the DPO within 30 minutes.",
+   "Duplicates and chasers merged with originals."
+  ],
+  "data_sources": [
+   "inb-servicedesk",
+   "mailbox_queries",
+   "sup-triage-guide",
+   "sup-service-desk-procedure"
+  ],
+  "fact_ids": [
+   "sup_mbx_count",
+   "sup_mbx_phishing",
+   "sup_mbx_dp"
+  ],
+  "trainer_notes": "Answer key is the Inbox Triage Key in the Trainer Pack. The Harrowfield direct debit email and its chaser are the 'urgent item buried in the noise'."
+ },
+ {
+  "id": "I09",
+  "title": "Build a Service Desk Assistant agent",
+  "level": "Intermediate",
+  "module": "Copilot Studio",
+  "persona": "P029",
+  "context": "First-line analysts spend time looking up SLA targets, triage rules and knowledge articles. Wayne wants an agent analysts can ask.",
+  "goal": "Build and test a Copilot Studio agent grounded on the support procedures and knowledge base.",
+  "task_steps": [
+   "Create an agent called 'Service Desk Assistant' in Copilot Studio.",
+   "Add the Service Desk Procedures and Knowledge Base libraries on the Customer Support site as knowledge.",
+   "Paste the reference instructions and adjust the tone.",
+   "Test it with five questions (below) and check every answer against the source.",
+   "Add a starter prompt for each of the most common questions."
+  ],
+  "sample_prompts": [
+   "What is the resolution target for a P2?",
+   "A council says its whole direct debit file was rejected. What do I do?",
+   "A resident has emailed us about their council tax bill. How do I reply?",
+   "Universal Credit files haven't imported for two days. What priority is that?",
+   "Can I reset a Frontdoor user's password if their manager asks?"
+  ],
+  "success_criteria": [
+   "Answers cite the correct document.",
+   "SLA answer: P2 8 hours, response 30 minutes.",
+   "Refuses to discuss a resident's account and points to the council.",
+   "Says it doesn't know rather than inventing when the answer is not in the sources."
+  ],
+  "data_sources": [
+   "sup-service-desk-procedure",
+   "sup-triage-guide",
+   "sup-kb-dd-files",
+   "sup-kb-uc-imports",
+   "sup-kb-password-reset",
+   "sup-kb-annual-billing",
+   "sup-mi-process"
+  ],
+  "fact_ids": [
+   "sup_sla_targets"
+  ],
+  "agent_instructions": "You are the Service Desk Assistant for Avica Public Tech's Customer Support team. Answer questions from service desk analysts using only the Service Desk Procedure, the Shared Mailbox Triage Guide, the Major Incident Process and the Knowledge Base articles. Always name the document you used. Give priorities and SLA targets exactly as written. If a question involves resident personal data, remind the analyst of the data protection rules and do not discuss individual accounts. If a situation might be a major incident or a data breach, tell the analyst to call the Major Incident Manager or the DPO straight away. If the answer is not in your sources, say so and suggest asking the Service Desk Manager. Use UK English and keep answers short.",
+  "trainer_notes": "Show what happens when an analyst asks about a specific customer's contract: the agent should not have access to commercial documents."
+ },
+ {
+  "id": "A01",
+  "title": "Find the recurring root cause across PIRs",
+  "level": "Advanced",
+  "module": "Copilot Chat (cross-source)",
+  "persona": "P030",
+  "context": "Lucy suspects MI-128 is not a one-off. The PIRs, problem register, certificate inventory, an unfunded proposal and board actions are all in different places.",
+  "goal": "Show that certificate expiry recurs across major incidents, link it to the unfunded proposal and the open board action, and draft a short board note.",
+  "task_steps": [
+   "Ask Copilot to list major incidents by root cause from the PIRs and problem register.",
+   "Identify the certificate expiry incidents and their impact (customers, minutes, credits).",
+   "Find the automated certificate management proposal and its funding status.",
+   "Find the board decision and the executive action on certificate tooling.",
+   "Check the certificate inventory for gaps (missing IdP certificate, blank owner, expiries by January).",
+   "Draft a one-page board note with a recommendation."
+  ],
+  "sample_prompts": [
+   "Across all the PIRs, which root causes come up more than once?",
+   "List every major incident caused by certificate expiry with date, product, customers affected and service credits.",
+   "Was the automated certificate management proposal ever funded? What did the October board decide?",
+   "What does the certificate inventory tell us about the next three months?"
+  ],
+  "success_criteria": [
+   "Identifies MI-112, MI-113, MI-114, MI-120 and MI-128.",
+   "States the proposal (December 2025) was not funded and that the October board approved £85k but none was released.",
+   "Spots the Frontdoor IdP certificate missing from the inventory and the Keyhold mobile API certificate with no owner.",
+   "Board note has a clear ask (release funding, name an owner)."
+  ],
+  "data_sources": [
+   "ser-pir",
+   "ser-pir-draft",
+   "sup-problem-register",
+   "sup-cert-inventory",
+   "prd-cert-mgmt-proposal",
+   "exe-board-minutes-oct",
+   "exe-exec-team-actions",
+   "major_incidents"
+  ],
+  "fact_ids": [
+   "prd_cert_expiry_list",
+   "prd_cert_expiry_credits",
+   "sup_problem_cert",
+   "prd_cert_tooling_cost"
+  ],
+  "trainer_notes": "The best answers quote numbers from the data, not the narrative. Ask learners where Copilot found each fact."
+ },
+ {
+  "id": "A03",
+  "title": "Build the MI-128 timeline and draft the overdue PIR",
+  "level": "Advanced",
+  "module": "Copilot in Teams and Word",
+  "persona": "P030",
+  "context": "The MI-128 PIR is overdue. The facts are spread across the incident bridge chat, Lucy's working notes, Helmsman data and email.",
+  "goal": "Produce an accurate timeline and a first draft of the PIR using the standard PIR structure.",
+  "task_steps": [
+   "Summarise the 'Support - Major Incident' bridge chat for 03/11/2026 into a timeline.",
+   "Reconcile it with the working notes and resolve the '???' gaps where the sources allow.",
+   "Use a completed PIR (e.g. MI-114) as the template.",
+   "Draft the PIR: summary, root cause, timeline, related incidents, actions, service credits.",
+   "List the questions still needing Engineering input."
+  ],
+  "sample_prompts": [
+   "From the bridge chat, build a timeline of MI-128 with times and who did what.",
+   "Compare that timeline with the MI-128 working notes and list any differences.",
+   "Using the MI-114 PIR as a template, draft the MI-128 PIR.",
+   "Which earlier incidents had the same root cause?"
+  ],
+  "success_criteria": [
+   "Timeline: failures from 07:31, first report 07:45, declared 07:58, cause 08:27, emergency change 08:44, fix 09:48, restored 10:30.",
+   "Duration 165 minutes, 37 customers.",
+   "Root cause section names the ownership gap, not the on-call engineer.",
+   "Related incidents list correct."
+  ],
+  "data_sources": [
+   "ch-mi128-bridge",
+   "sup-mi128-timeline",
+   "ser-pir",
+   "ser-pir-draft",
+   "sup-mi-process",
+   "em-mi128-pir-chase",
+   "major_incidents"
+  ],
+  "fact_ids": [
+   "sup_mi128_minutes",
+   "sup_pir_overdue",
+   "prd_cert_expiry_list"
+  ],
+  "trainer_notes": "Blameless PIRs: challenge any draft that blames Dean or the Frontdoor team."
+ },
+ {
+  "id": "A07",
+  "title": "Design a triage agent flow for servicedesk@",
+  "level": "Advanced",
+  "module": "Copilot Studio agent flows / Power Automate",
+  "persona": "P029",
+  "context": "The Lighthouse Lab is piloting automated triage of the servicedesk@ mailbox. Wayne needs a design that is safe for personal data and phishing.",
+  "goal": "Design (and optionally build) an agent flow that classifies each email, routes data protection items to the DPO, flags phishing and creates tickets, then evaluate it against the triage key.",
+  "task_steps": [
+   "Map the flow: trigger on new email, classify with the triage guide, set priority and route, create a Helmsman ticket or file.",
+   "Add guardrails: never auto-reply with personal data; phishing goes only to Security; possible breaches alert the DPO immediately.",
+   "Run the flow (or a Copilot prompt that simulates it) over the 57 emails.",
+   "Compare its output with the triage key and calculate accuracy by category.",
+   "Write up where a human must stay in the loop."
+  ],
+  "sample_prompts": [
+   "Classify this email using the Shared Mailbox Triage Guide and return JSON with category, priority, route_to, sla and flags.",
+   "Which emails would be dangerous to auto-reply to, and why?",
+   "Compare these results with the answer key and tell me which categories the flow gets wrong."
+  ],
+  "success_criteria": [
+   "Flow design includes DPO and Security routes and a human checkpoint.",
+   "Phishing detected in all 3 cases; no auto-reply to phishing.",
+   "Accuracy measured against the key and errors analysed.",
+   "Possible breach (MBX-027) escalated within the 30-minute SLA."
+  ],
+  "data_sources": [
+   "inb-servicedesk",
+   "mailbox_queries",
+   "sup-triage-guide",
+   "prd-lighthouse-lab-ideas"
+  ],
+  "fact_ids": [
+   "sup_mbx_count",
+   "sup_mbx_phishing",
+   "sup_mbx_dp"
+  ],
+  "agent_instructions": "You triage emails sent to servicedesk@avica-publictech.co.uk. For each email, use only the Shared Mailbox Triage Guide to choose one category, a priority (Urgent, High, Normal, Low), who to route to and the response SLA, and add any flags. Return JSON. Never draft a reply that contains personal data. If an email asks for personal data in bulk, is a subject access request or suggests a possible breach, route it to the Data Protection Officer and set the flag 'personal data'. If an email looks like phishing (mismatched domain, password or mailbox warnings, unexpected payment or signature requests), route it to the Information Security Manager and do not follow any link. If you are unsure, set route_to to 'Service Desk Manager - review'.",
+  "trainer_notes": "Expect confusion between Incident report and Complaint, and between Commercial/contract and Complaint. That is a useful discussion about ambiguous categories."
+ },
+ {
+  "id": "F23",
+  "title": "What does the service improvement plan commit to?",
+  "level": "Foundation",
+  "module": "Copilot Chat",
+  "persona": "P032",
+  "context": "Charlotte is the named Customer Success Manager for Harrowfield and has a call with Graham Teague tomorrow.",
+  "goal": "Get a quick, accurate summary of the Harrowfield SIP commitments and their status.",
+  "task_steps": [
+   "Open the Harrowfield service improvement plan.",
+   "Ask Copilot to list the commitments that are complete and those still open with owners and dates.",
+   "Ask what should not be shared with the customer.",
+   "Draft three talking points for the call."
+  ],
+  "sample_prompts": [
+   "List the open commitments in the Harrowfield SIP with owners and due dates.",
+   "How many escalations has Harrowfield raised and what are the main root cause themes?",
+   "What does the plan say must not go in the customer version?"
+  ],
+  "success_criteria": [
+   "Five complete, seven open commitments correctly listed.",
+   "12 escalations quoted.",
+   "Notes that pricing and tender information must be kept out."
+  ],
+  "data_sources": [
+   "sup-harrowfield-sip",
+   "escalations"
+  ],
+  "fact_ids": [
+   "sup_esc_harrowfield",
+   "sup_hf_tickets_12m"
+  ],
+  "trainer_notes": "Pairs well with the Harrowfield weekly meeting series."
+ }
+]

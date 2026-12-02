@@ -1,0 +1,156 @@
+[
+ {
+  "id": "trs_dpia_total",
+  "category": "Data protection",
+  "question": "How many DPIA support assessments are recorded in PrivacyDesk?",
+  "sql": "SELECT COUNT(*) FROM dpias",
+  "format": "int",
+  "sources": [
+   "dpias"
+  ]
+ },
+ {
+  "id": "trs_dpia_series_count",
+  "category": "Data protection",
+  "question": "How many DPIA summaries are filed in the Data Protection library (open, recent or with offshore access)?",
+  "sql": "SELECT COUNT(*) FROM dpias WHERE (status != 'Approved' AND (customer_signoff_date IS NULL OR customer_signoff_date >= '2026-03-01')) OR offshore_access_proposed = 1",
+  "format": "int",
+  "sources": [
+   "dpias",
+   "ser-dpia"
+  ]
+ },
+ {
+  "id": "trs_dpia_offshore_count",
+  "category": "Data protection",
+  "question": "How many DPIAs propose offshore support access?",
+  "sql": "SELECT COUNT(*) FROM dpias WHERE offshore_access_proposed=1",
+  "format": "int",
+  "sources": [
+   "dpias",
+   "ser-dpia"
+  ]
+ },
+ {
+  "id": "trs_dpia_offshore_list",
+  "category": "Data protection",
+  "question": "Which DPIAs propose offshore support access, and what is their status?",
+  "sql": "SELECT GROUP_CONCAT(dpia_id || ' (' || status || ')', '; ') FROM (SELECT * FROM dpias WHERE offshore_access_proposed=1 ORDER BY dpia_id)",
+  "sources": [
+   "dpias",
+   "ser-dpia"
+  ]
+ },
+ {
+  "id": "trs_dpia_7027_status",
+  "category": "Data protection",
+  "question": "What is the status of DPIA-7027 (Ulverdale, Frontdoor)?",
+  "sql": "SELECT status || ', conditions: ' || COALESCE(conditions, 'none') FROM dpias WHERE dpia_id='DPIA-7027'",
+  "sources": [
+   "dpias",
+   "ser-dpia"
+  ],
+  "notes": "Planted control failure: offshore access approved with no conditions, contrary to trs-data-protection-policy section 7."
+ },
+ {
+  "id": "trs_dpia_7027_dpo_review",
+  "category": "Data protection",
+  "question": "When did the DPO review DPIA-7027?",
+  "sql": "SELECT dpo_review_date FROM dpias WHERE dpia_id='DPIA-7027'",
+  "format": "date",
+  "sources": [
+   "dpias",
+   "ser-dpia"
+  ],
+  "notes": "The offshore element was added on 09/12/2025, after this review, so it was never reviewed."
+ },
+ {
+  "id": "trs_dpia_with_dpo",
+  "category": "Data protection",
+  "question": "How many DPIAs are waiting for DPO review?",
+  "sql": "SELECT COUNT(*) FROM dpias WHERE status='With DPO'",
+  "format": "int",
+  "sources": [
+   "dpias"
+  ]
+ },
+ {
+  "id": "trs_dpia_awaiting_signoff",
+  "category": "Data protection",
+  "question": "How many DPIAs are awaiting customer sign-off?",
+  "sql": "SELECT COUNT(*) FROM dpias WHERE status='Awaiting customer sign-off'",
+  "format": "int",
+  "sources": [
+   "dpias"
+  ]
+ },
+ {
+  "id": "trs_dpia_high_risk",
+  "category": "Data protection",
+  "question": "How many DPIAs have a High residual risk?",
+  "sql": "SELECT COUNT(*) FROM dpias WHERE residual_risk='High'",
+  "format": "int",
+  "sources": [
+   "dpias"
+  ]
+ },
+ {
+  "id": "trs_r15_score",
+  "category": "Risk",
+  "question": "What is the residual score of risk R15 (offshore support access) and who owns it?",
+  "sql": "SELECT r.residual_score || ' (owner ' || e.full_name || ')' FROM risk_register r JOIN employees e ON e.employee_id = r.owner_id WHERE risk_id='R15'",
+  "sources": [
+   "risk_register",
+   "trs-offshore-support-proposal"
+  ]
+ },
+ {
+  "id": "trs_r09_score",
+  "category": "Risk",
+  "question": "What is the residual score of risk R09 (Copilot oversharing)?",
+  "sql": "SELECT residual_score FROM risk_register WHERE risk_id='R09'",
+  "format": "int",
+  "sources": [
+   "risk_register",
+   "trs-copilot-readiness"
+  ]
+ },
+ {
+  "id": "trs_breach_notify",
+  "category": "Data protection",
+  "question": "How quickly must Avica tell a customer (the controller) about a personal data breach?",
+  "answer": "Without undue delay and in any case within 24 hours of becoming aware (contracts allow up to 48 hours; our policy is 24).",
+  "sources": [
+   "trs-data-protection-policy",
+   "trs-breach-procedure"
+  ]
+ },
+ {
+  "id": "trs_offshore_rule",
+  "category": "Data protection",
+  "question": "What does the data protection policy say about offshore access to customer personal data?",
+  "answer": "Any proposal for access from outside the UK must go to the DPO, needs the controller's prior written consent and an IDTA or adequacy route, and is never approved without conditions.",
+  "sources": [
+   "trs-data-protection-policy",
+   "trs-dpia-procedure"
+  ]
+ },
+ {
+  "id": "trs_iso_ncs",
+  "category": "Security",
+  "question": "What did the 2026 ISO 27001 surveillance audit find?",
+  "answer": "No major non-conformities; two minor: NC-01 certificate management (no complete inventory or ownership) and NC-02 user access reviews (quarterly reviews not completed for two in-scope systems).",
+  "sources": [
+   "trs-iso-audit-report"
+  ]
+ },
+ {
+  "id": "trs_foi_days",
+  "category": "Legal",
+  "question": "What must Avica do with an FOI request it receives about a customer?",
+  "answer": "Pass it to the customer (the public authority) within 2 working days; Avica is not a public authority and must not answer it.",
+  "sources": [
+   "trs-foi-guidance"
+  ]
+ }
+]

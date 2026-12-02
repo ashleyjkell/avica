@@ -1,0 +1,2357 @@
+[
+ {
+  "id": "exe-board-pack-nov",
+  "type": "pptx",
+  "title": "Board Pack - 24 November 2026",
+  "site": "exec",
+  "library": "Board Packs",
+  "folder": "2026-11 November Board",
+  "category": "Board Paper",
+  "author": "P007",
+  "owner": "P001",
+  "approved_by": "P001",
+  "created": "2026-11-17",
+  "modified": "2026-11-20",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "board",
+   "KPIs",
+   "Harrowfield",
+   "Lindenshire",
+   "Paylane",
+   "Copilot"
+  ],
+  "summary": "November 2026 board pack: KPIs, Harrowfield retention, Lindenshire Kindred recovery, Paylane resilience, Copilot adoption and the top risks.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Board meeting",
+    "subtitle": "Tuesday 24 November 2026, Linnet House, London SE1",
+    "meta": "Pack prepared by the Chief of Staff. Confidential - board members only.",
+    "notes": "Pack issued 20/11/2026. Papers: CEO report, finance paper (CFO), customer and delivery update, risk register, Copilot adoption. Decisions sought on slide 9."
+   },
+   {
+    "layout": "kpis",
+    "title": "Company scorecard at 30 November 2026",
+    "kpis": [
+     {
+      "value": "{{fact:arr_total}}",
+      "label": "Annual recurring revenue",
+      "note": "All live contracts"
+     },
+     {
+      "value": "{{fact:customers_active}}",
+      "label": "Public bodies under contract",
+      "note": "Councils, housing, NHS, central government"
+     },
+     {
+      "value": "{{fact:sla_met_12m}}",
+      "label": "Tickets resolved within SLA",
+      "note": "Last 12 months; target 92%"
+     },
+     {
+      "value": "{{fact:projects_in_flight}}",
+      "label": "Implementation projects in flight",
+      "note": "{{fact:exe_red_projects}} rated Red"
+     }
+    ],
+    "notes": "SLA performance has improved three months running (November {{sql:SELECT sla_met_pct FROM monthly_support WHERE month='2026-11'}}%) but the 12-month figure is still below the 92% target because of the spring peak and the June Paylane incident."
+   },
+   {
+    "layout": "chart",
+    "title": "ARR by product",
+    "subtitle": "Annual value of live contracts",
+    "chart": {
+     "type": "bar",
+     "title": "ARR by product (GBP)",
+     "sql": "SELECT product_name AS Product, arr_gbp AS ARR FROM arr_by_product ORDER BY arr_gbp DESC",
+     "number_format": "£#,##0"
+    },
+    "notes": "Ratewise remains the largest product at {{sql:SELECT arr_gbp FROM arr_by_product WHERE product_code='RWB'|gbp}}. Ratewise Classic still carries {{fact:exe_classic_arr}} of ARR across {{fact:exe_classic_contracts}} contracts that must migrate before end of support on 30/09/2028."
+   },
+   {
+    "layout": "bullets",
+    "title": "Harrowfield District Council - retention",
+    "bullets": [
+     "Ratewise contract (CON-20015) ends 31/03/2027 and is out to competitive tender (BID-2463).",
+     "Submission deadline 11/12/2026; contract value {{fact:bid_2463_value}} over seven years.",
+     "Account ARR {{fact:exe_harrowfield_arr}}; {{fact:exe_harrowfield_escalations}} escalations since March 2025, four at executive level.",
+     "Two invoices disputed ({{fact:exe_harrowfield_disputed}}): missing PO and an unapplied service credit.",
+     "Service improvement plan in place; executive sponsor Jonathan Hale."
+    ],
+    "notes": "Fiona Gallagher to brief verbally on the Pink review held 27/11. The board is asked to note that the pricing approval (12% discount) sits above the CFO's delegated limit and will come to the Chair by email."
+   },
+   {
+    "layout": "bullets",
+    "title": "Lindenshire County Council - Kindred recovery",
+    "bullets": [
+     "Project Red: in user acceptance testing, forecast go-live 13/05/2027 against an original plan in October 2026.",
+     "Days used running at 1.42 times budget; commercial exposure being assessed by Finance.",
+     "Recovery plan agreed at steering committee on 19/11/2026: additional test analysts and a weekly customer checkpoint.",
+     "Customer's Assistant Director has complained formally about the go-live date."
+    ],
+    "notes": "Gareth Llewellyn attends for this item. Ask: does the recovery plan need a commercial concession, and who approves it?"
+   },
+   {
+    "layout": "two_column",
+    "title": "Paylane resilience and incidents",
+    "left": {
+     "heading": "Since the last board",
+     "bullets": [
+      "MI-128 (03/11/2026): Frontdoor resident sign-in unavailable - identity certificate expired.",
+      "PIR for MI-128 is overdue.",
+      "Resilient Payments programme on track for the March billing peak."
+     ]
+    },
+    "right": {
+     "heading": "Certificate expiry",
+     "bullets": [
+      "{{fact:exe_cert_expiry_mi}} major incidents caused by certificate expiry since October 2025.",
+      "Board approved certificate-management tooling on 27/10/2026 (action EX-26-041).",
+      "Tooling not yet purchased - see exec action log."
+     ]
+    },
+    "notes": "This is the second time a certificate issue has reached the board. The October decision to fund tooling has not yet been implemented."
+   },
+   {
+    "layout": "bullets",
+    "title": "Microsoft 365 Copilot adoption",
+    "bullets": [
+     "Copilot rolled out to all staff in October 2026 with mandatory 'check before you share' training.",
+     "Access review found several sites shared with 'Everyone except external users', including some executive libraries.",
+     "Sensitivity labels to be applied to Board Packs, Corporate Development and HR libraries by 31/12/2026.",
+     "Early use cases: bid writing, ticket summaries, management information in Excel."
+    ],
+    "notes": "Risk R09 (oversharing through Copilot) has been added to the corporate risk register. CISO to report progress in January."
+   },
+   {
+    "layout": "table",
+    "title": "Top corporate risks",
+    "table": {
+     "sql": "SELECT risk_id AS Ref, risk AS Risk, residual_score AS Residual, trend AS Trend FROM risk_register ORDER BY residual_score DESC, risk_id LIMIT 6"
+    },
+    "notes": "Five risks are rising. R02 (Harrowfield) and R05 (Lindenshire) are both linked to named customers."
+   },
+   {
+    "layout": "bullets",
+    "title": "Decisions requested",
+    "bullets": [
+     "Note the Harrowfield retention plan and the pricing approval route.",
+     "Approve the Lindenshire recovery approach in principle.",
+     "Note that action EX-26-041 (certificate tooling) is overdue and ask the CPTO for a date.",
+     "Approve the FY2027 Q1 reforecast assumptions (CFO paper)."
+    ],
+    "notes": "Minutes to be drafted by the Company Secretary within five working days."
+   }
+  ]
+ },
+ {
+  "id": "exe-board-minutes-sep",
+  "type": "docx",
+  "title": "Board Minutes - 22 September 2026",
+  "site": "exec",
+  "library": "Board Packs",
+  "folder": "2026-09 September Board",
+  "category": "Minutes",
+  "author": "P008",
+  "owner": "P008",
+  "approved_by": "P044",
+  "created": "2026-09-24",
+  "modified": "2026-10-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "board",
+   "minutes",
+   "budget",
+   "FY2027",
+   "risk appetite"
+  ],
+  "summary": "Minutes of the 22/09/2026 board: FY2026 close, FY2027 budget approval, risk appetite review and Copilot rollout approval.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Date",
+      "22/09/2026, 10:00-13:30"
+     ],
+     [
+      "Location",
+      "Linnet House, London SE1 (Board Room)"
+     ],
+     [
+      "Present",
+      "Margaret Ellison (Chair), Rebecca Thorne (CEO), Anand Mistry (CFO), Richard Vane (Investor Director, Calloway Partners), Dr Sunita Rao (Independent Non-Executive Director)"
+     ],
+     [
+      "In attendance",
+      "Edward Langford (Company Secretary), Priya Raman (Chief of Staff), Fiona Gallagher (item 4), Tomasz Nowak (item 6)"
+     ],
+     [
+      "Apologies",
+      "None"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Declarations of interest"
+   },
+   {
+    "p": "No new declarations. Richard Vane's standing interest as a partner of Calloway Partners was noted."
+   },
+   {
+    "h1": "2. Minutes and actions"
+   },
+   {
+    "p": "The minutes of 21/07/2026 were approved. Of 14 open actions, 11 were closed. The three remaining actions are carried forward on the executive action log."
+   },
+   {
+    "h1": "3. CEO report"
+   },
+   {
+    "p": "The CEO reported that FY2026 would close on 30/09/2026 with revenue of approximately £84.6m, in line with the reforecast. Recurring revenue is now about two-thirds of the total. The June Paylane direct debit incident (MI-122) remains the year's most significant operational failure; service credits of £10,600 were paid and the Resilient Payments programme is under way."
+   },
+   {
+    "p": "The CEO highlighted three customer situations for the coming quarter: Harrowfield District Council's decision to retender Ratewise, the Lindenshire Kindred implementation (Amber, trending Red) and slipping processing times at Westmere Borough Council's managed service."
+   },
+   {
+    "h1": "4. FY2027 budget"
+   },
+   {
+    "p": "The CFO presented the FY2027 budget: revenue £88.9m (+5.1%), adjusted EBITDA £27.6m (31.0% margin) and budgeted FTE of 640 at year end, flat on today. The budget assumes retention of all key accounts, including Harrowfield, and 18 Ratewise Classic migrations."
+   },
+   {
+    "bullets": [
+     "The Investor Director asked for a downside case without Harrowfield and with two further Classic customers lost to competitors. The CFO will include this in the Q1 reforecast.",
+     "The independent NED asked whether the Managed Services recruitment assumption (22 benefits processors) was realistic given Leeds vacancies. The CEO acknowledged the risk."
+    ]
+   },
+   {
+    "p": "**Resolved:** the FY2027 budget was approved, subject to the downside case being presented in November."
+   },
+   {
+    "h1": "5. Risk appetite review"
+   },
+   {
+    "p": "The board reviewed the risk appetite statement. Appetite remains low for data protection, information security and payments availability, and medium for commercial and delivery risk. The board added an explicit statement on artificial intelligence: AI may be used to assist staff, but any AI output affecting a resident must be reviewed by a person and covered by a DPIA."
+   },
+   {
+    "h1": "6. Microsoft 365 Copilot rollout"
+   },
+   {
+    "p": "The CISO presented the readiness assessment. Copilot will be enabled for all staff from 05/10/2026. The main risk is oversharing: Copilot shows people anything they already have permission to open, so badly permissioned SharePoint sites become visible through search and chat."
+   },
+   {
+    "p": "**Resolved:** rollout approved, on condition that an access review of all SharePoint sites is completed by 31/12/2026 and that Board Packs and Corporate Development libraries are restricted before rollout."
+   },
+   {
+    "h1": "7. Any other business"
+   },
+   {
+    "p": "None. The next meeting is on 27/10/2026."
+   },
+   {
+    "actions": [
+     {
+      "action": "Present FY2027 downside case (Harrowfield lost, two Classic losses)",
+      "owner": "P002",
+      "due": "2026-11-24",
+      "status": "Open"
+     },
+     {
+      "action": "Update risk appetite statement with AI wording and circulate",
+      "owner": "P008",
+      "due": "2026-10-27",
+      "status": "Done"
+     },
+     {
+      "action": "Restrict Board Packs and Corporate Development libraries before Copilot rollout",
+      "owner": "P013",
+      "due": "2026-10-02",
+      "status": "Open"
+     },
+     {
+      "action": "Complete SharePoint access review",
+      "owner": "P013",
+      "due": "2026-12-31",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "signature": "P044",
+    "date": "2026-10-27"
+   }
+  ]
+ },
+ {
+  "id": "exe-board-minutes-oct",
+  "type": "docx",
+  "title": "Board Minutes - 27 October 2026",
+  "site": "exec",
+  "library": "Board Packs",
+  "folder": "2026-10 October Board",
+  "category": "Minutes",
+  "author": "P008",
+  "owner": "P008",
+  "approved_by": "P044",
+  "created": "2026-10-29",
+  "modified": "2026-11-24",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "board",
+   "minutes",
+   "MI-127",
+   "certificates",
+   "Harrowfield"
+  ],
+  "summary": "Minutes of the 27/10/2026 board: MI-127 batch failure debrief, decision to fund automated certificate-management tooling (EX-26-041), Harrowfield tender and Q4 results.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Date",
+      "27/10/2026, 10:00-13:00"
+     ],
+     [
+      "Location",
+      "Microsoft Teams"
+     ],
+     [
+      "Present",
+      "Margaret Ellison (Chair), Rebecca Thorne (CEO), Anand Mistry (CFO), Richard Vane (Investor Director), Dr Sunita Rao (Independent NED)"
+     ],
+     [
+      "In attendance",
+      "Edward Langford (Company Secretary), Priya Raman (Chief of Staff), Marcus Adeyemi (items 3-4), Jonathan Hale (item 5)"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Minutes and actions"
+   },
+   {
+    "p": "The minutes of 22/09/2026 were approved. The action to restrict Board Packs and Corporate Development libraries before the Copilot rollout was reported as **not complete**; the CISO has been asked to confirm a date."
+   },
+   {
+    "h1": "2. Q4 FY2026 results (unaudited)"
+   },
+   {
+    "p": "The CFO presented unaudited FY2026 results: revenue £84.6m, adjusted EBITDA £24.1m (28.5%). Cash conversion was 84%, below target because of disputed and overdue debt. ARR at 30/09/2026 was in line with the plan to double recurring revenue by 2029."
+   },
+   {
+    "h1": "3. MI-127: Ratewise overnight batch failure (12/10/2026)"
+   },
+   {
+    "p": "The CPTO presented the post-incident review. A release on 11/10/2026 changed the scheduling of the overnight recovery batch; the reminder and final notice run did not complete for several councils, including Westmere Borough Council, which only found out two days later. No resident was summonsed incorrectly, but recovery was delayed by up to a week."
+   },
+   {
+    "p": "Board members observed that monitoring of batch completion should have alerted the service desk before customers noticed, and asked for batch monitoring to be included in the Resilient Payments programme."
+   },
+   {
+    "h1": "4. Certificate expiry incidents"
+   },
+   {
+    "p": "The CPTO reported that {{sql:SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry' AND start_at < '2026-10-27'}} major incidents since October 2025 had been caused by expired TLS or identity certificates, most recently MI-120 (Frontdoor, 21/04/2026). Certificates are currently tracked in a spreadsheet maintained by individual engineering teams, and renewals depend on calendar reminders."
+   },
+   {
+    "p": "A proposal for automated certificate management was first written after MI-114 in November 2025 but was not funded in the FY2026 budget."
+   },
+   {
+    "p": "**Resolved:** the board approved capital expenditure of up to **£85,000** for automated certificate discovery, monitoring and renewal, to be in place across all customer-facing services by **31/12/2026**. Owner: Chief Product & Technology Officer. Recorded as action **EX-26-041**."
+   },
+   {
+    "callout": "The Chair asked that progress be reported at every board until complete. Until the tooling is live, the CPTO will ensure that all certificates expiring before 31/01/2027 are identified and renewed manually.",
+    "title": "Chair's direction"
+   },
+   {
+    "h1": "5. Harrowfield District Council"
+   },
+   {
+    "p": "The CCO reported that Harrowfield has published a tender for revenues and benefits software under the competitive flexible procedure, with a deadline of 11/12/2026. The council has cited repeated escalations and the April invoice dispute. A retention plan has been prepared (Confidential, exec Executive Team library)."
+   },
+   {
+    "p": "The board agreed that Avica should bid, with the CRO as bid sponsor and the CCO as executive sponsor for service improvement."
+   },
+   {
+    "h1": "6. Any other business"
+   },
+   {
+    "p": "The Investor Director asked for an update on the corporate development screen at the next meeting. Next meeting 24/11/2026."
+   },
+   {
+    "actions": [
+     {
+      "action": "EX-26-041: Procure and implement automated certificate management across all customer-facing services (budget £85,000)",
+      "owner": "P004",
+      "due": "2026-12-31",
+      "status": "Open"
+     },
+     {
+      "action": "Manual check and renewal of all certificates expiring before 31/01/2027",
+      "owner": "P004",
+      "due": "2026-11-07",
+      "status": "Open"
+     },
+     {
+      "action": "Add batch completion monitoring to Resilient Payments scope",
+      "owner": "P004",
+      "due": "2026-11-24",
+      "status": "Done"
+     },
+     {
+      "action": "Confirm date for restricting Board Packs and Corporate Development libraries",
+      "owner": "P013",
+      "due": "2026-11-07",
+      "status": "Open"
+     },
+     {
+      "action": "Corporate development screen to November board",
+      "owner": "P002",
+      "due": "2026-11-24",
+      "status": "Done"
+     }
+    ]
+   },
+   {
+    "signature": "P044",
+    "date": "2026-11-24"
+   }
+  ]
+ },
+ {
+  "id": "exe-chair-letter",
+  "type": "docx",
+  "title": "Letter from the Chair - governance priorities for FY2027",
+  "site": "exec",
+  "library": "Board Packs",
+  "folder": "Chair",
+  "category": "Letter",
+  "author": "P044",
+  "owner": "P044",
+  "created": "2026-10-30",
+  "modified": "2026-10-30",
+  "status": "Final",
+  "classification": "Confidential",
+  "doc_control": false,
+  "tags": [
+   "chair",
+   "governance",
+   "letter"
+  ],
+  "summary": "Letter from the Chair to the CEO setting out five governance priorities for FY2027, including closing board actions on time.",
+  "blocks": [
+   {
+    "p": "30/10/2026"
+   },
+   {
+    "p": "Dear Rebecca,"
+   },
+   {
+    "p": "Thank you for a constructive board on Tuesday. As we start FY2027, I want to set out the governance priorities I will be looking for over the next twelve months. None of them will surprise you, but I think it helps to write them down."
+   },
+   {
+    "numbered": [
+     "**Board actions are closed on time.** Too many actions are carried forward. The decision on certificate management (EX-26-041) is a good test: the board approved the money; I expect to see it working by the end of December, not discussed again in March.",
+     "**Customer health is reported with evidence.** For Harrowfield and Lindenshire I want the same facts in front of the board that the customers see - escalations, SLA performance, invoices in dispute - not only our view of the relationship.",
+     "**Data protection is treated as a board matter.** We are a processor for some of the most sensitive data in the public sector. I would like the DPO to present to the board twice a year, starting in January.",
+     "**AI is adopted safely.** Copilot will make us faster, but it will also show people things they should never have been able to open. I expect the access review to be complete before the end of December.",
+     "**The Classic migration stays on plan.** End of support is 30/09/2028. Every Classic customer we do not migrate is a customer a competitor will approach."
+    ]
+   },
+   {
+    "p": "I would be grateful if Priya could add these to the executive action log so we can track them alongside other actions. I am happy to discuss any of this when we meet on 12 November."
+   },
+   {
+    "p": "With best wishes,"
+   },
+   {
+    "signature": "P044",
+    "date": "2026-10-30"
+   }
+  ]
+ },
+ {
+  "id": "exe-exec-team-actions",
+  "type": "xlsx",
+  "title": "Executive Team Action Log FY2026-27",
+  "site": "exec",
+  "library": "Executive Team",
+  "category": "Action Log",
+  "author": "P007",
+  "owner": "P007",
+  "modified_by": "P042",
+  "created": "2026-05-11",
+  "modified": "2026-11-30",
+  "classification": "Confidential",
+  "tags": [
+   "actions",
+   "executive team",
+   "board actions"
+  ],
+  "summary": "Running log of executive team and board actions with owner, due date, status and latest update (30 actions).",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Executive team action log, maintained by the Chief of Staff.",
+     "Status: Open (not started), In progress, Overdue (past due and not closed), Closed.",
+     "Board actions are prefixed with the board date in the Source column and must be reported to every board until closed.",
+     "Last updated 30/11/2026 by Yvonne Achebe."
+    ]
+   },
+   {
+    "name": "Actions",
+    "columns": [
+     "Ref",
+     "Raised",
+     "Source",
+     "Action",
+     "Owner",
+     "Due",
+     "Status",
+     "Latest update"
+    ],
+    "rows": [
+     [
+      "EX-26-012",
+      "2026-05-11",
+      "Exec weekly",
+      "Agree Resilient Payments programme scope and budget",
+      "Marcus Adeyemi",
+      "2026-06-30",
+      "Closed",
+      "Approved 22/06/2026."
+     ],
+     [
+      "EX-26-015",
+      "2026-06-02",
+      "Exec weekly",
+      "Customer letter and service credit calculation for MI-122",
+      "Jonathan Hale",
+      "2026-06-12",
+      "Closed",
+      "Credits of £10,600 issued."
+     ],
+     [
+      "EX-26-018",
+      "2026-06-15",
+      "Exec weekly",
+      "Review PIR completion times; propose PIR owner per incident",
+      "Nicola Barnes",
+      "2026-07-31",
+      "Closed",
+      "Major Incident Manager now owns all PIRs."
+     ],
+     [
+      "EX-26-021",
+      "2026-07-06",
+      "Exec weekly",
+      "Westmere processing times: recovery plan to customer",
+      "David Okonjo",
+      "2026-08-14",
+      "Closed",
+      "Plan sent; performance still below target."
+     ],
+     [
+      "EX-26-022",
+      "2026-07-06",
+      "Exec weekly",
+      "Leeds benefits processor recruitment campaign (12 roles)",
+      "Claire Donnelly",
+      "2026-09-30",
+      "In progress",
+      "7 of 12 appointed; 5 still open."
+     ],
+     [
+      "EX-26-024",
+      "2026-07-20",
+      "Board 21/07",
+      "Ratewise Classic migration plan by customer",
+      "Fiona Gallagher",
+      "2026-09-30",
+      "Closed",
+      "See classic migration business case."
+     ],
+     [
+      "EX-26-026",
+      "2026-08-03",
+      "Exec weekly",
+      "Change request invoicing - confirm all chargeable CRs are billed",
+      "Anand Mistry",
+      "2026-09-30",
+      "Overdue",
+      "Review started by Commercial Finance; partial list only."
+     ],
+     [
+      "EX-26-027",
+      "2026-08-03",
+      "Exec weekly",
+      "Offshore follow-the-sun support proposal - legal and DP review",
+      "Edward Langford",
+      "2026-10-31",
+      "In progress",
+      "Awaiting DPO view; contracts reviewed."
+     ],
+     [
+      "EX-26-029",
+      "2026-08-17",
+      "Exec weekly",
+      "Lindenshire Kindred - independent project health check",
+      "Gareth Llewellyn",
+      "2026-09-30",
+      "Closed",
+      "Report issued 28/09/2026; recommended re-plan."
+     ],
+     [
+      "EX-26-030",
+      "2026-08-31",
+      "Exec weekly",
+      "Copilot readiness assessment",
+      "Tomasz Nowak",
+      "2026-09-18",
+      "Closed",
+      "Presented to board 22/09/2026."
+     ],
+     [
+      "EX-26-031",
+      "2026-09-07",
+      "Exec weekly",
+      "FY2027 budget final version to board",
+      "Anand Mistry",
+      "2026-09-18",
+      "Closed",
+      "Approved 22/09/2026."
+     ],
+     [
+      "EX-26-032",
+      "2026-09-22",
+      "Board 22/09",
+      "Present FY2027 downside case (Harrowfield lost, two Classic losses)",
+      "Anand Mistry",
+      "2026-11-24",
+      "Closed",
+      "Presented 24/11/2026."
+     ],
+     [
+      "EX-26-033",
+      "2026-09-22",
+      "Board 22/09",
+      "Restrict Board Packs and Corporate Development libraries before Copilot rollout",
+      "Tomasz Nowak",
+      "2026-10-02",
+      "Overdue",
+      "Board Packs done; Corporate Development and Executive Team libraries still open to all staff."
+     ],
+     [
+      "EX-26-034",
+      "2026-09-22",
+      "Board 22/09",
+      "Complete SharePoint access review",
+      "Tomasz Nowak",
+      "2026-12-31",
+      "In progress",
+      "Q3 review found 9 sites with org-wide access."
+     ],
+     [
+      "EX-26-035",
+      "2026-09-28",
+      "Exec weekly",
+      "AI acceptable use standard published",
+      "Hannah Kowalski",
+      "2026-10-05",
+      "Closed",
+      "Published on the hub."
+     ],
+     [
+      "EX-26-036",
+      "2026-10-05",
+      "Exec weekly",
+      "Copilot champions network - one per team",
+      "Sinead Moran",
+      "2026-10-30",
+      "Closed",
+      "41 champions."
+     ],
+     [
+      "EX-26-037",
+      "2026-10-12",
+      "Exec weekly",
+      "MI-127 customer communications and apology to Westmere",
+      "Jonathan Hale",
+      "2026-10-16",
+      "Closed",
+      "Letter sent 15/10/2026."
+     ],
+     [
+      "EX-26-038",
+      "2026-10-19",
+      "Exec weekly",
+      "Harrowfield bid/no-bid and sponsor",
+      "Fiona Gallagher",
+      "2026-10-26",
+      "Closed",
+      "Bid approved; CRO sponsor."
+     ],
+     [
+      "EX-26-039",
+      "2026-10-19",
+      "Exec weekly",
+      "Harrowfield service improvement plan",
+      "Jonathan Hale",
+      "2026-11-17",
+      "Closed",
+      "Shared with customer 18/11/2026."
+     ],
+     [
+      "EX-26-040",
+      "2026-10-27",
+      "Board 27/10",
+      "Add batch completion monitoring to Resilient Payments scope",
+      "Marcus Adeyemi",
+      "2026-11-24",
+      "Closed",
+      "Added to programme plan."
+     ],
+     [
+      "EX-26-041",
+      "2026-10-27",
+      "Board 27/10",
+      "Procure and implement automated certificate management across all customer-facing services (budget £85,000)",
+      "Marcus Adeyemi",
+      "2026-12-31",
+      "Open",
+      "No update since 27/10. Vendor shortlist not started; PO not raised."
+     ],
+     [
+      "EX-26-042",
+      "2026-10-27",
+      "Board 27/10",
+      "Manual check and renewal of all certificates expiring before 31/01/2027",
+      "Marcus Adeyemi",
+      "2026-11-07",
+      "Overdue",
+      "Frontdoor identity certificate missed - MI-128 on 03/11/2026."
+     ],
+     [
+      "EX-26-043",
+      "2026-10-27",
+      "Board 27/10",
+      "Confirm date for restricting Corporate Development library",
+      "Tomasz Nowak",
+      "2026-11-07",
+      "Overdue",
+      "Chased 16/11."
+     ],
+     [
+      "EX-26-044",
+      "2026-11-02",
+      "Exec weekly",
+      "Lindenshire recovery plan and commercial position",
+      "Gareth Llewellyn",
+      "2026-11-19",
+      "Closed",
+      "Agreed at steering committee 19/11/2026."
+     ],
+     [
+      "EX-26-045",
+      "2026-11-03",
+      "Exec weekly",
+      "MI-128 PIR to be completed within 14 days",
+      "Nicola Barnes",
+      "2026-11-17",
+      "Overdue",
+      "PIR not started; engineering owner unclear."
+     ],
+     [
+      "EX-26-046",
+      "2026-11-09",
+      "Exec weekly",
+      "Harrowfield pricing approval (12% discount) to Chair",
+      "Anand Mistry",
+      "2026-11-27",
+      "In progress",
+      "Paper drafted; awaiting CRO margin analysis."
+     ],
+     [
+      "EX-26-047",
+      "2026-11-09",
+      "Exec weekly",
+      "Support and managed services reorganisation proposal - HR consultation plan",
+      "Claire Donnelly",
+      "2026-12-11",
+      "In progress",
+      "Draft proposal circulated to exec."
+     ],
+     [
+      "EX-26-048",
+      "2026-11-16",
+      "Exec weekly",
+      "Westmere processing backlog - weekly report to customer",
+      "David Okonjo",
+      "2026-12-18",
+      "In progress",
+      "Weekly from 20/11/2026."
+     ],
+     [
+      "EX-26-049",
+      "2026-11-16",
+      "Exec weekly",
+      "Highfold managed service bid - resource plan",
+      "Fiona Gallagher",
+      "2026-11-27",
+      "In progress",
+      "Bid manager assigned; solution lead still needed."
+     ],
+     [
+      "EX-26-050",
+      "2026-11-30",
+      "Exec weekly",
+      "Chair's governance priorities added to action log",
+      "Priya Raman",
+      "2026-12-04",
+      "Open",
+      "Received 30/10/2026; to be logged."
+     ]
+    ],
+    "format": {
+     "Raised": "date",
+     "Due": "date"
+    }
+   },
+   {
+    "name": "Summary",
+    "columns": [
+     "Status",
+     "Count"
+    ],
+    "rows": [
+     [
+      "Open",
+      2
+     ],
+     [
+      "In progress",
+      7
+     ],
+     [
+      "Overdue",
+      5
+     ],
+     [
+      "Closed",
+      16
+     ]
+    ],
+    "chart": {
+     "type": "column",
+     "cat_col": "Status",
+     "val_cols": [
+      "Count"
+     ],
+     "title": "Actions by status"
+    }
+   }
+  ]
+ },
+ {
+  "id": "exe-harrowfield-retention",
+  "type": "docx",
+  "title": "Harrowfield District Council - Account Retention Plan",
+  "site": "exec",
+  "library": "Executive Team",
+  "folder": "Key Accounts",
+  "category": "Plan",
+  "author": "P006",
+  "owner": "P006",
+  "modified_by": "P019",
+  "approved_by": "P001",
+  "created": "2026-10-21",
+  "modified": "2026-11-18",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "review_date": "2026-12-18",
+  "tags": [
+   "Harrowfield",
+   "retention",
+   "key account",
+   "tender"
+  ],
+  "summary": "Executive retention plan for Harrowfield District Council ahead of the Ratewise retender (BID-2463): position, causes, commercial options, service improvement plan and sponsor roles.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-10-21",
+    "by": "P006",
+    "change": "First issue to exec"
+   },
+   {
+    "version": "1.1",
+    "date": "2026-11-04",
+    "by": "P019",
+    "change": "Added invoice dispute detail and stakeholder map"
+   },
+   {
+    "version": "1.2",
+    "date": "2026-11-18",
+    "by": "P006",
+    "change": "SIP shared with customer; pricing options updated"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Position"
+   },
+   {
+    "kv": [
+     [
+      "Customer",
+      "Harrowfield District Council (CUS1004), South East, Key tier, customer since 2010"
+     ],
+     [
+      "Products",
+      "Ratewise (CON-20015), Paylane (CON-20016), Frontdoor (CON-20017)"
+     ],
+     [
+      "Account ARR",
+      "{{fact:exe_harrowfield_arr}}"
+     ],
+     [
+      "Ratewise contract end",
+      "{{fact:bid_harrowfield_rwb_end}}"
+     ],
+     [
+      "Tender",
+      "BID-2463, competitive flexible procedure, deadline 11/12/2026, value {{fact:bid_2463_value}}"
+     ],
+     [
+      "Health",
+      "Red (Customer Success); NPS {{sql:SELECT nps_score FROM customers WHERE customer_id='CUS1004'}}"
+     ],
+     [
+      "Executive sponsor",
+      "Jonathan Hale, Chief Customer Officer"
+     ],
+     [
+      "Account lead",
+      "Laura Kendrick, Strategic Account Director"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Why we are at risk"
+   },
+   {
+    "p": "Harrowfield has been with Avica for over 16 years, but the last 18 months have damaged the relationship. The council's Revenues & Benefits Manager, Graham Teague, has told us directly that the decision to retender was driven by service, not price."
+   },
+   {
+    "table": {
+     "sql": "SELECT escalation_id AS Ref, raised_date AS Raised, priority AS Priority, level AS Level, reason AS Reason, root_cause_theme AS \"Root cause\" FROM escalations WHERE customer_id='CUS1004' ORDER BY raised_date",
+     "format": {
+      "Raised": "date"
+     },
+     "caption": "Table 1 - Harrowfield escalations since March 2025"
+    }
+   },
+   {
+    "bullets": [
+     "**{{fact:exe_harrowfield_escalations}} escalations** in 18 months, four at executive level. Themes: capacity during annual billing, release regressions and data quality.",
+     "**Ticket volume** is high for a council of its size: {{fact:bid_harrowfield_tickets_12m}} tickets in the last 12 months, {{sql:SELECT p1_p2_12m FROM customer_health WHERE customer_id='CUS1004'}} of them P1 or P2; {{fact:bid_harrowfield_sla_12m}} resolved within SLA.",
+     "**Billing friction:** two invoices are disputed, totalling {{fact:exe_harrowfield_disputed}} - one rejected for a missing PO number and the Frontdoor renewal because a service credit was not applied.",
+     "**Communication:** the council feels it hears about problems from residents before it hears from us (MI-127 and the batch failure in October)."
+    ]
+   },
+   {
+    "h1": "3. Objectives"
+   },
+   {
+    "numbered": [
+     "Win BID-2463 and retain Ratewise for a further seven years.",
+     "Resolve both disputed invoices before submission (by 04/12/2026).",
+     "Deliver the service improvement plan (SIP) milestones due before the evaluation period.",
+     "Move the customer health rating from Red to Amber by March 2027."
+    ]
+   },
+   {
+    "h1": "4. Service improvement plan (summary)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Commitment",
+      "Owner",
+      "Due",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Named support lead and fortnightly service review",
+       "Nicola Barnes",
+       "16/11/2026",
+       "Done"
+      ],
+      [
+       "Annual billing capacity test with council's data volumes",
+       "Ravi Chandran",
+       "15/01/2027",
+       "Planned"
+      ],
+      [
+       "Proactive incident notification within 30 minutes",
+       "Lucy Brennan",
+       "30/11/2026",
+       "Done"
+      ],
+      [
+       "Release regression pack for Harrowfield configuration",
+       "Ravi Chandran",
+       "31/12/2026",
+       "In progress"
+      ],
+      [
+       "Credit note for unapplied service credit",
+       "Jade Whitfield",
+       "04/12/2026",
+       "In progress"
+      ]
+     ],
+     "caption": "Table 2 - SIP commitments"
+    }
+   },
+   {
+    "h1": "5. Commercial options"
+   },
+   {
+    "p": "The tender is scored 70% quality and 30% price. Our current Ratewise price is {{sql:SELECT annual_value_gbp FROM contracts WHERE contract_id='CON-20015'|gbp}} a year with no discount. The bid team's price-to-win analysis suggests we need to be within 8% of the lowest credible competitor."
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "Annual price",
+      "Discount",
+      "Margin impact",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "A - hold price",
+       "£255,600",
+       "0%",
+       "None",
+       "Not recommended - likely to lose on price"
+      ],
+      [
+       "B - 8% discount, 7-year term",
+       "£235,150",
+       "8%",
+       "-£20,450 a year",
+       "Within CFO authority"
+      ],
+      [
+       "C - 12% discount plus migration credit",
+       "£224,930",
+       "12%",
+       "-£30,670 a year",
+       "Requires Chair approval"
+      ]
+     ],
+     "caption": "Table 3 - pricing options"
+    }
+   },
+   {
+    "p": "The CRO recommends option C, on the basis that losing the account would remove {{fact:exe_harrowfield_arr}} of ARR and damage our reference base in the South East. The CFO's view is that option B plus strong service evidence should be enough. Decision required by 04/12/2026."
+   },
+   {
+    "h1": "6. Stakeholders"
+   },
+   {
+    "table": {
+     "columns": [
+      "Name",
+      "Role",
+      "Stance",
+      "Avica owner"
+     ],
+     "rows": [
+      [
+       "Graham Teague",
+       "Revenues & Benefits Manager",
+       "Frustrated, but fair; wants evidence",
+       "Laura Kendrick"
+      ],
+      [
+       "Director of Finance",
+       "Budget holder, evaluation chair",
+       "Neutral; price-sensitive",
+       "Fiona Gallagher"
+      ],
+      [
+       "Head of ICT",
+       "Technical evaluator",
+       "Positive about Ratewise Cloud",
+       "Megan Foley"
+      ],
+      [
+       "Procurement Lead",
+       "Runs the procedure",
+       "Strictly neutral",
+       "Kathryn Shaw (via portal only)"
+      ]
+     ],
+     "caption": "Table 4 - stakeholder map"
+    }
+   },
+   {
+    "callout": "Procurement Act 2023: no Avica employee may discuss the tender with council staff outside the clarification process during the procedure. Service conversations continue as normal, but must not refer to the bid.",
+    "title": "Conduct during the procedure"
+   }
+  ]
+ },
+ {
+  "id": "exe-reorg-proposal",
+  "type": "docx",
+  "title": "DRAFT - Support and Managed Services Reorganisation Proposal",
+  "site": "exec",
+  "library": "Executive Team",
+  "folder": "People",
+  "category": "Proposal",
+  "author": "P005",
+  "owner": "P005",
+  "modified_by": "P006",
+  "created": "2026-11-10",
+  "modified": "2026-11-26",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Highly Confidential",
+  "tags": [
+   "reorganisation",
+   "HR in confidence",
+   "consultation",
+   "roles at risk"
+  ],
+  "summary": "HR-in-confidence draft proposal to merge knowledge management and workforce planning roles across Customer Support and Managed Services, placing 14 named roles at risk.",
+  "blocks": [
+   {
+    "callout": "HR IN CONFIDENCE. Not for circulation beyond the executive team and People Operations. Individuals named in Appendix A have not been informed.",
+    "title": "Restricted"
+   },
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This paper proposes a reorganisation of knowledge management and workforce planning across Customer Support and Managed Services. It would create a single Service Operations Centre of Excellence and reduce duplication between the two departments.",
+    "comment": {
+     "by": "P006",
+     "text": "Can we avoid 'reduce duplication'? It will be read as headcount reduction, which it is, but the case should lead with service quality."
+    }
+   },
+   {
+    "h1": "2. Current position"
+   },
+   {
+    "p": "Customer Support employs {{sql:SELECT COUNT(*) FROM employees WHERE job_title='Knowledge Manager'}} Knowledge Managers who maintain the Helmsman knowledge base. Managed Services employs {{sql:SELECT COUNT(*) FROM employees WHERE job_title='Workforce Planner'}} Workforce Planners who forecast processing demand in QueueWise. Both groups produce similar reporting, use different tools and report to different directors."
+   },
+   {
+    "h1": "3. Proposal"
+   },
+   {
+    "bullets": [
+     "Create a Service Operations Centre of Excellence reporting to the Chief Customer Officer.",
+     "Reduce Knowledge Manager roles from 11 to 4 and Workforce Planner roles from 10 to 3.",
+     "Create 3 new Service Insight Analyst roles (Copilot-enabled reporting), open to those at risk.",
+     "Net reduction: 11 FTE. Estimated annual saving £398,000 from FY2028; one-off cost £214,000 (redundancy and notice)."
+    ],
+    "comment": [
+     {
+      "by": "P002",
+      "text": "Saving looks high - is this using mid-point salaries or actuals? Please use actuals from Talentry."
+     },
+     {
+      "by": "P039",
+      "text": "We need at least 30 days' collective consultation if this reaches 20 or more at one establishment - check Leeds numbers before we commit to a timetable."
+     }
+    ]
+   },
+   {
+    "h1": "4. Timetable"
+   },
+   {
+    "table": {
+     "columns": [
+      "Step",
+      "Date"
+     ],
+     "rows": [
+      [
+       "Exec approval",
+       "08/12/2026"
+      ],
+      [
+       "Announce and start consultation",
+       "12/01/2027"
+      ],
+      [
+       "Consultation closes",
+       "11/02/2027"
+      ],
+      [
+       "Selection and outcome meetings",
+       "w/c 22/02/2027"
+      ],
+      [
+       "New structure live",
+       "01/04/2027"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "We recommend announcing after the Christmas change freeze, so that service desk staffing is not affected during the peak period.",
+    "comment": {
+     "by": "P001",
+     "text": "Agree with January. Please do not put this anywhere other than the exec library until we have approved it."
+    }
+   },
+   {
+    "h1": "Appendix A - roles at risk"
+   },
+   {
+    "p": "The following 14 roles are provisionally in scope for selection. Selection criteria have not yet been agreed."
+   },
+   {
+    "table": {
+     "sql": "SELECT employee_id AS \"Employee ID\", full_name AS Name, job_title AS \"Current role\", location AS Location, grade AS Grade, salary_gbp AS Salary FROM (SELECT * FROM (SELECT * FROM employees WHERE job_title='Knowledge Manager' ORDER BY start_date DESC LIMIT 7) UNION ALL SELECT * FROM (SELECT * FROM employees WHERE job_title='Workforce Planner' ORDER BY start_date DESC LIMIT 7)) ORDER BY 3, 2",
+     "format": {
+      "Salary": "gbp"
+     },
+     "caption": "Appendix A - 14 roles provisionally at risk (HR in confidence)"
+    }
+   }
+  ]
+ },
+ {
+  "id": "exe-okrs-h1",
+  "type": "xlsx",
+  "title": "Company OKRs - H1 FY2027",
+  "site": "exec",
+  "library": "Executive Team",
+  "category": "Plan",
+  "author": "P007",
+  "owner": "P001",
+  "created": "2026-10-08",
+  "modified": "2026-11-20",
+  "classification": "Internal",
+  "tags": [
+   "OKRs",
+   "objectives",
+   "H1 FY2027"
+  ],
+  "summary": "Company objectives and key results for October 2026 to March 2027, by executive owner, with baseline, target and current position.",
+  "sheets": [
+   {
+    "name": "OKRs",
+    "columns": [
+     "Objective",
+     "Key result",
+     "Owner",
+     "Baseline",
+     "Target (31/03/2027)",
+     "Current",
+     "Confidence"
+    ],
+    "rows": [
+     [
+      "Keep public services running",
+      "Tickets resolved within SLA (rolling 12 months)",
+      "Nicola Barnes",
+      "88.0%",
+      "92.0%",
+      "{{fact:sla_met_12m}}",
+      "Medium"
+     ],
+     [
+      "Keep public services running",
+      "Sev 1 major incidents per quarter",
+      "Marcus Adeyemi",
+      "3",
+      "1 or fewer",
+      "1 (Q1 to date)",
+      "Medium"
+     ],
+     [
+      "Keep public services running",
+      "Certificate-related incidents",
+      "Marcus Adeyemi",
+      "4 in FY2026",
+      "0",
+      "1 (MI-128)",
+      "Low"
+     ],
+     [
+      "Grow recurring revenue",
+      "ARR",
+      "Fiona Gallagher",
+      "£55.0m",
+      "£58.5m",
+      "{{fact:arr_total}}",
+      "Medium"
+     ],
+     [
+      "Grow recurring revenue",
+      "Ratewise Classic customers migrated",
+      "Fiona Gallagher",
+      "0",
+      "6",
+      "1",
+      "Low"
+     ],
+     [
+      "Grow recurring revenue",
+      "Win rate (bids decided)",
+      "Kathryn Shaw",
+      "55%",
+      "60%",
+      "{{fact:bid_win_rate}}",
+      "High"
+     ],
+     [
+      "Delight our customers",
+      "Key accounts rated Red",
+      "Jonathan Hale",
+      "8",
+      "4",
+      "{{sql:SELECT COUNT(*) FROM customers WHERE csm_health_rag='Red'}}",
+      "Low"
+     ],
+     [
+      "Delight our customers",
+      "Westmere new claims processed within target",
+      "David Okonjo",
+      "80%",
+      "85%",
+      "{{sql:SELECT pct_within_target FROM monthly_processing WHERE month='2026-11' AND customer_name LIKE 'Westmere%'}}%",
+      "Low"
+     ],
+     [
+      "Deliver what we promise",
+      "Projects rated Red",
+      "Gareth Llewellyn",
+      "3",
+      "2",
+      "{{fact:exe_red_projects}}",
+      "Low"
+     ],
+     [
+      "Deliver what we promise",
+      "Chargeable change requests invoiced within 30 days",
+      "Anand Mistry",
+      "58%",
+      "95%",
+      "Not yet measured",
+      "Low"
+     ],
+     [
+      "Use AI safely",
+      "Staff completing Copilot training",
+      "Claire Donnelly",
+      "0%",
+      "95%",
+      "71%",
+      "High"
+     ],
+     [
+      "Use AI safely",
+      "SharePoint sites with org-wide access remediated",
+      "Tomasz Nowak",
+      "9 sites",
+      "0 sites",
+      "4 sites remaining",
+      "Medium"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exe-ai-opportunity",
+  "type": "docx",
+  "title": "DRAFT - AI Opportunity Paper: Ratewise Assist",
+  "site": "exec",
+  "library": "Strategy",
+  "folder": "AI",
+  "category": "Strategy",
+  "author": "P024",
+  "owner": "P004",
+  "modified_by": "P004",
+  "created": "2026-11-05",
+  "modified": "2026-11-25",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "AI",
+   "Ratewise Assist",
+   "Lighthouse Lab",
+   "pilot"
+  ],
+  "summary": "Draft paper on commercialising Ratewise Assist after the pilot with three councils: benefits case, pricing, risks (R08) and conditions.",
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Ratewise Assist is an AI assistant that helps benefits assessors summarise evidence, draft decision letters and spot missing information. It has been piloted at {{sql:SELECT COUNT(*) FROM contracts WHERE product_code='AIA'}} councils since March 2026 under pilot agreements worth {{sql:SELECT SUM(annual_value_gbp) FROM contracts WHERE product_code='AIA'|gbp}} a year. All three pilot agreements are due for renewal."
+   },
+   {
+    "p": "This paper asks the executive team to approve general availability from April 2027 at a list price of £38,000 a year for a medium council.",
+    "comment": {
+     "by": "P002",
+     "text": "£38k feels arbitrary. What does the pilot data say about hours saved per assessor? Price should follow value."
+    }
+   },
+   {
+    "h1": "2. Pilot results"
+   },
+   {
+    "bullets": [
+     "Average time to assess a new Housing Benefit claim fell from 52 to 38 minutes in the pilot teams (27%).",
+     "Assessors accepted the AI summary without edits in 61% of cases, edited it in 33% and rejected it in 6%.",
+     "Two factual errors in decision letter drafts were caught by human review. No incorrect award was made."
+    ],
+    "comment": {
+     "by": "P036",
+     "text": "Before this goes to the board we need the DPIA for general availability, not just the pilot DPIAs. Each customer is the controller and will want to see it."
+    }
+   },
+   {
+    "h1": "3. Risks"
+   },
+   {
+    "bullets": [
+     "**Accuracy and fairness (R08):** errors could affect residents' benefit entitlement. Mitigation: every output reviewed by an assessor; quarterly accuracy evaluation.",
+     "**Data protection:** special category data (health, disability) is processed. Data stays in Azure UK South; no data is used to train models.",
+     "**Reputation:** a single wrong award traced to AI would attract press attention."
+    ]
+   },
+   {
+    "h1": "4. Recommendation"
+   },
+   {
+    "p": "Approve general availability from April 2027, subject to a product DPIA, a published accuracy evaluation, and human review being a contractual requirement for customers.",
+    "comment": {
+     "by": "P001",
+     "text": "Supportive. Let's bring this to the January board with the DPIA and a proper value-based price."
+    }
+   }
+  ]
+ },
+ {
+  "id": "exe-strategy-2029",
+  "type": "docx",
+  "title": "Avica Strategy 2026-2029: Double Recurring Revenue",
+  "site": "exec",
+  "library": "Strategy",
+  "category": "Strategy",
+  "author": "P001",
+  "owner": "P001",
+  "modified_by": "P007",
+  "approved_by": "P044",
+  "created": "2024-09-16",
+  "modified": "2026-10-12",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "review_date": "2027-09-30",
+  "tags": [
+   "strategy",
+   "2029",
+   "recurring revenue"
+  ],
+  "summary": "Avica's 2026-2029 strategy: double recurring revenue by FY2029 through cloud migration, payments growth, managed services and safe AI.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2024-09-16",
+    "by": "P001",
+    "change": "Approved after Calloway Partners investment"
+   },
+   {
+    "version": "2.0",
+    "date": "2025-10-14",
+    "by": "P007",
+    "change": "Annual refresh; Procurement Act and G-Cloud 15"
+   },
+   {
+    "version": "2.1",
+    "date": "2026-10-12",
+    "by": "P007",
+    "change": "FY2026 outturn, AI pillar strengthened"
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Where we are"
+   },
+   {
+    "p": "Avica keeps public services running for {{fact:customers_active}} public bodies across the UK. At the end of November 2026 our annual recurring revenue was {{fact:arr_total}}. FY2026 revenue was £84.6m, about two-thirds of it recurring. Our ambition, agreed with Calloway Partners in 2024, is to **double recurring revenue by FY2029**."
+   },
+   {
+    "table": {
+     "sql": "SELECT product_name AS Product, contracts AS Contracts, arr_gbp AS ARR, renewals_due_180d AS \"Renewals due (180 days)\" FROM arr_by_product ORDER BY arr_gbp DESC",
+     "format": {
+      "ARR": "gbp"
+     },
+     "caption": "Table 1 - ARR by product, 30/11/2026"
+    }
+   },
+   {
+    "h1": "2. Four pillars"
+   },
+   {
+    "h2": "2.1 Move every customer to the cloud"
+   },
+   {
+    "p": "Ratewise Classic reaches end of support on 30/09/2028. {{fact:exe_classic_contracts}} Classic contracts ({{fact:exe_classic_arr}} ARR) must migrate to Ratewise Cloud. Migration increases ARR per customer by about 60% because hosting and support are included. Target: all Classic customers migrated or contracted to migrate by March 2028."
+   },
+   {
+    "h2": "2.2 Grow payments"
+   },
+   {
+    "p": "Paylane is our most widely used product ({{sql:SELECT contracts FROM arr_by_product WHERE product_code='PAY'}} contracts) but has the lowest value per customer. Growth comes from transaction-based pricing for housing associations and from bundling with Frontdoor. Resilience is a precondition: after MI-122, no growth plan will be approved without the Resilient Payments programme in place."
+   },
+   {
+    "h2": "2.3 Scale managed services"
+   },
+   {
+    "p": "The Managed Revenues & Benefits Service serves five councils from Leeds and earns {{sql:SELECT arr_gbp FROM arr_by_product WHERE product_code='MRB'|gbp}} of ARR. Large tenders (for example Highfold, {{fact:bid_2464_value}}) can transform the business, but only if processing performance is consistently within target. Westmere's performance since August shows we must fix capacity before we add clients."
+   },
+   {
+    "h2": "2.4 Use AI safely"
+   },
+   {
+    "p": "We will use AI where it measurably saves public servants' time, starting with Ratewise Assist. Every AI feature will have a DPIA and human review of outputs that affect residents. Internally, Microsoft 365 Copilot is available to all staff from October 2026."
+   },
+   {
+    "h1": "3. What we will not do"
+   },
+   {
+    "bullets": [
+     "Bid for work where our functional fit is below 80%.",
+     "Offshore access to customer data without explicit customer agreement and DPO approval.",
+     "Grow headcount faster than revenue."
+    ]
+   },
+   {
+    "h1": "4. Measures"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "FY2026",
+      "FY2029 target"
+     ],
+     "rows": [
+      [
+       "ARR",
+       "£55.0m",
+       "£110m"
+      ],
+      [
+       "Recurring share of revenue",
+       "About two-thirds",
+       "85%"
+      ],
+      [
+       "Customers on cloud",
+       "75%",
+       "100%"
+      ],
+      [
+       "Tickets within SLA",
+       "88%",
+       "95%"
+      ],
+      [
+       "Employee engagement",
+       "68%",
+       "75%"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "exe-strategy-deck",
+  "type": "pptx",
+  "title": "Strategy on a Page - for all staff",
+  "site": "exec",
+  "library": "Strategy",
+  "category": "Presentation",
+  "author": "P007",
+  "owner": "P001",
+  "created": "2026-10-14",
+  "modified": "2026-10-14",
+  "classification": "Internal",
+  "tags": [
+   "strategy",
+   "all staff"
+  ],
+  "summary": "Ten-slide all-staff version of the 2026-2029 strategy.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Our strategy to 2029",
+    "subtitle": "Technology that keeps public services running",
+    "meta": "All-staff briefing, October 2026",
+    "notes": "Presented by Rebecca Thorne at the October all-hands."
+   },
+   {
+    "layout": "kpis",
+    "title": "Where we are today",
+    "kpis": [
+     {
+      "value": "{{fact:arr_total}}",
+      "label": "Annual recurring revenue"
+     },
+     {
+      "value": "{{fact:customers_active}}",
+      "label": "Public bodies we serve"
+     },
+     {
+      "value": "{{company.headcount}}",
+      "label": "Colleagues"
+     },
+     {
+      "value": "£84.6m",
+      "label": "FY2026 revenue"
+     }
+    ],
+    "notes": "Thank colleagues for FY2026."
+   },
+   {
+    "layout": "section",
+    "title": "Our ambition: double recurring revenue by 2029"
+   },
+   {
+    "layout": "steps",
+    "title": "Four pillars",
+    "steps": [
+     {
+      "label": "Cloud",
+      "text": "Move every Ratewise Classic customer to Ratewise Cloud by 2028."
+     },
+     {
+      "label": "Payments",
+      "text": "Grow Paylane - resilient first."
+     },
+     {
+      "label": "Managed services",
+      "text": "Scale processing once performance is consistently on target."
+     },
+     {
+      "label": "AI",
+      "text": "Use AI where it saves time, always with a human in the loop."
+     }
+    ],
+    "notes": "Each pillar has an executive owner."
+   },
+   {
+    "layout": "bullets",
+    "title": "What it means for you",
+    "bullets": [
+     "Fewer, better releases - quality over speed.",
+     "Customers hear about problems from us first.",
+     "Bids built on evidence we can prove.",
+     "Copilot to take the drudgery out of reporting."
+    ],
+    "notes": "Link each to our values."
+   },
+   {
+    "layout": "two_column",
+    "title": "Our values",
+    "left": [
+     "Public service first",
+     "Own the outcome"
+    ],
+    "right": [
+     "Simple, safe, secure",
+     "Better together"
+    ],
+    "notes": "Values awards nominations open."
+   },
+   {
+    "layout": "chart",
+    "title": "Recurring revenue by product",
+    "chart": {
+     "type": "doughnut",
+     "sql": "SELECT product_name, arr_gbp FROM arr_by_product ORDER BY arr_gbp DESC"
+    },
+    "notes": "Ratewise, Keyhold, Managed Services and Paylane together make up about two-thirds of ARR."
+   },
+   {
+    "layout": "bullets",
+    "title": "What we will not do",
+    "bullets": [
+     "Bid where we cannot deliver.",
+     "Put customer data offshore without agreement.",
+     "Trade quality for growth."
+    ]
+   },
+   {
+    "layout": "quote",
+    "title": "Why it matters",
+    "quote": "When our systems work, people get their benefits paid on time and their bins collected. That is the job.",
+    "by": "Rebecca Thorne, Chief Executive"
+   },
+   {
+    "layout": "bullets",
+    "title": "Questions",
+    "bullets": [
+     "Ask on the Avica Hub or in the all-staff Teams channel.",
+     "Strategy document: Board & Strategy site, Strategy library."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exe-classic-migration-case",
+  "type": "xlsx",
+  "title": "Ratewise Classic Migration Business Case",
+  "site": "exec",
+  "library": "Strategy",
+  "folder": "Cloud Migration",
+  "category": "Business Case",
+  "author": "P015",
+  "owner": "P003",
+  "created": "2026-09-14",
+  "modified": "2026-09-29",
+  "classification": "Confidential",
+  "tags": [
+   "Ratewise Classic",
+   "migration",
+   "business case",
+   "ARR"
+  ],
+  "summary": "Business case for migrating all Ratewise Classic customers to Ratewise Cloud before end of support (30/09/2028): customer list, waves, ARR uplift and costs.",
+  "sheets": [
+   {
+    "name": "Summary",
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Classic contracts",
+      "{{fact:exe_classic_contracts}}"
+     ],
+     [
+      "Classic ARR today",
+      "{{fact:exe_classic_arr}}"
+     ],
+     [
+      "Estimated Cloud ARR after migration (x1.6)",
+      "{{sql:SELECT ROUND(SUM(annual_value_gbp)*1.6,-2) FROM contracts WHERE product_code='RWC'|gbp}}"
+     ],
+     [
+      "Implementation cost per migration (average)",
+      "£96,000"
+     ],
+     [
+      "Payback",
+      "About 19 months"
+     ],
+     [
+      "End of support",
+      "30/09/2028"
+     ],
+     [
+      "Assumption",
+      "All customers migrate; none lost to competitors"
+     ]
+    ]
+   },
+   {
+    "name": "Customers",
+    "sql": "SELECT contract_id AS Contract, customer_name AS Customer, sector AS Sector, end_date AS \"Contract end\", status AS Status, annual_value_gbp AS \"Classic ARR\", ROUND(annual_value_gbp*1.6, -2) AS \"Est. Cloud ARR\", ROUND(annual_value_gbp*0.6, -2) AS Uplift, CASE WHEN end_date < '2027-04-01' THEN 'Wave 1 (FY2027)' WHEN end_date < '2028-01-01' THEN 'Wave 2 (FY2028 H1)' ELSE 'Wave 3 (by 09/2028)' END AS Wave FROM contracts WHERE product_code='RWC' ORDER BY end_date",
+    "format": {
+     "Contract end": "date",
+     "Classic ARR": "gbp",
+     "Est. Cloud ARR": "gbp",
+     "Uplift": "gbp"
+    },
+    "totals": [
+     "Classic ARR",
+     "Est. Cloud ARR",
+     "Uplift"
+    ]
+   },
+   {
+    "name": "By wave",
+    "sql": "SELECT CASE WHEN end_date < '2027-04-01' THEN 'Wave 1 (FY2027)' WHEN end_date < '2028-01-01' THEN 'Wave 2 (FY2028 H1)' ELSE 'Wave 3 (by 09/2028)' END AS Wave, COUNT(*) AS Customers, SUM(annual_value_gbp) AS \"Classic ARR\" FROM contracts WHERE product_code='RWC' GROUP BY 1 ORDER BY 1",
+    "format": {
+     "Classic ARR": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Wave",
+     "val_cols": [
+      "Customers"
+     ],
+     "title": "Migrations by wave"
+    }
+   }
+  ]
+ },
+ {
+  "id": "exe-risk-register-summary",
+  "type": "docx",
+  "title": "Corporate Risk Register Summary - November 2026",
+  "site": "exec",
+  "library": "Risk & Governance",
+  "category": "Report",
+  "author": "P008",
+  "owner": "P001",
+  "approved_by": "P001",
+  "created": "2026-11-12",
+  "modified": "2026-11-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "risk",
+   "risk register",
+   "board"
+  ],
+  "summary": "Narrative summary of the corporate risk register for the November board: top five risks, rising risks and changes since September.",
+  "blocks": [
+   {
+    "h1": "1. Overview"
+   },
+   {
+    "p": "The register holds {{sql:SELECT COUNT(*) FROM risk_register}} corporate risks. {{fact:exe_rising_risks}} are rising, none are falling. The highest residual risk is: {{fact:exe_top_risk}}."
+   },
+   {
+    "table": {
+     "sql": "SELECT risk_id AS Ref, risk AS Risk, category AS Category, inherent_score AS Inherent, residual_score AS Residual, trend AS Trend, appetite AS Appetite FROM risk_register ORDER BY residual_score DESC, risk_id",
+     "caption": "Table 1 - corporate risks by residual score"
+    }
+   },
+   {
+    "h1": "2. Top five risks"
+   },
+   {
+    "h3": "R01 - Payments or revenues outage at a peak date"
+   },
+   {
+    "p": "Rising. The June Paylane direct debit failure and the October batch failure show the risk is real. The March 2027 annual billing peak is the next test. Controls: release freeze around peak dates, Resilient Payments programme, 24x7 major incident cover."
+   },
+   {
+    "h3": "R02 - Loss of a key customer at renewal"
+   },
+   {
+    "p": "Rising, linked to Harrowfield (tender deadline 11/12/2026). Losing the account would remove {{fact:exe_harrowfield_arr}} of ARR."
+   },
+   {
+    "h3": "R05 - Implementation delays on large projects"
+   },
+   {
+    "p": "Rising, driven by Lindenshire Kindred (Red, go-live forecast 13/05/2027). {{fact:exe_red_projects}} projects are currently Red."
+   },
+   {
+    "h3": "R06 - Managed Services misses processing SLAs"
+   },
+   {
+    "p": "Rising. Westmere's average processing time for new claims has risen above target since August; five processor vacancies remain open in Leeds."
+   },
+   {
+    "h3": "R03 - Cyber attack or ransomware"
+   },
+   {
+    "p": "Stable. Inherent score is the highest on the register; controls are strong (ISO 27001, Cyber Essentials Plus, 24x7 SOC, immutable backups)."
+   },
+   {
+    "h1": "3. Changes since September"
+   },
+   {
+    "bullets": [
+     "New: R09 Oversharing through Copilot and SharePoint permissions (owner: CISO).",
+     "New: R15 Offshore support access proposal (owner: General Counsel).",
+     "Increased: R01 after MI-127, and R02 after Harrowfield's tender notice."
+    ]
+   },
+   {
+    "callout": "Certificate expiry is not a separate risk; it sits under R01. The board asked in October whether it should be split out given {{sql:SELECT COUNT(*) FROM major_incidents WHERE root_cause_category='Certificate expiry' AND start_at < '2026-10-27'}} certificate-related major incidents.",
+    "title": "Open question"
+   }
+  ]
+ },
+ {
+  "id": "exe-risk-appetite",
+  "type": "docx",
+  "title": "Risk Appetite Statement",
+  "site": "exec",
+  "library": "Risk & Governance",
+  "category": "Policy",
+  "author": "P008",
+  "owner": "P044",
+  "approved_by": "P044",
+  "created": "2025-09-23",
+  "modified": "2026-10-01",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-09-30",
+  "tags": [
+   "risk appetite",
+   "governance",
+   "AI"
+  ],
+  "summary": "Board-approved risk appetite by category, including the new statement on AI.",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This statement sets out how much risk the board is willing to accept in pursuit of Avica's strategy. It guides decisions by executives and managers, and is reviewed every September."
+   },
+   {
+    "h1": "2. Appetite by category"
+   },
+   {
+    "table": {
+     "columns": [
+      "Category",
+      "Appetite",
+      "What this means"
+     ],
+     "rows": [
+      [
+       "Data protection",
+       "Low",
+       "We do not accept avoidable risk to personal data we process for customers. Offshore access needs DPO approval and customer agreement."
+      ],
+      [
+       "Information security",
+       "Low",
+       "We maintain ISO 27001 and Cyber Essentials Plus and fix critical vulnerabilities within 14 days."
+      ],
+      [
+       "Payments availability",
+       "Low",
+       "No change to Paylane during collection or billing peaks; PCI DSS compliance at all times."
+      ],
+      [
+       "Regulatory and legal",
+       "Low",
+       "We comply with the Procurement Act 2023, UK GDPR and contract terms."
+      ],
+      [
+       "Commercial",
+       "Medium",
+       "We accept pricing risk to win strategic work within delegated limits."
+      ],
+      [
+       "Delivery",
+       "Medium",
+       "We accept schedule risk on complex projects if customers are told early and honestly."
+      ],
+      [
+       "Innovation and AI",
+       "Medium",
+       "We will try new technology, but AI outputs affecting residents are always reviewed by a person and covered by a DPIA."
+      ],
+      [
+       "People",
+       "Medium",
+       "We accept the risks of change and growth, but not of unsafe workloads."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Escalation"
+   },
+   {
+    "p": "Any risk with a residual score of 15 or more, or any risk outside appetite, must be reported to the next executive team meeting and to the board."
+   }
+  ]
+ },
+ {
+  "id": "exe-acquisition-screen",
+  "type": "docx",
+  "title": "Corporate Development - Target Screen (Projects Heron, Plover, Curlew)",
+  "site": "exec",
+  "library": "Corporate Development",
+  "category": "Report",
+  "author": "P002",
+  "owner": "P002",
+  "created": "2026-11-11",
+  "modified": "2026-11-19",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Highly Confidential",
+  "tags": [
+   "M&A",
+   "acquisition",
+   "strictly confidential",
+   "board"
+  ],
+  "summary": "STRICTLY CONFIDENTIAL: screen of three acquisition targets in housing repairs, parking and licensing software, with indicative valuations.",
+  "blocks": [
+   {
+    "callout": "STRICTLY CONFIDENTIAL - inside information. Do not forward. Access limited to the board, the CEO, the CFO and the General Counsel.",
+    "title": "Restricted"
+   },
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "Calloway Partners has asked us to identify bolt-on acquisitions that would add recurring revenue in markets adjacent to our customer base. This paper screens three targets. No approach has been made to any of them."
+   },
+   {
+    "h1": "2. Targets"
+   },
+   {
+    "table": {
+     "columns": [
+      "Codename",
+      "Target",
+      "Market",
+      "Revenue",
+      "Recurring",
+      "EBITDA",
+      "Indicative EV"
+     ],
+     "rows": [
+      [
+       "Project Heron",
+       "Stonechat Repairs Software Ltd (Sheffield)",
+       "Housing repairs scheduling",
+       "£6.2m",
+       "81%",
+       "£1.4m",
+       "£14-17m"
+      ],
+      [
+       "Project Plover",
+       "Wardenline Parking Systems Ltd (Reading)",
+       "Parking permits and enforcement",
+       "£9.8m",
+       "64%",
+       "£2.1m",
+       "£18-22m"
+      ],
+      [
+       "Project Curlew",
+       "Brindle Licensing Ltd (Norwich)",
+       "Licensing for councils",
+       "£3.1m",
+       "88%",
+       "£0.5m",
+       "£6-8m"
+      ]
+     ],
+     "caption": "Table 1 - targets (figures from public filings and management estimates)"
+    }
+   },
+   {
+    "h1": "3. Assessment"
+   },
+   {
+    "bullets": [
+     "**Heron** is the strongest strategic fit: Keyhold customers ask for better repairs scheduling, and 40% of Stonechat's customers are already Avica customers.",
+     "**Plover** brings scale and transaction revenue but is a new market for us; integration risk is high.",
+     "**Curlew** overlaps with Casefile; it is a capability rather than a growth acquisition."
+    ]
+   },
+   {
+    "h1": "4. Recommendation"
+   },
+   {
+    "p": "Proceed to an informal approach to Project Heron in Q1 2027, subject to Calloway Partners' investment committee. Keep Plover under watch. Do not pursue Curlew."
+   }
+  ]
+ },
+ {
+  "id": "exe-investor-update-q4",
+  "type": "pptx",
+  "title": "Investor Update - Q4 FY2026",
+  "site": "exec",
+  "library": "Corporate Development",
+  "category": "Presentation",
+  "author": "P002",
+  "owner": "P002",
+  "created": "2026-10-20",
+  "modified": "2026-10-23",
+  "classification": "Highly Confidential",
+  "tags": [
+   "investor",
+   "Calloway Partners",
+   "Q4",
+   "EBITDA"
+  ],
+  "summary": "Quarterly update to Calloway Partners: FY2026 outturn, ARR bridge, EBITDA and the outlook for FY2027.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Investor update",
+    "subtitle": "Q4 FY2026 (July to September 2026)",
+    "meta": "Prepared for Calloway Partners. Highly Confidential.",
+    "notes": "Presented by the CFO on 23/10/2026."
+   },
+   {
+    "layout": "kpis",
+    "title": "FY2026 outturn (unaudited)",
+    "kpis": [
+     {
+      "value": "£84.6m",
+      "label": "Revenue",
+      "note": "+7.4% year on year"
+     },
+     {
+      "value": "£24.1m",
+      "label": "Adjusted EBITDA",
+      "note": "28.5% margin"
+     },
+     {
+      "value": "84%",
+      "label": "Cash conversion",
+      "note": "Target 90%"
+     },
+     {
+      "value": "£106k",
+      "label": "Service credits",
+      "note": "Largest: MI-114 and MI-123"
+     }
+    ],
+    "notes": "Cash conversion was held back by disputed and overdue invoices, including Harrowfield."
+   },
+   {
+    "layout": "table",
+    "title": "ARR bridge FY2026",
+    "table": {
+     "columns": [
+      "Movement",
+      "ARR"
+     ],
+     "rows": [
+      [
+       "Opening ARR 01/10/2025",
+       "£50.9m"
+      ],
+      [
+       "New logos",
+       "+£1.6m"
+      ],
+      [
+       "Cross-sell",
+       "+£2.1m"
+      ],
+      [
+       "Classic to Cloud migrations",
+       "+£0.4m"
+      ],
+      [
+       "CPI uplift",
+       "+£1.5m"
+      ],
+      [
+       "Churn",
+       "-£1.5m"
+      ],
+      [
+       "Closing ARR 30/09/2026",
+       "£55.0m"
+      ]
+     ]
+    },
+    "notes": "ARR has since grown to {{fact:arr_total}} at 30/11/2026."
+   },
+   {
+    "layout": "bullets",
+    "title": "Risks to FY2027",
+    "bullets": [
+     "Harrowfield retender (December).",
+     "Lindenshire Kindred overrun - margin impact.",
+     "Managed services capacity at Westmere.",
+     "Classic migration pace."
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Outlook",
+    "bullets": [
+     "FY2027 budget: revenue £88.9m, EBITDA £27.6m.",
+     "Downside case to the November board.",
+     "Highfold managed service bid ({{fact:bid_2464_value}}) is the largest in the pipeline."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exe-esg-report",
+  "type": "pdf",
+  "title": "Social Value and ESG Report 2026",
+  "site": "exec",
+  "library": "Strategy",
+  "folder": "ESG",
+  "category": "Report",
+  "author": "P007",
+  "owner": "P001",
+  "approved_by": "P001",
+  "created": "2026-10-30",
+  "modified": "2026-11-06",
+  "version": "1.0",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "social value",
+   "ESG",
+   "carbon",
+   "apprenticeships",
+   "bids"
+  ],
+  "summary": "Annual social value and ESG report for FY2026: carbon, apprenticeships, local spend, volunteering and inclusion. Used as evidence in bid answers.",
+  "blocks": [
+   {
+    "h1": "Our commitment"
+   },
+   {
+    "p": "Avica's customers spend public money. We think they should get public value back, beyond the software and services they buy. This report sets out what we delivered in FY2026 (year to 30/09/2026)."
+   },
+   {
+    "h1": "Headline results"
+   },
+   {
+    "table": {
+     "columns": [
+      "Measure",
+      "FY2025",
+      "FY2026",
+      "Target FY2027"
+     ],
+     "rows": [
+      [
+       "Apprentices on programme",
+       "29",
+       "38",
+       "45"
+      ],
+      [
+       "Spend with UK SMEs",
+       "41%",
+       "46%",
+       "50%"
+      ],
+      [
+       "Volunteering days",
+       "512",
+       "734",
+       "900"
+      ],
+      [
+       "Scope 1 and 2 emissions (tCO2e)",
+       "412",
+       "358",
+       "320"
+      ],
+      [
+       "Women in senior roles",
+       "36%",
+       "40%",
+       "42%"
+      ],
+      [
+       "Real Living Wage paid to all staff and contractors",
+       "Yes",
+       "Yes",
+       "Yes"
+      ]
+     ],
+     "caption": "Table 1 - social value measures"
+    }
+   },
+   {
+    "h1": "Environment"
+   },
+   {
+    "p": "All customer services are hosted in Microsoft Azure UK regions, whose data centres are powered by renewable electricity contracts. Our own emissions fell 13% as we moved the London office to a smaller, more efficient building and replaced company cars with an electric salary-sacrifice scheme. Our Carbon Reduction Plan commits us to net zero by 2040."
+   },
+   {
+    "h1": "Communities"
+   },
+   {
+    "p": "Colleagues gave 734 days of volunteering, much of it with debt advice and digital inclusion charities in Leeds, Bristol and Belfast. Our 'Benefits Ready' sessions trained 1,200 residents in five council areas to apply online for support."
+   },
+   {
+    "h1": "People"
+   },
+   {
+    "p": "We employ {{company.headcount}} people. 38 apprentices are on programme across software development, data and customer service. Every colleague and contractor is paid at least the Real Living Wage."
+   },
+   {
+    "h1": "Governance"
+   },
+   {
+    "p": "We hold ISO 27001 and ISO 22301 certification, Cyber Essentials Plus, and PCI DSS Level 1 for Paylane. Our Modern Slavery Statement is published annually."
+   }
+  ]
+ },
+ {
+  "id": "exe-page-social-value",
+  "type": "page",
+  "site": "exec",
+  "title": "Social value at Avica",
+  "author": "P007",
+  "created": "2026-11-09",
+  "page_name": "social-value",
+  "summary": "What social value means for Avica, what we delivered in FY2026, and how to use it in bids and customer conversations.",
+  "blocks": [
+   {
+    "p": "Almost every public sector tender now scores social value, usually at 10% of the quality marks. It is also one of the most common reasons we lose: social value was the deciding factor in {{sql:SELECT COUNT(*) FROM bids WHERE status='Lost' AND loss_reason='Social value'}} of our lost bids. This page explains what we do and where to find the evidence."
+   },
+   {
+    "h2": "What we delivered in FY2026"
+   },
+   {
+    "bullets": [
+     "38 apprentices on programme (up from 29).",
+     "46% of our supplier spend with UK SMEs.",
+     "734 volunteering days, mostly with debt advice and digital inclusion charities.",
+     "Scope 1 and 2 emissions down 13% to 358 tCO2e.",
+     "Real Living Wage for every colleague and contractor."
+    ]
+   },
+   {
+    "h2": "Using it in bids"
+   },
+   {
+    "p": "Bid writers should start from the standard social value answer in the bid library and tailor it to the buyer's local priorities. Always use numbers from the Social Value and ESG Report 2026 - never estimates - and commit only to what the account team can deliver locally."
+   },
+   {
+    "h2": "How you can help"
+   },
+   {
+    "bullets": [
+     "Book volunteering days in Talentry HR (two paid days a year).",
+     "Tell the bids team about local projects you support in customer areas.",
+     "Join the Benefits Ready trainer network."
+    ]
+   },
+   {
+    "callout": "Questions? Contact Priya Raman, Chief of Staff, who owns the social value plan.",
+    "title": "Contact"
+   }
+  ]
+ }
+]

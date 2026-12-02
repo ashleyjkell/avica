@@ -1,0 +1,111 @@
+[
+ {
+  "id": "mtg_hf_escalations",
+  "category": "Customer",
+  "question": "How many escalations has Harrowfield District Council raised?",
+  "sql": "SELECT COUNT(*) FROM escalations WHERE customer_id='CUS1004'",
+  "format": "int",
+  "sources": [
+   "escalations",
+   "mtg-harrowfield-weekly-1"
+  ]
+ },
+ {
+  "id": "mtg_hf_disputed",
+  "category": "Finance",
+  "question": "What is the gross value of Harrowfield's disputed invoices?",
+  "sql": "SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'",
+  "format": "gbp",
+  "sources": [
+   "invoices",
+   "mtg-fin-month-end",
+   "mtg-harrowfield-weekly-4"
+  ]
+ },
+ {
+  "id": "mtg_hf_actions_slipped",
+  "category": "Meetings",
+  "question": "Which Harrowfield retention actions slipped every week from 03/11 to 24/11?",
+  "answer": "The pricing approval for the 12% discount (Anand Mistry: 10/11, then 17/11, then the board on 24/11, then the executive meeting on 30/11) and the availability evidence for the Q4 bid answer (Nicola Barnes: 10/11, 17/11, 24/11, then 27/11). The SIP draft was delivered in week 3 (17/11).",
+  "sources": [
+   "mtg-harrowfield-weekly-1",
+   "mtg-harrowfield-weekly-2",
+   "mtg-harrowfield-weekly-3",
+   "mtg-harrowfield-weekly-4"
+  ]
+ },
+ {
+  "id": "mtg_lind_forecast",
+  "category": "Implementation",
+  "question": "What go-live date did the Lindenshire steering committee recommend?",
+  "sql": "SELECT forecast_go_live FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "format": "date",
+  "sources": [
+   "implementation_projects",
+   "mtg-lindenshire-steerco"
+  ]
+ },
+ {
+  "id": "mtg_lind_burn",
+  "category": "Implementation",
+  "question": "What is the burn factor on the Lindenshire Kindred project?",
+  "sql": "SELECT burn_factor FROM implementation_projects WHERE project_id='PRJ-3003'",
+  "sources": [
+   "implementation_projects",
+   "mtg-lindenshire-steerco"
+  ]
+ },
+ {
+  "id": "mtg_wm_days_oct",
+  "category": "Managed Services",
+  "question": "What was Westmere's average days to process new claims in October 2026?",
+  "sql": "SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'",
+  "sources": [
+   "monthly_processing",
+   "mtg-westmere-ssr"
+  ]
+ },
+ {
+  "id": "mtg_wm_target_oct",
+  "category": "Managed Services",
+  "question": "What share of Westmere's work was processed within target in October 2026?",
+  "sql": "SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "mtg-westmere-ssr"
+  ]
+ },
+ {
+  "id": "mtg_probation_overdue",
+  "category": "People",
+  "question": "How many probation reviews (ending 01/07-30/11/2026) are overdue?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE probation_end BETWEEN '2026-07-01' AND '2026-11-30' AND probation_status='Review overdue'",
+  "format": "int",
+  "sources": [
+   "employees",
+   "mtg-ppl-probation-panel"
+  ]
+ },
+ {
+  "id": "mtg_mi128_pir_due",
+  "category": "Support",
+  "question": "When was the MI-128 PIR due?",
+  "sql": "SELECT pir_due FROM major_incidents WHERE mi_id='MI-128'",
+  "format": "date",
+  "sources": [
+   "major_incidents",
+   "mtg-mi128-pir"
+  ]
+ },
+ {
+  "id": "mtg_dpia_7068_decision",
+  "category": "Data Protection",
+  "question": "What did the DPO decide about DPIA-7068 (Northlight Homes) on 20/11/2026?",
+  "answer": "The offshore support access element was not approved and is to be removed from scope; the DPIA proceeds on UK-only support with conditions (role-based access review before go-live; pseudonymised test data).",
+  "sources": [
+   "mtg-dpo-review",
+   "dpias"
+  ]
+ }
+]

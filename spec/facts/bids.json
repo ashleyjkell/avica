@@ -1,0 +1,175 @@
+[
+ {
+  "id": "bid_won_since_dec25",
+  "category": "Sales",
+  "question": "How many bids has Avica won with submission deadlines since 01/12/2025?",
+  "sql": "SELECT COUNT(*) FROM bids WHERE status='Won' AND submission_deadline>='2025-12-01'",
+  "format": "int",
+  "sources": [
+   "bids",
+   "bid-debriefs"
+  ]
+ },
+ {
+  "id": "bid_lost_since_dec25",
+  "category": "Sales",
+  "question": "How many bids has Avica lost with submission deadlines since 01/12/2025?",
+  "sql": "SELECT COUNT(*) FROM bids WHERE status='Lost' AND submission_deadline>='2025-12-01'",
+  "format": "int",
+  "sources": [
+   "bids",
+   "bid-debriefs"
+  ]
+ },
+ {
+  "id": "bid_win_rate",
+  "category": "Sales",
+  "question": "What is Avica's win rate on decided bids since 01/12/2025 (won / (won + lost))?",
+  "sql": "SELECT 1.0*SUM(status='Won')/SUM(status IN ('Won','Lost')) FROM bids WHERE submission_deadline>='2025-12-01'",
+  "format": "pct",
+  "sources": [
+   "bids",
+   "bid-sales-playbook"
+  ]
+ },
+ {
+  "id": "bid_won_tcv",
+  "category": "Sales",
+  "question": "What total contract value has Avica won from bids due since 01/12/2025?",
+  "sql": "SELECT SUM(tcv_gbp) FROM bids WHERE status='Won' AND submission_deadline>='2025-12-01'",
+  "format": "gbp",
+  "sources": [
+   "bids"
+  ]
+ },
+ {
+  "id": "bid_open_pipeline",
+  "category": "Sales",
+  "question": "What is the total contract value of bids being written or awaiting outcome?",
+  "sql": "SELECT SUM(tcv_gbp) FROM bids WHERE status IN ('Writing','Submitted - awaiting outcome')",
+  "format": "gbp",
+  "sources": [
+   "bids",
+   "bid-pipeline"
+  ]
+ },
+ {
+  "id": "bid_2463_deadline",
+  "category": "Sales",
+  "question": "When is the Harrowfield tender (BID-2463) due?",
+  "sql": "SELECT submission_deadline FROM bids WHERE bid_id='BID-2463'",
+  "format": "date",
+  "sources": [
+   "bids",
+   "bid-harrowfield-itt-summary"
+  ]
+ },
+ {
+  "id": "bid_2463_value",
+  "category": "Sales",
+  "question": "What is the estimated whole-life value of the Harrowfield tender (BID-2463)?",
+  "sql": "SELECT tcv_gbp FROM bids WHERE bid_id='BID-2463'",
+  "format": "gbp",
+  "sources": [
+   "bids",
+   "bid-harrowfield-itt-summary"
+  ]
+ },
+ {
+  "id": "bid_2463_procedure",
+  "category": "Sales",
+  "question": "Which procedure and quality:price weighting does the Harrowfield tender use?",
+  "answer": "Competitive flexible procedure under the Procurement Act 2023, two stages; quality 70% / price 30%. Q4 (service management) is worth 12%.",
+  "sources": [
+   "bid-harrowfield-itt-summary"
+  ]
+ },
+ {
+  "id": "bid_2464_value",
+  "category": "Sales",
+  "question": "What is the value of the Highfold MBC managed service bid (BID-2464)?",
+  "sql": "SELECT tcv_gbp FROM bids WHERE bid_id='BID-2464'",
+  "format": "gbp",
+  "sources": [
+   "bids",
+   "bid-highfold-bid-no-bid"
+  ]
+ },
+ {
+  "id": "bid_top_competitor",
+  "category": "Sales",
+  "question": "Which competitor has won the most bids against Avica?",
+  "sql": "SELECT winning_supplier FROM bids WHERE status='Lost' GROUP BY 1 ORDER BY COUNT(*) DESC LIMIT 1",
+  "sources": [
+   "bids",
+   "bid-competitor-notes"
+  ]
+ },
+ {
+  "id": "bid_harrowfield_sla_12m",
+  "category": "Customer",
+  "question": "What percentage of Harrowfield's tickets in the last 12 months were resolved within SLA?",
+  "sql": "SELECT sla_met_pct_12m FROM customer_health WHERE customer_id='CUS1004'",
+  "format": "pct",
+  "sources": [
+   "customer_health",
+   "support_tickets",
+   "bid-harrowfield-draft-q4"
+  ]
+ },
+ {
+  "id": "bid_harrowfield_tickets_12m",
+  "category": "Customer",
+  "question": "How many support tickets has Harrowfield raised in the last 12 months?",
+  "sql": "SELECT tickets_12m FROM customer_health WHERE customer_id='CUS1004'",
+  "format": "int",
+  "sources": [
+   "customer_health",
+   "support_tickets"
+  ]
+ },
+ {
+  "id": "bid_harrowfield_rwb_end",
+  "category": "Commercial",
+  "question": "When does Harrowfield's Ratewise contract end?",
+  "sql": "SELECT end_date FROM contracts WHERE contract_id='CON-20015'",
+  "format": "date",
+  "sources": [
+   "contracts",
+   "bid-account-plan-harrowfield"
+  ]
+ },
+ {
+  "id": "bid_westmere_arr",
+  "category": "Commercial",
+  "question": "What is Westmere Borough Council's total ARR?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM contracts WHERE customer_id='CUS1001'",
+  "format": "gbp",
+  "sources": [
+   "contracts",
+   "bid-account-plan-westmere"
+  ]
+ },
+ {
+  "id": "bid_unsupported_claim",
+  "category": "Bids",
+  "question": "What unsupported claim is in the draft Harrowfield Q4 answer?",
+  "answer": "'99.95% availability over the last 24 months, with no unplanned outages' - no source; Ratewise had major incidents in the period (e.g. MI-116, MI-119, MI-127). Removed from win themes v2.",
+  "sources": [
+   "bid-harrowfield-draft-q4",
+   "bid-harrowfield-win-themes",
+   "major_incidents"
+  ]
+ },
+ {
+  "id": "bid_dp_answer_conflict",
+  "category": "Bids",
+  "question": "Is the bid library's data protection answer still accurate about offshore access?",
+  "answer": "No. LIB-022/023 (last reviewed 12/09/2024, overdue) states there is no offshore access to customer data, but DPIAs with offshore access proposed exist (e.g. DPIA-7027) and an offshore support proposal is in progress. It must be confirmed with the DPO before use.",
+  "sources": [
+   "bid-standard-dp",
+   "bid-library-index",
+   "dpias"
+  ]
+ }
+]

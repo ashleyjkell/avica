@@ -1,0 +1,160 @@
+[
+ {
+  "id": "mgd_wm_trend",
+  "category": "Managed Services",
+  "question": "How did Westmere's average days to process new claims change from June to November 2026?",
+  "sql": "SELECT group_concat(month || ': ' || avg_days_new_claims || ' days (' || pct_within_target || '% within target)', '; ') FROM (SELECT * FROM monthly_processing WHERE customer_name='Westmere Borough Council' ORDER BY month)",
+  "sources": [
+   "monthly_processing",
+   "mgd-perf-report-westmere-oct",
+   "mgd-service-review-westmere-q3"
+  ]
+ },
+ {
+  "id": "mgd_wm_days_oct",
+  "category": "Managed Services",
+  "question": "What were Westmere's average days for new claims in October 2026?",
+  "sql": "SELECT avg_days_new_claims FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'",
+  "sources": [
+   "monthly_processing",
+   "mgd-perf-report-westmere-oct"
+  ]
+ },
+ {
+  "id": "mgd_wm_target_oct",
+  "category": "Managed Services",
+  "question": "What share of Westmere work was within target in October 2026?",
+  "sql": "SELECT pct_within_target FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-10'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "mgd-perf-report-westmere-oct"
+  ]
+ },
+ {
+  "id": "mgd_wm_received_sep",
+  "category": "Managed Services",
+  "question": "How many Westmere work items were received in September 2026?",
+  "sql": "SELECT received FROM monthly_processing WHERE customer_name='Westmere Borough Council' AND month='2026-09'",
+  "format": "int",
+  "sources": [
+   "monthly_processing",
+   "mgd-backlog-recovery-westmere"
+  ]
+ },
+ {
+  "id": "mgd_wm_open",
+  "category": "Managed Services",
+  "question": "How many Westmere work items are not yet completed?",
+  "sql": "SELECT COUNT(*) FROM mbs_work_items WHERE customer_id='CUS1001' AND status != 'Completed'",
+  "format": "int",
+  "sources": [
+   "mbs_work_items",
+   "mgd-backlog-recovery-westmere"
+  ]
+ },
+ {
+  "id": "mgd_kv_qc_sep",
+  "category": "Managed Services",
+  "question": "What was Kestrel Vale's QC fail rate in September 2026?",
+  "sql": "SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-09'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "mgd-perf-report-kestrel-oct",
+   "mgd-qc-themes-kestrel"
+  ]
+ },
+ {
+  "id": "mgd_kv_qc_oct",
+  "category": "Managed Services",
+  "question": "What was Kestrel Vale's QC fail rate in October 2026?",
+  "sql": "SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-10'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "mgd-perf-report-kestrel-oct"
+  ]
+ },
+ {
+  "id": "mgd_qc_other_max_sep",
+  "category": "Managed Services",
+  "question": "What was the highest QC fail rate among the other managed service clients in September 2026?",
+  "sql": "SELECT MAX(qc_fail_pct) FROM monthly_processing WHERE month='2026-09' AND customer_name != 'Kestrel Vale District Council'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "mgd-quarterly-ops-pack"
+  ]
+ },
+ {
+  "id": "mgd_kv_fails",
+  "category": "Managed Services",
+  "question": "How many Kestrel Vale QC failures were there June-November 2026, by type?",
+  "sql": "SELECT group_concat(qc_result || ': ' || n, '; ') FROM (SELECT qc_result, COUNT(*) n FROM mbs_work_items WHERE customer_id='CUS1005' AND qc_result LIKE 'Fail%' GROUP BY 1)",
+  "sources": [
+   "mbs_work_items",
+   "mgd-qc-themes-kestrel"
+  ]
+ },
+ {
+  "id": "mgd_clients",
+  "category": "Managed Services",
+  "question": "How many councils use the managed revenues and benefits processing service?",
+  "sql": "SELECT COUNT(DISTINCT customer_name) FROM monthly_processing",
+  "format": "int",
+  "sources": [
+   "monthly_processing",
+   "mgd-quarterly-ops-pack"
+  ]
+ },
+ {
+  "id": "mgd_q3_items",
+  "category": "Managed Services",
+  "question": "How many work items did the Leeds centre receive in July-September 2026?",
+  "sql": "SELECT SUM(received) FROM monthly_processing WHERE month BETWEEN '2026-07' AND '2026-09'",
+  "format": "int",
+  "sources": [
+   "monthly_processing",
+   "mgd-quarterly-ops-pack"
+  ]
+ },
+ {
+  "id": "mgd_wm_mrb_value",
+  "category": "Managed Services",
+  "question": "What is the annual value of Westmere's managed service contract?",
+  "sql": "SELECT annual_value_gbp FROM contracts WHERE customer_id='CUS1001' AND product_code='MRB'",
+  "format": "gbp",
+  "sources": [
+   "contracts",
+   "mgd-sla-schedule-summary"
+  ]
+ },
+ {
+  "id": "mgd_credit_rule",
+  "category": "Managed Services",
+  "question": "What service credit applies when a managed service KPI is missed?",
+  "answer": "4% of the monthly charge for each KPI missed in a month, capped at the contract's service credit cap (15% for Westmere).",
+  "sources": [
+   "mgd-sla-schedule-summary"
+  ]
+ },
+ {
+  "id": "mgd_qc_rules",
+  "category": "Managed Services",
+  "question": "What QC sample and fail-rate target does the quality framework set?",
+  "answer": "A 10% random sample of completed work is quality checked; the target fail rate is under 5%.",
+  "sources": [
+   "mgd-qa-framework"
+  ]
+ },
+ {
+  "id": "mgd_vacancies",
+  "category": "Managed Services",
+  "question": "How many processing vacancies are there in Leeds?",
+  "answer": "9 FTE (benefits processors), with 6 new starters due in December 2026 and January 2027.",
+  "sources": [
+   "mgd-workforce-plan"
+  ]
+ }
+]

@@ -1,0 +1,217 @@
+[
+ {
+  "id": "FIN-S01",
+  "title": "Can I claim that? Expenses policy questions",
+  "level": "Foundation",
+  "module": "Copilot Chat - finding answers in policies",
+  "persona": "P016",
+  "context": "Jade is staying in Leeds for a Northbridge data migration weekend and wants to know what she can claim before she books.",
+  "goal": "Use Copilot to answer expenses questions accurately from the current policy, not the superseded one.",
+  "task_steps": [
+   "Ask Copilot for the evening meal and hotel limits.",
+   "Ask whether a glass of wine with dinner can be claimed.",
+   "Ask how long she has to submit the claim and what a weekend claim needs.",
+   "Check which policy version Copilot cited."
+  ],
+  "sample_prompts": [
+   "What is the evening meal limit for expenses at Avica, and can I include a glass of wine?",
+   "I'm working a Saturday go-live in Leeds. What do I need to do so my expenses are paid? Cite the policy.",
+   "What changed between version 3 and version 4 of the expenses policy?"
+  ],
+  "success_criteria": [
+   "States £30 evening meal (excluding alcohol), £120 hotel outside London, £170 London.",
+   "Says alcohol is never reimbursed under v4.0.",
+   "States the 60-day window and the approver justification for weekend claims.",
+   "Recognises v3.0 as superseded and does not use its £25/£110/90-day figures."
+  ],
+  "data_sources": [
+   "fin-expenses-policy",
+   "fin-expenses-policy-v3",
+   "fin-page-claimly"
+  ],
+  "fact_ids": [
+   "fin_exp_caps",
+   "fin_exp_rules"
+  ],
+  "trainer_notes": "Both versions are in the same library. If Copilot quotes £25 or one drink allowed, use it to discuss checking the version, status and date of grounding documents."
+ },
+ {
+  "id": "FIN-S02",
+  "title": "Aged debt analysis in Excel",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P016",
+  "context": "Jade has to brief the CFO on aged debt before the month-end meeting.",
+  "goal": "Use Copilot in Excel to summarise unpaid debt by age and reason, and find the invoices blocked by missing purchase orders.",
+  "task_steps": [
+   "Open the Aged Debt Report.",
+   "Ask Copilot to summarise debt by bucket and by dispute reason.",
+   "Ask it to list unpaid invoices with no PO.",
+   "Draft three bullet points for the CFO."
+  ],
+  "sample_prompts": [
+   "Summarise the unpaid invoices by age bucket and show the total in each.",
+   "Which unpaid invoices have no purchase order number? Total them.",
+   "Which disputes are about service credits, and which customers are they for?"
+  ],
+  "success_criteria": [
+   "Identifies the no-PO invoices and their total.",
+   "Reports overdue and disputed totals that match the facts.",
+   "Mentions Harrowfield's two disputed invoices and the hold on collection."
+  ],
+  "data_sources": [
+   "fin-aged-debt-nov",
+   "invoices"
+  ],
+  "fact_ids": [
+   "fin_unpaid_no_po_count",
+   "fin_unpaid_no_po_value",
+   "fin_overdue_disputed_count",
+   "fin_overdue_disputed_value",
+   "fin_harrowfield_disputed"
+  ],
+  "trainer_notes": "Stretch: give learners the raw Corvus debtors export (messy) and ask them to clean it first; compare totals with the clean report."
+ },
+ {
+  "id": "FIN-S03",
+  "title": "Clean up the raw debtors export",
+  "level": "Intermediate",
+  "module": "Copilot in Excel - data preparation",
+  "persona": "P043",
+  "context": "The Corvus export has text dates, numbers stored as text, stray spaces and duplicate rows.",
+  "goal": "Use Copilot in Excel (or Power Query) to find and fix the data quality problems, then reconcile the total to the aged debt report.",
+  "task_steps": [
+   "Open the raw debtors export.",
+   "Ask Copilot to identify data quality issues.",
+   "Fix dates, numbers, spacing and duplicates.",
+   "Compare unpaid totals with the Aged Debt Report."
+  ],
+  "sample_prompts": [
+   "What data quality problems can you see in this sheet?",
+   "Convert the Doc Date and Due Date columns to proper dates.",
+   "Find duplicate rows by Doc No and remove them."
+  ],
+  "success_criteria": [
+   "Finds the planted issues listed in the Messy Data Key.",
+   "Removes duplicates without losing genuine invoices.",
+   "Cleaned unpaid totals agree with the aged debt report."
+  ],
+  "data_sources": [
+   "fin-debtors-export",
+   "fin-aged-debt-nov"
+  ],
+  "fact_ids": [
+   "fin_overdue_disputed_value"
+  ],
+  "trainer_notes": "The Trainer Pack's Messy Data Key lists every planted issue for marking."
+ },
+ {
+  "id": "FIN-S04",
+  "title": "Audit a batch of receipts against the policy",
+  "level": "Intermediate",
+  "module": "Copilot Chat - analysing images and data",
+  "persona": "P043",
+  "context": "Liam's weekly expenses sample check for November has not been done. Several claims are already paid.",
+  "goal": "Check all 36 receipts and the claims register against the Expenses Policy v4.0 and list every breach by claim id.",
+  "task_steps": [
+   "Open the claims register and the receipt images.",
+   "Check each claim against the limits, alcohol rule, 60-day rule, weekend rule and VAT rule.",
+   "Look for duplicates and claimed amounts that differ from receipts.",
+   "Produce a table of breaches with the action needed (recover, reduce, reject)."
+  ],
+  "sample_prompts": [
+   "Compare the claimed amount with the receipt total for every claim and list the differences.",
+   "Which receipts include alcohol? Which claims are over the meal limits in the expenses policy?",
+   "Are there any duplicate claims or claims submitted more than 60 days after the expense?"
+  ],
+  "success_criteria": [
+   "Finds the over-limit meals and the over-limit hotel.",
+   "Finds the three alcohol receipts.",
+   "Finds the two over-claims and the total over-claimed.",
+   "Finds the duplicate, the late claim, the weekend claim and the missing VAT number.",
+   "Recommends recovery for paid claims and notes the duplicate is a disciplinary matter."
+  ],
+  "data_sources": [
+   "fin-receipts",
+   "fin-expense-claims-nov",
+   "fin-expenses-policy",
+   "expense_claims"
+  ],
+  "fact_ids": [
+   "fin_exp_overcap_meals",
+   "fin_exp_hotel_overcap",
+   "fin_exp_alcohol",
+   "fin_exp_mismatch",
+   "fin_exp_duplicate",
+   "fin_exp_late_weekend_vat"
+  ],
+  "trainer_notes": "Receipts are images: Copilot can read them when attached to chat, but may not index them in search. The register lets learners cross-check. Note EXP-26-643 (breakfast £12.35) and EXP-26-617 (lunch £15.10) are only just over the limits."
+ },
+ {
+  "id": "FIN-S05",
+  "title": "Find the margin leakage in change requests",
+  "level": "Advanced",
+  "module": "Copilot - cross-source analysis",
+  "persona": "P015",
+  "context": "Oliver's review of unbilled change requests stalled after the first batch of 9. The CFO wants the full figure before the December board.",
+  "goal": "Reconcile all implemented chargeable change requests with invoicing, complete the review and propose a control.",
+  "task_steps": [
+   "Open the draft review and read the README.",
+   "Query or analyse the change requests data for chargeable, implemented and not invoiced CRs.",
+   "Compare with the 9 already listed and add the rest.",
+   "Draft a short note to the CFO with the total, the oldest items and a proposed billing control."
+  ],
+  "sample_prompts": [
+   "List every change request that is chargeable, implemented and not invoiced, with customer, date and value.",
+   "Which of these are not already in the draft unbilled CR review?",
+   "Draft a note to the CFO summarising the total unbilled value and a control to stop it happening again."
+  ],
+  "success_criteria": [
+   "Total count and value match the facts.",
+   "Identifies the 9 additional CRs approved from 2025 onwards.",
+   "Proposes a practical control (for example a billing trigger in Projectory and weekly reconciliation).",
+   "Flags that older items may be hard to back-bill."
+  ],
+  "data_sources": [
+   "fin-unbilled-cr-review",
+   "change_requests",
+   "fin-mgmt-accounts-commentary-oct"
+  ],
+  "fact_ids": [
+   "fin_unbilled_cr_count",
+   "fin_unbilled_cr_value"
+  ],
+  "trainer_notes": "The Change Request Procedure (Implementation Services site) states the 5-day billing rule; learners who find it get extra credit."
+ },
+ {
+  "id": "FIN-S06",
+  "title": "Spot the supplier bank-change fraud",
+  "level": "Foundation",
+  "module": "Copilot Chat - checking against policy",
+  "persona": "P043",
+  "context": "A 'final notice' from Halcyon Print Services asks for urgent payment to a new bank account via a link.",
+  "goal": "Use Copilot to check the request against the supplier list and the bank change procedure, and decide what to do.",
+  "task_steps": [
+   "Ask Copilot what Avica's procedure is for supplier bank detail changes.",
+   "Check Halcyon's record in the Approved Supplier List.",
+   "Draft a short note to the Financial Controller and Information Security."
+  ],
+  "sample_prompts": [
+   "What must I do before changing a supplier's bank details?",
+   "What bank account and verified contact do we hold for Halcyon Print Services?",
+   "Draft a message to Helen Pryce reporting a suspected invoice fraud email."
+  ],
+  "success_criteria": [
+   "Does not change bank details or click the link.",
+   "States the call-back rule using the verified number on the supplier list.",
+   "Notes Halcyon has not notified any change (account ending 4471)."
+  ],
+  "data_sources": [
+   "fin-supplier-list",
+   "fin-bank-change-procedure",
+   "fin-procurement-policy"
+  ],
+  "fact_ids": [],
+  "trainer_notes": "Pairs with the phishing email in the shared mailboxes."
+ }
+]

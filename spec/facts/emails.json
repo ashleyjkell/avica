@@ -1,0 +1,105 @@
+[
+ {
+  "id": "em_hf_disputed_total",
+  "category": "Finance",
+  "question": "How much does Harrowfield have in disputed invoices (gross)?",
+  "sql": "SELECT SUM(gross_gbp) FROM invoices WHERE customer_id='CUS1004' AND status='Disputed'",
+  "format": "gbp",
+  "sources": [
+   "invoices",
+   "em-harrowfield-dispute"
+  ]
+ },
+ {
+  "id": "em_hf_dispute_reasons",
+  "category": "Finance",
+  "question": "Why is Harrowfield disputing its two invoices?",
+  "answer": "INV-2609-20015 (Ratewise quarterly): the PO was raised at the pre-uplift value, so it does not cover the April uplift. INV-2611-20017 (Frontdoor annual): the MI-128 service credit has not been applied.",
+  "sources": [
+   "em-harrowfield-dispute",
+   "invoices"
+  ]
+ },
+ {
+  "id": "em_exp633_amount",
+  "category": "Expenses",
+  "question": "How much was claimed on EXP-26-633, and how much is over the evening meal cap?",
+  "sql": "SELECT printf('£%.2f claimed; £%.2f over the £30 cap; VAT number: %s', claimed_amount, claimed_amount-30, COALESCE(merchant_vat_no,'none on receipt')) FROM expense_claims WHERE claim_id='EXP-26-633'",
+  "sources": [
+   "expense_claims",
+   "em-expenses-query"
+  ]
+ },
+ {
+  "id": "em_mi128_pir_due",
+  "category": "Support",
+  "question": "When was the MI-128 PIR due and what is its status?",
+  "sql": "SELECT strftime('%d/%m/%Y', pir_due) || ' - ' || pir_status FROM major_incidents WHERE mi_id='MI-128'",
+  "sources": [
+   "major_incidents",
+   "em-mi128-pir-chase"
+  ]
+ },
+ {
+  "id": "em_cert_expiry_mis",
+  "category": "Support",
+  "question": "Which major incidents were caused by certificate expiry?",
+  "sql": "SELECT group_concat(mi_id, ', ') FROM (SELECT mi_id FROM major_incidents WHERE root_cause_category='Certificate expiry' ORDER BY mi_id)",
+  "sources": [
+   "major_incidents",
+   "em-mi128-pir-chase"
+  ]
+ },
+ {
+  "id": "em_offshore_dpias",
+  "category": "Data Protection",
+  "question": "Which DPIAs propose offshore support access, and with what status?",
+  "sql": "SELECT group_concat(dpia_id || ' (' || status || ')', '; ') FROM (SELECT dpia_id, status FROM dpias WHERE offshore_access_proposed=1 ORDER BY dpia_id)",
+  "sources": [
+   "dpias",
+   "em-offshore-dpia"
+  ]
+ },
+ {
+  "id": "em_dpia7027_status",
+  "category": "Data Protection",
+  "question": "What is the recorded status and conditions of DPIA-7027?",
+  "sql": "SELECT status || ', conditions: ' || COALESCE(conditions, 'none') FROM dpias WHERE dpia_id='DPIA-7027'",
+  "sources": [
+   "dpias",
+   "em-offshore-dpia"
+  ]
+ },
+ {
+  "id": "em_kestrel_qc_sep",
+  "category": "Managed Services",
+  "question": "What was Kestrel Vale's QC fail rate in September 2026?",
+  "sql": "SELECT qc_fail_pct FROM monthly_processing WHERE customer_name='Kestrel Vale District Council' AND month='2026-09'",
+  "format": "pct",
+  "sources": [
+   "monthly_processing",
+   "em-kestrel-qc"
+  ]
+ },
+ {
+  "id": "em_nb_trial2_variance",
+  "category": "Implementation",
+  "question": "What was the council tax arrears variance at Northbridge after trial load 2?",
+  "answer": "£48,212",
+  "notes": "Classic vs Cloud council tax arrears; caused by reversed write-offs mapped as zero-value adjustments (em-northbridge-trial3).",
+  "sources": [
+   "mailbox_queries",
+   "em-northbridge-trial3"
+  ]
+ },
+ {
+  "id": "em_wm_peak_days",
+  "category": "Managed Services",
+  "question": "What was Westmere's peak monthly average days to process new claims (June-November 2026)?",
+  "sql": "SELECT MAX(avg_days_new_claims) FROM monthly_processing WHERE customer_name='Westmere Borough Council'",
+  "sources": [
+   "monthly_processing",
+   "em-westmere-processing"
+  ]
+ }
+]

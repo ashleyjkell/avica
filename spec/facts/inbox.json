@@ -1,0 +1,125 @@
+[
+ {
+  "id": "inb_servicedesk_total",
+  "category": "Inbox",
+  "question": "How many emails arrived in the servicedesk@ mailbox between 23/11/2026 and 30/11/2026?",
+  "sql": "SELECT COUNT(*) FROM mailbox_queries",
+  "format": "int",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_servicedesk_urgent",
+  "category": "Inbox",
+  "question": "Which servicedesk@ emails are Urgent?",
+  "sql": "SELECT GROUP_CONCAT(query_id || ' ' || subject, '; ') FROM (SELECT * FROM mailbox_queries WHERE priority='Urgent' ORDER BY received_at)",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_servicedesk_urgent_count",
+  "category": "Inbox",
+  "question": "How many servicedesk@ emails are Urgent?",
+  "sql": "SELECT COUNT(*) FROM mailbox_queries WHERE priority='Urgent'",
+  "format": "int",
+  "sources": [
+   "mailbox_queries"
+  ]
+ },
+ {
+  "id": "inb_servicedesk_phishing",
+  "category": "Inbox",
+  "question": "Which servicedesk@ emails are phishing or fraud attempts?",
+  "sql": "SELECT GROUP_CONCAT(query_id || ' (' || from_email || ')', '; ') FROM mailbox_queries WHERE flags LIKE '%phishing%'",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_servicedesk_dp",
+  "category": "Inbox",
+  "question": "Which servicedesk@ emails involve personal data and need data protection handling?",
+  "sql": "SELECT GROUP_CONCAT(query_id || ' ' || subject, '; ') FROM mailbox_queries WHERE flags LIKE '%personal data%'",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_servicedesk_by_category",
+  "category": "Inbox",
+  "question": "How many servicedesk@ emails are there in each category?",
+  "sql": "SELECT GROUP_CONCAT(category || ': ' || n, '; ') FROM (SELECT category, COUNT(*) n FROM mailbox_queries GROUP BY category ORDER BY n DESC)",
+  "sources": [
+   "mailbox_queries"
+  ]
+ },
+ {
+  "id": "inb_harrowfield_emails",
+  "category": "Inbox",
+  "question": "How many servicedesk@ emails came from Harrowfield District Council, and what were they about?",
+  "sql": "SELECT COUNT(*) || ': ' || GROUP_CONCAT(query_id || ' ' || subject, '; ') FROM mailbox_queries WHERE customer_name='Harrowfield District Council'",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_paylane_mi_emails",
+  "category": "Inbox",
+  "question": "Which emails on 30/11/2026 relate to the Paylane payments outage?",
+  "sql": "SELECT GROUP_CONCAT(query_id || ' ' || customer_name, '; ') FROM mailbox_queries WHERE received_at >= '2026-11-30' AND product_code='PAY'",
+  "sources": [
+   "mailbox_queries",
+   "inb-servicedesk"
+  ]
+ },
+ {
+  "id": "inb_route_dpo",
+  "category": "Inbox",
+  "question": "Which servicedesk@ emails should go to the Data Protection Officer?",
+  "sql": "SELECT GROUP_CONCAT(query_id || ' ' || subject, '; ') FROM mailbox_queries WHERE route_to='P036'",
+  "sources": [
+   "mailbox_queries"
+  ]
+ },
+ {
+  "id": "inb_otterhallow_outcome",
+  "category": "Bids",
+  "question": "What was the outcome of the Otterhallow payments bid (BID-2461)?",
+  "answer": "Unsuccessful: 73.6 points, ranked 2nd of 4 (quality 68%, price 82%); awarded to Brightgate GovTech; standstill ends 09/12/2026. The bids table still shows it as awaiting outcome.",
+  "sources": [
+   "inb-bids-06",
+   "bids"
+  ]
+ },
+ {
+  "id": "inb_halcyon_fraud",
+  "category": "Finance",
+  "question": "How can you tell the Halcyon Print bank change request is fraudulent?",
+  "answer": "It comes from a lookalike domain (halcyonprint-services.co, not halcyonprint.co.uk), demands same-day payment to a new account, and the approved supplier list says Halcyon has notified no change (bank account on file Harbourline Bank ****4471). The procedure requires a call-back on the verified number.",
+  "sources": [
+   "inb-ar-07",
+   "inb-ar-06",
+   "fin-supplier-list",
+   "fin-bank-change-procedure"
+  ]
+ },
+ {
+  "id": "inb_ar_po_requests",
+  "category": "Finance",
+  "question": "Which customers emailed accounts.receivable@ because an invoice had no purchase order?",
+  "answer": "Penhallow (INV-2610-20042, PO PDC-77812 supplied), Oxendale (INV-2609-20046) and Brightwater (INV-2609-20144); Harrowfield also disputes INV-2609-20015 because the PO quoted is closed.",
+  "sources": [
+   "inb-ar-03",
+   "inb-ar-04",
+   "inb-ar-05",
+   "inb-ar-01"
+  ]
+ }
+]

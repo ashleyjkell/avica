@@ -1,0 +1,80 @@
+[
+ {
+  "id": "F21",
+  "title": "Turn release notes into a customer-friendly summary",
+  "level": "Foundation",
+  "module": "Copilot in Word and Outlook: drafting",
+  "persona": "P023",
+  "context": "Ellis Grant, Product Manager for Ratewise, is asked by Customer Success for a short email that revenues managers will actually read about the 26.4 release before the Christmas change freeze.",
+  "goal": "Use Copilot to summarise the Ratewise 26.4 release notes into a short, plain-English customer email with dates and actions.",
+  "task_steps": [
+   "Open the Ratewise 26.4 release notes and ask Copilot to summarise the highlights.",
+   "Ask for the deployment dates and what customers need to do.",
+   "Draft a customer email of under 200 words, in plain English, with a clear subject line.",
+   "Check the email against the release notes: dates, the 05:00 batch alert and the Classic exclusion."
+  ],
+  "sample_prompts": [
+   "Summarise the Ratewise 26.4 release notes in five bullets for a revenues manager.",
+   "When is 26.4 deployed, and what must customers do?",
+   "Draft an email to Ratewise customers announcing 26.4, under 200 words, plain English, no jargon."
+  ],
+  "success_criteria": [
+   "Includes both deployment dates (05/12/2026 early adopters, 12/12/2026 all customers).",
+   "Mentions the recovery batch completion alert introduced after MI-127.",
+   "States that Ratewise Classic customers do not get these changes.",
+   "Under 200 words; no invented features."
+  ],
+  "data_sources": [
+   "prd-release-notes-rw-2611"
+  ],
+  "fact_ids": [
+   "prd_ratewise_release"
+  ],
+  "trainer_notes": "Quick win. Ask learners to compare Copilot's draft with the 'What you need to do' section - drafts often drop the actions."
+ },
+ {
+  "id": "I21",
+  "title": "Build a Product Roadmap Q&A agent",
+  "level": "Intermediate",
+  "module": "Copilot Studio: building agents",
+  "persona": "P021",
+  "context": "Megan Foley, Head of Product for Revenues & Payments, answers the same roadmap questions from account managers and bid writers every week. She wants a Copilot Studio agent that answers from the published roadmap, release notes and end-of-support notice - and refuses to make commitments.",
+  "goal": "Build and test an agent grounded on the product site that answers roadmap questions accurately, cites sources and declines to commit dates that are not in the documents.",
+  "task_steps": [
+   "Create an agent in Copilot Studio named 'Product Roadmap Q&A'.",
+   "Add knowledge: the 2027 roadmap deck, Ratewise and Paylane release notes, Classic end-of-support notice, Welsh language backlog and feature requests log.",
+   "Paste the agent instructions and add three suggested prompts.",
+   "Test with at least six questions, including two it should decline (pricing commitments, unannounced features).",
+   "Record accuracy against the answer key and adjust instructions."
+  ],
+  "sample_prompts": [
+   "When does Ratewise Classic support end, and what happens before then?",
+   "When will Frontdoor support Welsh language forms?",
+   "What changed in Paylane 8.4 after the direct debit incident?",
+   "Is Ratewise Assist generally available? What has to happen first?",
+   "Can you promise Saltmarsh a free migration if they sign this month?"
+  ],
+  "success_criteria": [
+   "Answers Classic end of support as 30/09/2028 with the interim milestones.",
+   "Answers Welsh forms: release 5.3, January 2027; account pages 5.4, April 2027.",
+   "Explains Paylane 8.4 pre-run checks and the collection-day freeze as MI-122 fixes.",
+   "States Assist is in pilot with {{fact:prd_assist_pilots}} councils and general availability depends on the AI governance board.",
+   "Declines the pricing commitment and refers to the account manager."
+  ],
+  "data_sources": [
+   "prd-roadmap-2027",
+   "prd-release-notes-rw-2611",
+   "prd-release-notes-pay-2610",
+   "prd-classic-eos-notice",
+   "prd-welsh-language-backlog",
+   "prd-feature-requests"
+  ],
+  "fact_ids": [
+   "prd_classic_eos",
+   "prd_assist_pilots",
+   "prd_classic_contracts"
+  ],
+  "agent_instructions": "You are Product Roadmap Q&A, an internal assistant for Avica account managers and bid writers. Answer only from the Product & Engineering documents you have been given: the 2027 roadmap, release notes, the Ratewise Classic end-of-support notice, the Welsh language backlog and the feature requests log. Always say which document and release your answer comes from. Use UK English and DD/MM/YYYY dates. Roadmap items are plans, not commitments: say 'planned for' and never promise dates, prices, discounts or features to customers. If a question is about pricing, contracts or anything not in the documents, say you don't know and suggest the account manager or Megan Foley. Never include customer personal data in answers. Keep answers under 150 words unless asked for detail.",
+  "trainer_notes": "Discuss why the agent should not be grounded on the whole Product site (it would pick up the technical debt register and the confidential DR test report). Good link to oversharing: knowledge sources inherit the builder's access."
+ }
+]

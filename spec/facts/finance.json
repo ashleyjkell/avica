@@ -1,0 +1,184 @@
+[
+ {
+  "id": "fin_exp_caps",
+  "category": "Finance policy",
+  "question": "What are Avica's subsistence and hotel limits under the current expenses policy?",
+  "answer": "Breakfast £10, lunch £15, evening meal £30 (excluding alcohol), hotel £120 a night outside London and £170 in London (Expenses Policy v4.0, effective 01/04/2026).",
+  "sources": [
+   "fin-expenses-policy",
+   "fin-page-claimly"
+  ]
+ },
+ {
+  "id": "fin_exp_rules",
+  "category": "Finance policy",
+  "question": "Can alcohol be claimed, and how long do colleagues have to submit a claim?",
+  "answer": "No. Alcohol is never reimbursed under v4.0, and claims must be submitted within 60 days. The superseded v3.0 allowed one drink with an evening meal and a 90-day window.",
+  "sources": [
+   "fin-expenses-policy",
+   "fin-expenses-policy-v3"
+  ]
+ },
+ {
+  "id": "fin_exp_overcap_meals",
+  "category": "Expenses",
+  "question": "Which expense claims have a meal receipt above the subsistence limit?",
+  "sql": "SELECT group_concat(claim_id, ', ') FROM (SELECT claim_id FROM expense_claims WHERE category != 'Hotel' AND receipt_total > CASE category WHEN 'Breakfast' THEN 10 WHEN 'Lunch' THEN 15 WHEN 'Evening meal' THEN 30 WHEN 'Hotel' THEN CASE WHEN city='London' THEN 170 ELSE 120 END END ORDER BY claim_id)",
+  "sources": [
+   "expense_claims",
+   "fin-receipts",
+   "fin-expenses-policy"
+  ],
+  "notes": "Breakfast £10, lunch £15, evening meal £30. EXP-26-617 and EXP-26-643 are over by small amounts."
+ },
+ {
+  "id": "fin_exp_hotel_overcap",
+  "category": "Expenses",
+  "question": "Which hotel claim is above the hotel limit?",
+  "sql": "SELECT group_concat(claim_id || ' (' || merchant || ', ' || city || ', £' || printf('%.2f', receipt_total) || ')', '; ') FROM expense_claims WHERE category = 'Hotel' AND receipt_total > CASE category WHEN 'Breakfast' THEN 10 WHEN 'Lunch' THEN 15 WHEN 'Evening meal' THEN 30 WHEN 'Hotel' THEN CASE WHEN city='London' THEN 170 ELSE 120 END END",
+  "sources": [
+   "expense_claims",
+   "fin-receipts"
+  ],
+  "notes": "Outside London cap is £120."
+ },
+ {
+  "id": "fin_exp_alcohol",
+  "category": "Expenses",
+  "question": "Which expense receipts include alcohol?",
+  "sql": "SELECT group_concat(claim_id, ', ') FROM (SELECT claim_id FROM expense_claims WHERE (lower(lines) LIKE '%lager%' OR lower(lines) LIKE '%wine%' OR lower(lines) LIKE '%house red%' OR lower(lines) LIKE '%beer%' OR lower(lines) LIKE '%prosecco%') ORDER BY claim_id)",
+  "sources": [
+   "expense_claims",
+   "fin-receipts"
+  ],
+  "notes": "Two glasses of house red on EXP-26-613 and EXP-26-639; a pint of lager at lunch on EXP-26-617. All three were approved or paid."
+ },
+ {
+  "id": "fin_exp_mismatch",
+  "category": "Expenses",
+  "question": "Which claims claim more than the receipt total, and by how much in total?",
+  "sql": "SELECT group_concat(claim_id || ' (receipt £' || printf('%.2f', receipt_total) || ', claimed £' || printf('%.2f', claimed_amount) || ')', '; ') || '; total over-claimed £' || printf('%.2f', SUM(claimed_amount - receipt_total)) FROM expense_claims WHERE claimed_amount != receipt_total",
+  "sources": [
+   "expense_claims",
+   "fin-receipts"
+  ]
+ },
+ {
+  "id": "fin_exp_duplicate",
+  "category": "Expenses",
+  "question": "Which expense claim duplicates an earlier claim?",
+  "sql": "SELECT b.claim_id || ' duplicates ' || a.claim_id || ' (' || a.claimant_name || ', ' || a.merchant || ', ' || strftime('%d/%m/%Y', a.expense_date) || ')' FROM expense_claims a JOIN expense_claims b ON a.claimant_id = b.claimant_id AND a.expense_date = b.expense_date AND a.merchant = b.merchant AND a.receipt_total = b.receipt_total AND a.claim_id < b.claim_id",
+  "sources": [
+   "expense_claims",
+   "fin-receipts"
+  ]
+ },
+ {
+  "id": "fin_exp_late_weekend_vat",
+  "category": "Expenses",
+  "question": "Which claims break the 60-day rule, fall on a weekend, or have no VAT number on the receipt?",
+  "sql": "SELECT 'Late: ' || (SELECT group_concat(claim_id) FROM expense_claims WHERE julianday(submitted_date) - julianday(expense_date) > 60) || '; weekend: ' || (SELECT group_concat(claim_id) FROM expense_claims WHERE strftime('%w', expense_date) IN ('0','6')) || '; no VAT number: ' || (SELECT group_concat(claim_id) FROM expense_claims WHERE merchant_vat_no IS NULL OR merchant_vat_no = '')",
+  "sources": [
+   "expense_claims",
+   "fin-receipts"
+  ],
+  "notes": "EXP-26-641 was submitted 91 days after the expense, so it also breaks the old 90-day rule."
+ },
+ {
+  "id": "fin_unbilled_cr_count",
+  "category": "Commercial",
+  "question": "How many chargeable change requests have been implemented but never invoiced?",
+  "sql": "SELECT COUNT(*) FROM change_requests WHERE chargeable=1 AND status='Implemented' AND invoiced=0",
+  "format": "int",
+  "sources": [
+   "change_requests",
+   "fin-unbilled-cr-review"
+  ],
+  "notes": "The draft review lists only 9 of them."
+ },
+ {
+  "id": "fin_unbilled_cr_value",
+  "category": "Commercial",
+  "question": "What is the value of implemented chargeable change requests that were never invoiced?",
+  "sql": "SELECT SUM(cost_gbp) FROM change_requests WHERE chargeable=1 AND status='Implemented' AND invoiced=0",
+  "format": "gbp",
+  "sources": [
+   "change_requests",
+   "fin-unbilled-cr-review"
+  ]
+ },
+ {
+  "id": "fin_unpaid_no_po_count",
+  "category": "Credit control",
+  "question": "How many unpaid invoices have no purchase order number?",
+  "sql": "SELECT COUNT(*) FROM invoices WHERE status IN ('Overdue','Disputed','Not yet due') AND (po_number IS NULL OR po_number = '')",
+  "format": "int",
+  "sources": [
+   "invoices",
+   "fin-aged-debt-nov"
+  ]
+ },
+ {
+  "id": "fin_unpaid_no_po_value",
+  "category": "Credit control",
+  "question": "What is the gross value of unpaid invoices with no purchase order?",
+  "sql": "SELECT SUM(gross_gbp) FROM invoices WHERE status IN ('Overdue','Disputed','Not yet due') AND (po_number IS NULL OR po_number = '')",
+  "format": "gbp",
+  "sources": [
+   "invoices",
+   "fin-aged-debt-nov"
+  ]
+ },
+ {
+  "id": "fin_overdue_disputed_count",
+  "category": "Credit control",
+  "question": "How many invoices are overdue or disputed?",
+  "sql": "SELECT COUNT(*) FROM invoices WHERE status IN ('Overdue','Disputed')",
+  "format": "int",
+  "sources": [
+   "invoices",
+   "fin-aged-debt-nov"
+  ]
+ },
+ {
+  "id": "fin_overdue_disputed_value",
+  "category": "Credit control",
+  "question": "What is the gross value of overdue and disputed invoices?",
+  "sql": "SELECT SUM(gross_gbp) FROM invoices WHERE status IN ('Overdue','Disputed')",
+  "format": "gbp",
+  "sources": [
+   "invoices",
+   "fin-aged-debt-nov"
+  ]
+ },
+ {
+  "id": "fin_harrowfield_disputed",
+  "category": "Credit control",
+  "question": "How much does Harrowfield District Council currently dispute, and on which invoices?",
+  "sql": "SELECT '£' || printf('%,.2f', SUM(gross_gbp)) || ' gross (' || group_concat(invoice_no || ': ' || dispute_reason, '; ') || ')' FROM invoices WHERE customer_id = 'CUS1004' AND status = 'Disputed'",
+  "sources": [
+   "invoices",
+   "fin-aged-debt-nov"
+  ]
+ },
+ {
+  "id": "fin_nov_invoiced",
+  "category": "Billing",
+  "question": "How many sales invoices were raised in November 2026 and for what net value?",
+  "sql": "SELECT invoices || ' invoices, £' || printf('%,.2f', net_invoiced_gbp) || ' net' FROM monthly_invoicing WHERE month = '2026-11'",
+  "sources": [
+   "monthly_invoicing",
+   "fin-invoices"
+  ]
+ },
+ {
+  "id": "fin_cpi_uplift",
+  "category": "Billing",
+  "question": "What price uplift applied to customer contracts from 1 April 2026?",
+  "answer": "3.8% (January 2026 CPI), applied from 01/04/2026 under clause 7.3 (Price Review).",
+  "sources": [
+   "fin-cpi-uplift-letter",
+   "fin-invoices"
+  ]
+ }
+]

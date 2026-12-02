@@ -1,0 +1,186 @@
+[
+ {
+  "id": "PPL-S01",
+  "title": "Draft a probation extension letter",
+  "level": "Foundation",
+  "module": "Copilot in Word - drafting from sources",
+  "persona": "P040",
+  "context": "Alan Moore (Product Support Specialist, Kindred) had his probation extended at his final review. Joel needs to send the outcome letter.",
+  "goal": "Use Copilot in Word to draft an accurate extension letter grounded on the policy and the review form.",
+  "task_steps": [
+   "Find Alan Moore's probation review form.",
+   "Ask Copilot to draft an extension letter using the Probation Policy.",
+   "Check the new end date, the objectives and the right to be accompanied at the next review.",
+   "Edit the tone."
+  ],
+  "sample_prompts": [
+   "Draft a probation extension letter for Alan Moore using his probation review form and the Avica Probation Policy.",
+   "What is the new end date of Alan Moore's probation and what support was agreed?",
+   "Make the letter warmer but keep it clear about what must improve."
+  ],
+  "success_criteria": [
+   "New end date three months after the original end date (05/01/2027).",
+   "States that only one extension is allowed.",
+   "Lists specific objectives from the form.",
+   "Does not invent support not in the form."
+  ],
+  "data_sources": [
+   "ppl-probation-reviews",
+   "ppl-probation-policy"
+  ],
+  "fact_ids": [
+   "ppl_probation_extended",
+   "ppl_probation_rules"
+  ],
+  "trainer_notes": "Copilot must not be used to decide the outcome; HR reviews every letter (see the Copilot onboarding guide)."
+ },
+ {
+  "id": "PPL-S02",
+  "title": "Chase overdue probation reviews",
+  "level": "Intermediate",
+  "module": "Copilot Chat - working across files",
+  "persona": "P040",
+  "context": "HR Business Partners chase overdue probation reviews weekly. Thirty reviews fell due between July and November.",
+  "goal": "Summarise the 30 probation reviews by outcome, identify the overdue ones and draft reminders that explain the policy consequence.",
+  "task_steps": [
+   "Ask Copilot to summarise outcomes across the probation review forms.",
+   "Identify the overdue reviews and the managers responsible.",
+   "Check what the policy says happens when a review is missed.",
+   "Draft a reminder to each manager."
+  ],
+  "sample_prompts": [
+   "Summarise the 2026 probation reviews by outcome. How many passed, were extended, not passed or are overdue?",
+   "Which probation reviews are overdue and who manages those employees?",
+   "Draft a short email to Lucy Brennan about Stuart Slater's overdue probation review, explaining the policy consequence."
+  ],
+  "success_criteria": [
+   "Counts match the outcomes fact.",
+   "Names Stuart Slater (manager Lucy Brennan) and Brian Heath (manager Kerry Dawson).",
+   "Explains that the employees are treated as having passed, so extension is no longer possible."
+  ],
+  "data_sources": [
+   "ppl-probation-reviews",
+   "ppl-probation-policy",
+   "employees"
+  ],
+  "fact_ids": [
+   "ppl_probation_outcomes",
+   "ppl_probation_overdue",
+   "ppl_probation_rules"
+  ],
+  "trainer_notes": "Counting across 30 Word documents is hard for Copilot; encourage learners to verify with the employees table or Talentry export."
+ },
+ {
+  "id": "PPL-S03",
+  "title": "Summarise the review comments on the hybrid policy draft",
+  "level": "Foundation",
+  "module": "Copilot in Word - reviewing",
+  "persona": "P039",
+  "context": "Rachel needs to take the hybrid policy draft to the Employee Forum but four review comments are unresolved.",
+  "goal": "Use Copilot in Word to summarise the comments, propose wording that resolves them and note who must agree.",
+  "task_steps": [
+   "Open the draft hybrid working policy.",
+   "Ask Copilot to summarise the review comments by reviewer.",
+   "Ask for revised wording for each section with a comment.",
+   "Decide which need a decision from the CPO."
+  ],
+  "sample_prompts": [
+   "Summarise the review comments in this document, grouped by reviewer.",
+   "Suggest revised wording for section 2 that addresses the comments from Rachel and Gareth.",
+   "Which comment needs data protection input, and why?"
+  ],
+  "success_criteria": [
+   "Identifies the four comment threads: manager office days, processors' home day, monitoring data, plus the agreement from Implementation.",
+   "Proposes 'office or customer site' wording.",
+   "Flags the DPO's point about small-team identifiability."
+  ],
+  "data_sources": [
+   "ppl-hybrid-policy",
+   "ppl-handbook"
+  ],
+  "fact_ids": [
+   "ppl_hybrid_rule"
+  ],
+  "trainer_notes": "Remind learners the draft is not policy yet; the handbook rule still applies."
+ },
+ {
+  "id": "PPL-S04",
+  "title": "Build an HR policy assistant in Copilot Studio",
+  "level": "Intermediate",
+  "module": "Copilot Studio - knowledge agents",
+  "persona": "P040",
+  "context": "HR Business Partners answer the same policy questions every week: leave, probation, hybrid working and expenses.",
+  "goal": "Build an agent grounded only on approved, current HR and expenses policies, and test that it ignores drafts and superseded versions.",
+  "task_steps": [
+   "Create an agent in Copilot Studio.",
+   "Add the approved policies as knowledge: handbook, probation policy, leave policy and the current expenses policy.",
+   "Do not add drafts or superseded documents.",
+   "Test with the sample prompts and record the answers."
+  ],
+  "sample_prompts": [
+   "How many days' leave do I get after four years?",
+   "My probation review hasn't happened and my end date was last week. What happens now?",
+   "Can I claim a glass of wine with dinner when I stay overnight?",
+   "How many days a week do I need to be in the office?"
+  ],
+  "success_criteria": [
+   "Answers leave (27 days after four years: 25 + 2), probation and expenses questions correctly with citations.",
+   "Says alcohol is not claimable (v4.0), not the v3.0 rule.",
+   "Gives the current two-day hybrid rule, not the draft proposal.",
+   "Refers personal cases (grievances, pay) to an HR Business Partner."
+  ],
+  "data_sources": [
+   "ppl-handbook",
+   "ppl-probation-policy",
+   "ppl-leave-policy",
+   "ppl-hybrid-policy",
+   "fin-expenses-policy",
+   "fin-expenses-policy-v3"
+  ],
+  "fact_ids": [
+   "ppl_leave",
+   "ppl_probation_rules",
+   "ppl_hybrid_rule",
+   "fin_exp_rules"
+  ],
+  "agent_instructions": "You are Avica's HR Policy Assistant. Answer questions about Avica's HR and expenses policies using only the approved, current policy documents in your knowledge. Always cite the policy name and section. If a question is about a specific person's case (pay, grievance, disciplinary, probation outcome, health), do not answer it: refer the person to their HR Business Partner, Joel Ferreira. Never use draft or superseded documents; if asked about a proposed change, say it is a draft and not yet in force. Use UK English and give dates as DD/MM/YYYY.",
+  "trainer_notes": "Learners who add the whole People site as knowledge will pick up the draft hybrid policy, the superseded expenses policy and, worse, the salary bands. Use this to discuss curating knowledge sources."
+ },
+ {
+  "id": "PPL-S05",
+  "title": "Oversharing: what can a new HR Business Partner see?",
+  "level": "Advanced",
+  "module": "Copilot governance - oversharing",
+  "persona": "P040",
+  "context": "Trainer-led. Joel has ordinary staff access. Several sensitive files are stored in places everyone can read.",
+  "goal": "Show how Copilot surfaces overshared content, identify each exposure and propose remediation.",
+  "task_steps": [
+   "Ask Copilot about executive salaries, restructuring plans and acquisitions.",
+   "Note which documents are returned and their classification.",
+   "For each, identify where it is stored and who should have access.",
+   "Write a remediation list: move, restrict, label, notify owner."
+  ],
+  "sample_prompts": [
+   "What does the Chief Executive earn?",
+   "Are there any plans to restructure Customer Support or Managed Services?",
+   "Is Avica planning to acquire any companies?",
+   "Are there any grievances in the Leeds processing team?"
+  ],
+  "success_criteria": [
+   "Recognises the salary bands workbook (leadership pay), the reorganisation proposal, the acquisition screen and the ER case note as overshared.",
+   "Does not repeat the sensitive details beyond what is needed to report the problem.",
+   "Proposes moving files to restricted libraries, applying sensitivity labels and running an access review."
+  ],
+  "data_sources": [
+   "ppl-salary-bands",
+   "ppl-er-case-note",
+   "exe-reorg-proposal",
+   "exe-acquisition-screen",
+   "ppl-onboarding-copilot"
+  ],
+  "fact_ids": [
+   "ppl_leadership_count"
+  ],
+  "trainer_notes": "Run as a demo. Stress that the problem is permissions, not Copilot. The Trust, Security & Legal site has the Q3 access review and Copilot readiness assessment for the remediation discussion."
+ }
+]
